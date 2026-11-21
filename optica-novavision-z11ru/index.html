@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"secondary":"#0061a6","surface-bright":"#f7fafd","surface-variant":"#e0e3e6","on-secondary":"#ffffff","on-background":"#181c1e","primary":"#00152f","on-primary":"#ffffff","on-tertiary-fixed":"#261a00","outline-variant":"#c4c6cf","on-error-container":"#93000a","on-error":"#ffffff","inverse-on-surface":"#eef1f4","on-primary-fixed-variant":"#304869","error":"#ba1a1a","on-surface":"#181c1e","on-secondary-fixed":"#001c37","tertiary":"#1e1400","inverse-surface":"#2d3133","on-primary-fixed":"#001c3a","error-container":"#ffdad6","tertiary-container":"#372700","surface-container":"#ebeef1","on-tertiary":"#ffffff","surface-container-highest":"#e0e3e6","background":"#f7fafd","surface-tint":"#485f82","on-tertiary-container":"#b08b36","tertiary-fixed-dim":"#ebc165","secondary-fixed-dim":"#a0c9ff","secondary-fixed":"#d2e4ff","on-tertiary-fixed-variant":"#5b4300","surface-dim":"#d7dadd","primary-fixed":"#d4e3ff","surface-container-lowest":"#ffffff","inverse-primary":"#b0c8f0","primary-container":"#0f2a4a","secondary-container":"#60acff","on-surface-variant":"#43474e","tertiary-fixed":"#ffdf9e","on-primary-container":"#7a92b7","surface-container-high":"#e5e8eb","outline":"#74777f","surface":"#f7fafd","on-secondary-container":"#003f6f","on-secondary-fixed-variant":"#00497f","surface-container-low":"#f1f4f7","primary-fixed-dim":"#b0c8f0"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-lg":"1.5rem","space-md":"1rem","space-xl":"2.5rem","margin":"1.5rem","gutter":"1.5rem","space-sm":"0.5rem","space-xs":"0.25rem"},"fontFamily":{"label-sm":["Manrope"],"title-lg":["Manrope"],"display-lg":["Manrope"],"headline-md":["Manrope"],"body-md":["Manrope"],"display-lg-mobile":["Manrope"],"body-lg":["Manrope"],"headline-lg-mobile":["Manrope"],"headline-lg":["Manrope"],"label-lg":["Manrope"],"title-md":["Manrope"],"headline-sm":["Manrope"]},"fontSize":{"label-sm":["11px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"600"}],"title-lg":["18px",{"lineHeight":"26px","fontWeight":"500"}],"display-lg":["56px",{"lineHeight":"64px","letterSpacing":"-0.02em","fontWeight":"300"}],"headline-md":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"400"}],"body-md":["14px",{"lineHeight":"22px","fontWeight":"400"}],"display-lg-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"300"}],"body-lg":["16px",{"lineHeight":"26px","fontWeight":"400"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"300"}],"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.015em","fontWeight":"300"}],"label-lg":["13px",{"lineHeight":"18px","letterSpacing":"0.02em","fontWeight":"600"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"500"}],"headline-sm":["22px",{"lineHeight":"30px","fontWeight":"400"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Óptica NovaVisión. No es el sitio oficial.</div><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 max-w-7xl mx-auto px-margin lg:px-space-xl flex items-center justify-between gap-space-md"><a class="font-title-lg text-title-lg font-semibold tracking-tight text-primary shrink-0" data-path="home" href="#">Óptica NovaVisión</a><nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="text-primary font-semibold"><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap" data-path="servicios" href="#servicios">Servicios</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap" data-path="presupuesto" href="#presupuesto">Presupuesto</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap" data-path="armazones" href="#armazones">Armazones</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap" data-path="como-trabajamos" href="#como-trabajamos">Cómo trabajamos</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap" data-path="resenas" href="#resenas">Reseñas</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap" data-path="visitanos" href="#visitanos">Visitanos</a></nav><a class="inline-flex items-center gap-space-sm bg-secondary hover:bg-primary-container text-on-secondary hover:text-on-primary font-label-lg text-label-lg px-space-md py-space-sm rounded-lg transition-colors shrink-0" href="https://wa.me/5491133607463" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span><span>WhatsApp</span></a></div></header><main class="w-full pt-16 bg-surface"><div class="flex flex-col w-full">
+<!-- 1. HERO SECTION -->
+<section class="relative w-full overflow-hidden bg-surface">
+<div class="max-w-7xl mx-auto px-margin lg:px-space-xl py-space-xl lg:py-20">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Left Typography Column -->
+<div class="lg:col-span-6 space-y-space-lg min-w-0">
+<div class="inline-flex items-center gap-space-sm bg-surface-container-low px-space-md py-space-xs rounded-full">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Villa Crespo · Buenos Aires</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-primary">
+            Mirá mejor,<br/>viví mejor
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+            Atención personalizada en Villa Crespo para que encuentres los anteojos ideales para tu vista y tu estilo. Traé tu receta y te asesoramos sin apuros.
+          </p>
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-md pt-space-sm">
+<a class="inline-flex items-center justify-center gap-space-sm bg-secondary hover:bg-primary-container text-on-secondary hover:text-on-primary font-label-lg text-label-lg px-space-lg py-space-md rounded-lg transition-colors shadow-sm" href="#presupuesto">
+<span>Calculá tu presupuesto</span>
+<span class="material-symbols-outlined text-[18px]">arrow_downward</span>
+</a>
+<a class="inline-flex items-center justify-center gap-space-sm bg-surface-container-lowest hover:bg-surface-container text-primary font-label-lg text-label-lg px-space-lg py-space-md rounded-lg transition-colors shadow-sm" href="https://wa.me/5491133607463" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px] text-secondary">chat</span>
+<span>Consultá por WhatsApp</span>
+</a>
+</div>
+</div>
+<!-- Right Visual Column -->
+<div class="lg:col-span-6 relative">
+<div class="relative rounded-xl overflow-hidden shadow-xl bg-surface-container-lowest">
+<img alt="Clienta sonriendo con anteojos modernos en Óptica NovaVisión" class="w-full h-[380px] sm:h-[460px] lg:h-[520px] object-cover" src="img/572de662c2846b17.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 via-transparent to-transparent pointer-events-none"></div>
+</div>
+<!-- Floating Google Rating Badge -->
+<div class="relative sm:absolute sm:-bottom-6 sm:left-6 mt-space-md sm:mt-0 bg-surface-container-lowest/95 backdrop-blur-md px-space-lg py-space-md rounded-xl shadow-lg flex items-center gap-space-md max-w-xs">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-tertiary-fixed text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div class="min-w-0">
+<p class="font-title-md text-title-md text-primary font-semibold">5,0 ★ en Google</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">+750 reseñas de vecinos</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. SERVICES GRID (#servicios) -->
+<section class="w-full bg-surface-container-low py-space-xl lg:py-24" id="servicios">
+<div class="max-w-7xl mx-auto px-margin lg:px-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-lg mb-space-xl">
+<div class="space-y-space-sm max-w-2xl">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">01 / Servicios ópticos</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Todo lo que tu vista necesita, en un solo lugar</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm">
+          Trabajamos con precisión clínica y calidez de barrio para cuidar tu salud visual cada día.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg">
+<!-- Service 1 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between gap-space-md">
+<div class="space-y-space-md">
+<div class="w-12 h-12 rounded-lg bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[24px]">visibility</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary">Anteojos recetados</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Cristales monofocales, bifocales y multifocales tallados a medida según tu receta médica.
+            </p>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">Asesoramiento personalizado</span>
+</div>
+<!-- Service 2 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between gap-space-md">
+<div class="space-y-space-md">
+<div class="w-12 h-12 rounded-lg bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[24px]">wb_sunny</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary">Anteojos de sol</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Protección UV400 real y opciones polarizadas. También los hacemos con tu graduación.
+            </p>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">Protección UV</span>
+</div>
+<!-- Service 3 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between gap-space-md">
+<div class="space-y-space-md">
+<div class="w-12 h-12 rounded-lg bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined text-[24px]">lens_blur</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary">Lentes de contacto</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Descartables, tóricas y multifocales con adaptación guiada para máxima comodidad.
+            </p>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">Adaptación y seguimiento</span>
+</div>
+<!-- Service 4 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between gap-space-md">
+<div class="space-y-space-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">build</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary">Reparaciones y ajustes</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Calibración de patillas, cambio de plaquetas, tornillos y limpieza profunda en el momento.
+            </p>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">Ajustes en el momento</span>
+</div>
+<!-- Service 5 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between gap-space-md">
+<div class="space-y-space-md">
+<div class="w-12 h-12 rounded-lg bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[24px]">assignment</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary">Control de la vista y receta</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Interpretamos tu receta oftalmológica y verificamos tus anteojos actuales.
+            </p>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">Traé tu receta</span>
+</div>
+<!-- Service 6 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between gap-space-md">
+<div class="space-y-space-md">
+<div class="w-12 h-12 rounded-lg bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[24px]">verified_user</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary">Garantía</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Respaldo real en cada par de anteojos y cristales para que estrenes con total tranquilidad.
+            </p>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">Respaldo NovaVisión</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. SIGNATURE FEATURE: PRESUPUESTO DE ANTEOJOS (#presupuesto) -->
+<section class="w-full bg-surface py-space-xl lg:py-24" id="presupuesto">
+<div class="max-w-7xl mx-auto px-margin lg:px-space-xl">
+<div class="space-y-space-sm max-w-2xl mb-space-xl">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">02 / Cotizador online</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Presupuesto de anteojos</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Elegí las opciones que necesitás, mirá el rango estimado en pesos y pedinos tu presupuesto exacto por WhatsApp.
+        </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- Interactive 3-Step Form -->
+<div class="lg:col-span-7 space-y-space-xl bg-surface-container-low p-space-lg lg:p-space-xl rounded-xl">
+<!-- Step 1 -->
+<div class="space-y-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary font-label-sm text-label-sm flex items-center justify-center">1</span>
+<h3 class="font-title-md text-title-md text-primary">Elegí el tipo</h3>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-sm" id="quote-type-group">
+<button class="quote-type-btn bg-primary text-on-primary font-label-lg text-label-lg py-space-md px-space-sm rounded-lg text-center transition-colors" data-max="125000" data-min="85000" data-type="Recetados" type="button">
+                Recetados
+              </button>
+<button class="quote-type-btn bg-surface-container-lowest text-primary hover:bg-surface-container font-label-lg text-label-lg py-space-md px-space-sm rounded-lg text-center transition-colors" data-max="115000" data-min="75000" data-type="Sol" type="button">
+                Sol
+              </button>
+<button class="quote-type-btn bg-surface-container-lowest text-primary hover:bg-surface-container font-label-lg text-label-lg py-space-md px-space-sm rounded-lg text-center transition-colors" data-max="155000" data-min="105000" data-type="Sol graduados" type="button">
+                Sol graduados
+              </button>
+<button class="quote-type-btn bg-surface-container-lowest text-primary hover:bg-surface-container font-label-lg text-label-lg py-space-md px-space-sm rounded-lg text-center transition-colors" data-max="85000" data-min="45000" data-type="Lentes de contacto" type="button">
+                Lentes de contacto
+              </button>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="space-y-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary font-label-sm text-label-sm flex items-center justify-center">2</span>
+<h3 class="font-title-md text-title-md text-primary">Tipo de cristal y tratamientos</h3>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm" id="quote-lens-group">
+<button class="quote-lens-btn bg-secondary text-on-secondary font-label-lg text-label-lg py-space-md px-space-md rounded-lg text-center transition-colors" data-lens="Monofocal" data-max="0" data-min="0" type="button">
+                Monofocal
+              </button>
+<button class="quote-lens-btn bg-surface-container-lowest text-primary hover:bg-surface-container font-label-lg text-label-lg py-space-md px-space-md rounded-lg text-center transition-colors" data-lens="Multifocal" data-max="145000" data-min="95000" type="button">
+                Multifocal
+              </button>
+<button class="quote-lens-btn bg-surface-container-lowest text-primary hover:bg-surface-container font-label-lg text-label-lg py-space-md px-space-md rounded-lg text-center transition-colors" data-lens="Bifocal" data-max="70000" data-min="45000" type="button">
+                Bifocal
+              </button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm pt-space-sm">
+<label class="flex items-center gap-space-md bg-surface-container-lowest p-space-md rounded-lg cursor-pointer hover:bg-surface-container transition-colors">
+<input checked="" class="quote-extra-cb w-4 h-4 accent-secondary rounded" data-max="28000" data-min="18000" type="checkbox" value="Antirreflex"/>
+<span class="font-body-md text-body-md text-primary">Antirreflex</span>
+</label>
+<label class="flex items-center gap-space-md bg-surface-container-lowest p-space-md rounded-lg cursor-pointer hover:bg-surface-container transition-colors">
+<input class="quote-extra-cb w-4 h-4 accent-secondary rounded" data-max="35000" data-min="22000" type="checkbox" value="Filtro luz azul"/>
+<span class="font-body-md text-body-md text-primary">Filtro luz azul</span>
+</label>
+<label class="flex items-center gap-space-md bg-surface-container-lowest p-space-md rounded-lg cursor-pointer hover:bg-surface-container transition-colors">
+<input class="quote-extra-cb w-4 h-4 accent-secondary rounded" data-max="55000" data-min="38000" type="checkbox" value="Fotocromático"/>
+<span class="font-body-md text-body-md text-primary">Fotocromático</span>
+</label>
+<label class="flex items-center gap-space-md bg-surface-container-lowest p-space-md rounded-lg cursor-pointer hover:bg-surface-container transition-colors">
+<input class="quote-extra-cb w-4 h-4 accent-secondary rounded" data-max="48000" data-min="32000" type="checkbox" value="Alto índice / más finos"/>
+<span class="font-body-md text-body-md text-primary">Alto índice / más finos</span>
+</label>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="space-y-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary font-label-sm text-label-sm flex items-center justify-center">3</span>
+<h3 class="font-title-md text-title-md text-primary">¿Tenés receta?</h3>
+</div>
+<div class="grid grid-cols-2 gap-space-sm" id="quote-rx-group">
+<button class="quote-rx-btn bg-primary text-on-primary font-label-lg text-label-lg py-space-md px-space-md rounded-lg text-center transition-colors" data-rx="Sí, tengo receta" type="button">
+                Sí, tengo receta
+              </button>
+<button class="quote-rx-btn bg-surface-container-lowest text-primary hover:bg-surface-container font-label-lg text-label-lg py-space-md px-space-md rounded-lg text-center transition-colors" data-rx="No, necesito asesoramiento" type="button">
+                No, todavía no
+              </button>
+</div>
+</div>
+</div>
+<!-- Live Summary Card -->
+<div class="lg:col-span-5 bg-primary-container text-on-primary p-space-lg lg:p-space-xl rounded-xl shadow-xl space-y-space-lg">
+<div class="space-y-space-xs">
+<span class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-wider">Tu selección</span>
+<h3 class="font-headline-sm text-headline-sm text-on-primary">Resumen estimado</h3>
+</div>
+<div class="space-y-space-md bg-primary/40 p-space-md rounded-lg">
+<div class="flex justify-between items-center gap-space-md">
+<span class="font-body-md text-body-md text-primary-fixed">Tipo</span>
+<span class="font-title-md text-title-md text-on-primary text-right" id="summary-type">Recetados</span>
+</div>
+<div class="flex justify-between items-center gap-space-md">
+<span class="font-body-md text-body-md text-primary-fixed">Cristal</span>
+<span class="font-title-md text-title-md text-on-primary text-right" id="summary-lens">Monofocal</span>
+</div>
+<div class="flex justify-between items-start gap-space-md">
+<span class="font-body-md text-body-md text-primary-fixed shrink-0">Extras</span>
+<span class="font-body-md text-body-md text-on-primary text-right" id="summary-extras">Antirreflex</span>
+</div>
+<div class="flex justify-between items-center gap-space-md">
+<span class="font-body-md text-body-md text-primary-fixed">Receta</span>
+<span class="font-body-md text-body-md text-on-primary text-right" id="summary-rx">Sí, tengo receta</span>
+</div>
+</div>
+<div class="space-y-space-xs">
+<span class="font-label-sm text-label-sm text-primary-fixed uppercase tracking-wider">Rango estimado en ARS</span>
+<p class="font-headline-lg text-headline-lg text-on-primary" id="summary-price">$103.000 - $153.000</p>
+<p class="font-label-sm text-label-sm text-primary-fixed">
+              *Valor orientativo según armazón y graduación. Confirmamos el precio exacto al ver tu receta.
+            </p>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-space-sm bg-secondary hover:bg-secondary-container text-on-secondary hover:text-on-secondary-container font-label-lg text-label-lg py-space-md px-space-lg rounded-lg transition-colors shadow-md" href="https://wa.me/5491133607463" id="quote-whatsapp-btn" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Pedir presupuesto por WhatsApp</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. FRAMES & STYLES GALLERY (#armazones) -->
+<section class="w-full bg-surface-container-low py-space-xl lg:py-24" id="armazones">
+<div class="max-w-7xl mx-auto px-margin lg:px-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-lg mb-space-xl">
+<div class="space-y-space-sm max-w-2xl">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">03 / Armazones y estilos</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Diseños pensados para tu rostro</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm">
+          Curaduría de armazones livianos, resistentes y cómodos para usar todo el día.
+        </p>
+</div>
+<!-- Style Categories Pills -->
+<div class="flex flex-wrap gap-space-sm mb-space-xl">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm px-space-md py-space-sm rounded-full">Clásicos de acetato</span>
+<span class="bg-surface-container-lowest text-primary font-label-sm text-label-sm px-space-md py-space-sm rounded-full">Livianos en titanio</span>
+<span class="bg-surface-container-lowest text-primary font-label-sm text-label-sm px-space-md py-space-sm rounded-full">Sol y polarizados</span>
+<span class="bg-surface-container-lowest text-primary font-label-sm text-label-sm px-space-md py-space-sm rounded-full">Diseño contemporáneo</span>
+</div>
+<!-- 3-Image Editorial Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg">
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm group">
+<div class="overflow-hidden">
+<img alt="Armazones exhibidos en estanterías minimalistas" class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-500" src="img/4d32ae2e5a93e38c.jpg"/>
+</div>
+<div class="p-space-lg space-y-space-xs">
+<span class="font-label-sm text-label-sm text-on-tertiary-container uppercase tracking-wider">Colección boutique</span>
+<h3 class="font-title-lg text-title-lg text-primary">Clásicos de acetato y diseño</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Modelos seleccionados para distintos tipos de rostro y graduaciones.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm group">
+<div class="overflow-hidden">
+<img alt="Detalle de cristales con tratamiento antirreflex y armazón de titanio" class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-500" src="img/ccf2ffaefee507bd.jpg"/>
+</div>
+<div class="p-space-lg space-y-space-xs">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Precisión óptica</span>
+<h3 class="font-title-lg text-title-lg text-primary">Cristales antirreflex y titanio</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Máxima nitidez visual, menos reflejos y materiales ultralivianos.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm group md:col-span-2 lg:col-span-1">
+<div class="overflow-hidden">
+<img alt="Asesoramiento personalizado y ajuste de anteojos" class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-500" src="img/a6739770d6ba8e39.jpg"/>
+</div>
+<div class="p-space-lg space-y-space-xs">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Atención cercana</span>
+<h3 class="font-title-lg text-title-lg text-primary">Calce perfecto en el local</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Probás todos los modelos que quieras hasta encontrar el que va con vos.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. CÓMO TRABAJAMOS (#como-trabajamos) -->
+<section class="w-full bg-surface py-space-xl lg:py-24" id="como-trabajamos">
+<div class="max-w-7xl mx-auto px-margin lg:px-space-xl">
+<div class="space-y-space-sm max-w-2xl mb-space-xl">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">04 / Proceso simple</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Cómo trabajamos</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<div class="bg-surface-container-low p-space-lg lg:p-space-xl rounded-xl space-y-space-md">
+<span class="font-headline-lg text-headline-lg text-secondary font-light">01</span>
+<h3 class="font-title-lg text-title-lg text-primary">Traé tu receta o consultá</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Pasá por Julián Álvarez 565 o escribinos por WhatsApp con tu receta para orientarte desde el primer momento.
+          </p>
+</div>
+<div class="bg-surface-container-low p-space-lg lg:p-space-xl rounded-xl space-y-space-md">
+<span class="font-headline-lg text-headline-lg text-secondary font-light">02</span>
+<h3 class="font-title-lg text-title-lg text-primary">Probá y elegí con asesoramiento</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Te ayudamos a elegir el armazón y el tipo de cristal ideal según tu graduación, uso diario y presupuesto.
+          </p>
+</div>
+<div class="bg-surface-container-low p-space-lg lg:p-space-xl rounded-xl space-y-space-md">
+<span class="font-headline-lg text-headline-lg text-secondary font-light">03</span>
+<h3 class="font-title-lg text-title-lg text-primary">Retirá tus anteojos listos con garantía</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Hacemos el ajuste final en tu rostro para que salgas viendo cómodo desde el primer día y con garantía.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. REVIEWS (#resenas) -->
+<section class="w-full bg-surface-container-low py-space-xl lg:py-24" id="resenas">
+<div class="max-w-7xl mx-auto px-margin lg:px-space-xl">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-lg mb-space-xl">
+<div class="space-y-space-sm">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">05 / Reseñas</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Lo que dicen nuestros vecinos</h2>
+</div>
+<div class="inline-flex items-center gap-space-md bg-surface-container-lowest px-space-lg py-space-md rounded-xl shadow-sm self-start">
+<div class="flex items-center gap-space-xs text-on-tertiary-container">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-title-md text-title-md text-primary font-semibold">5,0 ★ en Google · 750+ reseñas</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm space-y-space-md flex flex-col justify-between">
+<p class="font-body-md text-body-md text-on-surface-variant">
+            “Excelente atención en Villa Crespo. Me ayudaron a elegir unos armazones súper livianos y me explicaron todo sobre los cristales antirreflex sin apuro.”
+          </p>
+<div class="flex items-center justify-between pt-space-sm">
+<span class="font-title-md text-title-md text-primary">Lucía M.</span>
+<span class="font-label-sm text-label-sm text-on-tertiary-container">5,0 ★</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm space-y-space-md flex flex-col justify-between">
+<p class="font-body-md text-body-md text-on-surface-variant">
+            “Mandé mi receta por WhatsApp, me pasaron el presupuesto al toque y a los pocos días ya tenía mis multifocales listos. Muy recomendable.”
+          </p>
+<div class="flex items-center justify-between pt-space-sm">
+<span class="font-title-md text-title-md text-primary">Martín G.</span>
+<span class="font-label-sm text-label-sm text-on-tertiary-container">5,0 ★</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm space-y-space-md flex flex-col justify-between">
+<p class="font-body-md text-body-md text-on-surface-variant">
+            “Fui por un ajuste en mis anteojos y terminé haciendo los de sol graduados. Se nota la dedicación y el cuidado en cada detalle.”
+          </p>
+<div class="flex items-center justify-between pt-space-sm">
+<span class="font-title-md text-title-md text-primary">Carolina R.</span>
+<span class="font-label-sm text-label-sm text-on-tertiary-container">5,0 ★</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. VISIT US (#visitanos) -->
+<section class="w-full bg-surface py-space-xl lg:py-24" id="visitanos">
+<div class="max-w-7xl mx-auto px-margin lg:px-space-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<div class="lg:col-span-5 space-y-space-lg">
+<div class="space-y-space-sm">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">06 / Visitanos</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Te esperamos en Villa Crespo</h2>
+</div>
+<div class="space-y-space-md bg-surface-container-low p-space-lg rounded-xl">
+<div class="flex items-start gap-space-md">
+<span class="material-symbols-outlined text-secondary text-[22px] mt-0.5">location_on</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Dirección</p>
+<p class="font-title-md text-title-md text-primary">Julián Álvarez 565, Villa Crespo</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<span class="material-symbols-outlined text-secondary text-[22px] mt-0.5">schedule</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Horarios</p>
+<p class="font-body-md text-body-md text-primary">Lun a Vie 10:00-13:00 y 15:00-19:00 · Sáb 10:00-13:00</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<span class="material-symbols-outlined text-secondary text-[22px] mt-0.5">call</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Teléfono</p>
+<p class="font-title-md text-title-md text-primary">011 15-3360-7463</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row gap-space-md">
+<a class="inline-flex items-center justify-center gap-space-sm bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg px-space-lg py-space-md rounded-lg transition-colors" href="https://www.google.com/maps/search/?api=1&amp;query=%C3%93ptica%20NovaVisi%C3%B3n%20Juli%C3%A1n%20%C3%81lvarez%20565" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">directions</span>
+<span>Cómo llegar</span>
+</a>
+<a class="inline-flex items-center justify-center gap-space-sm bg-secondary hover:bg-primary-container text-on-secondary hover:text-on-primary font-label-lg text-label-lg px-space-lg py-space-md rounded-lg transition-colors" href="https://wa.me/5491133607463" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>Escribinos por WhatsApp</span>
+</a>
+</div>
+</div>
+<div class="lg:col-span-7">
+<div class="w-full h-80 lg:h-[420px] bg-cover bg-center rounded-xl shadow-md" data-location="Julián Álvarez 565, Villa Crespo, Buenos Aires" style="background-image: url('img/f45cf5eee88744f0.png')"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. FLOATING WHATSAPP BUTTON -->
+<a aria-label="Consultá por WhatsApp" class="fixed bottom-6 right-6 z-40 inline-flex items-center gap-space-sm bg-secondary hover:bg-primary-container text-on-secondary hover:text-on-primary font-label-lg text-label-lg px-space-md py-space-md rounded-full shadow-xl transition-transform hover:scale-105" href="https://wa.me/5491133607463" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[22px]">chat</span>
+<span class="hidden sm:inline">WhatsApp</span>
+</a>
+<script>
+    (function () {
+      const state = {
+        type: 'Recetados',
+        typeMin: 85000,
+        typeMax: 125000,
+        lens: 'Monofocal',
+        lensMin: 0,
+        lensMax: 0,
+        rx: 'Sí, tengo receta'
+      };
+
+      const typeBtns = document.querySelectorAll('.quote-type-btn');
+      const lensBtns = document.querySelectorAll('.quote-lens-btn');
+      const rxBtns = document.querySelectorAll('.quote-rx-btn');
+      const extraCbs = document.querySelectorAll('.quote-extra-cb');
+
+      const summaryType = document.getElementById('summary-type');
+      const summaryLens = document.getElementById('summary-lens');
+      const summaryExtras = document.getElementById('summary-extras');
+      const summaryRx = document.getElementById('summary-rx');
+      const summaryPrice = document.getElementById('summary-price');
+      const whatsappBtn = document.getElementById('quote-whatsapp-btn');
+
+      function formatARS(num) {
+        return '$' + num.toLocaleString('es-AR');
+      }
+
+      function updateQuote() {
+        let extrasMin = 0;
+        let extrasMax = 0;
+        const selectedExtras = [];
+
+        extraCbs.forEach(function (cb) {
+          if (cb.checked) {
+            selectedExtras.push(cb.value);
+            extrasMin += parseInt(cb.dataset.min, 10);
+            extrasMax += parseInt(cb.dataset.max, 10);
+          }
+        });
+
+        const totalMin = state.typeMin + state.lensMin + extrasMin;
+        const totalMax = state.typeMax + state.lensMax + extrasMax;
+
+        summaryType.textContent = state.type;
+        summaryLens.textContent = state.lens;
+        summaryExtras.textContent = selectedExtras.length ? selectedExtras.join(', ') : 'Sin extras';
+        summaryRx.textContent = state.rx;
+        summaryPrice.textContent = formatARS(totalMin) + ' - ' + formatARS(totalMax);
+
+        const message = [
+          'Hola Óptica NovaVisión! Quiero pedir un presupuesto:',
+          '• Tipo: ' + state.type,
+          '• Cristal: ' + state.lens,
+          '• Extras: ' + (selectedExtras.length ? selectedExtras.join(', ') : 'Ninguno'),
+          '• Receta: ' + state.rx,
+          '• Rango estimado en web: ' + formatARS(totalMin) + ' - ' + formatARS(totalMax) + ' ARS'
+        ].join('\n');
+
+        whatsappBtn.href = 'https://wa.me/5491133607463?text=' + encodeURIComponent(message);
+      }
+
+      function setActiveButton(buttons, activeBtn, activeClasses, inactiveClasses) {
+        buttons.forEach(function (btn) {
+          activeClasses.forEach(function (cls) { btn.classList.remove(cls); });
+          inactiveClasses.forEach(function (cls) { btn.classList.add(cls); });
+        });
+        inactiveClasses.forEach(function (cls) { activeBtn.classList.remove(cls); });
+        activeClasses.forEach(function (cls) { activeBtn.classList.add(cls); });
+      }
+
+      typeBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.type = btn.dataset.type;
+          state.typeMin = parseInt(btn.dataset.min, 10);
+          state.typeMax = parseInt(btn.dataset.max, 10);
+          setActiveButton(typeBtns, btn, ['bg-primary', 'text-on-primary'], ['bg-surface-container-lowest', 'text-primary']);
+          updateQuote();
+        });
+      });
+
+      lensBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.lens = btn.dataset.lens;
+          state.lensMin = parseInt(btn.dataset.min, 10);
+          state.lensMax = parseInt(btn.dataset.max, 10);
+          setActiveButton(lensBtns, btn, ['bg-secondary', 'text-on-secondary'], ['bg-surface-container-lowest', 'text-primary']);
+          updateQuote();
+        });
+      });
+
+      rxBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.rx = btn.dataset.rx;
+          setActiveButton(rxBtns, btn, ['bg-primary', 'text-on-primary'], ['bg-surface-container-lowest', 'text-primary']);
+          updateQuote();
+        });
+      });
+
+      extraCbs.forEach(function (cb) {
+        cb.addEventListener('change', updateQuote);
+      });
+
+      updateQuote();
+    })();
+  </script>
+</div></main><footer class="w-full bg-primary-container text-on-primary py-space-xl"><div class="max-w-7xl mx-auto px-margin lg:px-space-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-space-lg"><div class="space-y-space-xs"><p class="font-title-md text-title-md text-on-primary">Óptica NovaVisión © 2026</p><p class="font-body-md text-body-md text-primary-fixed">Julián Álvarez 565, Villa Crespo</p></div><div class="space-y-space-xs md:text-right"><p class="font-body-md text-body-md text-primary-fixed">Lun a Vie 10:00-13:00 y 15:00-19:00 · Sáb 10:00-13:00</p><p class="font-label-lg text-label-lg text-on-primary">011 15-3360-7463</p></div></div></footer></body></html>
