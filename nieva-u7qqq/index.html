@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nieva — Cafetería, Pastelería y Sándwiches · Palermo</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Monoton&amp;family=Work+Sans:wght@300;400;500;600;700;800&amp;family=Yellowtail&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            dinerDark: '#0E0D0B',
+            dinerDarker: '#080706',
+            dinerCard: '#151412',
+            dinerFelt: '#121214',
+            dinerYellow: '#F2B705',
+            dinerRed: '#D7263D',
+            dinerCream: '#F5E9D3',
+            dinerChrome: '#B8B8B8',
+            dinerBorder: '#272522'
+          },
+          fontFamily: {
+            neon: ['Monoton', 'cursive'],
+            script: ['Yellowtail', 'cursive'],
+            condensed: ['Bebas Neue', 'sans-serif'],
+            sans: ['Work Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    /* Neon glow utilities */
+    .neon-yellow {
+      text-shadow: 0 0 5px #F2B705, 0 0 12px #F2B705, 0 0 25px rgba(242, 183, 5, 0.7), 0 0 45px rgba(242, 183, 5, 0.4);
+    }
+    .neon-red {
+      text-shadow: 0 0 5px #D7263D, 0 0 12px #D7263D, 0 0 25px rgba(215, 38, 61, 0.8), 0 0 45px rgba(215, 38, 61, 0.5);
+    }
+    .neon-box-yellow {
+      box-shadow: 0 0 12px rgba(242, 183, 5, 0.35), inset 0 0 10px rgba(242, 183, 5, 0.15);
+    }
+    .neon-box-red {
+      box-shadow: 0 0 16px rgba(215, 38, 61, 0.45);
+    }
+
+    /* Checkerboard divider */
+    .checkerboard {
+      height: 14px;
+      background-image: 
+        linear-gradient(45deg, #D7263D 25%, transparent 25%), 
+        linear-gradient(-45deg, #D7263D 25%, transparent 25%), 
+        linear-gradient(45deg, transparent 75%, #D7263D 75%), 
+        linear-gradient(-45deg, transparent 75%, #D7263D 75%);
+      background-size: 16px 16px;
+      background-position: 0 0, 0 8px, 8px -8px, -8px 0px;
+      background-color: #F5E9D3;
+    }
+
+    /* Constellation background */
+    .constellation-bg {
+      background-color: #0E0D0B;
+      background-image: radial-gradient(rgba(242, 183, 5, 0.15) 1px, transparent 1px),
+                        radial-gradient(rgba(245, 233, 211, 0.12) 1.5px, transparent 1.5px);
+      background-size: 40px 40px, 80px 80px;
+      background-position: 0 0, 20px 20px;
+    }
+
+    /* Dotted leader for menu board */
+    .dotted-leader {
+      flex: 1;
+      border-bottom: 2px dotted #403e39;
+      height: 14px;
+      margin: 0 8px;
+    }
+
+    /* Diner letter board groove styling */
+    .diner-grooves {
+      background: repeating-linear-gradient(
+        0deg,
+        #121214,
+        #121214 26px,
+        #1a191d 26px,
+        #1a191d 28px
+      );
+    }
+  </style>
+</head>
+<body class="bg-dinerDark text-dinerCream font-sans antialiased selection:bg-dinerRed selection:text-white"><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Nieva. No es el sitio oficial.</div>
+<!-- ======================================================== -->
+<!-- TOP CHECKERBOARD ACCENT                                  -->
+<!-- ======================================================== -->
+<div class="checkerboard w-full"></div>
+<!-- ======================================================== -->
+<!-- 1. STICKY NAV                                            -->
+<!-- ======================================================== -->
+<nav class="sticky top-0 z-50 bg-dinerDark/95 backdrop-blur-md border-b border-dinerBorder transition-all duration-300">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between"><!-- Logo brand --><a class="flex items-center gap-3 group" href="#inicio"><div class="w-10 h-10 rounded-full border border-dinerYellow flex items-center justify-center bg-dinerDarker neon-box-yellow"><svg class="w-5 h-5 text-dinerYellow" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" x2="6" y1="1" y2="4"></line><line x1="10" x2="10" y1="1" y2="4"></line><line x1="14" x2="14" y1="1" y2="4"></line></svg></div><div class="flex flex-col"><span class="font-neon text-xl sm:text-2xl text-dinerYellow tracking-widest leading-none neon-yellow group-hover:scale-105 transition-transform">NIEVA</span><span class="text-[10px] sm:text-xs tracking-widest text-dinerChrome uppercase font-semibold">CAFÉ · PASTELERÍA · SÁNDWICHES · PALERMO</span></div></a><!-- Desktop Links --><div class="hidden lg:flex items-center gap-8 text-sm font-semibold tracking-wider uppercase"><a class="text-dinerCream hover:text-dinerYellow transition-colors" href="#clasicos">Clásicos</a><a class="text-dinerCream hover:text-dinerYellow transition-colors" href="#menu">La Carta</a><a class="text-dinerYellow hover:text-white transition-colors flex items-center gap-1" href="#combo"><span class="w-2 h-2 rounded-full bg-dinerYellow animate-ping inline-block"></span>Armá tu Pedido</a><a class="text-dinerCream hover:text-dinerYellow transition-colors" href="#horarios">Horarios</a><a class="text-dinerCream hover:text-dinerYellow transition-colors" href="#visitanos">Ubicación</a></div><!-- Action Button --><div class="flex items-center gap-3"><a class="inline-flex items-center gap-2 bg-dinerRed hover:bg-[#b81d31] text-white px-4 py-2.5 rounded-md font-condensed text-lg tracking-wider uppercase font-bold transition-all transform hover:-translate-y-0.5 neon-box-red" href="https://wa.me/5491151079744" rel="noopener noreferrer" target="_blank"><svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"></path></svg><span class="hidden sm:inline">Pedí al mostrador</span><span class="sm:hidden">WhatsApp</span></a></div></div>
+</nav>
+<!-- ======================================================== -->
+<!-- 2. FULL-SCREEN HERO (100vh)                              -->
+<!-- ======================================================== -->
+<header class="relative min-h-[92vh] flex items-center justify-center constellation-bg overflow-hidden border-b border-dinerBorder" id="inicio">
+<!-- Star & Southern Cross SVG background constellation -->
+<div class="absolute inset-0 pointer-events-none opacity-40 z-0">
+<svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+<!-- Cruz del Sur lines -->
+<g stroke="#F2B705" stroke-dasharray="3 3" stroke-width="1.2">
+<line x1="22%" x2="26%" y1="28%" y2="52%"></line>
+<line x1="18%" x2="30%" y1="40%" y2="38%"></line>
+<line x1="78%" x2="82%" y1="30%" y2="55%"></line>
+<line x1="74%" x2="86%" y1="42%" y2="40%"></line>
+</g>
+<!-- Constellation Stars -->
+<circle class="animate-pulse" cx="22%" cy="28%" fill="#F2B705" r="4"></circle>
+<circle class="animate-pulse" cx="26%" cy="52%" fill="#F2B705" r="4.5"></circle>
+<circle cx="18%" cy="40%" fill="#F5E9D3" r="3.5"></circle>
+<circle cx="30%" cy="38%" fill="#F5E9D3" r="3.5"></circle>
+<circle cx="27%" cy="44%" fill="#F2B705" r="2"></circle>
+<circle class="animate-pulse" cx="78%" cy="30%" fill="#F2B705" r="4"></circle>
+<circle class="animate-pulse" cx="82%" cy="55%" fill="#F2B705" r="4.5"></circle>
+<circle cx="74%" cy="42%" fill="#F5E9D3" r="3.5"></circle>
+<circle cx="86%" cy="40%" fill="#F5E9D3" r="3.5"></circle>
+<!-- Floating stray stars -->
+<circle cx="50%" cy="12%" fill="#F2B705" opacity="0.6" r="2"></circle>
+<circle cx="12%" cy="75%" fill="#F5E9D3" opacity="0.5" r="2.5"></circle>
+<circle cx="88%" cy="78%" fill="#F5E9D3" opacity="0.5" r="2.5"></circle>
+<circle cx="65%" cy="85%" fill="#F2B705" opacity="0.8" r="1.5"></circle>
+</svg>
+</div>
+<!-- Soft radial glow in center -->
+<div class="absolute w-[600px] h-[600px] rounded-full bg-dinerYellow/10 blur-[130px] pointer-events-none"></div>
+<div class="absolute w-[450px] h-[450px] rounded-full bg-dinerRed/10 blur-[110px] pointer-events-none translate-y-24"></div>
+<div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center flex flex-col items-center"><!-- Top Badge --><div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-dinerYellow/40 bg-dinerDarker/80 text-dinerYellow text-xs sm:text-sm font-semibold tracking-widest uppercase mb-6 neon-box-yellow"><span class="w-2 h-2 rounded-full bg-dinerYellow inline-block animate-ping"></span>• PALERMO · DESAYUNOS, BRUNCH &amp; SÁNDWICHES DE AUTOR •</div><!-- Neon Sign Box --><div class="relative p-6 sm:p-10 rounded-2xl border-2 border-dinerYellow/50 bg-dinerDarker/85 neon-box-yellow mb-8 w-full max-w-3xl transform hover:scale-[1.01] transition-transform"><div class="absolute top-2 left-2 w-2 h-2 rounded-full bg-dinerChrome/60"></div><div class="absolute top-2 right-2 w-2 h-2 rounded-full bg-dinerChrome/60"></div><div class="absolute bottom-2 left-2 w-2 h-2 rounded-full bg-dinerChrome/60"></div><div class="absolute bottom-2 right-2 w-2 h-2 rounded-full bg-dinerChrome/60"></div><p class="font-script text-dinerRed text-2xl sm:text-4xl neon-red mb-1 -rotate-2">El templo del buen café y el sándwich</p><h1 class="font-neon text-5xl sm:text-7xl md:text-8xl text-dinerYellow neon-yellow tracking-wider leading-none mb-3">NIEVA</h1><div class="h-0.5 w-32 mx-auto bg-gradient-to-r from-transparent via-dinerRed to-transparent mb-4"></div><p class="font-condensed text-2xl sm:text-3xl lg:text-4xl tracking-widest text-dinerCream uppercase">CAFETERÍA, PASTELERÍA &amp; SÁNDWICHES</p></div><!-- Subtitle description --><p class="max-w-2xl text-base sm:text-lg text-dinerChrome mb-10 leading-relaxed">Sándwiches gourmet en panes de masa madre, tostados crocantes que desbordan queso y pastelería recién horneada en Julián Álvarez 1711, Palermo.</p><!-- Dual CTAs --><div class="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto"><a class="w-full sm:w-auto px-8 py-4 rounded-lg bg-dinerYellow text-dinerDark font-condensed text-2xl tracking-wider uppercase font-bold hover:bg-[#ffc61a] transition-all transform hover:-translate-y-1 shadow-lg shadow-dinerYellow/20 flex items-center justify-center gap-3" href="https://wa.me/5491151079744" rel="noopener noreferrer" target="_blank"><svg class="w-6 h-6 fill-current text-dinerDark" viewbox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"></path></svg>Pedí por WhatsApp</a><a class="w-full sm:w-auto px-8 py-4 rounded-lg border-2 border-dinerCream/30 hover:border-dinerYellow text-dinerCream hover:text-dinerYellow bg-dinerDark/60 font-condensed text-2xl tracking-wider uppercase font-bold transition-all transform hover:-translate-y-1" href="#menu">Ver el Menú Completo</a></div><!-- Quick highlight pills --><div class="mt-12 grid grid-cols-2 sm:grid-cols-4 gap-4 text-xs font-semibold tracking-wider uppercase text-dinerChrome"><div class="flex items-center gap-2 justify-center bg-dinerCard/80 px-3 py-2 rounded border border-dinerBorder"><span class="text-dinerYellow">☕</span> Café de especialidad</div><div class="flex items-center gap-2 justify-center bg-dinerCard/80 px-3 py-2 rounded border border-dinerBorder"><span class="text-dinerYellow">🥖</span> Pan de masa madre</div><div class="flex items-center gap-2 justify-center bg-dinerCard/80 px-3 py-2 rounded border border-dinerBorder"><span class="text-dinerYellow">🥐</span> Pastelería horneada hoy</div><div class="flex items-center gap-2 justify-center bg-dinerCard/80 px-3 py-2 rounded border border-dinerBorder"><span class="text-dinerYellow">🥪</span> Tostados &amp; Sándwiches</div></div></div>
+</header>
+<!-- Divider -->
+<div class="checkerboard w-full"></div>
+<!-- ======================================================== -->
+<!-- 3. CLÁSICOS DE LA CASA (3-Card Highlight with Photos)    -->
+<!-- ======================================================== -->
+<section class="py-20 bg-dinerDarker relative" id="clasicos">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<!-- Section header -->
+<div class="text-center max-w-3xl mx-auto mb-16"><span class="font-script text-dinerRed text-3xl neon-red block mb-1">Elaboración fresca y artesanal</span><h2 class="font-condensed text-4xl sm:text-6xl text-dinerCream tracking-wide uppercase">Los Clásicos de la Casa</h2><div class="h-1 w-24 bg-dinerYellow mx-auto mt-3 mb-4 rounded-full"></div><p class="text-dinerChrome text-sm sm:text-base">Las tres joyas de cafetería y sándwiches por las que todo Palermo frena en Julián Álvarez.</p></div>
+<!-- 3 Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8"><!-- Card 1: Tostón Crudo & Burrata --><div class="bg-dinerCard rounded-xl overflow-hidden border border-dinerBorder hover:border-dinerYellow transition-all duration-300 group flex flex-col justify-between"><div><div class="relative h-64 overflow-hidden"><img alt="Tostón Crudo &amp; Burrata en pan de masa madre" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="img/f4e24ca3c5628eb9.jpg"/><span class="absolute top-3 right-3 bg-dinerRed text-white font-condensed text-lg px-3 py-1 rounded neon-box-red tracking-wider uppercase font-bold">$9.800</span><span class="absolute bottom-3 left-3 bg-dinerDark/85 backdrop-blur-sm text-dinerYellow text-xs font-semibold px-2.5 py-1 rounded border border-dinerYellow/40">El favorito de la casa</span></div><div class="p-6"><h3 class="font-condensed text-3xl text-dinerCream group-hover:text-dinerYellow transition-colors tracking-wide uppercase mb-2">Tostón Crudo &amp; Burrata</h3><p class="text-dinerChrome text-sm leading-relaxed mb-4">Jamón crudo estacionado, burrata fresca cremosa, rúcula salvaje y oliva virgen extra sobre rebanada dorada de masa madre.</p><div class="flex flex-wrap gap-2 text-[11px] font-semibold uppercase tracking-wider text-dinerYellow/90"><span class="bg-dinerDark px-2 py-1 rounded border border-dinerBorder">Masa madre</span><span class="bg-dinerDark px-2 py-1 rounded border border-dinerBorder">Burrata artesanal</span><span class="bg-dinerDark px-2 py-1 rounded border border-dinerBorder">Jamón crudo</span></div></div></div><div class="p-6 pt-0"><a class="w-full py-2.5 rounded bg-dinerYellow/10 hover:bg-dinerYellow text-dinerYellow hover:text-dinerDark border border-dinerYellow/30 font-condensed text-xl tracking-wider uppercase font-bold flex items-center justify-center gap-2 transition-all" href="https://wa.me/5491151079744?text=Hola%20Nieva!%20Quiero%20pedir%20el%20Tost%C3%B3n%20Crudo%20%26%20Burrata" rel="noopener noreferrer" target="_blank"><span>Pedir sándwich</span><svg class="w-4 h-4 fill-current" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" fill-rule="evenodd"></path></svg></a></div></div><!-- Card 2: Croissant Relleno & Tostado --><div class="bg-dinerCard rounded-xl overflow-hidden border border-dinerBorder hover:border-dinerYellow transition-all duration-300 group flex flex-col justify-between"><div><div class="relative h-64 overflow-hidden"><img alt="Croissant hojaldrado relleno y tostado" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="img/48e40fde2227ba94.jpg"/><span class="absolute top-3 right-3 bg-dinerRed text-white font-condensed text-lg px-3 py-1 rounded neon-box-red tracking-wider uppercase font-bold">$9.200</span><span class="absolute bottom-3 left-3 bg-dinerDark/85 backdrop-blur-sm text-dinerYellow text-xs font-semibold px-2.5 py-1 rounded border border-dinerYellow/40">Clásico infaltable</span></div><div class="p-6"><h3 class="font-condensed text-3xl text-dinerCream group-hover:text-dinerYellow transition-colors tracking-wide uppercase mb-2">Croissant Relleno &amp; Tostado</h3><p class="text-dinerChrome text-sm leading-relaxed mb-4">Croissant hojaldrado con abundante queso fontina fundido, jamón cocido natural y toque de manteca clarificada con hierbas.</p><div class="flex flex-wrap gap-2 text-[11px] font-semibold uppercase tracking-wider text-dinerYellow/90"><span class="bg-dinerDark px-2 py-1 rounded border border-dinerBorder">Hojaldre francés</span><span class="bg-dinerDark px-2 py-1 rounded border border-dinerBorder">Fontina fundido</span><span class="bg-dinerDark px-2 py-1 rounded border border-dinerBorder">Jamón natural</span></div></div></div><div class="p-6 pt-0"><a class="w-full py-2.5 rounded bg-dinerYellow/10 hover:bg-dinerYellow text-dinerYellow hover:text-dinerDark border border-dinerYellow/30 font-condensed text-xl tracking-wider uppercase font-bold flex items-center justify-center gap-2 transition-all" href="https://wa.me/5491151079744?text=Hola%20Nieva!%20Quiero%20pedir%20el%20Croissant%20Relleno%20%26%20Tostado" rel="noopener noreferrer" target="_blank"><span>Pedir croissant</span><svg class="w-4 h-4 fill-current" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" fill-rule="evenodd"></path></svg></a></div></div><!-- Card 3: Trío de Medialunas con DDL --><div class="bg-dinerCard rounded-xl overflow-hidden border border-dinerBorder hover:border-dinerYellow transition-all duration-300 group flex flex-col justify-between"><div><div class="relative h-64 overflow-hidden"><img alt="Trío de medialunas artesanales con dulce de leche" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="img/e728446672d7dbfb.jpg"/><span class="absolute top-3 right-3 bg-dinerRed text-white font-condensed text-lg px-3 py-1 rounded neon-box-red tracking-wider uppercase font-bold">$4.800</span><span class="absolute bottom-3 left-3 bg-dinerDark/85 backdrop-blur-sm text-dinerYellow text-xs font-semibold px-2.5 py-1 rounded border border-dinerYellow/40">Horneado diario</span></div><div class="p-6"><h3 class="font-condensed text-3xl text-dinerCream group-hover:text-dinerYellow transition-colors tracking-wide uppercase mb-2">Trío de Medialunas con DDL</h3><p class="text-dinerChrome text-sm leading-relaxed mb-4">Medialunas de manteca recién salidas del horno, glaseado dulce sutil y pote de dulce de leche colonial para untar.</p><div class="flex flex-wrap gap-2 text-[11px] font-semibold uppercase tracking-wider text-dinerYellow/90"><span class="bg-dinerDark px-2 py-1 rounded border border-dinerBorder">Manteca pura</span><span class="bg-dinerDark px-2 py-1 rounded border border-dinerBorder">Glaseado sutil</span><span class="bg-dinerDark px-2 py-1 rounded border border-dinerBorder">DDL colonial</span></div></div></div><div class="p-6 pt-0"><a class="w-full py-2.5 rounded bg-dinerYellow/10 hover:bg-dinerYellow text-dinerYellow hover:text-dinerDark border border-dinerYellow/30 font-condensed text-xl tracking-wider uppercase font-bold flex items-center justify-center gap-2 transition-all" href="https://wa.me/5491151079744?text=Hola%20Nieva!%20Quiero%20pedir%20el%20Tr%C3%ADo%20de%20Medialunas%20con%20DDL" rel="noopener noreferrer" target="_blank"><span>Pedir medialunas</span><svg class="w-4 h-4 fill-current" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" fill-rule="evenodd"></path></svg></a></div></div></div>
+</div>
+</section>
+<!-- ======================================================== -->
+<!-- 4. DINER LETTER-BOARD MENU (Black felt, 3 columns)       -->
+<!-- ======================================================== -->
+<section class="py-20 bg-dinerDark relative border-t border-b border-dinerBorder" id="menu">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-3xl mx-auto mb-14"><div class="inline-block px-3 py-1 bg-dinerRed/20 border border-dinerRed text-dinerRed rounded text-xs font-condensed tracking-widest uppercase font-bold mb-2">Pizarra de Especialidad · Palermo</div><h2 class="font-neon text-3xl sm:text-5xl text-dinerYellow neon-yellow tracking-wider leading-none mb-3">CARTA &amp; PIZARRÓN DE SALÓN</h2><p class="text-dinerChrome text-sm">Tablero tradicional de letras intercambiables. Precios en pesos argentinos ($ ARS).</p></div>
+<!-- The Big Felt Board Frame with Aluminum/Chrome Border -->
+<div class="p-4 sm:p-8 rounded-2xl bg-gradient-to-b from-[#2a2927] via-[#1a1917] to-[#121211] border-4 border-[#504e49] shadow-2xl relative">
+<!-- Retro Screws -->
+<div class="absolute top-3 left-3 w-3 h-3 rounded-full bg-dinerChrome border border-black shadow"></div>
+<div class="absolute top-3 right-3 w-3 h-3 rounded-full bg-dinerChrome border border-black shadow"></div>
+<div class="absolute bottom-3 left-3 w-3 h-3 rounded-full bg-dinerChrome border border-black shadow"></div>
+<div class="absolute bottom-3 right-3 w-3 h-3 rounded-full bg-dinerChrome border border-black shadow"></div>
+<!-- Felt Interior with Groove Lines -->
+<div class="diner-grooves rounded-xl p-6 sm:p-8 border border-black">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-12"><!-- Col 1: Sándwiches & Tostados --><div><div class="border-b-2 border-dinerYellow/40 pb-2 mb-6 flex items-center justify-between"><h3 class="font-condensed text-2xl text-dinerYellow tracking-widest uppercase">[01] SÁNDWICHES &amp; TOSTADOS</h3><span class="text-xs text-dinerChrome font-mono">MASA MADRE</span></div><ul class="space-y-4 font-mono text-xs sm:text-sm"><li><div class="flex items-baseline justify-between text-dinerCream font-bold"><span class="tracking-wider">TOSTÓN CRUDO &amp; BURRATA</span><span class="dotted-leader"></span><span class="text-dinerYellow">$9.800</span></div><p class="text-[11px] text-dinerChrome font-sans mt-0.5">Jamón crudo estacionado, burrata fresca y rúcula en masa madre.</p></li><li><div class="flex items-baseline justify-between text-dinerCream font-bold"><span class="tracking-wider">CROISSANT TOSTADO J&amp;Q</span><span class="dotted-leader"></span><span class="text-dinerYellow">$9.200</span></div><p class="text-[11px] text-dinerChrome font-sans mt-0.5">Hojaldre artesanal, queso fontina fundido y jamón cocido natural.</p></li><li><div class="flex items-baseline justify-between text-dinerCream font-bold"><span class="tracking-wider">SÁNDWICH DE PASTRÓN CASERO</span><span class="dotted-leader"></span><span class="text-dinerYellow">$10.500</span></div><p class="text-[11px] text-dinerChrome font-sans mt-0.5">Pastrón especiado tibio, pepinillos encurtidos y mostaza relish.</p></li><li><div class="flex items-baseline justify-between text-dinerCream font-bold"><span class="tracking-wider">TOSTADO DE CAMPO CLÁSICO</span><span class="dotted-leader"></span><span class="text-dinerYellow">$7.200</span></div><p class="text-[11px] text-dinerChrome font-sans mt-0.5">Pan rústico de campo, doble queso gouda y jamón cocido.</p></li><li><div class="flex items-baseline justify-between text-dinerCream font-bold"><span class="tracking-wider">AVOCADO TOAST &amp; POCHÉ</span><span class="dotted-leader"></span><span class="text-dinerYellow">$8.400</span></div><p class="text-[11px] text-dinerChrome font-sans mt-0.5">Palta pisada al limón, huevo poché, semillas tostadas y oliva.</p></li><li><div class="flex items-baseline justify-between text-dinerCream font-bold"><span class="tracking-wider">CIABATTA VEGETARIANA &amp; BRIE</span><span class="dotted-leader"></span><span class="text-dinerYellow">$8.900</span></div><p class="text-[11px] text-dinerChrome font-sans mt-0.5">Vegetales asados de estación, queso brie fundido y pesto de albahaca.</p></li></ul></div><!-- Col 2: Pastelería & Dulces --><div><div class="border-b-2 border-dinerRed/50 pb-2 mb-6 flex items-center justify-between"><h3 class="font-condensed text-2xl text-dinerRed tracking-widest uppercase">[02] PASTELERÍA &amp; DULCES</h3><span class="text-xs text-dinerChrome font-mono">DE MOSTRADOR</span></div><ul class="space-y-4 font-mono text-xs sm:text-sm"><li><div class="flex items-baseline justify-between text-dinerCream font-bold"><span class="tracking-wider">MEDIALUNAS DE MANTECA (X3)</span><span class="dotted-leader"></span><span class="text-dinerYellow">$4.800</span></div><p class="text-[11px] text-dinerChrome font-sans mt-0.5">Con almíbar ligero y pote de dulce de leche colonial.</p></li><li><div class="flex items-baseline justify-between text-dinerCream font-bold"><span class="tracking-wider">ROLL DE CANELA TIBIO</span><span class="dotted-leader"></span><span class="text-dinerYellow">$4.200</span></div><p class="text-[11px] text-dinerChrome font-sans mt-0.5">Masa brioche especiada con abundante glaseado de vainilla.</p></li><li><div class="flex items-baseline justify-between text-dinerCream font-bold"><span class="tracking-wider">PORCIÓN CARROT CAKE</span><span class="dotted-leader"></span><span class="text-dinerYellow">$5.400</span></div><p class="text-[11px] text-dinerChrome font-sans mt-0.5">Bizcocho húmedo de nueces y zanahoria con frosting cream cheese.</p></li><li><div class="flex items-baseline justify-between text-dinerCream font-bold"><span class="tracking-wider">MARQUISE DE CHOCOLATE</span><span class="dotted-leader"></span><span class="text-dinerYellow">$5.600</span></div><p class="text-[11px] text-dinerChrome font-sans mt-0.5">Chocolate amargo 70%, dulce de leche y merengue italiano tostado.</p></li><li><div class="flex items-baseline justify-between text-dinerCream font-bold"><span class="tracking-wider">TARTA FRUTOS ROJOS &amp; CREMA</span><span class="dotted-leader"></span><span class="text-dinerYellow">$5.200</span></div><p class="text-[11px] text-dinerChrome font-sans mt-0.5">Masa sablée, suave crema pastelera y mix fresco patagónico.</p></li><li><div class="flex items-baseline justify-between text-dinerCream font-bold"><span class="tracking-wider">ALFAJOR SABLÉE DE NUEZ</span><span class="dotted-leader"></span><span class="text-dinerYellow">$3.400</span></div><p class="text-[11px] text-dinerChrome font-sans mt-0.5">Tapas crocantes de nuez rellenas de abundante dulce de leche.</p></li></ul></div><!-- Col 3: Cafetería & Bebidas --><div><div class="border-b-2 border-dinerCream/30 pb-2 mb-6 flex items-center justify-between"><h3 class="font-condensed text-2xl text-dinerCream tracking-widest uppercase">[03] CAFETERÍA &amp; BEBIDAS</h3><span class="text-xs text-dinerChrome font-mono">ESPECIALIDAD</span></div><ul class="space-y-4 font-mono text-xs sm:text-sm"><li><div class="flex items-baseline justify-between text-dinerCream font-bold"><span class="tracking-wider">ESPRESSO DOBLE / RISTRETTO</span><span class="dotted-leader"></span><span class="text-dinerYellow">$2.800</span></div><p class="text-[11px] text-dinerChrome font-sans mt-0.5">Granos de especialidad tostados artesanalmente.</p></li><li><div class="flex items-baseline justify-between text-dinerCream font-bold"><span class="tracking-wider">FLAT WHITE DOBLE SHOT</span><span class="dotted-leader"></span><span class="text-dinerYellow">$3.800</span></div><p class="text-[11px] text-dinerChrome font-sans mt-0.5">Doble extracción con microespuma sedosa de leche entera o vegetal.</p></li><li><div class="flex items-baseline justify-between text-dinerCream font-bold"><span class="tracking-wider">FILTRADO V60 DE ORIGEN</span><span class="dotted-leader"></span><span class="text-dinerYellow">$4.200</span></div><p class="text-[11px] text-dinerChrome font-sans mt-0.5">Método manual de goteo, perfil aromático y notas frutales.</p></li><li><div class="flex items-baseline justify-between text-dinerCream font-bold"><span class="tracking-wider">ICED LATTE ESPECIAL</span><span class="dotted-leader"></span><span class="text-dinerYellow">$4.500</span></div><p class="text-[11px] text-dinerChrome font-sans mt-0.5">Café frío batido con hielo y leche fresca o leche de avena/almendras.</p></li><li><div class="flex items-baseline justify-between text-dinerCream font-bold"><span class="tracking-wider">LIMONADA MENTA &amp; JENGIBRE</span><span class="dotted-leader"></span><span class="text-dinerYellow">$3.600</span></div><p class="text-[11px] text-dinerChrome font-sans mt-0.5">Elaborada en el día con jugo natural de limones y menta fresca.</p></li><li><div class="flex items-baseline justify-between text-dinerCream font-bold"><span class="tracking-wider">JUGO DE NARANJA EXPRIMIDO</span><span class="dotted-leader"></span><span class="text-dinerYellow">$3.200</span></div><p class="text-[11px] text-dinerChrome font-sans mt-0.5">100% fruta natural exprimida en el momento.</p></li></ul></div></div>
+</div>
+</div>
+<!-- Bottom CTA note -->
+<div class="mt-8 text-center">
+<p class="text-xs text-dinerChrome">
+          ¿Querés algo fuera de carta o agregar ingredientes extra? Escribinos directo por WhatsApp y te lo armamos a gusto.
+        </p>
+</div>
+</div>
+</section>
+<!-- Divider -->
+<div class="checkerboard w-full"></div>
+<!-- ======================================================== -->
+<!-- 5. SIGNATURE FEATURE: "ARMÁ TU COMBO"                     -->
+<!-- ======================================================== -->
+<section class="py-20 bg-dinerDarker relative" id="combo">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><!-- Section Title --><div class="text-center max-w-3xl mx-auto mb-14"><span class="font-script text-dinerYellow text-3xl neon-yellow block mb-1">Personalizá tu pedido</span><h2 class="font-condensed text-4xl sm:text-6xl text-dinerCream tracking-wide uppercase">Armá tu Pedido en 3 Pasos</h2><div class="h-1 w-24 bg-dinerRed mx-auto mt-3 mb-4 rounded-full"></div><p class="text-dinerChrome text-sm sm:text-base">Elegí tu sándwich o plato favorito, acompañamiento o dulce, y tu bebida. Te armamos el mensaje listo para enviar directo al WhatsApp de Nieva.</p></div><!-- Combo Builder Interface --><div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start"><!-- Left: Selection Chips Groups (8 cols) --><div class="lg:col-span-8 space-y-8"><!-- STEP 1: PRINCIPAL --><div class="bg-dinerCard p-6 rounded-xl border border-dinerBorder shadow-lg"><div class="flex items-center justify-between mb-4"><span class="font-condensed text-2xl text-dinerYellow tracking-wider uppercase flex items-center gap-2"><span class="w-7 h-7 rounded-full bg-dinerYellow text-dinerDark font-bold text-sm flex items-center justify-center">1</span>Elegí tu Principal</span><span class="text-xs text-dinerChrome uppercase tracking-wider font-semibold">Selección obligatoria</span></div><div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="group-sandwich"><button class="chip-option active text-left p-4 rounded-lg border-2 border-dinerYellow bg-dinerYellow/10 text-dinerCream transition-all duration-200 neon-box-yellow flex justify-between items-center" onclick="selectItem('sandwich', 'Tostón Crudo &amp; Burrata', 9800, this)" type="button"><div><div class="font-bold text-sm text-dinerCream">Tostón Crudo &amp; Burrata</div><div class="text-xs text-dinerChrome">Masa madre, rúcula y oliva</div></div><div class="text-right"><span class="font-condensed text-lg text-dinerYellow font-bold">$9.800</span></div></button><button class="chip-option text-left p-4 rounded-lg border-2 border-dinerBorder bg-dinerDark text-dinerCream hover:border-dinerYellow/60 transition-all duration-200 flex justify-between items-center" onclick="selectItem('sandwich', 'Croissant Tostado J&amp;Q', 9200, this)" type="button"><div><div class="font-bold text-sm text-dinerCream">Croissant Tostado J&amp;Q</div><div class="text-xs text-dinerChrome">Fontina fundido y jamón natural</div></div><div class="text-right"><span class="font-condensed text-lg text-dinerYellow font-bold">$9.200</span></div></button><button class="chip-option text-left p-4 rounded-lg border-2 border-dinerBorder bg-dinerDark text-dinerCream hover:border-dinerYellow/60 transition-all duration-200 flex justify-between items-center" onclick="selectItem('sandwich', 'Sándwich de Pastrón', 10500, this)" type="button"><div><div class="font-bold text-sm text-dinerCream">Sándwich de Pastrón</div><div class="text-xs text-dinerChrome">Pepinillos relish y mostaza dijon</div></div><div class="text-right"><span class="font-condensed text-lg text-dinerYellow font-bold">$10.500</span></div></button><button class="chip-option text-left p-4 rounded-lg border-2 border-dinerBorder bg-dinerDark text-dinerCream hover:border-dinerYellow/60 transition-all duration-200 flex justify-between items-center" onclick="selectItem('sandwich', 'Tostado de Campo Clásico', 7200, this)" type="button"><div><div class="font-bold text-sm text-dinerCream">Tostado de Campo Clásico</div><div class="text-xs text-dinerChrome">Pan rústico, gouda y jamón cocido</div></div><div class="text-right"><span class="font-condensed text-lg text-dinerYellow font-bold">$7.200</span></div></button></div></div><!-- STEP 2: ACOMPAÑAMIENTO O DULCE --><div class="bg-dinerCard p-6 rounded-xl border border-dinerBorder shadow-lg"><div class="flex items-center justify-between mb-4"><span class="font-condensed text-2xl text-dinerYellow tracking-wider uppercase flex items-center gap-2"><span class="w-7 h-7 rounded-full bg-dinerYellow text-dinerDark font-bold text-sm flex items-center justify-center">2</span>Elegí Acompañamiento o Dulce</span><span class="text-xs text-dinerChrome uppercase tracking-wider font-semibold">Pastelería o Guarnición</span></div><div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="group-side"><button class="chip-option active text-left p-4 rounded-lg border-2 border-dinerYellow bg-dinerYellow/10 text-dinerCream transition-all duration-200 neon-box-yellow flex justify-between items-center" onclick="selectItem('side', 'Papas rústicas al horno', 2800, this)" type="button"><div><div class="font-bold text-sm text-dinerCream">Papas rústicas</div><div class="text-xs text-dinerChrome">Hierbas y pimentón</div></div><div class="text-right"><span class="font-condensed text-base text-dinerYellow font-bold">+$2.800</span></div></button><button class="chip-option text-left p-4 rounded-lg border-2 border-dinerBorder bg-dinerDark text-dinerCream hover:border-dinerYellow/60 transition-all duration-200 flex justify-between items-center" onclick="selectItem('side', 'Ensalada fresca de estación', 2500, this)" type="button"><div><div class="font-bold text-sm text-dinerCream">Ensalada fresca</div><div class="text-xs text-dinerChrome">Hojas verdes y tomates</div></div><div class="text-right"><span class="font-condensed text-base text-dinerYellow font-bold">+$2.500</span></div></button><button class="chip-option text-left p-4 rounded-lg border-2 border-dinerBorder bg-dinerDark text-dinerCream hover:border-dinerYellow/60 transition-all duration-200 flex justify-between items-center" onclick="selectItem('side', 'Medialuna extra con DDL', 1600, this)" type="button"><div><div class="font-bold text-sm text-dinerCream">Medialuna c/ DDL</div><div class="text-xs text-dinerChrome">De manteca recién salida</div></div><div class="text-right"><span class="font-condensed text-base text-dinerYellow font-bold">+$1.600</span></div></button><button class="chip-option text-left p-4 rounded-lg border-2 border-dinerBorder bg-dinerDark text-dinerCream hover:border-dinerYellow/60 transition-all duration-200 flex justify-between items-center" onclick="selectItem('side', 'Roll de canela glaseado', 4200, this)" type="button"><div><div class="font-bold text-sm text-dinerCream">Roll de canela</div><div class="text-xs text-dinerChrome">Tibio con vainilla</div></div><div class="text-right"><span class="font-condensed text-base text-dinerYellow font-bold">+$4.200</span></div></button><button class="chip-option text-left p-4 rounded-lg border-2 border-dinerBorder bg-dinerDark text-dinerCream hover:border-dinerYellow/60 transition-all duration-200 flex justify-between items-center sm:col-span-2" onclick="selectItem('side', 'Sin acompañamiento', 0, this)" type="button"><div><div class="font-bold text-sm text-dinerCream">Sin acompañamiento</div><div class="text-xs text-dinerChrome">Solo principal y bebida</div></div><div class="text-right"><span class="font-condensed text-base text-dinerYellow font-bold">$0</span></div></button></div></div><!-- STEP 3: BEBIDA --><div class="bg-dinerCard p-6 rounded-xl border border-dinerBorder shadow-lg"><div class="flex items-center justify-between mb-4"><span class="font-condensed text-2xl text-dinerYellow tracking-wider uppercase flex items-center gap-2"><span class="w-7 h-7 rounded-full bg-dinerYellow text-dinerDark font-bold text-sm flex items-center justify-center">3</span>Elegí tu Bebida</span><span class="text-xs text-dinerChrome uppercase tracking-wider font-semibold">Especialidad &amp; Frescas</span></div><div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="group-drink"><button class="chip-option active text-left p-4 rounded-lg border-2 border-dinerYellow bg-dinerYellow/10 text-dinerCream transition-all duration-200 neon-box-yellow flex justify-between items-center" onclick="selectItem('drink', 'Flat White', 3800, this)" type="button"><div><div class="font-bold text-sm text-dinerCream">Flat White</div><div class="text-xs text-dinerChrome">Doble shot café</div></div><div class="text-right"><span class="font-condensed text-base text-dinerYellow font-bold">+$3.800</span></div></button><button class="chip-option text-left p-4 rounded-lg border-2 border-dinerBorder bg-dinerDark text-dinerCream hover:border-dinerYellow/60 transition-all duration-200 flex justify-between items-center" onclick="selectItem('drink', 'Filtrado V60', 4200, this)" type="button"><div><div class="font-bold text-sm text-dinerCream">Filtrado V60</div><div class="text-xs text-dinerChrome">Café de origen</div></div><div class="text-right"><span class="font-condensed text-base text-dinerYellow font-bold">+$4.200</span></div></button><button class="chip-option text-left p-4 rounded-lg border-2 border-dinerBorder bg-dinerDark text-dinerCream hover:border-dinerYellow/60 transition-all duration-200 flex justify-between items-center" onclick="selectItem('drink', 'Limonada menta &amp; jengibre', 3600, this)" type="button"><div><div class="font-bold text-sm text-dinerCream">Limonada casera</div><div class="text-xs text-dinerChrome">Menta y jengibre</div></div><div class="text-right"><span class="font-condensed text-base text-dinerYellow font-bold">+$3.600</span></div></button><button class="chip-option text-left p-4 rounded-lg border-2 border-dinerBorder bg-dinerDark text-dinerCream hover:border-dinerYellow/60 transition-all duration-200 flex justify-between items-center" onclick="selectItem('drink', 'Jugo naranja natural', 3200, this)" type="button"><div><div class="font-bold text-sm text-dinerCream">Jugo de naranja</div><div class="text-xs text-dinerChrome">100% natural</div></div><div class="text-right"><span class="font-condensed text-base text-dinerYellow font-bold">+$3.200</span></div></button><button class="chip-option text-left p-4 rounded-lg border-2 border-dinerBorder bg-dinerDark text-dinerCream hover:border-dinerYellow/60 transition-all duration-200 flex justify-between items-center sm:col-span-2" onclick="selectItem('drink', 'Agua mineral', 2200, this)" type="button"><div><div class="font-bold text-sm text-dinerCream">Agua mineral</div><div class="text-xs text-dinerChrome">Con o sin gas 500ml</div></div><div class="text-right"><span class="font-condensed text-base text-dinerYellow font-bold">+$2.200</span></div></button></div></div></div><!-- Right: Live Summary Card & WhatsApp Trigger (4 cols) --><div class="lg:col-span-4 sticky top-28"><div class="bg-dinerDarker border-2 border-dinerYellow/50 rounded-2xl p-6 shadow-2xl neon-box-yellow relative overflow-hidden"><div class="flex items-center justify-between border-b border-dinerBorder pb-3 mb-4"><span class="font-script text-dinerRed text-2xl neon-red">Tu Pedido</span><span class="text-[10px] bg-dinerYellow/20 text-dinerYellow px-2 py-0.5 rounded font-mono font-bold uppercase tracking-wider">Nieva Palermo</span></div><!-- Summary Details --><div class="space-y-4 mb-6"><div class="flex items-start justify-between text-sm pb-2 border-b border-dinerBorder/50"><div><div class="text-xs text-dinerChrome uppercase tracking-wider">Principal</div><div class="font-bold text-dinerCream text-base" id="summary-sandwich">Tostón Crudo &amp; Burrata</div></div><span class="font-mono text-dinerYellow font-bold text-sm" id="price-sandwich">$9.800</span></div><div class="flex items-start justify-between text-sm pb-2 border-b border-dinerBorder/50"><div><div class="text-xs text-dinerChrome uppercase tracking-wider">Acompañamiento</div><div class="font-bold text-dinerCream text-base" id="summary-side">Papas rústicas al horno</div></div><span class="font-mono text-dinerYellow font-bold text-sm" id="price-side">$2.800</span></div><div class="flex items-start justify-between text-sm pb-2 border-b border-dinerBorder/50"><div><div class="text-xs text-dinerChrome uppercase tracking-wider">Bebida</div><div class="font-bold text-dinerCream text-base" id="summary-drink">Flat White</div></div><span class="font-mono text-dinerYellow font-bold text-sm" id="price-drink">$3.800</span></div></div><!-- Price Breakdown --><div class="bg-dinerCard p-4 rounded-lg border border-dinerBorder mb-6"><div class="flex justify-between text-xs text-dinerChrome mb-1"><span>Subtotal:</span><span class="font-mono" id="summary-subtotal">$16.400</span></div><div class="flex justify-between text-xs text-emerald-400 mb-2"><span>Descuento retiro en mostrador:</span><span class="font-mono" id="summary-discount">-$0</span></div><div class="flex justify-between items-baseline pt-2 border-t border-dinerBorder"><span class="font-condensed text-xl text-dinerCream uppercase">Total Estimado:</span><span class="font-neon text-3xl text-dinerYellow neon-yellow" id="summary-total">$16.400</span></div></div><!-- Button WhatsApp --><button class="w-full py-4 rounded-lg bg-dinerRed hover:bg-[#b81d31] text-white font-condensed text-2xl tracking-wider uppercase font-bold transition-all transform hover:-translate-y-1 shadow-lg neon-box-red flex items-center justify-center gap-3" onclick="sendComboWhatsApp()" type="button"><svg class="w-6 h-6 fill-current" viewbox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"></path></svg><span>Pedir por WhatsApp</span></button><p class="text-[11px] text-center text-dinerChrome mt-3">Al hacer clic se abre tu chat de WhatsApp con el detalle listo para retirar en Julián Álvarez 1711.</p></div></div></div></div>
+</section>
+<!-- Divider -->
+<div class="checkerboard w-full"></div>
+<!-- ======================================================== -->
+<!-- 6. ABIERTOS HASTA TARDE (Neon Clock & Hours Band)        -->
+<!-- ======================================================== -->
+<section class="py-16 bg-dinerDark relative overflow-hidden border-b border-dinerBorder" id="horarios">
+<!-- Neon backdrops -->
+<div class="absolute left-1/4 top-1/2 -translate-y-1/2 w-96 h-96 rounded-full bg-dinerRed/10 blur-[120px] pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="bg-dinerDarker border-2 border-dinerRed/40 rounded-2xl p-8 sm:p-12 shadow-2xl flex flex-col lg:flex-row items-center justify-between gap-8 neon-box-red"><!-- Left: Big Neon Clock typography --><div class="text-center lg:text-left"><span class="font-script text-dinerYellow text-2xl sm:text-3xl neon-yellow block mb-1">Cafetería de especialidad &amp; pastelería</span><h2 class="font-neon text-3xl sm:text-5xl text-dinerCream tracking-wide uppercase leading-tight mb-2">ABIERTO TODOS LOS DÍAS</h2><p class="text-dinerChrome text-sm sm:text-base max-w-xl">Te esperamos en Palermo con café recién tostado, medialunas calientes y sándwiches gourmet desde la mañana hasta el atardecer.</p></div><!-- Right: Digital Clock / Hours Schedule Cards --><div class="grid grid-cols-1 sm:grid-cols-3 gap-4 w-full lg:w-auto"><div class="bg-dinerCard p-4 rounded-xl border border-dinerBorder text-center"><span class="text-xs text-dinerChrome font-bold uppercase tracking-wider block mb-1">Lunes a Viernes</span><div class="font-neon text-2xl sm:text-3xl text-dinerYellow neon-yellow">08:30</div><div class="text-xs text-dinerCream font-condensed text-lg tracking-wider">A 19:30 HS</div><div class="text-[10px] text-dinerChrome mt-1">Desayunos y Almuerzos</div></div><div class="bg-dinerCard p-4 rounded-xl border-2 border-dinerRed text-center relative overflow-hidden"><span class="absolute top-0 right-0 bg-dinerRed text-white text-[9px] px-1.5 py-0.5 font-bold uppercase tracking-wider">Brunch</span><span class="text-xs text-dinerRed font-bold uppercase tracking-wider block mb-1">Sábados</span><div class="font-neon text-2xl sm:text-3xl text-dinerRed neon-red">09:00</div><div class="text-xs text-white font-condensed text-lg tracking-wider">A 20:00 HS</div><div class="text-[10px] text-dinerCream mt-1">Brunch &amp; Especialidad</div></div><div class="bg-dinerCard p-4 rounded-xl border border-dinerBorder text-center"><span class="text-xs text-dinerChrome font-bold uppercase tracking-wider block mb-1">Domingos</span><div class="font-neon text-2xl sm:text-3xl text-dinerYellow neon-yellow">09:30</div><div class="text-xs text-dinerCream font-condensed text-lg tracking-wider">A 20:00 HS</div><div class="text-[10px] text-dinerChrome mt-1">Tardes de Pastelería</div></div></div></div>
+</div>
+</section>
+<!-- ======================================================== -->
+<!-- 7. REVIEWS FROM NEIGHBORS (3 Columns)                    -->
+<!-- ======================================================== -->
+<section class="py-20 bg-dinerDarker relative">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-3xl mx-auto mb-16">
+<span class="font-script text-dinerYellow text-3xl neon-yellow block mb-1">
+          Gente del barrio que sabe
+        </span>
+<h2 class="font-condensed text-4xl sm:text-6xl text-dinerCream tracking-wide uppercase">
+          Lo que Dicen en Villa Crespo
+        </h2>
+<div class="h-1 w-24 bg-dinerYellow mx-auto mt-3 mb-4 rounded-full"></div>
+<p class="text-dinerChrome text-sm sm:text-base">
+          De los que paran a la salida de la cancha de Atlanta, los que laburan en bares o los que simplemente aman comer bien de noche.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Review 1 -->
+<div class="bg-dinerCard p-8 rounded-xl border border-dinerBorder relative flex flex-col justify-between hover:border-dinerYellow/40 transition-colors">
+<div class="mb-4">
+<div class="flex text-dinerYellow text-lg mb-3">
+              ★★★★★
+            </div>
+<p class="text-dinerCream text-sm leading-relaxed italic">
+              "El mejor lomito que probé en Capital. El pan no se ablanda nunca y la carne es tiernísima. Parada obligatoria siempre que salgo de tocar tarde un viernes."
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-4 border-t border-dinerBorder">
+<div class="w-10 h-10 rounded-full bg-dinerDark flex items-center justify-center border border-dinerYellow/40 font-bold text-dinerYellow">
+              MN
+            </div>
+<div>
+<div class="font-bold text-dinerCream text-sm">Martín Navarro</div>
+<div class="text-xs text-dinerChrome">Músico &amp; Vecino de Loyola</div>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-dinerCard p-8 rounded-xl border border-dinerBorder relative flex flex-col justify-between hover:border-dinerYellow/40 transition-colors">
+<div class="mb-4">
+<div class="flex text-dinerYellow text-lg mb-3">
+              ★★★★★
+            </div>
+<p class="text-dinerCream text-sm leading-relaxed italic">
+              "Las smash son de otro planeta. La costrita que le hacen a la carne con el cheddar es adictiva y las papas con panceta te salvan la noche a las 3 de la mañana."
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-4 border-t border-dinerBorder">
+<div class="w-10 h-10 rounded-full bg-dinerDark flex items-center justify-center border border-dinerRed/40 font-bold text-dinerRed">
+              FL
+            </div>
+<div>
+<div class="font-bold text-dinerCream text-sm">Florencia Ledesma</div>
+<div class="text-xs text-dinerChrome">Diseñadora, vive en Serrano</div>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="bg-dinerCard p-8 rounded-xl border border-dinerBorder relative flex flex-col justify-between hover:border-dinerYellow/40 transition-colors">
+<div class="mb-4">
+<div class="flex text-dinerYellow text-lg mb-3">
+              ★★★★★
+            </div>
+<p class="text-dinerCream text-sm leading-relaxed italic">
+              "La milanesa napolitana al pan te deja de cama, gigante y con salsa de verdad. La atención por WhatsApp es un caño: pedís, cruzás a buscar y está caliente."
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-4 border-t border-dinerBorder">
+<div class="w-10 h-10 rounded-full bg-dinerDark flex items-center justify-center border border-dinerYellow/40 font-bold text-dinerYellow">
+              GP
+            </div>
+<div>
+<div class="font-bold text-dinerCream text-sm">Gastón Pardo</div>
+<div class="text-xs text-dinerChrome">Comerciante de Av. Corrientes</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Divider -->
+<div class="checkerboard w-full"></div>
+<!-- ======================================================== -->
+<!-- 8. VISITANOS & CÓMO LLEGAR (Side by Side on Desktop)     -->
+<!-- ======================================================== -->
+<section class="py-20 bg-dinerDark relative border-t border-dinerBorder" id="visitanos">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center"><!-- Info Column (5 cols) --><div class="lg:col-span-5 space-y-6"><span class="font-script text-dinerRed text-3xl neon-red block">Cafetería &amp; Take Away</span><h2 class="font-neon text-3xl sm:text-5xl text-dinerYellow neon-yellow tracking-wide uppercase leading-none">VENÍ A CONOCERNOS A PALERMO</h2><p class="text-dinerChrome text-sm sm:text-base leading-relaxed">En el corazón de Palermo. Pasás a desayunar, a almorzar sándwiches recién tostados o a retirar tu pedido por nuestro mostrador.</p><div class="space-y-4 pt-2"><!-- Address --><div class="flex items-start gap-4 p-4 rounded-xl bg-dinerCard border border-dinerBorder"><div class="w-10 h-10 rounded-lg bg-dinerDark flex items-center justify-center text-dinerYellow border border-dinerYellow/30 shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></div><div><span class="text-xs text-dinerChrome uppercase tracking-wider font-semibold block">Dirección</span><span class="font-bold text-dinerCream text-base">Julián Álvarez 1711</span><span class="text-xs text-dinerChrome block">Palermo, Ciudad Autónoma de Buenos Aires (esq. Gorriti / Honduras)</span></div></div><!-- Phone --><div class="flex items-start gap-4 p-4 rounded-xl bg-dinerCard border border-dinerBorder"><div class="w-10 h-10 rounded-lg bg-dinerDark flex items-center justify-center text-dinerYellow border border-dinerYellow/30 shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></div><div><span class="text-xs text-dinerChrome uppercase tracking-wider font-semibold block">Teléfono / Pedidos WhatsApp</span><a class="font-bold text-dinerYellow hover:underline text-base" href="https://wa.me/5491151079744" rel="noopener noreferrer" target="_blank">011 5107-9744</a><span class="text-xs text-dinerChrome block">Línea directa al mostrador</span></div></div><!-- Hours Summary --><div class="flex items-start gap-4 p-4 rounded-xl bg-dinerCard border border-dinerBorder"><div class="w-10 h-10 rounded-lg bg-dinerDark flex items-center justify-center text-dinerYellow border border-dinerYellow/30 shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></div><div><span class="text-xs text-dinerChrome uppercase tracking-wider font-semibold block">Horario de Atención</span><span class="font-bold text-dinerCream text-sm block">Lun a Vie: 08:30 a 19:30</span><span class="font-bold text-dinerRed text-sm block">Sáb: 09:00 a 20:00 (Brunch)</span><span class="font-bold text-dinerCream text-sm block">Dom: 09:30 a 20:00</span></div></div></div><!-- Direct Maps CTA --><div class="pt-2"><a class="w-full inline-flex items-center justify-center gap-3 px-6 py-4 rounded-lg bg-dinerCream text-dinerDark hover:bg-white font-condensed text-2xl tracking-wider uppercase font-bold transition-all shadow-lg hover:shadow-dinerCream/20" href="https://www.google.com/maps/search/?api=1&amp;query=Nieva%20Juli%C3%A1n%20%C3%81lvarez%201711" rel="noopener noreferrer" target="_blank"><svg class="w-6 h-6 fill-current text-dinerDark" viewbox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"></path></svg>Cómo llegar (Google Maps)</a></div></div><!-- Visual Facade Corner Photo (7 cols) --><div class="lg:col-span-7"><div class="relative rounded-2xl overflow-hidden border-2 border-dinerBorder shadow-2xl group"><img alt="Fachada de Nieva en Palermo Buenos Aires" class="w-full h-[460px] object-cover group-hover:scale-102 transition-transform duration-700" src="img/e4c619258b9ee00b.jpg"/><div class="absolute bottom-4 left-4 right-4 bg-dinerDarker/90 backdrop-blur-md p-5 rounded-xl border border-dinerYellow/40 flex flex-col sm:flex-row items-center justify-between gap-4"><div class="flex items-center gap-3"><div class="w-10 h-10 rounded-full bg-dinerRed flex items-center justify-center text-white neon-box-red shrink-0 font-bold">★</div><div><div class="font-bold text-dinerCream text-sm">Julián Álvarez 1711, Palermo</div><div class="text-xs text-dinerChrome">Entre Gorriti y Honduras · Cafetería &amp; Pastelería</div></div></div><a class="px-4 py-2 bg-dinerYellow text-dinerDark rounded font-condensed text-lg tracking-wider uppercase font-bold hover:bg-[#ffc61a] transition-colors shrink-0" href="https://www.google.com/maps/search/?api=1&amp;query=Nieva%20Juli%C3%A1n%20%C3%81lvarez%201711" rel="noopener noreferrer" target="_blank">Abrir Mapa GPS</a></div></div></div></div>
+</div>
+</section>
+<!-- ======================================================== -->
+<!-- FOOTER                                                   -->
+<!-- ======================================================== -->
+<footer class="bg-dinerDarker border-t border-dinerBorder py-12 text-center text-dinerChrome text-xs"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4"><div class="flex items-center justify-center gap-2"><span class="font-neon text-lg text-dinerYellow">★</span><span class="font-neon text-lg tracking-widest text-dinerYellow">NIEVA</span><span class="font-neon text-lg text-dinerYellow">★</span></div><p class="max-w-md mx-auto text-dinerChrome">Cafetería de especialidad, sándwiches artesanales y pastelería en Palermo, Buenos Aires.</p><div class="pt-4 border-t border-dinerBorder/60 flex flex-col sm:flex-row items-center justify-between text-[11px] gap-2"><div>Nieva © 2026. Todos los derechos reservados.</div><div>Julián Álvarez 1711, Palermo · Tel: 011 5107-9744</div></div></div></footer>
+<!-- ======================================================== -->
+<!-- FLOATING WHATSAPP BUTTON (Bottom Right)                  -->
+<!-- ======================================================== -->
+<a aria-label="Contactar por WhatsApp" class="fixed bottom-6 right-6 z-50 bg-[#25D366] hover:bg-[#20ba59] text-white p-4 rounded-full shadow-2xl transition-all transform hover:scale-110 flex items-center justify-center group" href="https://wa.me/5491151079744" rel="noopener noreferrer" target="_blank">
+<svg class="w-8 h-8 fill-current" viewbox="0 0 24 24">
+<path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"></path>
+</svg>
+<!-- Tooltip on hover -->
+<span class="absolute right-16 bg-dinerDark text-white text-xs px-3 py-1.5 rounded-lg border border-dinerBorder opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none font-semibold shadow-lg">
+      ¿Hambre? Escribinos por WhatsApp
+    </span>
+</a>
+<!-- ======================================================== -->
+<!-- JAVASCRIPT: COMBO BUILDER LOGIC                          -->
+<!-- ======================================================== -->
+<script>
+    // Current selections state
+    const comboState = {
+      sandwich: { name: 'Tostón Crudo & Burrata', price: 9800 },
+      side: { name: 'Papas rústicas al horno', price: 2800 },
+      drink: { name: 'Flat White', price: 3800 }
+    };
+
+    function formatCurrency(amount) {
+      return '$' + amount.toLocaleString('es-AR');
+    }
+
+    function selectItem(category, name, price, buttonEl) {
+      // Update state
+      comboState[category] = { name, price };
+
+      // Update button visual styles in parent group
+      const parentContainer = buttonEl.parentElement;
+      const buttons = parentContainer.querySelectorAll('.chip-option');
+      buttons.forEach(btn => {
+        btn.classList.remove('active', 'border-dinerYellow', 'bg-dinerYellow/10', 'neon-box-yellow');
+        btn.classList.add('border-dinerBorder', 'bg-dinerDark');
+      });
+
+      buttonEl.classList.remove('border-dinerBorder', 'bg-dinerDark');
+      buttonEl.classList.add('active', 'border-dinerYellow', 'bg-dinerYellow/10', 'neon-box-yellow');
+
+      // Update DOM Summary
+      document.getElementById('summary-' + category).textContent = name;
+      document.getElementById('price-' + category).textContent = formatCurrency(price);
+
+      calculateTotal();
+    }
+
+    function calculateTotal() {
+      const subtotal = comboState.sandwich.price + comboState.side.price + comboState.drink.price;
+      const discount = Math.round(subtotal * 0.10); // 10% combo discount
+      const total = subtotal - discount;
+
+      document.getElementById('summary-subtotal').textContent = formatCurrency(subtotal);
+      document.getElementById('summary-discount').textContent = '-' + formatCurrency(discount);
+      document.getElementById('summary-total').textContent = formatCurrency(total);
+    }
+
+    function sendComboWhatsApp() {
+      const msg = `¡Hola Nieva! Quiero pedir un combo:\n• Sándwich: ${comboState.sandwich.name}\n• Guarnición: ${comboState.side.name}\n• Bebida: ${comboState.drink.name}\nTotal combo estimado: ${document.getElementById('summary-total').textContent}`;
+      const url = `https://wa.me/5491151079744?text=${encodeURIComponent(msg)}`;
+      window.open(url, '_blank');
+    }
+
+    // Initialize calculations on page load
+    calculateTotal();
+  </script>
+</body>
+</html>
