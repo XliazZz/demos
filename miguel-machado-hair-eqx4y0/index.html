@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "secondary-fixed-dim": "#e9c176",
+          "surface-container-low": "#1c1b1b",
+          "surface-container": "#201f1f",
+          "tertiary": "#e6ddd0",
+          "surface-bright": "#3a3939",
+          "error-container": "#93000a",
+          "primary": "#fdda93",
+          "tertiary-fixed-dim": "#cec5b9",
+          "surface-tint": "#e4c27e",
+          "error": "#ffb4ab",
+          "tertiary-container": "#c9c1b5",
+          "on-secondary-container": "#dab369",
+          "surface-dim": "#131313",
+          "primary-fixed-dim": "#e4c27e",
+          "on-tertiary": "#343027",
+          "primary-fixed": "#ffdf9e",
+          "surface-container-high": "#2a2a2a",
+          "outline-variant": "#4d4639",
+          "secondary": "#e9c176",
+          "on-error-container": "#ffdad6",
+          "on-secondary-fixed-variant": "#5d4200",
+          "on-tertiary-container": "#544f45",
+          "on-secondary": "#412d00",
+          "on-primary-fixed-variant": "#5a430a",
+          "on-error": "#690005",
+          "on-tertiary-fixed-variant": "#4b463d",
+          "inverse-on-surface": "#313030",
+          "on-primary-container": "#644c13",
+          "tertiary-fixed": "#eae1d4",
+          "surface-container-lowest": "#0e0e0e",
+          "on-background": "#e5e2e1",
+          "inverse-surface": "#e5e2e1",
+          "outline": "#998f80",
+          "on-primary-fixed": "#261a00",
+          "on-surface": "#e5e2e1",
+          "surface-container-highest": "#353534",
+          "surface-variant": "#353534",
+          "surface": "#131313",
+          "secondary-container": "#604402",
+          "on-surface-variant": "#d0c5b5",
+          "primary-container": "#dfbe7a",
+          "inverse-primary": "#745b21",
+          "on-primary": "#402e00",
+          "on-tertiary-fixed": "#1f1b13",
+          "secondary-fixed": "#ffdea5",
+          "background": "#131313",
+          "on-secondary-fixed": "#271900"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-md": "1rem",
+          "margin-mobile": "1.25rem",
+          "space-xs": "0.25rem",
+          "gutter": "1.5rem",
+          "space-xl": "3rem",
+          "space-lg": "1.75rem",
+          "space-sm": "0.5rem",
+          "margin": "4rem",
+          "margin-tablet": "2rem",
+          "gutter-mobile": "1rem"
+        },
+        "fontFamily": {
+          "body-sm": [
+            "Manrope"
+          ],
+          "display-lg": [
+            "Bodoni Moda"
+          ],
+          "headline-lg-mobile": [
+            "Bodoni Moda"
+          ],
+          "body-lg": [
+            "Manrope"
+          ],
+          "headline-lg": [
+            "Bodoni Moda"
+          ],
+          "body-md": [
+            "Manrope"
+          ],
+          "headline-sm": [
+            "Bodoni Moda"
+          ],
+          "display-lg-mobile": [
+            "Bodoni Moda"
+          ],
+          "label-lg": [
+            "Manrope"
+          ],
+          "headline-md": [
+            "Bodoni Moda"
+          ],
+          "label-sm": [
+            "Manrope"
+          ],
+          "label-md": [
+            "Manrope"
+          ]
+        },
+        "fontSize": {
+          "body-sm": [
+            "13px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.02em",
+              "fontWeight": "400"
+            }
+          ],
+          "display-lg": [
+            "56px",
+            {
+              "lineHeight": "64px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-lg-mobile": [
+            "28px",
+            {
+              "lineHeight": "36px",
+              "fontWeight": "400"
+            }
+          ],
+          "body-lg": [
+            "18px",
+            {
+              "lineHeight": "28px",
+              "letterSpacing": "0.01em",
+              "fontWeight": "300"
+            }
+          ],
+          "headline-lg": [
+            "40px",
+            {
+              "lineHeight": "48px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "400"
+            }
+          ],
+          "body-md": [
+            "15px",
+            {
+              "lineHeight": "24px",
+              "letterSpacing": "0.01em",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-sm": [
+            "22px",
+            {
+              "lineHeight": "30px",
+              "fontWeight": "500"
+            }
+          ],
+          "display-lg-mobile": [
+            "36px",
+            {
+              "lineHeight": "44px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "400"
+            }
+          ],
+          "label-lg": [
+            "13px",
+            {
+              "lineHeight": "18px",
+              "letterSpacing": "0.14em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-md": [
+            "28px",
+            {
+              "lineHeight": "36px",
+              "fontWeight": "400"
+            }
+          ],
+          "label-sm": [
+            "10px",
+            {
+              "lineHeight": "14px",
+              "letterSpacing": "0.1em",
+              "fontWeight": "500"
+            }
+          ],
+          "label-md": [
+            "11px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.12em",
+              "fontWeight": "500"
+            }
+          ]
+        }
+      },
+    },
+  };</script></head><body class="bg-surface-container-lowest font-body-md text-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen"><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Miguel Machado Hair Luxury. No es el sitio oficial.</div><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.35)]"><div class="h-20 max-w-[1440px] mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin flex items-center justify-between gap-gutter"><a class="flex flex-col items-start leading-none group" data-path="servicios" href="#"><span class="font-headline-sm text-headline-sm text-tertiary tracking-tight uppercase group-hover:text-primary transition-colors">MIGUEL MACHADO</span><span class="font-label-sm text-label-sm text-primary tracking-[0.25em] uppercase mt-space-xs">HAIR LUXURY</span></a><nav class="hidden xl:flex items-center gap-space-lg" data-active-classes="text-primary border-b border-primary pb-1"><a aria-current="page" class="font-label-md uppercase transition-colors text-primary border-b border-primary pb-1" data-path="servicios" href="#">Servicios</a><a class="font-label-md text-label-md uppercase text-on-surface-variant hover:text-primary transition-colors" data-path="disena-tu-servicio" href="#">Diseñá tu servicio</a><a class="font-label-md text-label-md uppercase text-on-surface-variant hover:text-primary transition-colors" data-path="galeria" href="#">Galería</a><a class="font-label-md text-label-md uppercase text-on-surface-variant hover:text-primary transition-colors" data-path="la-experiencia" href="#">La Experiencia</a><a class="font-label-md text-label-md uppercase text-on-surface-variant hover:text-primary transition-colors" data-path="testimonios" href="#">Testimonios</a><a class="font-label-md text-label-md uppercase text-on-surface-variant hover:text-primary transition-colors" data-path="ubicacion" href="#">Ubicación</a></nav><div class="flex items-center gap-space-md"><a class="hidden sm:inline-flex items-center justify-center px-space-md py-space-sm bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider hover:bg-primary-container hover:text-on-primary-container transition-all" href="https://wa.me/5491130323310" rel="noopener noreferrer" target="_blank">Reservar cita</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface-container-lowest max-w-[1440px] mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin"><div class="flex flex-col w-full text-on-surface">
+<!-- ========================================================
+       1. HERO SECTION
+       ======================================================== -->
+<section class="relative w-full -mt-20 pt-28 pb-20 lg:pb-32 overflow-hidden bg-surface-container-lowest">
+<!-- Atmospheric Ambient Underglow -->
+<div class="absolute top-1/4 right-0 w-[550px] h-[550px] rounded-full bg-primary/10 blur-[130px] pointer-events-none -z-10"></div>
+<div class="absolute bottom-10 left-10 w-[400px] h-[400px] rounded-full bg-secondary-container/20 blur-[100px] pointer-events-none -z-10"></div>
+<div class="w-full max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+<!-- Left Column: Editorial Presentation & Copy -->
+<div class="lg:col-span-7 flex flex-col justify-center">
+<!-- Eyebrow Pill -->
+<div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-surface-container w-fit mb-6 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-[0.22em]">
+            Hair Atelier • Villa Crespo • Buenos Aires
+          </span>
+</div>
+<!-- Grand Serif Title -->
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-tertiary mb-6 tracking-tight leading-[1.08]">
+          Hair Luxury en <br/>
+<span class="italic text-primary font-normal">Villa Crespo</span>
+</h1>
+<!-- Editorial Subtitle in Argentine Rioplatense -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-8 font-light leading-relaxed">
+          Cortes de autor, balayage a medida y tratamientos capilares de alta fidelidad. Un espacio reservado y sereno en Luis María Drago para transformar tu cabello con atención personalizada y diagnóstico sincero.
+        </p>
+<!-- Primary Action Triggers -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-12">
+<a class="inline-flex items-center justify-center px-8 py-4 bg-primary text-on-primary font-label-md text-label-md uppercase tracking-[0.16em] font-semibold hover:bg-primary-container hover:text-on-primary-container transition-all duration-300 shadow-md" href="#disena-tu-servicio">
+            Diseñá tu servicio
+            <span class="material-symbols-outlined text-[18px] ml-2">tune</span>
+</a>
+<a class="inline-flex items-center justify-center px-8 py-4 bg-surface-container-high text-tertiary font-label-md text-label-md uppercase tracking-[0.16em] hover:bg-surface-bright transition-all duration-300" href="https://wa.me/5491130323310?text=Hola%20Miguel%20Machado,%20quisiera%20consultar%20por%20un%20turno%20en%20el%20atelier" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px] mr-2 text-primary">chat</span>
+            Reservar por WhatsApp
+          </a>
+</div>
+<!-- Trust Badges Strip -->
+<div class="pt-8 bg-gradient-to-r from-surface-container-high via-surface-container to-transparent p-4 rounded-lg flex flex-wrap items-center gap-6 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-2">
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-[17px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[17px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[17px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[17px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[17px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="text-tertiary font-semibold">4,9 • 140+ reseñas</span>
+</div>
+<span class="hidden sm:inline text-outline-variant">•</span>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span>Turno previo exclusivo</span>
+</div>
+<span class="hidden sm:inline text-outline-variant">•</span>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">biotech</span>
+<span>Diagnóstico capilar previo</span>
+</div>
+</div>
+</div>
+<!-- Right Column: Editorial Hero Visual -->
+<div class="lg:col-span-5 relative">
+<div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden shadow-2xl bg-surface-container">
+<img alt="Miguel Machado Hair Luxury Villa Crespo Balayage de autor y ondas suaves" class="w-full h-full object-cover object-center filter brightness-95 contrast-105" src="img/fd8a83bf5c5d8927.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent opacity-80"></div>
+<!-- Floating Editorial Plaque -->
+<div class="absolute bottom-6 left-6 right-6 p-5 rounded-lg bg-surface-container-lowest/85 backdrop-blur-md shadow-xl flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-[0.2em] block mb-1">Colorimetría de Autor</span>
+<p class="font-headline-sm text-headline-sm text-tertiary">Balayage &amp; Iluminación</p>
+</div>
+<a class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center hover:bg-primary-container transition-colors" href="#disena-tu-servicio">
+<span class="material-symbols-outlined text-[20px]">arrow_outward</span>
+</a>
+</div>
+</div>
+<!-- Decorative Accent Monogram Frame -->
+<div class="absolute -bottom-4 -left-4 w-24 h-24 bg-surface-container-high/90 backdrop-blur rounded-lg shadow-lg flex flex-col items-center justify-center p-2 hidden sm:flex">
+<span class="font-display-lg text-primary text-2xl font-serif">MM</span>
+<span class="font-label-sm text-[9px] text-tertiary-fixed-dim uppercase tracking-widest">ATELIER</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================
+       2. SERVICIOS (Carta de Alta Peluquería)
+       ======================================================== -->
+<section class="w-full py-24 bg-surface-container-low/50 relative" id="servicios">
+<div class="w-full max-w-[1440px] mx-auto">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
+<div>
+<span class="font-label-md text-label-md text-primary uppercase tracking-[0.25em] block mb-2">NUESTROS PROTOCOLOS</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-tertiary tracking-tight">
+            Servicios &amp; Cuidado Capilar
+          </h2>
+</div>
+<div class="max-w-md">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Valores base orientativos según diagnóstico de la fibra y longitud del cabello. Cada sesión incluye consulta previa personalizada.
+          </p>
+</div>
+</div>
+<!-- Service Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Service Card 1 -->
+<div class="flex flex-col justify-between p-8 rounded-xl bg-surface-container hover:bg-surface-container-high transition-all duration-300 shadow-md group">
+<div>
+<div class="flex items-center justify-between gap-4 mb-4">
+<span class="px-2.5 py-1 rounded bg-surface-container-lowest font-label-sm text-label-sm uppercase tracking-wider text-primary">Corte &amp; Estilo</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">schedule</span> 60 min
+              </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-tertiary mb-3 group-hover:text-primary transition-colors">
+              Corte de Autor
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6 leading-relaxed">
+              Corte personalizado según visagismo facial, estructura ósea y caída natural. Incluye lavado relajante con masaje sensorial y secado con peinado final.
+            </p>
+</div>
+<div class="pt-6 bg-surface-container-lowest/40 -mx-8 -mb-8 p-8 rounded-b-xl flex items-center justify-between">
+<div>
+<span class="font-label-sm text-[10px] text-outline uppercase tracking-wider block">Inversión base</span>
+<span class="font-headline-sm text-headline-sm text-primary font-medium">desde $22.000 ARS</span>
+</div>
+<a class="p-2.5 rounded-full bg-surface-container-high text-primary hover:bg-primary hover:text-on-primary transition-colors" href="https://wa.me/5491130323310?text=Hola%20Miguel,%20me%20interesa%20consultar%20por%20el%20servicio%20de%20Corte%20de%20Autor" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Service Card 2 (Featured) -->
+<div class="flex flex-col justify-between p-8 rounded-xl bg-surface-container-high relative transition-all duration-300 shadow-xl group">
+<div class="absolute -top-3 right-6 px-3 py-0.5 rounded-full bg-primary text-on-primary font-label-sm text-[10px] uppercase font-bold tracking-widest">
+            Firma del Atelier
+          </div>
+<div>
+<div class="flex items-center justify-between gap-4 mb-4">
+<span class="px-2.5 py-1 rounded bg-secondary-container text-primary font-label-sm text-label-sm uppercase tracking-wider">Iluminación</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">schedule</span> 180 min
+              </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-tertiary mb-3 group-hover:text-primary transition-colors">
+              Balayage &amp; Iluminación
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6 leading-relaxed">
+              Aclarado a mano alzada, baby highlights o foilyage personalizado. Incluye matización precisa, protección de enlaces, baño de brillo gloss y brushing pulido.
+            </p>
+</div>
+<div class="pt-6 bg-surface-container-lowest/60 -mx-8 -mb-8 p-8 rounded-b-xl flex items-center justify-between">
+<div>
+<span class="font-label-sm text-[10px] text-outline uppercase tracking-wider block">Inversión base</span>
+<span class="font-headline-sm text-headline-sm text-primary font-medium">desde $58.000 ARS</span>
+</div>
+<a class="p-2.5 rounded-full bg-primary text-on-primary hover:bg-primary-container transition-colors" href="https://wa.me/5491130323310?text=Hola%20Miguel,%20me%20gustar%C3%ADa%20consultar%20por%20Balayage%20e%20Iluminaci%C3%B3n" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Service Card 3 -->
+<div class="flex flex-col justify-between p-8 rounded-xl bg-surface-container hover:bg-surface-container-high transition-all duration-300 shadow-md group">
+<div>
+<div class="flex items-center justify-between gap-4 mb-4">
+<span class="px-2.5 py-1 rounded bg-surface-container-lowest font-label-sm text-label-sm uppercase tracking-wider text-primary">Colorimetría</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">schedule</span> 90 min
+              </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-tertiary mb-3 group-hover:text-primary transition-colors">
+              Color Global &amp; Retoque
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6 leading-relaxed">
+              Coloración de alta definición con pigmentos puros que ofrecen cobertura perfecta, máxima suavidad y un reflejo espejo de larga duración.
+            </p>
+</div>
+<div class="pt-6 bg-surface-container-lowest/40 -mx-8 -mb-8 p-8 rounded-b-xl flex items-center justify-between">
+<div>
+<span class="font-label-sm text-[10px] text-outline uppercase tracking-wider block">Inversión base</span>
+<span class="font-headline-sm text-headline-sm text-primary font-medium">desde $32.000 ARS</span>
+</div>
+<a class="p-2.5 rounded-full bg-surface-container-high text-primary hover:bg-primary hover:text-on-primary transition-colors" href="https://wa.me/5491130323310?text=Hola%20Miguel,%20quisiera%20consultar%20por%20Color%20Global%20o%20Retoque" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Service Card 4 -->
+<div class="flex flex-col justify-between p-8 rounded-xl bg-surface-container hover:bg-surface-container-high transition-all duration-300 shadow-md group">
+<div>
+<div class="flex items-center justify-between gap-4 mb-4">
+<span class="px-2.5 py-1 rounded bg-surface-container-lowest font-label-sm text-label-sm uppercase tracking-wider text-primary">Regeneración</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">schedule</span> 60 min
+              </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-tertiary mb-3 group-hover:text-primary transition-colors">
+              Nutrición Profunda &amp; Spa
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6 leading-relaxed">
+              Reconstrucción lipídica intensiva, cauterizado y sellado de cutícula. Recupere la elasticidad, sedosidad y vitalidad de cabellos dañados o deshidratados.
+            </p>
+</div>
+<div class="pt-6 bg-surface-container-lowest/40 -mx-8 -mb-8 p-8 rounded-b-xl flex items-center justify-between">
+<div>
+<span class="font-label-sm text-[10px] text-outline uppercase tracking-wider block">Inversión base</span>
+<span class="font-headline-sm text-headline-sm text-primary font-medium">desde $26.000 ARS</span>
+</div>
+<a class="p-2.5 rounded-full bg-surface-container-high text-primary hover:bg-primary hover:text-on-primary transition-colors" href="https://wa.me/5491130323310?text=Hola%20Miguel,%20me%20interesa%20consultar%20por%20Tratamiento%20de%20Nutrici%C3%B3n" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Service Card 5 -->
+<div class="flex flex-col justify-between p-8 rounded-xl bg-surface-container hover:bg-surface-container-high transition-all duration-300 shadow-md group">
+<div>
+<div class="flex items-center justify-between gap-4 mb-4">
+<span class="px-2.5 py-1 rounded bg-surface-container-lowest font-label-sm text-label-sm uppercase tracking-wider text-primary">Textura &amp; Control</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">schedule</span> 150 min
+              </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-tertiary mb-3 group-hover:text-primary transition-colors">
+              Alisado Progresivo &amp; Keratina
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6 leading-relaxed">
+              Efecto seda continuo, reducción absoluta de volumen y control del frizz sin rigidez. Disciplinado capilar con movimiento natural y brillo persistente.
+            </p>
+</div>
+<div class="pt-6 bg-surface-container-lowest/40 -mx-8 -mb-8 p-8 rounded-b-xl flex items-center justify-between">
+<div>
+<span class="font-label-sm text-[10px] text-outline uppercase tracking-wider block">Inversión base</span>
+<span class="font-headline-sm text-headline-sm text-primary font-medium">desde $48.000 ARS</span>
+</div>
+<a class="p-2.5 rounded-full bg-surface-container-high text-primary hover:bg-primary hover:text-on-primary transition-colors" href="https://wa.me/5491130323310?text=Hola%20Miguel,%20quisiera%20consultar%20por%20Alisado%20Progresivo%20o%20Keratina" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Service Card 6 -->
+<div class="flex flex-col justify-between p-8 rounded-xl bg-surface-container hover:bg-surface-container-high transition-all duration-300 shadow-md group">
+<div>
+<div class="flex items-center justify-between gap-4 mb-4">
+<span class="px-2.5 py-1 rounded bg-surface-container-lowest font-label-sm text-label-sm uppercase tracking-wider text-primary">Editorial</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">schedule</span> 60 min
+              </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-tertiary mb-3 group-hover:text-primary transition-colors">
+              Peinado &amp; Brushing Editorial
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6 leading-relaxed">
+              Ondas al agua sofisticadas, brushing pulido estilo pasarela o recogidos minimalistas para eventos especiales, galas y producciones fotográficas.
+            </p>
+</div>
+<div class="pt-6 bg-surface-container-lowest/40 -mx-8 -mb-8 p-8 rounded-b-xl flex items-center justify-between">
+<div>
+<span class="font-label-sm text-[10px] text-outline uppercase tracking-wider block">Inversión base</span>
+<span class="font-headline-sm text-headline-sm text-primary font-medium">desde $24.000 ARS</span>
+</div>
+<a class="p-2.5 rounded-full bg-surface-container-high text-primary hover:bg-primary hover:text-on-primary transition-colors" href="https://wa.me/5491130323310?text=Hola%20Miguel,%20quisiera%20consultar%20por%20Peinado%20o%20Brushing%20Editorial" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================
+       3. SIGNATURE INTERACTIVE ESTIMATOR: "DISEÑÁ TU SERVICIO"
+       ======================================================== -->
+<section class="w-full py-24 bg-surface-container-lowest relative" id="disena-tu-servicio">
+<!-- Subtle Ambient Glow -->
+<div class="absolute -top-12 left-1/3 w-[600px] h-[600px] bg-primary/5 rounded-full blur-[140px] pointer-events-none"></div>
+<div class="w-full max-w-[1440px] mx-auto">
+<!-- Section Title & Narrative -->
+<div class="max-w-3xl mb-16">
+<span class="font-label-md text-label-md text-primary uppercase tracking-[0.25em] block mb-2">EXPERIENCIA A MEDIDA</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-tertiary mb-4 tracking-tight">
+          Diseñá tu servicio
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant font-light">
+          Seleccioná el protocolo, el largo de tu pelo y los adicionales para conocer la estimación de tiempo y arancel orientativo antes de coordinar tu cita en el atelier.
+        </p>
+</div>
+<!-- Configurator Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+<!-- Left: Interactive Controls (7 Cols) -->
+<div class="lg:col-span-7 flex flex-col gap-10 bg-surface-container-low p-6 sm:p-10 rounded-2xl shadow-xl">
+<!-- Step 1: Base Service -->
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-xs">1</span>
+<h3 class="font-headline-sm text-headline-sm text-tertiary">Elegí tu servicio base</h3>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="service-options">
+<!-- Service Option: Balayage (Default) -->
+<label class="cursor-pointer relative flex flex-col p-4 rounded-xl bg-surface-container hover:bg-surface-container-high transition-all has-[:checked]:bg-secondary-container/40 has-[:checked]:text-primary">
+<input checked="" class="sr-only" data-name="Balayage &amp; Iluminación" data-price="58000" data-time="180" name="base_service" type="radio" value="balayage"/>
+<div class="flex items-center justify-between mb-1">
+<span class="font-semibold text-tertiary">Balayage &amp; Iluminación</span>
+<span class="material-symbols-outlined text-[18px] text-primary hidden check-icon">check_circle</span>
+</div>
+<div class="flex justify-between items-center text-xs text-on-surface-variant mt-2 font-mono">
+<span>~$58.000 ARS</span>
+<span>180 min</span>
+</div>
+</label>
+<!-- Service Option: Corte de Autor -->
+<label class="cursor-pointer relative flex flex-col p-4 rounded-xl bg-surface-container hover:bg-surface-container-high transition-all has-[:checked]:bg-secondary-container/40 has-[:checked]:text-primary">
+<input class="sr-only" data-name="Corte de Autor" data-price="22000" data-time="60" name="base_service" type="radio" value="corte"/>
+<div class="flex items-center justify-between mb-1">
+<span class="font-semibold text-tertiary">Corte de Autor</span>
+<span class="material-symbols-outlined text-[18px] text-primary hidden check-icon">check_circle</span>
+</div>
+<div class="flex justify-between items-center text-xs text-on-surface-variant mt-2 font-mono">
+<span>~$22.000 ARS</span>
+<span>60 min</span>
+</div>
+</label>
+<!-- Service Option: Color Global -->
+<label class="cursor-pointer relative flex flex-col p-4 rounded-xl bg-surface-container hover:bg-surface-container-high transition-all has-[:checked]:bg-secondary-container/40 has-[:checked]:text-primary">
+<input class="sr-only" data-name="Color Global &amp; Retoque" data-price="32000" data-time="90" name="base_service" type="radio" value="color"/>
+<div class="flex items-center justify-between mb-1">
+<span class="font-semibold text-tertiary">Color Global &amp; Retoque</span>
+<span class="material-symbols-outlined text-[18px] text-primary hidden check-icon">check_circle</span>
+</div>
+<div class="flex justify-between items-center text-xs text-on-surface-variant mt-2 font-mono">
+<span>~$32.000 ARS</span>
+<span>90 min</span>
+</div>
+</label>
+<!-- Service Option: Nutrición Profunda -->
+<label class="cursor-pointer relative flex flex-col p-4 rounded-xl bg-surface-container hover:bg-surface-container-high transition-all has-[:checked]:bg-secondary-container/40 has-[:checked]:text-primary">
+<input class="sr-only" data-name="Tratamiento de Nutrición Profunda" data-price="26000" data-time="60" name="base_service" type="radio" value="nutricion"/>
+<div class="flex items-center justify-between mb-1">
+<span class="font-semibold text-tertiary">Nutrición Profunda</span>
+<span class="material-symbols-outlined text-[18px] text-primary hidden check-icon">check_circle</span>
+</div>
+<div class="flex justify-between items-center text-xs text-on-surface-variant mt-2 font-mono">
+<span>~$26.000 ARS</span>
+<span>60 min</span>
+</div>
+</label>
+<!-- Service Option: Peinado / Brushing -->
+<label class="cursor-pointer relative flex flex-col p-4 rounded-xl bg-surface-container hover:bg-surface-container-high transition-all sm:col-span-2 has-[:checked]:bg-secondary-container/40 has-[:checked]:text-primary">
+<input class="sr-only" data-name="Peinado &amp; Brushing Editorial" data-price="24000" data-time="60" name="base_service" type="radio" value="peinado"/>
+<div class="flex items-center justify-between mb-1">
+<span class="font-semibold text-tertiary">Peinado / Brushing Editorial</span>
+<span class="material-symbols-outlined text-[18px] text-primary hidden check-icon">check_circle</span>
+</div>
+<div class="flex justify-between items-center text-xs text-on-surface-variant mt-2 font-mono">
+<span>~$24.000 ARS</span>
+<span>60 min</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Step 2: Largo del Cabello -->
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-xs">2</span>
+<h3 class="font-headline-sm text-headline-sm text-tertiary">Largo de tu cabello</h3>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-3" id="length-options">
+<!-- Corto -->
+<label class="cursor-pointer flex flex-col items-center justify-center p-3.5 rounded-xl bg-surface-container hover:bg-surface-container-high text-center transition-all has-[:checked]:bg-primary has-[:checked]:text-on-primary">
+<input class="sr-only" data-extra="0" data-name="Corto (hombros)" name="hair_length" type="radio" value="corto"/>
+<span class="font-medium text-sm">Corto</span>
+<span class="text-xs opacity-70 mt-1">Hasta hombros</span>
+<span class="text-[11px] font-mono mt-1 font-bold">+$0</span>
+</label>
+<!-- Medio (Default) -->
+<label class="cursor-pointer flex flex-col items-center justify-center p-3.5 rounded-xl bg-surface-container hover:bg-surface-container-high text-center transition-all has-[:checked]:bg-primary has-[:checked]:text-on-primary">
+<input checked="" class="sr-only" data-extra="6000" data-name="Medio (bajo hombros)" name="hair_length" type="radio" value="medio"/>
+<span class="font-medium text-sm">Medio</span>
+<span class="text-xs opacity-70 mt-1">Bajo hombros</span>
+<span class="text-[11px] font-mono mt-1 font-bold">+$6.000</span>
+</label>
+<!-- Largo -->
+<label class="cursor-pointer flex flex-col items-center justify-center p-3.5 rounded-xl bg-surface-container hover:bg-surface-container-high text-center transition-all has-[:checked]:bg-primary has-[:checked]:text-on-primary">
+<input class="sr-only" data-extra="12000" data-name="Largo (media espalda)" name="hair_length" type="radio" value="largo"/>
+<span class="font-medium text-sm">Largo</span>
+<span class="text-xs opacity-70 mt-1">Media espalda</span>
+<span class="text-[11px] font-mono mt-1 font-bold">+$12.000</span>
+</label>
+<!-- Extra Largo -->
+<label class="cursor-pointer flex flex-col items-center justify-center p-3.5 rounded-xl bg-surface-container hover:bg-surface-container-high text-center transition-all has-[:checked]:bg-primary has-[:checked]:text-on-primary">
+<input class="sr-only" data-extra="18000" data-name="Extra largo (cintura)" name="hair_length" type="radio" value="extra"/>
+<span class="font-medium text-sm">Extra largo</span>
+<span class="text-xs opacity-70 mt-1">Bajo cintura</span>
+<span class="text-[11px] font-mono mt-1 font-bold">+$18.000</span>
+</label>
+</div>
+</div>
+<!-- Step 3: Adicionales Sugeridos -->
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-xs">3</span>
+<h3 class="font-headline-sm text-headline-sm text-tertiary">Adicionales sugeridos</h3>
+</div>
+<div class="flex flex-col gap-3" id="extra-options">
+<!-- Adicional 1: Nutrición (Default checked) -->
+<label class="cursor-pointer flex items-center justify-between p-4 rounded-xl bg-surface-container hover:bg-surface-container-high transition-all has-[:checked]:bg-surface-bright">
+<div class="flex items-center gap-3">
+<input checked="" class="w-4 h-4 rounded text-primary accent-primary" data-name="Nutrición intensiva regeneradora" data-price="14000" data-time="30" name="extra_service" type="checkbox" value="nutricion_extra"/>
+<div>
+<span class="font-medium text-tertiary text-sm block">Tratamiento de nutrición intensiva</span>
+<span class="text-xs text-on-surface-variant">Ampolla de lípidos botánicos y sellado térmico</span>
+</div>
+</div>
+<div class="text-right text-xs font-mono">
+<span class="text-primary font-bold block">+$14.000 ARS</span>
+<span class="text-outline">+30 min</span>
+</div>
+</label>
+<!-- Adicional 2: Matizador gloss -->
+<label class="cursor-pointer flex items-center justify-between p-4 rounded-xl bg-surface-container hover:bg-surface-container-high transition-all has-[:checked]:bg-surface-bright">
+<div class="flex items-center gap-3">
+<input class="w-4 h-4 rounded text-primary accent-primary" data-name="Baño de Gloss &amp; Brillo Espejo" data-price="10000" data-time="20" name="extra_service" type="checkbox" value="gloss"/>
+<div>
+<span class="font-medium text-tertiary text-sm block">Matizador / Baño de Gloss</span>
+<span class="text-xs text-on-surface-variant">Neutralización de tonos cálidos y brillo instantáneo</span>
+</div>
+</div>
+<div class="text-right text-xs font-mono">
+<span class="text-primary font-bold block">+$10.000 ARS</span>
+<span class="text-outline">+20 min</span>
+</div>
+</label>
+<!-- Adicional 3: Brushing Ondas -->
+<label class="cursor-pointer flex items-center justify-between p-4 rounded-xl bg-surface-container hover:bg-surface-container-high transition-all has-[:checked]:bg-surface-bright">
+<div class="flex items-center gap-3">
+<input class="w-4 h-4 rounded text-primary accent-primary" data-name="Brushing pulido con ondas glam" data-price="8000" data-time="25" name="extra_service" type="checkbox" value="brushing_extra"/>
+<div>
+<span class="font-medium text-tertiary text-sm block">Brushing pulido o peinado con ondas</span>
+<span class="text-xs text-on-surface-variant">Modelado duradero con fijación ligera satinada</span>
+</div>
+</div>
+<div class="text-right text-xs font-mono">
+<span class="text-primary font-bold block">+$8.000 ARS</span>
+<span class="text-outline">+25 min</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Step 4: Día y Horario Preferido -->
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-xs">4</span>
+<h3 class="font-headline-sm text-headline-sm text-tertiary">Preferencia de turno y datos</h3>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+<div>
+<label class="block font-label-sm text-label-sm uppercase text-outline mb-2" for="day-select">Día preferido</label>
+<select class="w-full bg-surface-container text-tertiary rounded-lg p-3 text-sm focus:outline-none focus:bg-surface-container-high" id="day-select">
+<option value="Martes">Martes</option>
+<option value="Miércoles">Miércoles</option>
+<option value="Jueves">Jueves</option>
+<option value="Viernes">Viernes</option>
+<option selected="" value="Sábado">Sábado</option>
+<option value="Lunes">Lunes</option>
+</select>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm uppercase text-outline mb-2" for="time-select">Banda horaria</label>
+<select class="w-full bg-surface-container text-tertiary rounded-lg p-3 text-sm focus:outline-none focus:bg-surface-container-high" id="time-select">
+<option value="Mañana (10:00 - 14:00)">Mañana (10:00 - 14:00)</option>
+<option selected="" value="Tarde (14:00 - 19:00)">Tarde (14:00 - 19:00)</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm uppercase text-outline mb-2" for="client-name">Tu nombre y apellido</label>
+<input class="w-full bg-surface-container text-tertiary rounded-lg p-3 text-sm focus:outline-none focus:bg-surface-container-high placeholder:text-outline-variant" id="client-name" placeholder="Ej: Valentina Morales" type="text"/>
+</div>
+</div>
+</div>
+<!-- Right: Sticky Live Luxury Summary Card (5 Cols) -->
+<div class="lg:col-span-5 sticky top-28">
+<div class="p-8 rounded-2xl bg-surface-container-high shadow-2xl flex flex-col justify-between relative overflow-hidden">
+<!-- Glow Corner -->
+<div class="absolute -top-16 -right-16 w-32 h-32 bg-primary/20 rounded-full blur-2xl pointer-events-none"></div>
+<div>
+<div class="flex items-center justify-between pb-6 mb-6 bg-surface-container-low/60 -mx-8 -mt-8 p-8 rounded-t-2xl">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-[0.2em] block mb-1">Tu Experiencia MM</span>
+<h3 class="font-headline-sm text-headline-sm text-tertiary font-serif">Resumen del servicio</h3>
+</div>
+<span class="material-symbols-outlined text-primary text-[28px]">spa</span>
+</div>
+<!-- Breakdown list -->
+<div class="space-y-4 mb-8 text-sm">
+<div class="flex justify-between items-start">
+<div>
+<span class="text-tertiary font-medium block" id="summary-base-name">Balayage &amp; Iluminación</span>
+<span class="text-xs text-outline" id="summary-length-name">Largo: Medio (bajo hombros)</span>
+</div>
+<span class="font-mono text-tertiary font-semibold" id="summary-base-price">$64.000 ARS</span>
+</div>
+<div class="space-y-2 pt-3 bg-surface-container-low/40 p-3 rounded-lg" id="summary-extras-list">
+<!-- Dynamically populated via JS -->
+<div class="flex justify-between text-xs text-on-surface-variant">
+<span>+ Nutrición intensiva</span>
+<span class="font-mono text-tertiary">+$14.000</span>
+</div>
+</div>
+<div class="pt-4 flex justify-between items-center text-xs text-on-surface-variant">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">schedule</span> Tiempo estimado:
+                  </span>
+<span class="font-mono text-tertiary font-bold" id="summary-total-time">~3h 30m</span>
+</div>
+<div class="flex justify-between items-center text-xs text-on-surface-variant">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">event</span> Turno sugerido:
+                  </span>
+<span class="text-tertiary font-medium" id="summary-slot">Sábado • Tarde</span>
+</div>
+</div>
+<!-- Estimated Price Range Hero Box -->
+<div class="p-6 rounded-xl bg-surface-container-lowest mb-6">
+<span class="font-label-sm text-[11px] text-outline uppercase tracking-wider block mb-1">Presupuesto estimado orientativo</span>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-md text-headline-md text-primary font-serif font-bold" id="summary-total-price">$78.000 – $88.000 ARS</span>
+</div>
+<p class="text-[11px] text-outline mt-2 leading-relaxed">
+                  Valores orientativos. El presupuesto final se confirma tras el diagnóstico capilar presencial en el atelier según densidad y técnica.
+                </p>
+</div>
+<!-- Live WhatsApp Message Preview -->
+<div class="mb-6 p-4 rounded-lg bg-surface-container text-xs text-outline font-mono leading-relaxed">
+<span class="text-[10px] uppercase font-bold tracking-widest text-primary block mb-1">Mensaje directo generado:</span>
+<p class="italic text-tertiary-fixed-dim line-clamp-3" id="whatsapp-preview">
+                  "Hola Miguel Machado, quiero consultar disponibilidad..."
+                </p>
+</div>
+</div>
+<!-- Big Gold Action Button -->
+<a class="w-full py-4 px-6 bg-primary text-on-primary font-label-md text-label-md uppercase tracking-[0.16em] font-bold rounded-lg text-center hover:bg-primary-container hover:text-on-primary-container transition-all flex items-center justify-center gap-2 shadow-lg" href="#" id="whatsapp-send-btn" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+              Reservar por WhatsApp
+            </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================
+       4. EDITORIAL GALLERY (Galería de Estilos & Atelier)
+       ======================================================== -->
+<section class="w-full py-24 bg-surface-container-low/40 relative" id="galeria">
+<div class="w-full max-w-[1440px] mx-auto">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
+<div>
+<span class="font-label-md text-label-md text-primary uppercase tracking-[0.25em] block mb-2">PORTAFOLIO DE AUTOR</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-tertiary tracking-tight">
+            Galería de Estilos &amp; Atelier
+          </h2>
+</div>
+<a class="inline-flex items-center gap-2 font-label-md text-label-md text-primary uppercase tracking-wider hover:text-primary-container transition-colors" href="https://instagram.com/miguelmachado_peluqueria" rel="noopener noreferrer" target="_blank">
+<span>Ver más en Instagram @miguelmachado_peluqueria</span>
+<span class="material-symbols-outlined text-[16px]">arrow_outward</span>
+</a>
+</div>
+<!-- Bento-style Luxury Visual Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-stretch">
+<!-- Large Card 1: Balayage Portrait (7 Cols) -->
+<div class="md:col-span-7 relative group rounded-2xl overflow-hidden shadow-2xl bg-surface-container min-h-[460px]">
+<img alt="Balayage luminoso y ondas suaves en Miguel Machado Hair Luxury" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" src="img/fd8a83bf5c5d8927.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/30 to-transparent"></div>
+<div class="absolute bottom-8 left-8 right-8">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-[0.2em] block mb-1">Colorimetría • Balayage</span>
+<h3 class="font-headline-sm text-headline-sm text-tertiary font-serif">Ondas luminosas &amp; degradé mantequilla</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-lg mt-1 font-light">Efecto soleado natural sin corte abrupto de raíz, preservando la suavidad del tacto.</p>
+</div>
+</div>
+<!-- Card 2: Application Craftsmanship (5 Cols) -->
+<div class="md:col-span-5 relative group rounded-2xl overflow-hidden shadow-2xl bg-surface-container min-h-[460px]">
+<img alt="Técnica de aplicación de tintura y pincelada de precisión" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" src="img/19f8977b09c2a97b.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/30 to-transparent"></div>
+<div class="absolute bottom-8 left-8 right-8">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-[0.2em] block mb-1">Artesanía Capilar</span>
+<h3 class="font-headline-sm text-headline-sm text-tertiary font-serif">Técnica de pincelada &amp; saturación</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 font-light">Pinceladas milimétricas para una fusión imperceptible.</p>
+</div>
+</div>
+<!-- Card 3: Atelier Interior (5 Cols) -->
+<div class="md:col-span-5 relative group rounded-2xl overflow-hidden shadow-2xl bg-surface-container min-h-[460px]">
+<img alt="Salón atelier exclusivo de Miguel Machado en Villa Crespo Buenos Aires" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" src="img/5a8601559d1c01e7.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/30 to-transparent"></div>
+<div class="absolute bottom-8 left-8 right-8">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-[0.2em] block mb-1">El Espacio</span>
+<h3 class="font-headline-sm text-headline-sm text-tertiary font-serif">Atelier en Luis María Drago 257</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 font-light">Diseñado con espejos arqueados retroiluminados, mármol y serenidad.</p>
+</div>
+</div>
+<!-- Card 4: Glossy Brunette Blowout (7 Cols) -->
+<div class="md:col-span-7 relative group rounded-2xl overflow-hidden shadow-2xl bg-surface-container min-h-[460px]">
+<img alt="Brunette glossy blowout con reflejo seda y movimiento impecable" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" src="img/2f411516b544dbc2.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/30 to-transparent"></div>
+<div class="absolute bottom-8 left-8 right-8">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-[0.2em] block mb-1">Textura • Brushing Silk</span>
+<h3 class="font-headline-sm text-headline-sm text-tertiary font-serif">Reflejo espejo y caída de seda</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-lg mt-1 font-light">Sellado de fibra capilar para tonos chocolate y castaños con brillo prismático deslumbrante.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================
+       5. 'LA EXPERIENCIA' (Metodología de Cuidado)
+       ======================================================== -->
+<section class="w-full py-24 bg-surface-container-lowest relative" id="la-experiencia">
+<div class="w-full max-w-[1440px] mx-auto">
+<div class="text-center max-w-2xl mx-auto mb-20">
+<span class="font-label-md text-label-md text-primary uppercase tracking-[0.25em] block mb-2">NUESTRA FILOSOFÍA</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-tertiary mb-4 tracking-tight">
+          La Experiencia Miguel Machado
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Cada cabello cuenta una historia previa. Creemos en una peluquería serena, técnica y sin apuros que prioriza la salud de la fibra por sobre las tendencias pasajeras.
+        </p>
+</div>
+<!-- 3 Steps Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+<!-- Step 1 -->
+<div class="p-8 rounded-2xl bg-surface-container shadow-xl flex flex-col justify-between relative group hover:bg-surface-container-high transition-all">
+<div class="font-display-lg text-primary/30 text-5xl font-serif mb-6 group-hover:text-primary transition-colors">01</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-tertiary mb-3">Diagnóstico Personalizado</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Evaluamos la salud previa de la fibra capilar, tu estilo de vida cotidiano y la tonalidad de tu piel para diseñar una propuesta armónica y sustentable.
+            </p>
+</div>
+<div class="mt-8 pt-4 flex items-center text-xs text-primary font-medium tracking-wide">
+<span class="material-symbols-outlined text-[18px] mr-1.5">check</span>
+            Test de mecha si es requerido
+          </div>
+</div>
+<!-- Step 2 -->
+<div class="p-8 rounded-2xl bg-surface-container shadow-xl flex flex-col justify-between relative group hover:bg-surface-container-high transition-all">
+<div class="font-display-lg text-primary/30 text-5xl font-serif mb-6 group-hover:text-primary transition-colors">02</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-tertiary mb-3">Asesoramiento &amp; Técnica Honesta</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Te explicamos cada paso del proceso, los tiempos exactos de reposo y la selección de fórmulas que cuidan la integridad absoluta del cabello sin promesas irreales.
+            </p>
+</div>
+<div class="mt-8 pt-4 flex items-center text-xs text-primary font-medium tracking-wide">
+<span class="material-symbols-outlined text-[18px] mr-1.5">check</span>
+            Transparencia en cada fórmula
+          </div>
+</div>
+<!-- Step 3 -->
+<div class="p-8 rounded-2xl bg-surface-container shadow-xl flex flex-col justify-between relative group hover:bg-surface-container-high transition-all">
+<div class="font-display-lg text-primary/30 text-5xl font-serif mb-6 group-hover:text-primary transition-colors">03</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-tertiary mb-3">Resultado Sostenible &amp; Cuidado</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Te vas del atelier con un cabello radiante y pautas claras y simples para mantener el brillo, el movimiento y el tono impecable en tu casa hasta la próxima visita.
+            </p>
+</div>
+<div class="mt-8 pt-4 flex items-center text-xs text-primary font-medium tracking-wide">
+<span class="material-symbols-outlined text-[18px] mr-1.5">check</span>
+            Guía de mantenimiento en casa
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================
+       6. TESTIMONIOS & REPUTACIÓN
+       ======================================================== -->
+<section class="w-full py-24 bg-surface-container-low/60 relative" id="testimonios">
+<div class="w-full max-w-[1440px] mx-auto">
+<!-- Reputation Header -->
+<div class="flex flex-col items-center text-center mb-16">
+<span class="font-label-md text-label-md text-primary uppercase tracking-[0.25em] block mb-2">CALIFICACIÓN EN GOOGLE</span>
+<div class="inline-flex items-center gap-3 px-5 py-2.5 rounded-full bg-surface-container mb-4 shadow-sm">
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-tertiary font-serif">4,9 / 5.0</span>
+<span class="text-xs text-outline font-medium tracking-wider uppercase">(Más de 140 reseñas verificadas)</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-tertiary tracking-tight">
+          La voz de quienes confían en nosotros
+        </h2>
+</div>
+<!-- Testimonial Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Review 1 -->
+<div class="p-8 rounded-2xl bg-surface-container shadow-lg flex flex-col justify-between">
+<div>
+<div class="flex text-primary mb-4">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic mb-6 leading-relaxed">
+              "Llegué con el pelo muy castigado por decoloraciones anteriores. Miguel fue súper honesto desde el minuto uno, me explicó qué podíamos hacer sin romper la fibra y el balayage quedó con una luz increíble. La tranquilidad que transmite el lugar en Villa Crespo es insuperable."
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-primary flex items-center justify-center font-bold text-sm">
+              CL
+            </div>
+<div>
+<span class="font-medium text-sm text-tertiary block">Camila Larreta</span>
+<span class="text-xs text-outline">Clienta frecuente • Villa Crespo</span>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="p-8 rounded-2xl bg-surface-container shadow-lg flex flex-col justify-between">
+<div>
+<div class="flex text-primary mb-4">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic mb-6 leading-relaxed">
+              "Un servicio de primera. No te hacen esperar, el ambiente es silencioso, con buena música y una atención dedicada donde no están atendiendo a tres personas a la vez. El corte de autor me cambió la forma de peinarme todos los días."
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-primary flex items-center justify-center font-bold text-sm">
+              MS
+            </div>
+<div>
+<span class="font-medium text-sm text-tertiary block">Mariana Solari</span>
+<span class="text-xs text-outline">Reseña de Google Maps</span>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="p-8 rounded-2xl bg-surface-container shadow-lg flex flex-col justify-between">
+<div>
+<div class="flex text-primary mb-4">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic mb-6 leading-relaxed">
+              "El tratamiento de nutrición y el baño de gloss me revivieron el pelo por meses. Se nota el profesionalismo técnico y el amor por los detalles. Es el mejor secreto guardado de Luis María Drago."
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-primary flex items-center justify-center font-bold text-sm">
+              FB
+            </div>
+<div>
+<span class="font-medium text-sm text-tertiary block">Florencia Beltrán</span>
+<span class="text-xs text-outline">Clienta verificada</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================
+       7. UBICACIÓN & CONTACTO
+       ======================================================== -->
+<section class="w-full py-24 bg-surface-container-lowest relative" id="ubicacion">
+<div class="w-full max-w-[1440px] mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
+<!-- Info Column (5 Cols) -->
+<div class="lg:col-span-5 flex flex-col justify-between bg-surface-container-low p-8 sm:p-12 rounded-2xl shadow-xl">
+<div>
+<span class="font-label-md text-label-md text-primary uppercase tracking-[0.25em] block mb-2">VILLA CRESPO • BUENOS AIRES</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-tertiary mb-6 tracking-tight">
+              Visitanos en el atelier
+            </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-8 leading-relaxed">
+              Un refugio sereno ubicado a metros de las principales avenidas pero protegido del bullicio urbano. Atención exclusivamente con cita previa reservada.
+            </p>
+<!-- Detailed Details -->
+<div class="space-y-6 mb-10">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-[24px] mt-0.5">location_on</span>
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline block mb-0.5">Dirección</span>
+<p class="text-tertiary font-medium text-base">Luis María Drago 257</p>
+<p class="text-xs text-on-surface-variant">Villa Crespo, CABA (entre Av. Corrientes y Av. Warnes)</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-[24px] mt-0.5">schedule</span>
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline block mb-0.5">Horarios de Atención</span>
+<p class="text-tertiary font-medium text-sm">Lunes a Sábados: 10:00 — 19:00 hs</p>
+<p class="text-xs text-on-surface-variant">Domingos: Cerrado</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-[24px] mt-0.5">call</span>
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline block mb-0.5">Teléfono &amp; Concierge</span>
+<p class="text-tertiary font-medium text-sm">011 15-3032-3310</p>
+<p class="text-xs text-on-surface-variant">Respuestas ágiles por WhatsApp</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-[24px] mt-0.5">photo_camera</span>
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline block mb-0.5">Instagram Oficial</span>
+<a class="text-primary hover:underline text-sm font-medium" href="https://instagram.com/miguelmachado_peluqueria" rel="noopener noreferrer" target="_blank">@miguelmachado_peluqueria</a>
+</div>
+</div>
+</div>
+</div>
+<!-- CTAs -->
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="flex-1 py-3.5 px-6 rounded-lg bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider font-semibold text-center hover:bg-primary-container transition-all flex items-center justify-center gap-2" href="https://www.google.com/maps/search/?api=1&amp;query=Miguel%20Machado%20Luis%20Mar%C3%ADa%20Drago%20257" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">directions</span>
+              Cómo llegar
+            </a>
+<a class="flex-1 py-3.5 px-6 rounded-lg bg-surface-container-high text-tertiary font-label-md text-label-md uppercase tracking-wider text-center hover:bg-surface-bright transition-all flex items-center justify-center gap-2" href="https://wa.me/5491130323310" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px] text-primary">chat</span>
+              WhatsApp
+            </a>
+</div>
+</div>
+<!-- Stylized Dark Mode Map Visualization (7 Cols) -->
+<div class="lg:col-span-7 rounded-2xl overflow-hidden shadow-xl bg-surface-container relative min-h-[460px] flex flex-col justify-between p-6 sm:p-8">
+<!-- Custom High-End Vector Map Canvas of Villa Crespo -->
+<svg class="absolute inset-0 w-full h-full object-cover opacity-60" fill="none" viewbox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+<!-- Background Map Grid Blocks -->
+<rect fill="#131313" height="600" width="800"></rect>
+<path d="M-10 120 L810 160" stroke="#252424" stroke-width="18"></path>
+<path d="M-10 280 L810 320" stroke="#252424" stroke-width="24"></path>
+<path d="M-10 460 L810 480" stroke="#252424" stroke-width="14"></path>
+<!-- Diagonal Avenues (Corrientes & Warnes / Scalabrini Ortiz) -->
+<path d="M120 -20 L680 620" stroke="#2e2d2b" stroke-width="32"></path>
+<path d="M260 -20 L780 520" stroke="#383633" stroke-width="20"></path>
+<path d="M-20 380 L620 -20" stroke="#2e2d2b" stroke-width="28"></path>
+<!-- Secondary Street Lines -->
+<path d="M80 0 V600" stroke="#1d1d1d" stroke-width="8"></path>
+<path d="M200 0 V600" stroke="#1d1d1d" stroke-width="8"></path>
+<path d="M340 0 V600" stroke="#1d1d1d" stroke-width="10"></path>
+<path d="M460 0 V600" stroke="#1d1d1d" stroke-width="8"></path>
+<path d="M580 0 V600" stroke="#1d1d1d" stroke-width="8"></path>
+<path d="M700 0 V600" stroke="#1d1d1d" stroke-width="8"></path>
+<!-- Luis María Drago Street Highlight -->
+<path d="M220 180 L520 440" stroke="#c9a35b" stroke-linecap="round" stroke-opacity="0.5" stroke-width="12"></path>
+<!-- Subway Line B indication -->
+<path d="M120 -20 L680 620" stroke="#e9c176" stroke-dasharray="10 10" stroke-opacity="0.3" stroke-width="3"></path>
+<!-- Subtle Grid coordinates -->
+<circle cx="370" cy="310" fill="#fdda93" fill-opacity="0.2" r="14"></circle>
+<circle cx="370" cy="310" fill="#fdda93" fill-opacity="0.08" r="38"></circle>
+<circle cx="370" cy="310" fill="#fdda93" r="7"></circle>
+</svg>
+<!-- Top Overlay: Location Indicator -->
+<div class="relative z-10 flex items-center justify-between">
+<div class="px-4 py-2 rounded-lg bg-surface-container-lowest/90 backdrop-blur-md shadow-md">
+<span class="font-label-sm text-[11px] text-primary uppercase tracking-widest font-mono">34°35'58.2"S 58°26'12.4"W</span>
+</div>
+<div class="px-3 py-1.5 rounded-lg bg-surface-container-lowest/80 backdrop-blur text-xs text-on-surface-variant">
+              Villa Crespo • Comuna 15
+            </div>
+</div>
+<!-- Center Landmark Callout Pin Card -->
+<div class="relative z-10 self-center my-auto p-5 rounded-xl bg-surface-container-lowest/95 backdrop-blur-md shadow-2xl max-w-xs text-center">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary mx-auto flex items-center justify-center mb-2 shadow-lg animate-bounce">
+<span class="material-symbols-outlined text-[20px]">content_cut</span>
+</div>
+<h4 class="font-headline-sm text-tertiary font-serif text-lg">Miguel Machado</h4>
+<p class="text-xs text-primary font-medium tracking-wide">Luis María Drago 257</p>
+<p class="text-[11px] text-outline mt-1">A 250m de Estación Malabia • Subte B</p>
+</div>
+<!-- Bottom Overlay: Transport Landmarks -->
+<div class="relative z-10 grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="p-3 rounded-lg bg-surface-container-lowest/85 backdrop-blur-md text-xs text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">directions_subway</span>
+<span>Subte Línea B (Est. Malabia / Ángel Gallardo)</span>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-lowest/85 backdrop-blur-md text-xs text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">directions_bus</span>
+<span>Líneas 19, 24, 71, 109, 110, 141 (Av. Corrientes)</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- ========================================================
+     8. CLIENT-SIDE JAVASCRIPT: ESTIMATOR ENGINE & REALTIME WHATSAPP
+     ======================================================== -->
+<script>
+  (function initEstimator() {
+    const serviceInputs = document.querySelectorAll('input[name="base_service"]');
+    const lengthInputs = document.querySelectorAll('input[name="hair_length"]');
+    const extraInputs = document.querySelectorAll('input[name="extra_service"]');
+    const daySelect = document.getElementById('day-select');
+    const timeSelect = document.getElementById('time-select');
+    const clientNameInput = document.getElementById('client-name');
+
+    const summaryBaseName = document.getElementById('summary-base-name');
+    const summaryLengthName = document.getElementById('summary-length-name');
+    const summaryBasePrice = document.getElementById('summary-base-price');
+    const summaryExtrasList = document.getElementById('summary-extras-list');
+    const summaryTotalTime = document.getElementById('summary-total-time');
+    const summaryTotalPrice = document.getElementById('summary-total-price');
+    const summarySlot = document.getElementById('summary-slot');
+    const whatsappPreview = document.getElementById('whatsapp-preview');
+    const whatsappBtn = document.getElementById('whatsapp-send-btn');
+
+    function calculate() {
+      // Base Service
+      let baseService = document.querySelector('input[name="base_service"]:checked');
+      let basePrice = parseInt(baseService.dataset.price || '0', 10);
+      let baseName = baseService.dataset.name || '';
+      let totalMinutes = parseInt(baseService.dataset.time || '60', 10);
+
+      // Hair Length
+      let lengthItem = document.querySelector('input[name="hair_length"]:checked');
+      let lengthExtra = parseInt(lengthItem.dataset.extra || '0', 10);
+      let lengthName = lengthItem.dataset.name || '';
+
+      // Extras
+      let extrasTotal = 0;
+      let extrasHTML = '';
+      let selectedExtrasNames = [];
+
+      extraInputs.forEach(input => {
+        if (input.checked) {
+          let price = parseInt(input.dataset.price || '0', 10);
+          let extraMins = parseInt(input.dataset.time || '0', 10);
+          extrasTotal += price;
+          totalMinutes += extraMins;
+          selectedExtrasNames.push(input.dataset.name);
+
+          extrasHTML += `
+            <div class="flex justify-between text-xs text-on-surface-variant">
+              <span>+ ${input.dataset.name}</span>
+              <span class="font-mono text-tertiary">+$${price.toLocaleString('es-AR')}</span>
+            </div>
+          `;
+        }
+      });
+
+      if (!extrasHTML) {
+        extrasHTML = `<div class="text-xs text-outline italic">Sin adicionales seleccionados</div>`;
+      }
+
+      // Calculations
+      let lowEstimate = basePrice + lengthExtra + extrasTotal;
+      let highEstimate = lowEstimate + Math.round(lowEstimate * 0.12 / 1000) * 1000;
+
+      // Format Duration
+      let hours = Math.floor(totalMinutes / 60);
+      let mins = totalMinutes % 60;
+      let timeStr = `~${hours}h` + (mins > 0 ? ` ${mins}m` : '');
+
+      // Day & Slot
+      let dayVal = daySelect ? daySelect.value : 'Sábado';
+      let slotVal = timeSelect ? timeSelect.value : 'Tarde';
+      let clientName = clientNameInput && clientNameInput.value.trim() ? clientNameInput.value.trim() : 'Cliente';
+
+      // Update DOM Text
+      if (summaryBaseName) summaryBaseName.textContent = baseName;
+      if (summaryLengthName) summaryLengthName.textContent = `Largo: ${lengthName}`;
+      if (summaryBasePrice) summaryBasePrice.textContent = `$${(basePrice + lengthExtra).toLocaleString('es-AR')} ARS`;
+      if (summaryExtrasList) summaryExtrasList.innerHTML = extrasHTML;
+      if (summaryTotalTime) summaryTotalTime.textContent = timeStr;
+      if (summaryTotalPrice) summaryTotalPrice.textContent = `$${lowEstimate.toLocaleString('es-AR')} – $${highEstimate.toLocaleString('es-AR')} ARS`;
+      if (summarySlot) summarySlot.textContent = `${dayVal} &bull; ${slotVal.split(' ')[0]}`;
+
+      // Build WhatsApp message
+      let message = `Hola Miguel Machado! Mi nombre es ${clientName}.\n`;
+      message += `Estuve diseñando mi servicio en la web y quisiera consultar disponibilidad para el atelier:\n\n`;
+      message += `• Servicio base: ${baseName}\n`;
+      message += `• Largo de cabello: ${lengthName}\n`;
+      if (selectedExtrasNames.length > 0) {
+        message += `• Adicionales: ${selectedExtrasNames.join(', ')}\n`;
+      }
+      message += `• Estimación aprox: $${lowEstimate.toLocaleString('es-AR')} – $${highEstimate.toLocaleString('es-AR')} ARS (~${timeStr})\n`;
+      message += `• Preferencia: ${dayVal} en la franja ${slotVal}\n\n`;
+      message += `Quedo a la espera de su confirmación para coordinar el turno presencial en Luis María Drago 257. Muchas gracias!`;
+
+      if (whatsappPreview) {
+        whatsappPreview.textContent = `"${message.replace(/\n+/g, ' ')}"`;
+      }
+
+      if (whatsappBtn) {
+        let encoded = encodeURIComponent(message);
+        whatsappBtn.href = `https://wa.me/5491130323310?text=${encoded}`;
+      }
+    }
+
+    // Attach Listeners
+    serviceInputs.forEach(i => i.addEventListener('change', calculate));
+    lengthInputs.forEach(i => i.addEventListener('change', calculate));
+    extraInputs.forEach(i => i.addEventListener('change', calculate));
+    if (daySelect) daySelect.addEventListener('change', calculate);
+    if (timeSelect) timeSelect.addEventListener('change', calculate);
+    if (clientNameInput) clientNameInput.addEventListener('input', calculate);
+
+    // Initial Trigger
+    calculate();
+  })();
+</script></main><footer class="w-full bg-surface-container-low text-on-surface-variant mt-space-xl"><div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter mb-space-xl"><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-tertiary tracking-tight uppercase">MIGUEL MACHADO</span><span class="font-label-sm text-label-sm text-primary tracking-[0.25em] uppercase mt-space-xs mb-space-md">HAIR LUXURY</span><p class="font-body-sm text-body-sm text-on-surface-variant">Haute-couture capilar y estilismo de autor en el corazón de Villa Crespo, Buenos Aires.</p></div><div class="flex flex-col"><span class="font-label-lg text-label-lg text-primary uppercase mb-space-sm">Ubicación &amp; Contacto</span><p class="font-body-sm text-body-sm text-on-surface mb-space-xs">Luis María Drago 257, Villa Crespo</p><p class="font-body-sm text-body-sm text-on-surface-variant mb-space-xs">Buenos Aires, Argentina</p><p class="font-body-sm text-body-sm text-on-surface">Tel: 011 15-3032-3310</p></div><div class="flex flex-col"><span class="font-label-lg text-label-lg text-primary uppercase mb-space-sm">Atención al Cliente</span><p class="font-body-sm text-body-sm text-on-surface mb-space-xs">Lunes a Sábado: 10:00 — 19:00</p><p class="font-body-sm text-body-sm text-on-surface-variant">Domingo: Cerrado</p></div><div class="flex flex-col"><span class="font-label-lg text-label-lg text-primary uppercase mb-space-sm">Canales Exclusivos</span><div class="flex flex-col gap-space-xs"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="https://instagram.com/miguelmachado_peluqueria" rel="noopener noreferrer" target="_blank">Instagram: @miguelmachado_peluqueria</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="https://wa.me/5491130323310" rel="noopener noreferrer" target="_blank">WhatsApp Concierge: +54 9 11 3032-3310</a></div></div></div><div class="pt-space-md flex flex-col md:flex-row items-center justify-between gap-space-sm font-label-sm text-label-sm text-outline"><p>Miguel Machado Hair Luxury © 2026. Todos los derechos reservados.</p><p class="tracking-widest uppercase text-tertiary-fixed-dim">Villa Crespo • Buenos Aires</p></div></div></footer><aside class="fixed bottom-space-lg right-space-lg z-50"><a aria-label="Contactar por WhatsApp" class="flex items-center justify-center w-14 h-14 rounded-full bg-secondary-container text-primary shadow-[0_8px_32px_rgba(201,163,91,0.2)] hover:bg-primary hover:text-on-primary transition-all duration-300 transform hover:scale-105" href="https://wa.me/5491130323310" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[28px]">chat</span></a></aside></body></html>

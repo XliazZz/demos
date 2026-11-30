@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"inverse-surface":"#412743","surface-container-highest":"#fdd7fb","surface-container-high":"#ffdefc","secondary-container":"#d3e9cf","on-secondary-container":"#566955","on-secondary":"#ffffff","on-error-container":"#93000a","primary-fixed":"#ffddb1","tertiary-container":"#f3987c","on-primary-fixed":"#291800","outline-variant":"#d5c4b0","on-primary-fixed-variant":"#624000","tertiary-fixed":"#ffdbd0","on-tertiary":"#ffffff","surface-tint":"#815600","secondary-fixed-dim":"#b7ccb3","on-error":"#ffffff","surface-variant":"#fdd7fb","primary":"#815600","tertiary":"#924a33","inverse-on-surface":"#ffebfb","error":"#ba1a1a","tertiary-fixed-dim":"#ffb59e","on-surface-variant":"#514536","surface-bright":"#fff7fa","on-tertiary-fixed-variant":"#75331e","background":"#fff7fa","surface-dim":"#f4cff2","surface-container-low":"#ffeffb","on-primary":"#ffffff","on-secondary-fixed":"#0e1f0f","inverse-primary":"#fdba50","on-secondary-fixed-variant":"#394b38","secondary":"#50634f","primary-fixed-dim":"#fdba50","on-tertiary-container":"#6f2f1a","on-surface":"#2a132d","on-background":"#2a132d","error-container":"#ffdad6","outline":"#837564","surface-container-lowest":"#ffffff","surface-container":"#ffe7fb","on-tertiary-fixed":"#3a0b00","surface":"#fff7fa","secondary-fixed":"#d3e9cf","on-primary-container":"#5c3c00","primary-container":"#e3a33b"},borderRadius:{DEFAULT:"1rem",lg:"2rem",xl:"3rem",full:"9999px"},spacing:{"gutter":"1.5rem","space-xs":"0.375rem","space-xl":"3.5rem","margin":"3rem","gutter-mobile":"1rem","space-lg":"2rem","space-sm":"0.75rem","space-md":"1.25rem","margin-mobile":"1.25rem"},fontFamily:{"headline-lg-mobile":["Newsreader"],"headline-md":["Newsreader"],"headline-sm":["Newsreader"],"body-sm":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"headline-lg":["Newsreader"],"headline-xl-mobile":["Newsreader"],"label-sm":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"headline-xl":["Newsreader"]},fontSize:{"headline-lg-mobile":["28px",{lineHeight:"36px",letterSpacing:"-0.01em",fontWeight:"400"}],"headline-md":["28px",{lineHeight:"36px",fontWeight:"500"}],"headline-sm":["22px",{lineHeight:"30px",fontWeight:"500"}],"body-sm":["14px",{lineHeight:"22px",fontWeight:"400"}],"label-md":["13px",{lineHeight:"18px",letterSpacing:"0.04em",fontWeight:"600"}],"headline-lg":["40px",{lineHeight:"48px",letterSpacing:"-0.015em",fontWeight:"400"}],"headline-xl-mobile":["36px",{lineHeight:"44px",letterSpacing:"-0.01em",fontWeight:"400"}],"label-sm":["11px",{lineHeight:"16px",letterSpacing:"0.06em",fontWeight:"600"}],"body-lg":["18px",{lineHeight:"28px",fontWeight:"400"}],"body-md":["16px",{lineHeight:"26px",fontWeight:"400"}],"headline-xl":["56px",{lineHeight:"64px",letterSpacing:"-0.02em",fontWeight:"400"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Casa Pranna · Yoga &amp; Masajes. No es el sitio oficial.</div><header class="fixed top-0 left-0 right-0 z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(42,19,45,0.04)]"><div class="h-20 max-w-7xl mx-auto px-gutter flex items-center justify-between"><a class="flex items-center gap-space-xs" data-path="santuario" href="#"><span class="font-headline-sm text-headline-sm text-on-surface tracking-wide">Casa Pranna</span><span class="hidden sm:inline-block font-label-sm text-label-sm text-secondary uppercase tracking-widest pl-2 font-medium">Palermo</span></a><nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="text-primary font-semibold"><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="servicios" href="#servicios">Qué hacemos</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="clases-masajes" href="#horarios-reservas">Clases &amp; Masajes</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="valores" href="#planes">Valores</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="preguntas" href="#preguntas">Preguntas</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="visitanos" href="#ubicacion">Visitanos</a></nav><div class="flex items-center gap-space-md"><a class="inline-flex items-center gap-space-xs bg-primary-container text-on-primary-container px-space-lg py-space-sm rounded-full font-label-md text-label-md hover:bg-inverse-primary transition-all duration-300 shadow-[0_4px_16px_rgba(227,163,59,0.2)]" href="https://wa.me/5491161159690" rel="noopener noreferrer" target="_blank"><span>Reservar por WhatsApp</span><span class="material-symbols-outlined text-[16px]">north_east</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full text-on-surface">
+<!-- Floating WhatsApp Access Pill -->
+<div class="fixed bottom-6 right-6 z-50 flex items-center group">
+<a class="flex items-center gap-space-xs bg-primary-container text-on-primary-container px-space-md py-space-sm rounded-full shadow-[0_12px_32px_rgba(42,19,45,0.18)] hover:scale-105 transition-all duration-300" href="https://wa.me/5491161159690?text=Hola%20Casa%20Pranna,%20quisiera%20consultar%20por%20clases%20y%20masajes." rel="noopener noreferrer" target="_blank">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary animate-ping"></span>
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span class="font-label-md text-label-md tracking-wide hidden sm:inline">WhatsApp directo</span>
+</a>
+</div>
+<!-- HERO SECTION -->
+<section class="relative w-full overflow-hidden px-gutter max-w-7xl mx-auto py-space-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<!-- Text Narrative Column -->
+<div class="lg:col-span-6 flex flex-col gap-space-md pr-0 lg:pr-space-md">
+<div class="inline-flex items-center gap-space-xs self-start bg-secondary-container/60 text-on-secondary-container px-space-sm py-1 rounded-full">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest font-semibold">Espacio de yoga, meditación y masajes · Palermo</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface leading-[1.08] tracking-tight">
+          Respirá. <br/>
+<span class="font-headline-xl text-headline-xl italic text-primary">Volvé a tu centro.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl font-normal leading-relaxed">
+          Un refugio luminoso sobre Av. Santa Fe pensado para desacelerar, liberar tensiones acumuladas y reconectar con la energía vital a través de prácticas conscientes y masajes reparadores.
+        </p>
+<!-- CTAs -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-sm pt-space-xs">
+<a class="inline-flex justify-center items-center gap-space-xs bg-primary-container text-on-primary-container px-space-lg py-space-sm rounded-full font-label-md text-label-md hover:bg-inverse-primary transition-all duration-300 shadow-[0_6px_20px_rgba(227,163,59,0.22)]" href="#horarios-reservas">
+<span>Reservá clase de prueba</span>
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+</a>
+<a class="inline-flex justify-center items-center gap-space-xs bg-surface-container text-on-surface px-space-lg py-space-sm rounded-full font-label-md text-label-md hover:bg-surface-container-high transition-colors" href="https://wa.me/5491161159690?text=Hola%20Casa%20Pranna,%20quisiera%20hacerles%20una%20consulta%20por%20clases%20o%20masajes." rel="noopener noreferrer" target="_blank">
+<span>Escribinos por WhatsApp</span>
+<span class="material-symbols-outlined text-[18px]">chat</span>
+</a>
+</div>
+<!-- Pillar highlights -->
+<div class="pt-space-md mt-space-xs flex flex-wrap gap-y-3 gap-x-6 text-on-surface-variant">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px]">nest_eco_leaf</span>
+<span class="font-body-sm text-body-sm font-medium">Grupos reducidos</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px]">check_circle</span>
+<span class="font-body-sm text-body-sm font-medium">Mats y elementos incluidos</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px]">favorite</span>
+<span class="font-body-sm text-body-sm font-medium">Trato personalizado sin apuros</span>
+</div>
+</div>
+</div>
+<!-- Hero Visual Composition with Studio Image -->
+<div class="lg:col-span-6 relative mt-space-md lg:mt-0">
+<div class="relative w-full aspect-[4/3] sm:aspect-[16/11] rounded-2xl overflow-hidden shadow-[0_20px_48px_rgba(42,19,45,0.08)] bg-surface-container-low">
+<img alt="Sala de yoga y meditación Casa Pranna en Palermo con pisos de madera y ventanal luminoso" class="w-full h-full object-cover" src="img/7f924b7ec44650df.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/40 via-transparent to-transparent"></div>
+</div>
+<!-- Floating Neighborhood Stamp Card -->
+<div class="absolute -bottom-6 left-6 right-6 sm:left-auto sm:right-6 bg-surface-container-lowest/95 backdrop-blur-md p-space-md rounded-xl shadow-[0_12px_28px_rgba(42,19,45,0.07)] flex items-center gap-space-sm max-w-sm">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-[20px]">pin_drop</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold leading-tight">Av. Santa Fe 3388, Palermo</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">A pasos de Jardín Botánico · CABA</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- QUÉ HACEMOS (SERVICES & PHILOSOPHY) -->
+<section class="w-full bg-surface-container-low/60 py-space-xl px-gutter my-space-lg" id="servicios">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-semibold">Prácticas y cuidado corporal</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-space-xs">Cuerpo en reposo, mente en calma.</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Concebimos cada encuentro como un paréntesis en el ritmo acelerado de la ciudad. Sin exigencias de rendimiento ni posturas forzadas.
+        </p>
+</div>
+<!-- 3 Pillars Grid with Asymmetric Visuals -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Pillar 1: Yoga Consciente -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl flex flex-col justify-between shadow-[0_4px_20px_rgba(42,19,45,0.03)] hover:-translate-y-1 transition-all duration-300">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[24px]">self_improvement</span>
+</div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold">Movimiento &amp; Alineación</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Yoga Consciente</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Prácticas de Hatha, Vinyasa dinámico y Yoga Suave. Una invitación al movimiento respetuoso, recuperando la movilidad articular, la fuerza serena y la armonía postural.
+            </p>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">Lun a Sáb en Palermo</span>
+<a class="font-label-md text-label-md text-primary font-semibold hover:underline" href="#horarios-reservas">Ver horarios →</a>
+</div>
+</div>
+<!-- Pillar 2: Meditación & Pranayama -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl flex flex-col justify-between shadow-[0_4px_20px_rgba(42,19,45,0.03)] hover:-translate-y-1 transition-all duration-300">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">air</span>
+</div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-semibold">Quietud &amp; Prana</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Meditación &amp; Pranayama</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Pausas guiadas de respiración consciente, observación y presencia plena. Ejercicios simples y profundos para bajar la reactividad mental y regular el sistema nervioso.
+            </p>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">Integrado en cada clase</span>
+<a class="font-label-md text-label-md text-primary font-semibold hover:underline" href="#horarios-reservas">Consultar →</a>
+</div>
+</div>
+<!-- Pillar 3: Masajes Corporales -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl flex flex-col justify-between shadow-[0_4px_20px_rgba(42,19,45,0.03)] hover:-translate-y-1 transition-all duration-300">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[24px]">spa</span>
+</div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-tertiary font-semibold">Alivio &amp; Recuperación</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Masajes Terapéuticos</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Técnicas descontracturantes, masajes relajantes con óleos botánicos, piedras calientes y reflexología para soltar rigideces en espalda, cuello y hombros.
+            </p>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">Sesiones individuales</span>
+<a class="font-label-md text-label-md text-primary font-semibold hover:underline" href="#horarios-reservas">Ver opciones →</a>
+</div>
+</div>
+</div>
+<!-- Vignettes Photo Row -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md mt-space-xs">
+<div class="relative rounded-2xl overflow-hidden aspect-[16/9] shadow-[0_8px_24px_rgba(42,19,45,0.06)] group">
+<img alt="Sesión de calma aromática y cuidado personal en Casa Pranna Palermo" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="img/d0367b097d83a955.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 via-transparent to-transparent flex items-end p-space-md">
+<p class="font-headline-sm text-headline-sm text-inverse-on-surface">Atmósfera cálida, luz tenue y aceites naturales de calidad pura</p>
+</div>
+</div>
+<div class="relative rounded-2xl overflow-hidden aspect-[16/9] shadow-[0_8px_24px_rgba(42,19,45,0.06)] group">
+<img alt="Terapia corporal y estiramiento consciente en tatami en Casa Pranna" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="img/02754abce3280003.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 via-transparent to-transparent flex items-end p-space-md">
+<p class="font-headline-sm text-headline-sm text-inverse-on-surface">Trabajo corporal suave enfocado en la descompresión articular</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- HORARIOS Y RESERVAS EN VIVO (SIGNATURE INTERACTIVE FEATURE) -->
+<section class="w-full max-w-7xl mx-auto px-gutter py-space-xl" id="horarios-reservas">
+<div class="flex flex-col items-center text-center max-w-2xl mx-auto mb-space-lg">
+<div class="inline-flex items-center gap-space-xs bg-primary-fixed/60 text-on-primary-fixed-variant px-space-sm py-1 rounded-full mb-space-xs">
+<span class="material-symbols-outlined text-[16px]">touch_app</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">Reserva interactiva directa</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Elegí tu práctica o sesión de masaje</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">
+        Seleccioná el día o tipo de encuentro que buscás. El formulario de abajo preparará tu mensaje de WhatsApp automáticamente para coordinar día y horario.
+      </p>
+<!-- Main Segmented Tabs Switcher -->
+<div class="mt-space-md p-1 bg-surface-container rounded-full flex items-center shadow-inner">
+<button class="px-space-lg py-space-sm rounded-full font-label-md text-label-md font-semibold transition-all duration-300 bg-surface-container-lowest text-on-surface shadow-[0_2px_8px_rgba(42,19,45,0.08)] flex items-center gap-space-xs" id="tab-btn-yoga" onclick="switchMainTab('yoga')">
+<span class="material-symbols-outlined text-[18px]">self_improvement</span>
+<span>Clases de Yoga</span>
+</button>
+<button class="px-space-lg py-space-sm rounded-full font-label-md text-label-md font-semibold transition-all duration-300 text-on-surface-variant hover:text-on-surface flex items-center gap-space-xs" id="tab-btn-masajes" onclick="switchMainTab('masajes')">
+<span class="material-symbols-outlined text-[18px]">spa</span>
+<span>Masajes Corporales</span>
+</button>
+</div>
+</div>
+<!-- PESTAÑA 1: YOGA -->
+<div class="flex flex-col gap-space-md" id="panel-yoga">
+<!-- Filter Chips for Yoga -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pb-space-xs">
+<div class="flex flex-wrap items-center gap-2">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline pr-2">Filtrar:</span>
+<button class="yoga-filter-btn px-space-sm py-1 rounded-full font-label-sm text-label-sm font-semibold bg-on-surface text-surface" data-filter="todos" onclick="filterYoga('todos')">Todas las clases</button>
+<button class="yoga-filter-btn px-space-sm py-1 rounded-full font-label-sm text-label-sm font-medium bg-surface-container text-on-surface-variant hover:bg-surface-container-high" data-filter="hatha" onclick="filterYoga('hatha')">Hatha</button>
+<button class="yoga-filter-btn px-space-sm py-1 rounded-full font-label-sm text-label-sm font-medium bg-surface-container text-on-surface-variant hover:bg-surface-container-high" data-filter="vinyasa" onclick="filterYoga('vinyasa')">Vinyasa</button>
+<button class="yoga-filter-btn px-space-sm py-1 rounded-full font-label-sm text-label-sm font-medium bg-surface-container text-on-surface-variant hover:bg-surface-container-high" data-filter="suave" onclick="filterYoga('suave')">Yoga Suave &amp; Restaurativo</button>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container-low px-space-sm py-1 rounded-full">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-secondary font-medium">(Horarios semanales de referencia)</span>
+</div>
+</div>
+<!-- Weekly Matrix Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- Slot Card 1 -->
+<div class="yoga-card bg-surface-container-lowest p-space-md rounded-2xl shadow-[0_4px_16px_rgba(42,19,45,0.03)] flex flex-col justify-between hover:shadow-md transition-all cursor-pointer group" data-category="hatha" onclick="selectSession('Clase de Hatha Yoga · Lun y Mié 09:00 hs', 'Yoga')">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold text-secondary">Lunes &amp; Miércoles</span>
+<span class="px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-secondary-container/70 text-on-secondary-container">Multinivel</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Hatha Consciente</h4>
+<div class="flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">schedule</span>
+<span>09:00 – 10:15 hs</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Posturas estables, respiración profunda y relajación guiada final. Ideal para comenzar la mañana con energía clara.</p>
+</div>
+<div class="mt-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">Cupos máx: 8 personas</span>
+<span class="font-label-md text-label-md text-primary font-semibold group-hover:translate-x-1 transition-transform flex items-center gap-1">Elegir esta clase <span class="material-symbols-outlined text-[16px]">arrow_forward</span></span>
+</div>
+</div>
+<!-- Slot Card 2 -->
+<div class="yoga-card bg-surface-container-lowest p-space-md rounded-2xl shadow-[0_4px_16px_rgba(42,19,45,0.03)] flex flex-col justify-between hover:shadow-md transition-all cursor-pointer group" data-category="vinyasa" onclick="selectSession('Clase de Vinyasa Flow · Lun y Mié 19:00 hs', 'Yoga')">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold text-primary">Lunes &amp; Miércoles</span>
+<span class="px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-primary-fixed/80 text-on-primary-fixed-variant">Intermedio</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Vinyasa Flow</h4>
+<div class="flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">schedule</span>
+<span>19:00 – 20:15 hs</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Secuencias continuas donde el movimiento se enlaza al ritmo de la respiración. Libera el estrés de la jornada laboral.</p>
+</div>
+<div class="mt-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">Cupos máx: 8 personas</span>
+<span class="font-label-md text-label-md text-primary font-semibold group-hover:translate-x-1 transition-transform flex items-center gap-1">Elegir esta clase <span class="material-symbols-outlined text-[16px]">arrow_forward</span></span>
+</div>
+</div>
+<!-- Slot Card 3 -->
+<div class="yoga-card bg-surface-container-lowest p-space-md rounded-2xl shadow-[0_4px_16px_rgba(42,19,45,0.03)] flex flex-col justify-between hover:shadow-md transition-all cursor-pointer group" data-category="suave" onclick="selectSession('Clase de Yoga Suave &amp; Movilidad · Mar y Jue 10:00 hs', 'Yoga')">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold text-secondary">Martes &amp; Jueves</span>
+<span class="px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-secondary-container/70 text-on-secondary-container">Principiante</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Yoga Suave &amp; Movilidad</h4>
+<div class="flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">schedule</span>
+<span>10:00 – 11:15 hs</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Ritmo pausado con soportes, bloques y bolsters. Diseñado para quienes inician o buscan descomprimir columna sin exigencia.</p>
+</div>
+<div class="mt-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">Cupos máx: 8 personas</span>
+<span class="font-label-md text-label-md text-primary font-semibold group-hover:translate-x-1 transition-transform flex items-center gap-1">Elegir esta clase <span class="material-symbols-outlined text-[16px]">arrow_forward</span></span>
+</div>
+</div>
+<!-- Slot Card 4 -->
+<div class="yoga-card bg-surface-container-lowest p-space-md rounded-2xl shadow-[0_4px_16px_rgba(42,19,45,0.03)] flex flex-col justify-between hover:shadow-md transition-all cursor-pointer group" data-category="hatha" onclick="selectSession('Clase de Hatha Postural · Mar y Jue 18:30 hs', 'Yoga')">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold text-secondary">Martes &amp; Jueves</span>
+<span class="px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-secondary-container/70 text-on-secondary-container">Multinivel</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Hatha Postural &amp; Eje</h4>
+<div class="flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">schedule</span>
+<span>18:30 – 19:45 hs</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Atención rigurosa a la biomecánica y la liberación de tensiones lumbares y dorsales tpicas del sedentarismo.</p>
+</div>
+<div class="mt-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">Cupos máx: 8 personas</span>
+<span class="font-label-md text-label-md text-primary font-semibold group-hover:translate-x-1 transition-transform flex items-center gap-1">Elegir esta clase <span class="material-symbols-outlined text-[16px]">arrow_forward</span></span>
+</div>
+</div>
+<!-- Slot Card 5 -->
+<div class="yoga-card bg-surface-container-lowest p-space-md rounded-2xl shadow-[0_4px_16px_rgba(42,19,45,0.03)] flex flex-col justify-between hover:shadow-md transition-all cursor-pointer group" data-category="suave" onclick="selectSession('Clase de Pranayama &amp; Yoga Restaurativo · Viernes 19:30 hs', 'Yoga')">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold text-tertiary">Viernes</span>
+<span class="px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-tertiary-fixed/70 text-on-tertiary-fixed">Todos los niveles</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Pranayama &amp; Restaurativo</h4>
+<div class="flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">schedule</span>
+<span>19:30 – 20:45 hs</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Cierre de semana. Posturas pasivas en suelo sostenidas en tiempo para restaurar los ritmos del sueño y la respiración.</p>
+</div>
+<div class="mt-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">Cupos máx: 8 personas</span>
+<span class="font-label-md text-label-md text-primary font-semibold group-hover:translate-x-1 transition-transform flex items-center gap-1">Elegir esta clase <span class="material-symbols-outlined text-[16px]">arrow_forward</span></span>
+</div>
+</div>
+<!-- Slot Card 6 -->
+<div class="yoga-card bg-surface-container-lowest p-space-md rounded-2xl shadow-[0_4px_16px_rgba(42,19,45,0.03)] flex flex-col justify-between hover:shadow-md transition-all cursor-pointer group" data-category="vinyasa" onclick="selectSession('Clase de Sábado Matinal Flow · Sábados 10:00 hs', 'Yoga')">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold text-primary">Sábados</span>
+<span class="px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-primary-fixed/80 text-on-primary-fixed-variant">Multinivel</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Sábado Matinal Flow</h4>
+<div class="flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">schedule</span>
+<span>10:00 – 11:30 hs</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Apertura con luz natural matinal sobre Palermo. Práctica integral de 90 minutos con meditación guiada final.</p>
+</div>
+<div class="mt-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">Cupos máx: 8 personas</span>
+<span class="font-label-md text-label-md text-primary font-semibold group-hover:translate-x-1 transition-transform flex items-center gap-1">Elegir esta clase <span class="material-symbols-outlined text-[16px]">arrow_forward</span></span>
+</div>
+</div>
+</div>
+</div>
+<!-- PESTAÑA 2: MASAJES -->
+<div class="hidden flex-col gap-space-lg" id="panel-masajes">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<!-- Left Massage Image Card -->
+<div class="lg:col-span-5 relative rounded-2xl overflow-hidden aspect-[4/3] lg:aspect-[5/6] shadow-[0_12px_36px_rgba(42,19,45,0.06)]">
+<img alt="Masaje relajante con aceites esenciales y toallas cálidas en Casa Pranna Palermo" class="w-full h-full object-cover" src="img/34aed5792c680e81.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent flex flex-col justify-end p-space-md text-inverse-on-surface">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary-fixed">Santuario privado</span>
+<p class="font-headline-sm text-headline-sm">Ambiente climatizado, silencio, aromaterapia pura y toallas tibias</p>
+</div>
+</div>
+<!-- Right Massage Customizer -->
+<div class="lg:col-span-7 flex flex-col gap-space-md bg-surface-container-lowest p-space-lg rounded-2xl shadow-[0_4px_24px_rgba(42,19,45,0.04)]">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold">Configurá tu sesión</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-1">Elegí la técnica y el tiempo de masaje</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Cada sesión se adapta al estado físico con el que llegás al espacio.</p>
+</div>
+<!-- Massage Types Selector -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface font-semibold">1. Tipo de Masaje:</label>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-xs">
+<button class="massage-type-btn p-space-sm rounded-xl text-left bg-surface-container-low text-on-surface border-2 border-primary transition-all flex items-start gap-space-xs" data-type="Descontracturante Profundo" onclick="selectMassageType('Descontracturante Profundo')">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5">fitness_center</span>
+<div>
+<p class="font-label-md text-label-md font-semibold">Descontracturante Profundo</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Espalda, cuello, trapecios y piernas.</p>
+</div>
+</button>
+<button class="massage-type-btn p-space-sm rounded-xl text-left bg-surface-container text-on-surface border-2 border-transparent hover:bg-surface-container-high transition-all flex items-start gap-space-xs" data-type="Relajante Aromático con Óleos" onclick="selectMassageType('Relajante Aromático con Óleos')">
+<span class="material-symbols-outlined text-secondary text-[20px] mt-0.5">spa</span>
+<div>
+<p class="font-label-md text-label-md font-semibold">Relajante Aromático</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Óleos tibios y pases suaves continuos.</p>
+</div>
+</button>
+<button class="massage-type-btn p-space-sm rounded-xl text-left bg-surface-container text-on-surface border-2 border-transparent hover:bg-surface-container-high transition-all flex items-start gap-space-xs" data-type="Piedras Volcánicas Calientes" onclick="selectMassageType('Piedras Volcánicas Calientes')">
+<span class="material-symbols-outlined text-tertiary text-[20px] mt-0.5">heat</span>
+<div>
+<p class="font-label-md text-label-md font-semibold">Piedras Volcánicas</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Calor geotermal profundo para rigideces.</p>
+</div>
+</button>
+<button class="massage-type-btn p-space-sm rounded-xl text-left bg-surface-container text-on-surface border-2 border-transparent hover:bg-surface-container-high transition-all flex items-start gap-space-xs" data-type="Reflexología Podal Consciente" onclick="selectMassageType('Reflexología Podal Consciente')">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5">do_not_step</span>
+<div>
+<p class="font-label-md text-label-md font-semibold">Reflexología Podal</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Zonas reflejas y alivio integral del cuerpo.</p>
+</div>
+</button>
+</div>
+</div>
+<!-- Duration Selector -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<label class="font-label-md text-label-md text-on-surface font-semibold">2. Duración y Valor:</label>
+<div class="grid grid-cols-3 gap-space-xs">
+<button class="duration-btn p-space-sm rounded-xl text-center bg-surface-container text-on-surface border-2 border-transparent transition-all flex flex-col items-center" data-duration="45 min" onclick="selectDuration('45 min', '$26.000 ARS')">
+<span class="font-label-sm text-label-sm uppercase text-outline">Express</span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">45 min</span>
+<span class="font-label-md text-label-md font-semibold text-primary mt-1">$26.000 ARS</span>
+</button>
+<button class="duration-btn p-space-sm rounded-xl text-center bg-surface-container-low text-on-surface border-2 border-primary transition-all flex flex-col items-center relative" data-duration="60 min" onclick="selectDuration('60 min', '$32.000 ARS')">
+<span class="absolute -top-2.5 px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-primary text-on-primary">Sugerido</span>
+<span class="font-label-sm text-label-sm uppercase text-outline mt-1">Completo</span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">60 min</span>
+<span class="font-label-md text-label-md font-semibold text-primary mt-1">$32.000 ARS</span>
+</button>
+<button class="duration-btn p-space-sm rounded-xl text-center bg-surface-container text-on-surface border-2 border-transparent transition-all flex flex-col items-center" data-duration="90 min" onclick="selectDuration('90 min', '$42.000 ARS')">
+<span class="font-label-sm text-label-sm uppercase text-outline">Profundo</span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">90 min</span>
+<span class="font-label-md text-label-md font-semibold text-primary mt-1">$42.000 ARS</span>
+</button>
+</div>
+</div>
+<!-- Quick Summary Bar -->
+<div class="bg-surface-container-low p-space-sm rounded-xl flex items-center justify-between mt-space-xs">
+<div>
+<p class="font-label-sm text-label-sm uppercase text-outline font-semibold">Selección actual:</p>
+<p class="font-label-md text-label-md text-on-surface font-semibold" id="massage-summary">Descontracturante Profundo · 60 min ($32.000 ARS)</p>
+</div>
+<button class="bg-primary text-on-primary px-space-md py-space-xs rounded-full font-label-md text-label-md hover:bg-on-primary-container transition-colors" onclick="applyMassageToForm()">
+              Cargar a reserva ↓
+            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- FORMULARIO DE RESERVA UNIFICADO -->
+<div class="mt-space-xl bg-surface-container-lowest p-space-lg sm:p-space-xl rounded-3xl shadow-[0_12px_40px_rgba(42,19,45,0.06)] max-w-4xl mx-auto" id="booking-box">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs pb-space-md border-b border-outline-variant/20 mb-space-md">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold">Paso final</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Completá tus datos para el mensaje</h3>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>Atención directa por WhatsApp</span>
+</div>
+</div>
+<form class="grid grid-cols-1 sm:grid-cols-2 gap-space-md" id="booking-form" onsubmit="sendWhatsApp(event)">
+<!-- Field 1: Service Chosen -->
+<div class="sm:col-span-2 flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="input-service">Actividad o Masaje seleccionado</label>
+<div class="relative">
+<input class="w-full bg-surface-container px-space-md py-space-sm rounded-xl font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/40" id="input-service" required="" type="text" value="Clase de Hatha Consciente · Lun y Mié 09:00 hs"/>
+<span class="material-symbols-outlined text-outline absolute right-4 top-3 text-[20px]">edit_note</span>
+</div>
+</div>
+<!-- Field 2: Name -->
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="input-name">Tu Nombre y Apellido</label>
+<input class="w-full bg-surface-container px-space-md py-space-sm rounded-xl font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/40" id="input-name" placeholder="Ej: Lucía Belgrano" required="" type="text"/>
+</div>
+<!-- Field 3: Preferred Day/Time -->
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="input-schedule">Día o franja horaria tentativa</label>
+<input class="w-full bg-surface-container px-space-md py-space-sm rounded-xl font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/40" id="input-schedule" placeholder="Ej: Este miércoles por la mañana / Próximo sábado" required="" type="text"/>
+</div>
+<!-- Field 4: Notes -->
+<div class="sm:col-span-2 flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="input-notes">Comentarios breves <span class="font-normal text-outline">(primera vez en yoga, molestias lumbares, embarazo)</span></label>
+<input class="w-full bg-surface-container px-space-md py-space-sm rounded-xl font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/40" id="input-notes" placeholder="Ej: Es mi primera clase de yoga / Busco relajar contractura cervical" type="text"/>
+</div>
+<!-- Live Message Preview Box -->
+<div class="sm:col-span-2 bg-surface-container-low p-space-md rounded-2xl flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Vista previa del mensaje a enviar:</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic" id="preview-text">
+            “Hola Casa Pranna! Mi nombre es [Tu Nombre], quisiera consultar para reservar: Clase de Hatha Consciente · Lun y Mié 09:00 hs. Día tentativo: [Día]. Muchas gracias.”
+          </p>
+</div>
+<!-- Submit Button -->
+<div class="sm:col-span-2 flex flex-col sm:flex-row items-center justify-between gap-space-md pt-space-xs">
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center sm:text-left">
+            Te responderemos a la brevedad dentro de nuestros horarios de atención.
+          </p>
+<button class="w-full sm:w-auto inline-flex items-center justify-center gap-space-xs bg-primary-container text-on-primary-container px-space-xl py-space-sm rounded-full font-label-md text-label-md hover:bg-inverse-primary transition-all shadow-[0_6px_20px_rgba(227,163,59,0.25)]" type="submit">
+<span>Enviar reserva por WhatsApp</span>
+<span class="material-symbols-outlined text-[18px]">north_east</span>
+</button>
+</div>
+</form>
+</div>
+</section>
+<!-- VALORES Y PLANES (TRANSPARENCY IN ARS) -->
+<section class="w-full bg-surface-container-low/40 py-space-xl px-gutter my-space-lg" id="planes">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col items-center text-center max-w-xl mx-auto">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-semibold">Inversión en tu bienestar</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-space-xs">Valores y Planes</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">
+           Elementos de práctica e infusiones al finalizar incluidos en todos los pases.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Card 1: Suelta -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl flex flex-col justify-between shadow-[0_4px_16px_rgba(42,19,45,0.03)] hover:-translate-y-1 transition-all">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Prueba o visita</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Clase Suelta</h3>
+<div class="my-space-xs">
+<span class="font-headline-lg text-headline-lg text-on-surface font-semibold">$11.500</span>
+<span class="font-body-sm text-body-sm text-outline"> / clase</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ideal para venir a probar el espacio por primera vez o para quienes tienen horarios rotativos.</p>
+<ul class="flex flex-col gap-2 mt-space-sm text-on-surface-variant font-body-sm text-body-sm">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[16px]">check</span>Válida para cualquier estilo</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[16px]">check</span>Mat y bloques incluidos</li>
+</ul>
+</div>
+<a class="mt-space-lg text-center bg-surface-container text-on-surface hover:bg-surface-container-high py-space-xs rounded-full font-label-md text-label-md transition-colors" href="https://wa.me/5491161159690?text=Hola%20Casa%20Pranna,%20quisiera%20reservar%20una%20Clase%20Suelta%20de%20Yoga." rel="noopener noreferrer" target="_blank">
+            Reservar clase suelta
+          </a>
+</div>
+<!-- Card 2: 4 Clases -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl flex flex-col justify-between shadow-[0_4px_16px_rgba(42,19,45,0.03)] hover:-translate-y-1 transition-all">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold">1 vez por semana</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Pase 4 Clases</h3>
+<div class="my-space-xs">
+<span class="font-headline-lg text-headline-lg text-on-surface font-semibold">$36.000</span>
+<span class="font-body-sm text-body-sm text-outline"> / mes</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Para incorporar una pausa semanal fija y mantener la constancia en tu eje corporal.</p>
+<ul class="flex flex-col gap-2 mt-space-sm text-on-surface-variant font-body-sm text-body-sm">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[16px]">check</span>4 clases al mes de 75 min</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[16px]">check</span>Recuperación por aviso previo</li>
+</ul>
+</div>
+<a class="mt-space-lg text-center bg-surface-container text-on-surface hover:bg-surface-container-high py-space-xs rounded-full font-label-md text-label-md transition-colors" href="https://wa.me/5491161159690?text=Hola%20Casa%20Pranna,%20quisiera%20anotarme%20al%20Pase%20de%204%20Clases%20al%20Mes." rel="noopener noreferrer" target="_blank">
+            Elegir Pase 4
+          </a>
+</div>
+<!-- Card 3: 8 Clases (Featured) -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl flex flex-col justify-between shadow-[0_8px_30px_rgba(42,19,45,0.08)] ring-2 ring-primary relative hover:-translate-y-1 transition-all">
+<div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-primary text-on-primary px-3 py-0.5 rounded-full font-label-sm text-label-sm uppercase tracking-wider font-semibold">
+            Más elegido
+          </div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-semibold">2 veces por semana</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Pase 8 Clases</h3>
+<div class="my-space-xs">
+<span class="font-headline-lg text-headline-lg text-primary font-semibold">$58.000</span>
+<span class="font-body-sm text-body-sm text-outline"> / mes</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">La frecuencia óptima para notar transformaciones profundas en flexibilidad, tono y descanso.</p>
+<ul class="flex flex-col gap-2 mt-space-sm text-on-surface-variant font-body-sm text-body-sm">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>8 clases en el mes</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Horarios flexibles combinables</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Prioridad en reserva de cupo</li>
+</ul>
+</div>
+<a class="mt-space-lg text-center bg-primary-container text-on-primary-container hover:bg-inverse-primary py-space-xs rounded-full font-label-md text-label-md transition-colors font-semibold" href="https://wa.me/5491161159690?text=Hola%20Casa%20Pranna,%20quisiera%20anotarme%20al%20Pase%20de%208%20Clases%20al%20Mes." rel="noopener noreferrer" target="_blank">
+            Elegir Pase 8
+          </a>
+</div>
+<!-- Card 4: Masajes -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl flex flex-col justify-between shadow-[0_4px_16px_rgba(42,19,45,0.03)] hover:-translate-y-1 transition-all">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-tertiary font-semibold">Terapia corporal</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Sesión de Masaje</h3>
+<div class="my-space-xs">
+<span class="font-headline-lg text-headline-lg text-on-surface font-semibold">$32.000</span>
+<span class="font-body-sm text-body-sm text-outline"> / 60 min</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sesión íntegra personalizada de cuerpo completo o zona focalizada (cuello, hombros, espalda).</p>
+<ul class="flex flex-col gap-2 mt-space-sm text-on-surface-variant font-body-sm text-body-sm">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-tertiary text-[16px]">check</span>Aceites puros botánicos</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-tertiary text-[16px]">check</span>Opciones de 45 / 60 / 90 min</li>
+</ul>
+</div>
+<a class="mt-space-lg text-center bg-surface-container text-on-surface hover:bg-surface-container-high py-space-xs rounded-full font-label-md text-label-md transition-colors" href="https://wa.me/5491161159690?text=Hola%20Casa%20Pranna,%20quisiera%20reservar%20una%20Sesi%C3%B3n%20de%20Masaje%20de%2060%20min." rel="noopener noreferrer" target="_blank">
+            Consultar por masajes
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- RESEÑAS Y COMUNIDAD -->
+<section class="w-full max-w-7xl mx-auto px-gutter py-space-lg">
+<div class="bg-surface-container-lowest rounded-3xl p-space-lg md:p-space-xl shadow-[0_4px_24px_rgba(42,19,45,0.04)]">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md mb-space-lg pb-space-md border-b border-outline-variant/20">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-semibold">Comunidad en Palermo</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">Lo que sienten quienes vienen a Casa Pranna</h2>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container-low px-space-md py-space-xs rounded-full self-start md:self-auto">
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-md text-label-md font-semibold text-on-surface">4,9 en Google · 50 reseñas</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Review 1 -->
+<div class="flex flex-col justify-between gap-space-md bg-surface-container-low/60 p-space-md rounded-2xl">
+<p class="font-body-md text-body-md text-on-surface leading-relaxed italic">
+            “Entrás sobre Av. Santa Fe con todo el barullo de la ciudad y al cruzar la puerta el silencio es total. Las clases son súper cuidadas, con pocos alumnos de verdad. Me cambió la postura en la computadora.”
+          </p>
+<div class="flex items-center gap-space-xs">
+<div class="w-9 h-9 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-semibold text-label-md">
+              ML
+            </div>
+<div>
+<p class="font-label-md text-label-md font-semibold text-on-surface">Mariana L.</p>
+<p class="font-label-sm text-label-sm text-outline">Alumna regular · Palermo</p>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="flex flex-col justify-between gap-space-md bg-surface-container-low/60 p-space-md rounded-2xl">
+<p class="font-body-md text-body-md text-on-surface leading-relaxed italic">
+            “Fui por un masaje descontracturante por una sobrecarga lumbar severa. La atención, la temperatura del lugar y el respeto en el trato son impecables. Salí liviano y con sensación de haber descansado horas.”
+          </p>
+<div class="flex items-center gap-space-xs">
+<div class="w-9 h-9 rounded-full bg-primary-fixed text-on-primary-fixed-variant flex items-center justify-center font-semibold text-label-md">
+              MS
+            </div>
+<div>
+<p class="font-label-md text-label-md font-semibold text-on-surface">Martín S.</p>
+<p class="font-label-sm text-label-sm text-outline">Sesión de masaje terapéutico</p>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="flex flex-col justify-between gap-space-md bg-surface-container-low/60 p-space-md rounded-2xl">
+<p class="font-body-md text-body-md text-on-surface leading-relaxed italic">
+            “Hacía años no hacía yoga por miedo a lastimarme la espalda. La clase de Yoga Suave me devolvió la confianza. Te corrigen con sutileza y los elementos están impecables y limpios.”
+          </p>
+<div class="flex items-center gap-space-xs">
+<div class="w-9 h-9 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center font-semibold text-label-md">
+              CF
+            </div>
+<div>
+<p class="font-label-md text-label-md font-semibold text-on-surface">Clara F.</p>
+<p class="font-label-sm text-label-sm text-outline">Alumna de Yoga Suave</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- PREGUNTAS FRECUENTES (FAQ INTERACTIVE) -->
+<section class="w-full max-w-4xl mx-auto px-gutter py-space-xl" id="preguntas">
+<div class="flex flex-col items-center text-center mb-space-lg">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-semibold">Claridad y tranquilidad</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-space-xs">Preguntas Frecuentes</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">Todo lo que necesitás saber antes de tu primera visita a la sala.</p>
+</div>
+<div class="flex flex-col gap-space-xs">
+<!-- FAQ Item 1 -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_2px_12px_rgba(42,19,45,0.02)] transition-all">
+<button class="w-full flex items-center justify-between text-left gap-space-md group" onclick="toggleFaq('faq-1')">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">¿Necesito experiencia previa para empezar?</span>
+<span class="material-symbols-outlined text-outline transition-transform duration-300" id="faq-1-icon">expand_more</span>
+</button>
+<div class="hidden mt-space-sm pt-space-xs border-t border-outline-variant/15" id="faq-1">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            No, de ninguna manera. Nuestras clases están estructuradas para recibir tanto a personas que pisan un mat por primera vez como a practicantes que desean profundizar. Siempre te brindaremos variantes adaptadas a tus posibilidades anatómicas actuales.
+          </p>
+</div>
+</div>
+<!-- FAQ Item 2 -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_2px_12px_rgba(42,19,45,0.02)] transition-all">
+<button class="w-full flex items-center justify-between text-left gap-space-md group" onclick="toggleFaq('faq-2')">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">¿Tengo que llevar mi propio mat o elementos?</span>
+<span class="material-symbols-outlined text-outline transition-transform duration-300" id="faq-2-icon">expand_more</span>
+</button>
+<div class="hidden mt-space-sm pt-space-xs border-t border-outline-variant/15" id="faq-2">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            No es necesario. El santuario dispone de mats ecológicos de corcho y caucho natural, bloques de apoyo, cinturones de extensión, bolsters y mantas limpias a disposición de cada alumno. Si preferís traer tu mat propio por preferencia personal, sos más que bienvenido/a.
+          </p>
+</div>
+</div>
+<!-- FAQ Item 3 -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_2px_12px_rgba(42,19,45,0.02)] transition-all">
+<button class="w-full flex items-center justify-between text-left gap-space-md group" onclick="toggleFaq('faq-3')">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">¿Cómo coordino mi primera clase o turno de masaje?</span>
+<span class="material-symbols-outlined text-outline transition-transform duration-300" id="faq-3-icon">expand_more</span>
+</button>
+<div class="hidden mt-space-sm pt-space-xs border-t border-outline-variant/15" id="faq-3">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Podés hacerlo directamente haciendo clic en los botones de reserva de esta web o enviándonos un mensaje directo a nuestro WhatsApp (011 15-6115-9690). Allí te confirmamos los cupos en tiempo real para preservar el tamaño reducido del grupo.
+          </p>
+</div>
+</div>
+<!-- FAQ Item 4 -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_2px_12px_rgba(42,19,45,0.02)] transition-all">
+<button class="w-full flex items-center justify-between text-left gap-space-md group" onclick="toggleFaq('faq-4')">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">¿Qué ropa es conveniente vestir?</span>
+<span class="material-symbols-outlined text-outline transition-transform duration-300" id="faq-4-icon">expand_more</span>
+</button>
+<div class="hidden mt-space-sm pt-space-xs border-t border-outline-variant/15" id="faq-4">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Ropa liviana, cómoda y flexible que no comprima la zona abdominal para permitir la respiración plena. La práctica de yoga se realiza descalzos (o con medias antideslizantes) para mejorar el enraizamiento y la estabilidad.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- VISITANOS EN PALERMO & MAP INTEGRATION -->
+<section class="w-full bg-surface-container-low/70 py-space-xl px-gutter my-space-lg" id="ubicacion">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<!-- Studio Location Details Column -->
+<div class="lg:col-span-6 flex flex-col gap-space-md">
+<div class="inline-flex items-center gap-space-xs self-start bg-secondary-container/80 text-on-secondary-container px-space-sm py-1 rounded-full">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">Ubicación en Buenos Aires</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Vení a visitarnos en Palermo</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Emplazado sobre una de las avenidas más tradicionales del barrio, en un espacio acústicamente preservado que te aísla del ritmo metropolitano al ingresar.
+        </p>
+<!-- Bullet details -->
+<div class="flex flex-col gap-space-sm bg-surface-container-lowest p-space-md rounded-2xl shadow-[0_4px_16px_rgba(42,19,45,0.03)]">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5">pin_drop</span>
+<div>
+<p class="font-label-md text-label-md font-semibold text-on-surface">Dirección</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Av. Santa Fe 3388, Palermo, Ciudad Autónoma de Buenos Aires</p>
+<p class="font-label-sm text-label-sm text-outline mt-0.5">• A metros de Jardín Botánico • Subte D (Estación Bulnes / Scalabrini Ortiz)</p>
+</div>
+</div>
+<div class="flex items-start gap-space-sm pt-space-xs border-t border-outline-variant/20">
+<span class="material-symbols-outlined text-secondary text-[20px] mt-0.5">schedule</span>
+<div>
+<p class="font-label-md text-label-md font-semibold text-on-surface">Horarios de atención y práctica</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Lunes a Viernes: 08:30 a 21:00 hs</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sábados: 09:00 a 12:00 hs</p>
+</div>
+</div>
+<div class="flex items-start gap-space-sm pt-space-xs border-t border-outline-variant/20">
+<span class="material-symbols-outlined text-tertiary text-[20px] mt-0.5">perm_phone_msg</span>
+<div>
+<p class="font-label-md text-label-md font-semibold text-on-surface">Contacto directo</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Teléfono: 011 15-6115-9690 · Instagram: @casa_pranna</p>
+</div>
+</div>
+</div>
+<!-- Action Links -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-sm pt-space-xs">
+<a class="inline-flex justify-center items-center gap-space-xs bg-on-surface text-surface px-space-lg py-space-sm rounded-full font-label-md text-label-md hover:bg-inverse-surface transition-colors shadow-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20Pranna%20Av.%20Santa%20Fe%203388" rel="noopener noreferrer" target="_blank">
+<span>Cómo llegar (Google Maps)</span>
+<span class="material-symbols-outlined text-[16px]">directions</span>
+</a>
+<a class="inline-flex justify-center items-center gap-space-xs bg-surface-container-lowest text-on-surface hover:bg-surface-container px-space-lg py-space-sm rounded-full font-label-md text-label-md transition-colors shadow-sm" href="https://wa.me/5491161159690?text=Hola%20Casa%20Pranna,%20estoy%20por%20acercarme%20o%20quiero%20hacerles%20una%20consulta." rel="noopener noreferrer" target="_blank">
+<span>Escribinos por WhatsApp</span>
+<span class="material-symbols-outlined text-[16px]">chat</span>
+</a>
+</div>
+</div>
+<!-- Stylized Interactive Neighborhood Card & Location Visualization -->
+<div class="lg:col-span-6 flex flex-col gap-space-md">
+<div class="w-full h-80 bg-cover bg-center rounded-2xl shadow-[0_8px_32px_rgba(42,19,45,0.06)] relative overflow-hidden" data-location="Av. Santa Fe 3388, Palermo, Buenos Aires" style="background-image: url('img/cd6a2dd9f7b842b7.png')">
+<div class="absolute inset-0 bg-inverse-surface/15 backdrop-blur-[1px] flex flex-col justify-between p-space-md">
+<div class="self-end bg-surface-container-lowest/90 backdrop-blur-md px-space-sm py-1 rounded-full shadow-sm flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm font-semibold text-on-surface">Av. Santa Fe 3388 · Palermo</span>
+</div>
+<div class="bg-surface-container-lowest/95 backdrop-blur-md p-space-md rounded-xl max-w-sm shadow-[0_8px_20px_rgba(42,19,45,0.08)]">
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold">Puntos de cercanía rápida</p>
+<p class="font-body-sm text-body-sm text-on-surface mt-1">Av. Coronel Díaz • Parque Las Heras • Alto Palermo • Jardín Botánico Carlos Thays</p>
+</div>
+</div>
+</div>
+<!-- Transit Connectivity Pill -->
+<div class="bg-surface-container-lowest p-space-md rounded-2xl flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">directions_subway</span>
+<span>Subte Línea D (Estación Bulnes / Scalabrini Ortiz)</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">directions_bus</span>
+<span>Múltiples líneas de colectivo</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Tab Switcher between Yoga and Masajes
+  function switchMainTab(tab) {
+    const yogaBtn = document.getElementById('tab-btn-yoga');
+    const masajesBtn = document.getElementById('tab-btn-masajes');
+    const panelYoga = document.getElementById('panel-yoga');
+    const panelMasajes = document.getElementById('panel-masajes');
+
+    if (tab === 'yoga') {
+      yogaBtn.className = "px-space-lg py-space-sm rounded-full font-label-md text-label-md font-semibold transition-all duration-300 bg-surface-container-lowest text-on-surface shadow-[0_2px_8px_rgba(42,19,45,0.08)] flex items-center gap-space-xs";
+      masajesBtn.className = "px-space-lg py-space-sm rounded-full font-label-md text-label-md font-semibold transition-all duration-300 text-on-surface-variant hover:text-on-surface flex items-center gap-space-xs";
+      panelYoga.classList.remove('hidden');
+      panelMasajes.classList.add('hidden');
+    } else {
+      masajesBtn.className = "px-space-lg py-space-sm rounded-full font-label-md text-label-md font-semibold transition-all duration-300 bg-surface-container-lowest text-on-surface shadow-[0_2px_8px_rgba(42,19,45,0.08)] flex items-center gap-space-xs";
+      yogaBtn.className = "px-space-lg py-space-sm rounded-full font-label-md text-label-md font-semibold transition-all duration-300 text-on-surface-variant hover:text-on-surface flex items-center gap-space-xs";
+      panelMasajes.classList.remove('hidden');
+      panelYoga.classList.add('hidden');
+    }
+  }
+
+  // Filter Yoga Cards
+  function filterYoga(category) {
+    const cards = document.querySelectorAll('.yoga-card');
+    const buttons = document.querySelectorAll('.yoga-filter-btn');
+
+    buttons.forEach(btn => {
+      if (btn.getAttribute('data-filter') === category) {
+        btn.className = "yoga-filter-btn px-space-sm py-1 rounded-full font-label-sm text-label-sm font-semibold bg-on-surface text-surface";
+      } else {
+        btn.className = "yoga-filter-btn px-space-sm py-1 rounded-full font-label-sm text-label-sm font-medium bg-surface-container text-on-surface-variant hover:bg-surface-container-high";
+      }
+    });
+
+    cards.forEach(card => {
+      const cardCategory = card.getAttribute('data-category');
+      if (category === 'todos' || cardCategory === category) {
+        card.style.display = 'flex';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+
+  // Select Yoga Session into Form
+  function selectSession(title, type) {
+    const serviceInput = document.getElementById('input-service');
+    serviceInput.value = title;
+    updateLivePreview();
+    
+    // Smooth scroll to booking box
+    const bookingBox = document.getElementById('booking-box');
+    if (bookingBox) {
+      bookingBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+
+  // Massage Customizer State
+  let currentMassage = {
+    type: 'Descontracturante Profundo',
+    duration: '60 min',
+    price: '$32.000 ARS'
+  };
+
+  function selectMassageType(typeName) {
+    currentMassage.type = typeName;
+    const typeButtons = document.querySelectorAll('.massage-type-btn');
+    typeButtons.forEach(btn => {
+      if (btn.getAttribute('data-type') === typeName) {
+        btn.classList.add('border-primary', 'bg-surface-container-low');
+        btn.classList.remove('border-transparent', 'bg-surface-container');
+      } else {
+        btn.classList.remove('border-primary', 'bg-surface-container-low');
+        btn.classList.add('border-transparent', 'bg-surface-container');
+      }
+    });
+    updateMassageSummary();
+  }
+
+  function selectDuration(durationText, priceText) {
+    currentMassage.duration = durationText;
+    currentMassage.price = priceText;
+    const durationButtons = document.querySelectorAll('.duration-btn');
+    durationButtons.forEach(btn => {
+      if (btn.getAttribute('data-duration') === durationText) {
+        btn.classList.add('border-primary', 'bg-surface-container-low');
+        btn.classList.remove('border-transparent', 'bg-surface-container');
+      } else {
+        btn.classList.remove('border-primary', 'bg-surface-container-low');
+        btn.classList.add('border-transparent', 'bg-surface-container');
+      }
+    });
+    updateMassageSummary();
+  }
+
+  function updateMassageSummary() {
+    const summaryEl = document.getElementById('massage-summary');
+    if (summaryEl) {
+      summaryEl.textContent = `${currentMassage.type} · ${currentMassage.duration} (${currentMassage.price})`;
+    }
+  }
+
+  function applyMassageToForm() {
+    const serviceInput = document.getElementById('input-service');
+    serviceInput.value = `Sesión de Masaje: ${currentMassage.type} (${currentMassage.duration} · ${currentMassage.price})`;
+    updateLivePreview();
+    const bookingBox = document.getElementById('booking-box');
+    if (bookingBox) {
+      bookingBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+
+  // Live Message Preview Sync
+  function updateLivePreview() {
+    const service = document.getElementById('input-service').value || 'Clase o masaje';
+    const name = document.getElementById('input-name').value || '[Tu Nombre]';
+    const schedule = document.getElementById('input-schedule').value || '[Día/Horario preferido]';
+    const preview = document.getElementById('preview-text');
+
+    if (preview) {
+      preview.textContent = `“Hola Casa Pranna! Mi nombre es ${name}, quisiera coordinar: ${service}. Día/horario tentativo: ${schedule}. Muchas gracias.”`;
+    }
+  }
+
+  document.getElementById('input-name')?.addEventListener('input', updateLivePreview);
+  document.getElementById('input-schedule')?.addEventListener('input', updateLivePreview);
+  document.getElementById('input-service')?.addEventListener('input', updateLivePreview);
+
+  // Send to WhatsApp
+  function sendWhatsApp(e) {
+    e.preventDefault();
+    const service = encodeURIComponent(document.getElementById('input-service').value);
+    const name = encodeURIComponent(document.getElementById('input-name').value);
+    const schedule = encodeURIComponent(document.getElementById('input-schedule').value);
+    const notesVal = document.getElementById('input-notes').value;
+    const notes = notesVal ? encodeURIComponent(` | Comentarios: ${notesVal}`) : '';
+
+    const text = `Hola%20Casa%20Pranna!%20Mi%20nombre%20es%20${name},%20quisiera%20coordinar:%20${service}.%20D%C3%ADa/horario%20tentativo:%20${schedule}${notes}`;
+    window.open(`https://wa.me/5491161159690?text=${text}`, '_blank');
+  }
+
+  // FAQ Accordion Toggle
+  function toggleFaq(id) {
+    const panel = document.getElementById(id);
+    const icon = document.getElementById(id + '-icon');
+    if (!panel) return;
+
+    if (panel.classList.contains('hidden')) {
+      panel.classList.remove('hidden');
+      if (icon) icon.textContent = 'expand_less';
+    } else {
+      panel.classList.add('hidden');
+      if (icon) icon.textContent = 'expand_more';
+    }
+  }
+</script></main><footer class="w-full bg-surface-container-low text-on-surface mt-space-xl pt-space-xl pb-space-lg"><div class="max-w-7xl mx-auto px-gutter grid grid-cols-1 md:grid-cols-12 gap-space-lg"><div class="md:col-span-5 flex flex-col gap-space-sm"><span class="font-headline-md text-headline-md text-on-surface tracking-tight">Casa Pranna</span><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Santuario sereno de yoga, meditación y masajes terapéuticos. Un espacio de respiración consciente y quietud en el corazón de Palermo.</p><span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary mt-space-xs">Av. Santa Fe 3388, Palermo, Buenos Aires</span></div><div class="md:col-span-4 flex flex-col gap-space-xs"><span class="font-label-md text-label-md text-on-surface font-semibold tracking-wider uppercase mb-space-xs">Horarios del Santuario</span><p class="font-body-sm text-body-sm text-on-surface-variant">Lunes a Viernes: 08:30 – 21:00 hs</p><p class="font-body-sm text-body-sm text-on-surface-variant">Sábados: 09:00 – 12:00 hs</p><p class="font-body-sm text-body-sm text-outline mt-space-xs">Domingos y feriados cerrado para retiro y cuidado del espacio.</p></div><div class="md:col-span-3 flex flex-col gap-space-xs"><span class="font-label-md text-label-md text-on-surface font-semibold tracking-wider uppercase mb-space-xs">Contacto &amp; Redes</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors flex items-center gap-space-xs" href="tel:0111561159690"><span class="material-symbols-outlined text-[16px]">call</span><span>011 15-6115-9690</span></a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors flex items-center gap-space-xs" href="https://instagram.com/casa_pranna" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[16px]">spa</span><span>@casa_pranna</span></a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors flex items-center gap-space-xs" href="https://wa.me/5491161159690" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[16px]">chat</span><span>WhatsApp directo</span></a></div></div><div class="max-w-7xl mx-auto px-gutter mt-space-lg pt-space-md border-t border-outline-variant/30 flex flex-col sm:flex-row items-center justify-between gap-space-xs text-on-surface-variant"><p class="font-body-sm text-body-sm">Casa Pranna © 2026. Todos los derechos reservados.</p><p class="font-label-sm text-label-sm tracking-wider uppercase text-outline">Palermo · Buenos Aires</p></div></footer></body></html>

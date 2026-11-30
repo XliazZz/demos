@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Hanken+Grotesk:ital,wght@0,300..900;1,300..900&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-container": "#ff9f92", "secondary-fixed": "#ffdad5", "on-error-container": "#ffdad6", "on-primary-fixed-variant": "#643f00", "surface": "#151313", "primary-fixed": "#ffddb5", "surface-tint": "#ffb957", "tertiary-fixed": "#ebe2ce", "secondary-container": "#87261e", "on-primary-container": "#5c3a00", "on-error": "#690005", "surface-bright": "#3b3838", "inverse-on-surface": "#323030", "inverse-primary": "#835400", "on-primary-fixed": "#2a1800", "surface-container-high": "#2c2929", "on-tertiary": "#353023", "surface-container-lowest": "#100e0e", "background": "#151313", "on-tertiary-container": "#464133", "secondary": "#ffb4a9", "surface-container-highest": "#373434", "tertiary-fixed-dim": "#cfc6b3", "secondary-fixed-dim": "#ffb4a9", "primary": "#ffbd62", "surface-container-low": "#1d1b1b", "on-primary": "#462b00", "primary-container": "#e5a03a", "surface-dim": "#151313", "on-surface-variant": "#d6c4b0", "on-secondary": "#640b08", "tertiary-container": "#b5ad9b", "error": "#ffb4ab", "on-secondary-fixed-variant": "#84241c", "outline-variant": "#514536", "outline": "#9e8e7c", "on-tertiary-fixed-variant": "#4c4638", "primary-fixed-dim": "#ffb957", "on-tertiary-fixed": "#1f1b0f", "inverse-surface": "#e7e1e0", "on-secondary-fixed": "#410001", "surface-container": "#211f1f", "on-surface": "#e7e1e0", "on-background": "#e7e1e0", "error-container": "#93000a", "tertiary": "#d1c8b5", "surface-variant": "#373434" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-lg": "1.5rem", "margin": "2rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "space-md": "1rem", "gutter-mobile": "0.75rem", "margin-mobile": "1rem", "space-xl": "2.5rem", "gutter": "1.25rem" }, "fontFamily": { "display-lg": ["Bebas Neue"], "headline-lg-mobile": ["Bebas Neue"], "label-lg": ["Hanken Grotesk"], "body-lg": ["Hanken Grotesk"], "label-sm": ["Hanken Grotesk"], "label-md": ["Hanken Grotesk"], "body-md": ["Hanken Grotesk"], "display-lg-mobile": ["Bebas Neue"], "title-md": ["Hanken Grotesk"], "headline-lg": ["Bebas Neue"], "body-sm": ["Hanken Grotesk"], "title-lg": ["Hanken Grotesk"], "headline-md": ["Bebas Neue"] }, "fontSize": { "display-lg": ["56px", { "lineHeight": "60px", "letterSpacing": "0.04em", "fontWeight": "400" }], "headline-lg-mobile": ["28px", { "lineHeight": "32px", "letterSpacing": "0.03em", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700" }], "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600" }], "body-md": ["15px", { "lineHeight": "22px", "fontWeight": "400" }], "display-lg-mobile": ["40px", { "lineHeight": "44px", "letterSpacing": "0.04em", "fontWeight": "400" }], "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }], "headline-lg": ["36px", { "lineHeight": "40px", "letterSpacing": "0.03em", "fontWeight": "400" }], "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }], "title-lg": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-md": ["24px", { "lineHeight": "28px", "letterSpacing": "0.02em", "fontWeight": "400" }] } } } };</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased selection:bg-primary selection:text-on-primary"><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Bar Barril. No es el sitio oficial.</div><header class="fixed top-0 left-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_8px_24px_rgba(229,160,58,0.06)]"><div class="h-20 max-w-[1280px] mx-auto px-margin-mobile lg:px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm"><a class="font-headline-md text-headline-md tracking-wider uppercase text-primary hover:text-primary-fixed transition-colors" data-path="inicio" href="#">Bar Barril</a></div><nav class="hidden xl:flex items-center gap-space-xs p-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-label-lg text-label-lg rounded-xl"><a class="px-space-sm py-space-xs rounded-xl font-label-lg text-label-lg uppercase tracking-wider text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="carta" href="#">Carta</a><a class="px-space-sm py-space-xs rounded-xl font-label-lg text-label-lg uppercase tracking-wider text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="reservas" href="#">Reservas</a><a class="px-space-sm py-space-xs rounded-xl font-label-lg text-label-lg uppercase tracking-wider text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="cumples-grupos" href="#">Cumples &amp; Grupos</a><a class="px-space-sm py-space-xs rounded-xl font-label-lg text-label-lg uppercase tracking-wider text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="galeria" href="#">Galería</a><a class="px-space-sm py-space-xs rounded-xl font-label-lg text-label-lg uppercase tracking-wider text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="resenas" href="#">Reseñas</a><a class="px-space-sm py-space-xs rounded-xl font-label-lg text-label-lg uppercase tracking-wider text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="ubicacion" href="#">Ubicación</a></nav><div class="flex items-center gap-space-sm"><a class="hidden sm:inline-flex items-center justify-center px-space-md py-space-sm rounded-xl bg-primary-container text-on-primary-container font-headline-md text-headline-md tracking-wider uppercase hover:bg-primary transition-all duration-300 shadow-[0_8px_24px_rgba(229,160,58,0.12)]" href="https://wa.me/5491150466186" rel="noopener noreferrer" target="_blank">Reservar por WhatsApp</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-background min-h-screen"><div class="flex flex-col w-full">
+<!-- =========================================================================
+       1. HERO SECTION
+       ========================================================================= -->
+<section class="relative w-full overflow-hidden bg-surface-container-lowest">
+<!-- Atmospheric Ambient Glows -->
+<div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-primary/10 blur-[120px] pointer-events-none"></div>
+<div class="absolute top-1/2 -right-32 w-[32rem] h-[32rem] rounded-full bg-secondary-container/20 blur-[150px] pointer-events-none"></div>
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin py-space-xl lg:py-24 relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg lg:gap-space-xl items-center">
+<!-- Left: Punchy Narrative & Hierarchy -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<!-- Tag / Pill -->
+<div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-high w-fit shadow-md">
+<span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-fixed">
+              VILLA CRESPO · VERA 715 · ABRIMOS 17 HS
+            </span>
+</div>
+<!-- Headline -->
+<h1 class="font-display-lg text-display-lg-mobile lg:text-display-lg uppercase text-on-surface tracking-tight m-0 leading-none">
+            Barril: <span class="text-primary">birra, tragos</span> y amigos
+          </h1>
+<!-- Body Description -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl leading-relaxed">
+            Canillas directas de barril servidas bien frías, vermú con soda de sifón, picadas artesanales que no terminan nunca y charla porteña sin apuro. Una taberna nocturna con pulso de barrio sobre la calle Vera.
+          </p>
+<!-- CTAs Dual -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+<a class="px-space-lg py-space-sm bg-primary-container text-on-primary-container font-headline-md text-headline-md uppercase tracking-wider rounded-xl shadow-lg hover:bg-primary transition-all duration-300 flex items-center gap-space-xs" href="#reservas">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+              Reservar mesa o cumple
+            </a>
+<a class="px-space-lg py-space-sm bg-surface-container-high text-on-surface font-headline-md text-headline-md uppercase tracking-wider rounded-xl hover:bg-surface-container-highest transition-colors flex items-center gap-space-xs shadow-sm" href="#carta">
+<span class="material-symbols-outlined text-[20px]">restaurant_menu</span>
+              Ver la carta
+            </a>
+</div>
+<!-- Quick Badges -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm pt-space-md">
+<div class="flex items-center gap-space-xs p-space-sm rounded-xl bg-surface-container-low shadow-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">sports_bar</span>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-on-surface leading-tight">10 Canillas</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">De barril rotativas</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs p-space-sm rounded-xl bg-surface-container-low shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[24px]">lunch_dining</span>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-on-surface leading-tight">Tapeo Criollo</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Tablas &amp; fuego</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs p-space-sm rounded-xl bg-surface-container-low shadow-sm">
+<span class="material-symbols-outlined text-primary-fixed text-[24px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-on-surface leading-tight">4.6 ★ Google</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">+330 opiniones</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right: Atmospheric Visual -->
+<div class="lg:col-span-5 relative">
+<div class="relative rounded-2xl overflow-hidden shadow-2xl bg-surface-container-high group">
+<img alt="Salón con barricas y barra de madera en Bar Barril Villa Crespo" class="w-full h-[460px] object-cover group-hover:scale-105 transition-transform duration-700" src="img/73987929687f9dc4.jpg"/>
+<!-- Gradient Overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/30 to-transparent"></div>
+<!-- Floating Live Badge -->
+<div class="absolute bottom-space-md left-space-md right-space-md p-space-md rounded-xl bg-surface-container/90 backdrop-blur-md shadow-xl flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-3 h-3 rounded-full bg-primary animate-ping"></div>
+<div>
+<p class="font-title-md text-title-md text-on-surface font-semibold m-0 leading-none">Ambiente cálido &amp; rústico</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant m-0 mt-1">Barricas de roble y mesas comunales</p>
+</div>
+</div>
+<span class="font-label-lg text-label-lg text-primary uppercase font-bold tracking-wider">Vera 715</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- =========================================================================
+       2. CARTA (MENU BOARD WITH INTERACTIVE TABS & ARS PRICES)
+       ========================================================================= -->
+<section class="w-full py-space-xl bg-surface-container-lowest relative" id="carta">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-lg">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Pizarrón del salón</span>
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-surface tracking-wide mt-1">Nuestra Carta de Taberna</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+            Tiradas directas sin conservantes, aperitivos porteños preparados con dedicación y platos calientes para bajar con amigos.
+          </p>
+</div>
+<!-- Filter Tabs -->
+<div class="flex flex-wrap items-center gap-space-xs p-1 rounded-xl bg-surface-container-high" id="menu-tabs">
+<button class="menu-tab-btn px-space-md py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider bg-primary-container text-on-primary-container transition-all" data-filter="all">Todas</button>
+<button class="menu-tab-btn px-space-md py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-all" data-filter="cervezas">Cervezas tiradas</button>
+<button class="menu-tab-btn px-space-md py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-all" data-filter="tragos">Tragos</button>
+<button class="menu-tab-btn px-space-md py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-all" data-filter="picadas">Picadas</button>
+<button class="menu-tab-btn px-space-md py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-all" data-filter="comer">Para comer</button>
+</div>
+</div>
+<!-- Menu Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md" id="menu-grid">
+<!-- Item 1: Featured Picada Completa with img/aa52f8c8d555229a.jpg -->
+<div class="menu-card lg:col-span-2 rounded-2xl overflow-hidden bg-surface-container flex flex-col md:flex-row shadow-lg group" data-category="picadas">
+<div class="md:w-1/2 h-64 md:h-auto overflow-hidden relative">
+<img alt="Picada completa con quesos, fiambres, aceitunas y cerveza tirada en Bar Barril" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="img/aa52f8c8d555229a.jpg"/>
+<span class="absolute top-space-sm left-space-sm px-space-sm py-space-xs rounded-lg bg-secondary-container text-on-secondary-container font-label-sm text-label-sm uppercase tracking-wider font-bold">
+              Estrella de la casa
+            </span>
+</div>
+<div class="p-space-lg md:w-1/2 flex flex-col justify-between">
+<div>
+<div class="flex items-start justify-between gap-space-sm mb-space-xs">
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface">Picada Barril Completa</h3>
+<span class="font-headline-md text-headline-md text-primary">$19.500</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+                Tabla abundante para 3 a 4 personas. Queso gouda estacionado, provolone especiado, salame tandilero, jamón crudo nacional de primera, aceitunas verdes maceradas y canasta de papas crocantes con cheddar fundido.
+              </p>
+<div class="flex items-center gap-space-xs text-secondary font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]">wine_bar</span>
+<span>Maridaje recomendado: IPA Porteña o Vermú Rosso</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Rinde 3-4 personas</span>
+<a class="p-space-xs px-space-sm rounded-lg bg-surface-container-high hover:bg-primary-container hover:text-on-primary-container text-on-surface font-label-sm text-label-sm uppercase font-semibold transition-colors flex items-center gap-1" href="https://wa.me/5491150466186?text=Hola!%20Quiero%20pedir/consultar%20por%20la%20Picada%20Barril%20Completa" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">chat</span> Pedir mesa con picada
+              </a>
+</div>
+</div>
+</div>
+<!-- Item 2: Golden Ale Barrial -->
+<div class="menu-card rounded-2xl p-space-lg bg-surface-container flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow" data-category="cervezas">
+<div>
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Canilla #01 · Pinta 500cc</span>
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface">Golden Ale Barrial</h3>
+</div>
+<span class="font-headline-md text-headline-md text-primary">$3.800</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Rubia refrescante de amargor limpio, notas sutiles de cereal y espuma cremosa compacta. Ideal para arrancar la noche.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>ABV 4.8% · IBU 18</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Directo de barril</span>
+</div>
+</div>
+<!-- Item 3: IPA de la Casa -->
+<div class="menu-card rounded-2xl p-space-lg bg-surface-container flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow" data-category="cervezas">
+<div>
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Canilla #04 · Pinta 500cc</span>
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface">IPA de la Casa</h3>
+</div>
+<span class="font-headline-md text-headline-md text-primary">$4.500</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Amargor marcado y aromática resinosa con lúpulos frescos añadidos en dry hop. Final seco y balance impecable.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>ABV 6.2% · IBU 55</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Favorita del staff</span>
+</div>
+</div>
+<!-- Item 4: Scottish Red -->
+<div class="menu-card rounded-2xl p-space-lg bg-surface-container flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow" data-category="cervezas">
+<div>
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Canilla #06 · Pinta 500cc</span>
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface">Scottish Red</h3>
+</div>
+<span class="font-headline-md text-headline-md text-primary">$4.200</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Cuerpo medio-alto, tonos cobrizos brillantes y perfiles dulces de caramelo toffee con tostado suave.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>ABV 5.4% · IBU 22</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant">Clásica</span>
+</div>
+</div>
+<!-- Item 5: Trago Negroni Clásico with img/a7c9211593d38e2a.jpg -->
+<div class="menu-card lg:col-span-2 rounded-2xl overflow-hidden bg-surface-container flex flex-col md:flex-row-reverse shadow-lg group" data-category="tragos">
+<div class="md:w-1/2 h-64 md:h-auto overflow-hidden relative">
+<img alt="Cóctel artesanal Negroni clásico servido en copa de cristal sobre barra de madera en Bar Barril" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="img/a7c9211593d38e2a.jpg"/>
+<span class="absolute top-space-sm right-space-sm px-space-sm py-space-xs rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase tracking-wider font-bold">
+              Coctelería de barra
+            </span>
+</div>
+<div class="p-space-lg md:w-1/2 flex flex-col justify-between">
+<div>
+<div class="flex items-start justify-between gap-space-sm mb-space-xs">
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface">Negroni Clásico</h3>
+<span class="font-headline-md text-headline-md text-primary">$5.200</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+                Gin seco, vermú rosso añejado y bitter rojo servido sobre un bloque de hielo puro en vaso old fashioned facetado. Rematado con piel de naranja flameada al servicio.
+              </p>
+<div class="flex flex-col gap-1 text-on-surface-variant font-body-sm text-body-sm">
+<span>· Gin artesanal macerado</span>
+<span>· Vermú rosso especiado</span>
+<span>· Bitter italiano tradicional</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider font-bold">Copa fría</span>
+<a class="p-space-xs px-space-sm rounded-lg bg-surface-container-high hover:bg-primary-container hover:text-on-primary-container text-on-surface font-label-sm text-label-sm uppercase font-semibold transition-colors flex items-center gap-1" href="https://wa.me/5491150466186?text=Hola!%20Quiero%20consultar%20por%20la%20carta%20de%20tragos" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">local_bar</span> Trago favorito
+              </a>
+</div>
+</div>
+</div>
+<!-- Item 6: Vermú Rosso con Sifón -->
+<div class="menu-card rounded-2xl p-space-lg bg-surface-container flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow" data-category="tragos">
+<div>
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Aperitivo Porteño</span>
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface">Vermú Rosso con Sifón</h3>
+</div>
+<span class="font-headline-md text-headline-md text-primary">$3.800</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Vermú de la casa, golpe de soda bien fría de sifón tradicional, rodaja fresca de naranja y aceituna verde pinchada.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Sifón a la mesa</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary">Tradición de barrio</span>
+</div>
+</div>
+<!-- Item 7: Fernet con Cola -->
+<div class="menu-card rounded-2xl p-space-lg bg-surface-container flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow" data-category="tragos">
+<div>
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Vaso Largo de Vidrio</span>
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface">Fernet con Cola</h3>
+</div>
+<span class="font-headline-md text-headline-md text-primary">$4.600</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Proporción 70/30 servido con hielo macizo en vaso alto. Espuma densa y el frío justo para toda la velada.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Hielo macizo</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant">Un clásico</span>
+</div>
+</div>
+<!-- Item 8: Gin Tonic Artesanal -->
+<div class="menu-card rounded-2xl p-space-lg bg-surface-container flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow" data-category="tragos">
+<div>
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Botánicos &amp; Cítricos</span>
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface">Gin Tonic Artesanal</h3>
+</div>
+<span class="font-headline-md text-headline-md text-primary">$4.900</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Gin local destilado en alambique de cobre, agua tónica premium, bayas de enebro machacadas y rodaja de pepino o pomelo.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Copa balón</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Refrescante</span>
+</div>
+</div>
+<!-- Item 9: Cynar Julep -->
+<div class="menu-card rounded-2xl p-space-lg bg-surface-container flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow" data-category="tragos">
+<div>
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Menta &amp; Pomelo</span>
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface">Cynar Julep</h3>
+</div>
+<span class="font-headline-md text-headline-md text-primary">$4.800</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Cynar macerado con hojas de menta fresca machacada, jugo natural de pomelo rosado exprimido y golpe final gasificado.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Herbáceo &amp; cítrico</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant">Especial</span>
+</div>
+</div>
+<!-- Item 10: Honey de Barril -->
+<div class="menu-card rounded-2xl p-space-lg bg-surface-container flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow" data-category="cervezas">
+<div>
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Canilla #08 · Pinta 500cc</span>
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface">Honey de Barril</h3>
+</div>
+<span class="font-headline-md text-headline-md text-primary">$4.200</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Cerveza suave elaborada con miel orgánica natural incorporada al final de la cocción. Aroma floral y dulzor reconfortante.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>ABV 5.8% · IBU 14</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Miel pura</span>
+</div>
+</div>
+<!-- Item 11: Stout Roble -->
+<div class="menu-card rounded-2xl p-space-lg bg-surface-container flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow" data-category="cervezas">
+<div>
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Canilla #10 · Pinta 500cc</span>
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface">Stout Roble</h3>
+</div>
+<span class="font-headline-md text-headline-md text-primary">$4.400</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Cerveza negra profunda con maduración sobre chips de roble. Notas de café espresso, chocolate amargo y cuerpo aterciopelado.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>ABV 6.5% · IBU 32</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant">Añejada</span>
+</div>
+</div>
+<!-- Item 12: Hamburguesa Doble Smash -->
+<div class="menu-card rounded-2xl p-space-lg bg-surface-container flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow" data-category="comer">
+<div>
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Al Fuego · Con Papas</span>
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface">Hamburguesa Doble Smash</h3>
+</div>
+<span class="font-headline-md text-headline-md text-primary">$9.500</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Dos medallones smash de roast beef y tapa de asado con costra crocante, cuádruple cheddar, cebolla confitada y pan de papa suave. Con papas fritas rústicas.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Pan de papa artesanal</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Contundente</span>
+</div>
+</div>
+<!-- Item 13: Sandwich de Milanga al Pan -->
+<div class="menu-card rounded-2xl p-space-lg bg-surface-container flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow" data-category="comer">
+<div>
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Bodegón Porteño</span>
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface">Milanga al Pan</h3>
+</div>
+<span class="font-headline-md text-headline-md text-primary">$8.900</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Milanesa de bola de lomo tiernizada en pan francés crocante con tomate redondo fresco, lechuga capuchina y mayonesa casera de chimichurri.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Bien cargado</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant">Clásico porteño</span>
+</div>
+</div>
+<!-- Item 14: Papas Rústicas con Cheddar y Panceta -->
+<div class="menu-card rounded-2xl p-space-lg bg-surface-container flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow" data-category="picadas">
+<div>
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Para Picar al Medio</span>
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface">Papas con Cheddar &amp; Panceta</h3>
+</div>
+<span class="font-headline-md text-headline-md text-primary">$7.800</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Papas cortadas a mano con piel, fritas en doble cocción, bañadas en cheddar cremoso fundido, panceta ahumada dorada y verdeo fresco picado.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Para compartir</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Indispensable</span>
+</div>
+</div>
+<!-- Item 15: Empanadas Fritas a Cuchillo -->
+<div class="menu-card rounded-2xl p-space-lg bg-surface-container flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow" data-category="comer">
+<div>
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Porción x 3 unidades</span>
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface">Empanadas Criollas</h3>
+</div>
+<span class="font-headline-md text-headline-md text-primary">$4.200</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Carne cortada a cuchillo suavemente especiada con cebolla de verdeo, huevo duro y aceituna. Masa casera con repulgue tradicional, fritas al momento.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Jugosas &amp; crocantes</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant">Receta propia</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- =========================================================================
+       3. SIGNATURE INTERACTIVE FEATURE: RESERVÁ TU MESA O TU CUMPLE
+       ========================================================================= -->
+<section class="w-full py-space-xl bg-surface relative" id="reservas">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Left Column: Context & Guarantees -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-high w-fit">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">
+              Reserva sin seña previa
+            </span>
+</div>
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-surface tracking-wide leading-tight">
+            Asegurá tu lugar en la taberna
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Armá tu reserva para hoy o cualquier día de la semana. Ya sea una mesa chica para dos, un after office con tus compañeros o tu cumpleaños con 20 amigos, te guardamos el mejor rincón del salón.
+          </p>
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<div class="flex items-start gap-space-sm p-space-sm rounded-xl bg-surface-container-low shadow-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">groups</span>
+<div>
+<span class="font-title-md text-title-md text-on-surface block">Grupos y mesas unificadas</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Si vienen en banda, juntamos las mesas de madera maciza para que estén cómodos.</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm p-space-sm rounded-xl bg-surface-container-low shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[24px]">cake</span>
+<div>
+<span class="font-title-md text-title-md text-on-surface block">Traé tu torta para el cumple</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Consultanos por WhatsApp.</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm p-space-sm rounded-xl bg-surface-container-low shadow-sm">
+<span class="material-symbols-outlined text-primary-fixed text-[24px]">schedule</span>
+<div>
+<span class="font-title-md text-title-md text-on-surface block">Avisanos si llegás tarde</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Escribinos y coordinamos.</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Interactive Reservation Calculator Widget -->
+<div class="lg:col-span-7 bg-surface-container p-space-md sm:p-space-lg rounded-2xl shadow-xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary">edit_calendar</span>
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface">Configurador de Reserva</h3>
+</div>
+<span class="font-label-sm text-label-sm uppercase px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-bold">Paso a paso</span>
+</div>
+<!-- Step 1: Day Selector -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">1. Elegí el día de la semana</label>
+<div class="grid grid-cols-4 sm:grid-cols-7 gap-space-xs" id="day-selector">
+<button class="day-btn p-space-xs py-space-sm rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-md text-label-md transition-all text-center" data-day="Lunes" type="button">Lun</button>
+<button class="day-btn p-space-xs py-space-sm rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-md text-label-md transition-all text-center" data-day="Martes" type="button">Mar</button>
+<button class="day-btn p-space-xs py-space-sm rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-md text-label-md transition-all text-center" data-day="Miércoles" type="button">Mié</button>
+<button class="day-btn p-space-xs py-space-sm rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-md text-label-md transition-all text-center" data-day="Jueves" type="button">Jue</button>
+<button class="day-btn p-space-xs py-space-sm rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md transition-all text-center" data-day="Viernes" type="button">Vie</button>
+<button class="day-btn p-space-xs py-space-sm rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-md text-label-md transition-all text-center" data-day="Sábado" type="button">Sáb</button>
+<button class="p-space-xs py-space-sm rounded-lg bg-surface-container-lowest opacity-40 text-on-surface-variant font-label-md text-label-md cursor-not-allowed text-center" disabled="" title="Domingo cerrado" type="button">Dom<br/><span class="text-[9px] text-error">CERRADO</span></button>
+</div>
+</div>
+<!-- Step 2: Time Slot -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">2. Horario estimado (Abrimos 17:00)</label>
+<div class="grid grid-cols-3 sm:grid-cols-6 gap-space-xs" id="time-selector">
+<button class="time-btn p-space-xs rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-sm text-label-sm text-center" data-time="17:00" type="button">17:00</button>
+<button class="time-btn p-space-xs rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-sm text-label-sm text-center" data-time="18:30" type="button">18:30</button>
+<button class="time-btn p-space-xs rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-sm text-label-sm text-center" data-time="20:00" type="button">20:00</button>
+<button class="time-btn p-space-xs rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm text-center" data-time="21:30" type="button">21:30</button>
+<button class="time-btn p-space-xs rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-sm text-label-sm text-center" data-time="23:00" type="button">23:00</button>
+<button class="time-btn p-space-xs rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-sm text-label-sm text-center" data-time="00:30" type="button">00:30</button>
+</div>
+</div>
+<!-- Step 3: Type & Number of People -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<!-- Reservation Type -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">3. Tipo de juntada</label>
+<div class="flex gap-space-xs" id="type-selector">
+<button class="type-btn flex-1 py-space-xs rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase font-semibold text-center" data-type="Mesa con amigos" type="button">Mesa</button>
+<button class="type-btn flex-1 py-space-xs rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-sm text-label-sm uppercase font-semibold text-center" data-type="Cumpleaños" type="button">Cumple</button>
+<button class="type-btn flex-1 py-space-xs rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-sm text-label-sm uppercase font-semibold text-center" data-type="After office" type="button">After</button>
+</div>
+</div>
+<!-- People Counter -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">4. Cantidad de personas</label>
+<div class="flex items-center gap-space-xs">
+<button class="w-12 h-10 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-primary font-headline-md text-headline-md flex items-center justify-center transition-colors" id="btn-minus" type="button">-</button>
+<div class="flex-1 h-10 rounded-lg bg-surface-container-lowest flex items-center justify-center font-headline-md text-headline-md text-primary" id="people-count">4 personas</div>
+<button class="w-12 h-10 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-primary font-headline-md text-headline-md flex items-center justify-center transition-colors" id="btn-plus" type="button">+</button>
+</div>
+</div>
+</div>
+<!-- Step 4: Name and Custom Option -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant" for="client-name">Tu Nombre y Apellido</label>
+<input class="w-full h-11 px-space-sm rounded-lg bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant/40 font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-primary" id="client-name" placeholder="Ej: Gonzalo Rossi" type="text"/>
+</div>
+<div class="flex flex-col justify-end">
+<label class="flex items-center gap-space-xs cursor-pointer p-space-xs rounded-lg bg-surface-container-low hover:bg-surface-container-high transition-colors">
+<input class="w-5 h-5 rounded accent-primary cursor-pointer" id="add-picada" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface select-none">
+                  Quiero <strong class="text-primary">Picada Barril</strong> lista al llegar
+                </span>
+</label>
+</div>
+</div>
+<!-- Dynamic Live WhatsApp Preview Box -->
+<div class="p-space-sm rounded-xl bg-surface-container-lowest flex flex-col gap-1">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">chat</span>
+                Mensaje generado en vivo para WhatsApp:
+              </span>
+<span class="text-primary-fixed uppercase tracking-wider">Directo al bar</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic m-0 break-words" id="whatsapp-preview">
+              "Hola Bar Barril! Quiero reservar una mesa para 4 personas el Viernes a las 21:30 hs. A nombre de Gonzalo Rossi."
+            </p>
+</div>
+<!-- Action Button -->
+<a class="w-full py-space-sm rounded-xl bg-primary-container text-on-primary-container font-headline-md text-headline-md uppercase tracking-wider hover:bg-primary transition-all duration-300 flex items-center justify-center gap-space-xs shadow-lg" href="https://wa.me/5491150466186" id="whatsapp-submit-btn" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[22px]">send</span>
+            Enviar Reserva por WhatsApp
+          </a>
+<p class="font-label-sm text-label-sm text-center text-on-surface-variant m-0">
+            Respuesta rápida del encargado en menos de 15 minutos en horario operativo.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- =========================================================================
+       4. CUMPLES Y GRUPOS: BANNER CALLOUT
+       ========================================================================= -->
+<section class="w-full py-space-xl bg-surface-container-lowest relative overflow-hidden">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<div class="relative rounded-3xl p-space-lg lg:p-space-xl bg-gradient-to-r from-surface-container via-surface-container to-surface-container-high overflow-hidden shadow-2xl">
+<!-- Background Ambient Element -->
+<div class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-secondary-container/30 blur-[90px] pointer-events-none"></div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<div class="lg:col-span-8 flex flex-col gap-space-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">
+              Festejos &amp; Afters en Villa Crespo
+            </span>
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-surface tracking-wide m-0">
+              ¿Festejás tu cumple o juntás a tu equipo en Villa Crespo?
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl leading-relaxed">
+              Sabemos lo que cuesta coordinar con mucha gente. En Bar Barril te armamos la mesa para el grupo por persona. Podés traer tu torta de cumple y armamos combos de pintas y tablas para que arranquen con todo.
+            </p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm pt-space-xs">
+<div class="flex items-center gap-space-xs text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+<span>Cero costo de reserva</span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+<span>Mesas largas conjuntas</span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+<span>Consultá por tu torta</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-4 flex flex-col items-start lg:items-end justify-center">
+<a class="px-space-lg py-space-sm bg-primary-container text-on-primary-container font-headline-md text-headline-md uppercase tracking-wider rounded-xl shadow-xl hover:bg-primary transition-all duration-300 flex items-center gap-space-xs text-center" href="https://wa.me/5491150466186?text=Hola!%20Quiero%20consultar%20por%20un%20cumpleaños%20o%20festejo%20en%20grupo%20en%20Bar%20Barril" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">celebration</span>
+              Consultar por cumple o grupo
+            </a>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-2">Capacidad adaptable hasta 40 personas</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- =========================================================================
+       5. GALERÍA VISUAL: ATMÓSFERA Y TACTILIDAD
+       ========================================================================= -->
+<section class="w-full py-space-xl bg-surface relative">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-lg">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Galería fotográfica</span>
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-surface tracking-wide mt-1">El ambiente de Bar Barril</h2>
+</div>
+<a class="inline-flex items-center gap-space-xs text-primary hover:text-primary-fixed font-headline-md text-headline-md uppercase transition-colors" href="https://instagram.com/barbarril._" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">photo_camera</span>
+<span>Seguinos en Instagram @barbarril._</span>
+</a>
+</div>
+<!-- Bento-style visual grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md">
+<!-- Large Photo 1 -->
+<div class="md:col-span-8 rounded-2xl overflow-hidden shadow-xl bg-surface-container-high relative group h-[360px] md:h-[420px]">
+<img alt="Gente disfrutando cerveza en la barra de madera con barricas al fondo en Bar Barril" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="img/73987929687f9dc4.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent flex flex-col justify-end p-space-md">
+<span class="font-headline-md text-headline-md uppercase text-on-surface">La barra comunal</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Donde la birra se sirve sin pausa y las anécdotas fluyen solas</span>
+</div>
+</div>
+<!-- Medium Photo 2 -->
+<div class="md:col-span-4 rounded-2xl overflow-hidden shadow-xl bg-surface-container-high relative group h-[360px] md:h-[420px]">
+<img alt="Negroni y cócteles clásicos servidos en la barra rústica de Bar Barril" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="img/a7c9211593d38e2a.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent flex flex-col justify-end p-space-md">
+<span class="font-headline-md text-headline-md uppercase text-on-surface">Coctelería bien hecha</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Cristalería cuidada, hielo artesanal y botánicos</span>
+</div>
+</div>
+<!-- Medium Photo 3 -->
+<div class="md:col-span-5 rounded-2xl overflow-hidden shadow-xl bg-surface-container-high relative group h-[320px]">
+<img alt="Tabla de picada abundante con salames, quesos y cerveza rubia tirada" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="img/aa52f8c8d555229a.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent flex flex-col justify-end p-space-md">
+<span class="font-headline-md text-headline-md uppercase text-on-surface">Tablas generosas</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Quesos de campo y embutidos tandileros</span>
+</div>
+</div>
+<!-- Medium Photo 4 (Placeholder moody taps) -->
+<div class="md:col-span-7 rounded-2xl overflow-hidden shadow-xl bg-surface-container-high relative group h-[320px]">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close up photography of brass craft beer taps pouring cold amber beer with thick white foam head in a dark rustic Buenos Aires pub with warm tungsten lights in the background" src="img/807b02d470b4f74a.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent flex flex-col justify-end p-space-md">
+<span class="font-headline-md text-headline-md uppercase text-on-surface">10 Canillas directas</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Cervezas artesanales argentinas rotativas en pizarra</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- =========================================================================
+       6. RESEÑAS VERIFICADAS
+       ========================================================================= -->
+<section class="w-full py-space-xl bg-surface-container-lowest relative">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<!-- Rating Highlights -->
+<div class="flex flex-col items-center text-center mb-space-xl">
+<div class="flex items-center gap-1 text-primary mb-space-xs">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-surface tracking-wide">
+          4,6 ★ en Google · Más de 330 reseñas
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+          Opiniones reales de vecinos de Villa Crespo, habitués del barrio y gente que viene especialmente por la comida y la buena onda.
+        </p>
+</div>
+<!-- Testimonial Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Review 1 -->
+<div class="p-space-lg rounded-2xl bg-surface-container flex flex-col justify-between shadow-md hover:shadow-xl transition-all">
+<div>
+<div class="flex items-center gap-1 text-primary mb-space-sm">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic mb-space-md leading-relaxed">
+              "El mejor punto de encuentro de Villa Crespo después del laburo. Las papas con cheddar y la IPA salen al toque y la atención de los chicos en la barra es impecable."
+            </p>
+</div>
+<div class="flex items-center gap-space-xs pt-space-sm">
+<div class="w-9 h-9 rounded-full bg-primary-container text-on-primary-container font-headline-md text-headline-md flex items-center justify-center">
+              L
+            </div>
+<div>
+<span class="font-title-md text-title-md text-on-surface block font-bold">Lucas M.</span>
+<span class="font-label-sm text-label-sm text-primary uppercase">Habitué de los miércoles</span>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="p-space-lg rounded-2xl bg-surface-container flex flex-col justify-between shadow-md hover:shadow-xl transition-all">
+<div>
+<div class="flex items-center gap-1 text-primary mb-space-sm">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic mb-space-md leading-relaxed">
+              "Festejé mi cumple con 15 amigos en las mesas del fondo. Nos juntaron todo sin drama, la picada gigante rindió un montón y el ambiente con luces cálidas es de diez."
+            </p>
+</div>
+<div class="flex items-center gap-space-xs pt-space-sm">
+<div class="w-9 h-9 rounded-full bg-secondary-container text-on-secondary-container font-headline-md text-headline-md flex items-center justify-center">
+              V
+            </div>
+<div>
+<span class="font-title-md text-title-md text-on-surface block font-bold">Valentina R.</span>
+<span class="font-label-sm text-label-sm text-secondary uppercase">Festejo de cumpleaños</span>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="p-space-lg rounded-2xl bg-surface-container flex flex-col justify-between shadow-md hover:shadow-xl transition-all">
+<div>
+<div class="flex items-center gap-1 text-primary mb-space-sm">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic mb-space-md leading-relaxed">
+              "Tragos muy bien armados (el vermú con soda y el negroni están a otro nivel) y birra bien tirada con espuma perfecta. Se volvió nuestro clásico de los jueves."
+            </p>
+</div>
+<div class="flex items-center gap-space-xs pt-space-sm">
+<div class="w-9 h-9 rounded-full bg-surface-container-high text-primary font-headline-md text-headline-md flex items-center justify-center">
+              M
+            </div>
+<div>
+<span class="font-title-md text-title-md text-on-surface block font-bold">Martín G.</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Jueves de vermú</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- =========================================================================
+       7. VENÍ A CONOCERNOS / UBICACIÓN & CÓMO LLEGAR
+       ========================================================================= -->
+<section class="w-full py-space-xl bg-surface relative" id="ubicacion">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<!-- Info Card -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">En pleno Villa Crespo</span>
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-surface tracking-wide mt-1">Vení a conocernos</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Estamos en una cuadra tranquila y arbolada sobre la calle Vera, a pocas cuadras de las avenidas Corrientes y Juan B. Justo.
+            </p>
+</div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-start gap-space-sm p-space-sm rounded-xl bg-surface-container shadow-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">pin_drop</span>
+<div>
+<span class="font-title-md text-title-md text-on-surface block font-bold">Dirección</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Vera 715, Villa Crespo, CABA</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block mt-0.5">(Entre Acevedo y Gurruchaga)</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm p-space-sm rounded-xl bg-surface-container shadow-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">schedule</span>
+<div>
+<span class="font-title-md text-title-md text-on-surface block font-bold">Horarios de Atención</span>
+<span class="font-body-md text-body-md text-on-surface">Lunes a Sábados: 17:00 a 03:00 hs</span>
+<span class="font-body-sm text-body-sm text-secondary block mt-0.5">Domingos: Cerrado para descanso del staff</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm p-space-sm rounded-xl bg-surface-container shadow-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">directions_subway</span>
+<div>
+<span class="font-title-md text-title-md text-on-surface block font-bold">Cómo llegar en transporte</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">
+                  · Subte Línea B: Estaciones Malabia y Dorrego<br/>
+                  · Colectivos: 19, 24, 71, 109, 110, 168, 34, 166
+                </span>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm pt-space-xs">
+<a class="px-space-md py-space-sm rounded-xl bg-primary-container text-on-primary-container font-headline-md text-headline-md uppercase tracking-wider hover:bg-primary transition-all duration-300 flex items-center gap-space-xs shadow-md" href="https://www.google.com/maps/search/?api=1&amp;query=Bar%20Barril%20Vera%20715" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">near_me</span>
+              Cómo llegar (Google Maps)
+            </a>
+<a class="px-space-md py-space-sm rounded-xl bg-surface-container-high text-on-surface font-headline-md text-headline-md uppercase tracking-wider hover:bg-surface-container-highest transition-colors flex items-center gap-space-xs" href="tel:01150466186">
+<span class="material-symbols-outlined text-[20px]">phone</span>
+              011 15-5046-6186
+            </a>
+</div>
+</div>
+<!-- Map / Neighborhood Vector Presentation -->
+<div class="lg:col-span-7">
+<div class="rounded-2xl overflow-hidden shadow-2xl bg-surface-container flex flex-col">
+<!-- Simulated Map Component with data-location pipeline -->
+<div class="w-full h-80 bg-cover bg-center relative" data-location="Vera 715, Villa Crespo, Buenos Aires" style="background-image: url('img/cc0a7d49fd9e06ce.png');">
+<div class="absolute inset-0 bg-surface-container-lowest/30"></div>
+<!-- Custom Marker Pill -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+<div class="px-space-md py-space-xs rounded-full bg-primary-container text-on-primary-container font-headline-md text-headline-md uppercase tracking-wider shadow-2xl flex items-center gap-1.5 animate-bounce">
+<span class="material-symbols-outlined text-[20px]">sports_bar</span>
+                  Bar Barril
+                </div>
+<div class="w-3 h-3 bg-primary-container rotate-45 -mt-1.5"></div>
+</div>
+</div>
+<!-- Neighborhood Info Strip -->
+<div class="p-space-md bg-surface-container-high flex flex-col sm:flex-row items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[28px]">local_activity</span>
+<div>
+<span class="font-title-md text-title-md text-on-surface block font-bold">Barrio de Villa Crespo</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Vera 715 (entre Acevedo y Gurruchaga)</span>
+</div>
+</div>
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary hover:text-primary-fixed flex items-center gap-1 transition-colors" href="https://www.google.com/maps/search/?api=1&amp;query=Bar%20Barril%20Vera%20715" rel="noopener noreferrer" target="_blank">
+<span>Abrir en app de mapas</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Interactive Tab & Reservation Script -->
+<script>
+  (function initBarBarril() {
+    // 1. Menu Filter Tabs
+    const tabs = document.querySelectorAll('.menu-tab-btn');
+    const cards = document.querySelectorAll('.menu-card');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => {
+          t.classList.remove('bg-primary-container', 'text-on-primary-container');
+          t.classList.add('text-on-surface-variant');
+        });
+        tab.classList.add('bg-primary-container', 'text-on-primary-container');
+        tab.classList.remove('text-on-surface-variant');
+
+        const filter = tab.getAttribute('data-filter');
+        cards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // 2. Reservation Calculator State
+    let selectedDay = 'Viernes';
+    let selectedTime = '21:30';
+    let selectedType = 'Mesa con amigos';
+    let peopleCount = 4;
+    let addPicada = false;
+
+    const dayBtns = document.querySelectorAll('.day-btn');
+    const timeBtns = document.querySelectorAll('.time-btn');
+    const typeBtns = document.querySelectorAll('.type-btn');
+    const peopleCountEl = document.getElementById('people-count');
+    const btnMinus = document.getElementById('btn-minus');
+    const btnPlus = document.getElementById('btn-plus');
+    const nameInput = document.getElementById('client-name');
+    const picadaCheckbox = document.getElementById('add-picada');
+    const previewEl = document.getElementById('whatsapp-preview');
+    const submitBtn = document.getElementById('whatsapp-submit-btn');
+
+    function updateWhatsAppMessage() {
+      const name = nameInput.value.trim() || 'Gonzalo Rossi';
+      const picadaText = addPicada ? ' y queremos la Picada Barril lista al llegar' : '';
+      const text = `Hola Bar Barril! Quiero reservar una mesa para ${peopleCount} personas (${selectedType}) el ${selectedDay} a las ${selectedTime} hs${picadaText}. A nombre de ${name}.`;
+      
+      previewEl.textContent = `"${text}"`;
+      const encoded = encodeURIComponent(text);
+      submitBtn.href = `https://wa.me/5491150466186?text=${encoded}`;
+    }
+
+    dayBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        dayBtns.forEach(b => {
+          b.classList.remove('bg-primary-container', 'text-on-primary-container');
+          b.classList.add('bg-surface-container-high', 'text-on-surface');
+        });
+        btn.classList.add('bg-primary-container', 'text-on-primary-container');
+        btn.classList.remove('bg-surface-container-high', 'text-on-surface');
+        selectedDay = btn.getAttribute('data-day');
+        updateWhatsAppMessage();
+      });
+    });
+
+    timeBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        timeBtns.forEach(b => {
+          b.classList.remove('bg-primary-container', 'text-on-primary-container');
+          b.classList.add('bg-surface-container-high', 'text-on-surface');
+        });
+        btn.classList.add('bg-primary-container', 'text-on-primary-container');
+        btn.classList.remove('bg-surface-container-high', 'text-on-surface');
+        selectedTime = btn.getAttribute('data-time');
+        updateWhatsAppMessage();
+      });
+    });
+
+    typeBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        typeBtns.forEach(b => {
+          b.classList.remove('bg-primary-container', 'text-on-primary-container');
+          b.classList.add('bg-surface-container-high', 'text-on-surface');
+        });
+        btn.classList.add('bg-primary-container', 'text-on-primary-container');
+        btn.classList.remove('bg-surface-container-high', 'text-on-surface');
+        selectedType = btn.getAttribute('data-type');
+        updateWhatsAppMessage();
+      });
+    });
+
+    btnMinus.addEventListener('click', () => {
+      if (peopleCount > 1) {
+        peopleCount--;
+        peopleCountEl.textContent = `${peopleCount} ${peopleCount === 1 ? 'persona' : 'personas'}`;
+        updateWhatsAppMessage();
+      }
+    });
+
+    btnPlus.addEventListener('click', () => {
+      if (peopleCount < 35) {
+        peopleCount++;
+        peopleCountEl.textContent = `${peopleCount} personas`;
+        updateWhatsAppMessage();
+      }
+    });
+
+    nameInput.addEventListener('input', updateWhatsAppMessage);
+    
+    picadaCheckbox.addEventListener('change', (e) => {
+      addPicada = e.target.checked;
+      updateWhatsAppMessage();
+    });
+
+    updateWhatsAppMessage();
+  })();
+</script></main><a aria-label="Contactar por WhatsApp" class="fixed bottom-space-lg right-space-lg z-50 flex items-center gap-space-xs px-space-md py-space-sm rounded-full bg-primary-container text-on-primary-container font-label-lg text-label-lg uppercase tracking-wider hover:bg-primary shadow-[0_8px_24px_rgba(229,160,58,0.24)] transition-all duration-300" href="https://wa.me/5491150466186" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined">chat</span><span class="hidden md:inline">WhatsApp</span></a><footer class="w-full bg-surface-container-lowest py-space-xl mt-space-xl"><div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg mb-space-xl"><div class="flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm"><span class="font-headline-lg text-headline-lg uppercase text-primary">Bar Barril</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Taberna nocturna de barrio en Villa Crespo. Cervezas artesanales seleccionadas, picadas de autor, vermú tirado y espíritu bien porteño.</p></div><div class="flex flex-col gap-space-xs"><span class="font-headline-md text-headline-md text-primary uppercase tracking-wide">Encontranos</span><div class="flex items-start gap-space-xs text-on-surface-variant"><span class="material-symbols-outlined text-[18px] text-primary">location_on</span><span class="font-body-sm text-body-sm">Vera 715, Villa Crespo, CABA</span></div><div class="flex items-start gap-space-xs text-on-surface-variant"><span class="material-symbols-outlined text-[18px] text-primary">schedule</span><span class="font-body-sm text-body-sm">Lun a Sáb 17:00-03:00 · Dom cerrado</span></div></div><div class="flex flex-col gap-space-xs"><span class="font-headline-md text-headline-md text-primary uppercase tracking-wide">Contacto</span><div class="flex items-center gap-space-xs text-on-surface-variant"><span class="material-symbols-outlined text-[18px] text-primary">call</span><span class="font-body-sm text-body-sm">011 15-5046-6186</span></div><div class="flex items-center gap-space-xs text-on-surface-variant"><span class="material-symbols-outlined text-[18px] text-primary">photo_camera</span><a class="font-body-sm text-body-sm hover:text-primary transition-colors" href="https://instagram.com/barbarril._" rel="noopener noreferrer" target="_blank">@barbarril._</a></div></div><div class="flex flex-col gap-space-sm"><span class="font-headline-md text-headline-md text-primary uppercase tracking-wide">Mesa Inmediata</span><p class="font-body-sm text-body-sm text-on-surface-variant">Asegurá tu mesa para grupos, after office o cumpleaños directos por WhatsApp.</p><a class="inline-flex items-center justify-center gap-space-xs px-space-md py-space-sm rounded-xl bg-primary-container text-on-primary-container font-headline-md text-headline-md tracking-wider uppercase hover:bg-primary transition-colors" href="https://wa.me/5491150466186" rel="noopener noreferrer" target="_blank">Abrir WhatsApp</a></div></div><div class="flex flex-col md:flex-row items-center justify-between gap-space-sm pt-space-lg text-center md:text-left"><span class="font-body-sm text-body-sm text-on-surface-variant">Bar Barril © 2026. Todos los derechos reservados.</span><div class="flex items-center gap-space-md"><span class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant">Villa Crespo · Buenos Aires</span></div></div></div></footer></body></html>

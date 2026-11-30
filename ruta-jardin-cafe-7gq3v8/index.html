@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-container-high":"#ece8df","surface-container-lowest":"#ffffff","surface-tint":"#386847","on-secondary-fixed-variant":"#793109","error-container":"#ffdad6","inverse-primary":"#9fd3aa","secondary-container":"#ff996a","outline-variant":"#c1c9bf","tertiary-container":"#3f5c27","on-surface-variant":"#414942","tertiary-fixed-dim":"#aed18f","on-secondary-container":"#772f07","on-primary-fixed":"#00210e","secondary":"#97471f","surface-variant":"#e6e2d9","inverse-on-surface":"#f4f0e7","on-surface":"#1c1c16","secondary-fixed":"#ffdbcd","on-primary-container":"#a1d5ad","error":"#ba1a1a","surface-dim":"#dddad1","primary-container":"#2e5e3e","on-background":"#1c1c16","surface-container-highest":"#e6e2d9","on-tertiary-fixed":"#0c2000","primary-fixed-dim":"#9fd3aa","secondary-fixed-dim":"#ffb595","on-error-container":"#93000a","on-error":"#ffffff","primary":"#154628","on-secondary":"#ffffff","on-tertiary-fixed-variant":"#324e1b","surface":"#fdf9f0","on-primary":"#ffffff","surface-bright":"#fdf9f0","on-tertiary-container":"#b1d391","on-secondary-fixed":"#360f00","surface-container":"#f1eee5","inverse-surface":"#31302b","on-primary-fixed-variant":"#1f5031","background":"#fdf9f0","outline":"#717971","tertiary":"#294412","on-tertiary":"#ffffff","tertiary-fixed":"#caeea9","surface-container-low":"#f7f3ea","primary-fixed":"#baefc5"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"space-xs":"0.25rem","margin-mobile":"1.25rem","space-lg":"1.5rem","space-md":"1rem","margin":"2.5rem","gutter":"1.5rem","gutter-mobile":"1rem","space-sm":"0.5rem","space-xl":"2.5rem"},fontFamily:{"display-lg":["Newsreader"],"headline-lg":["Newsreader"],"body-md":["Plus Jakarta Sans"],"headline-lg-mobile":["Newsreader"],"label-lg":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"title-lg":["Plus Jakarta Sans"],"display-lg-mobile":["Newsreader"],"body-lg":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"headline-md":["Newsreader"]},fontSize:{"display-lg":["56px",{lineHeight:"64px",letterSpacing:"-0.02em",fontWeight:"400"}],"headline-lg":["36px",{lineHeight:"44px",letterSpacing:"-0.01em",fontWeight:"400"}],"body-md":["15px",{lineHeight:"24px",fontWeight:"400"}],"headline-lg-mobile":["28px",{lineHeight:"36px",fontWeight:"400"}],"label-lg":["14px",{lineHeight:"20px",letterSpacing:"0.02em",fontWeight:"600"}],"body-sm":["13px",{lineHeight:"20px",fontWeight:"400"}],"title-lg":["20px",{lineHeight:"28px",fontWeight:"600"}],"display-lg-mobile":["40px",{lineHeight:"48px",letterSpacing:"-0.01em",fontWeight:"400"}],"body-lg":["18px",{lineHeight:"28px",fontWeight:"400"}],"label-sm":["11px",{lineHeight:"16px",letterSpacing:"0.05em",fontWeight:"600"}],"headline-md":["24px",{lineHeight:"32px",fontWeight:"500"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Ruta Jardín Café. No es el sitio oficial.</div><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(46,50,35,0.06)]"><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between"><div class="flex items-center gap-4"><span class="font-headline-md text-headline-md text-primary tracking-tight">Ruta Jardín Café</span></div><nav class="hidden lg:flex items-center gap-8" data-active-classes="text-primary font-bold underline decoration-secondary decoration-2 underline-offset-8"><a aria-current="page" class="transition-colors text-primary font-bold underline decoration-secondary decoration-2 underline-offset-8" data-path="la-carta" href="#">La Carta</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" data-path="tu-ruta-de-brunch" href="#">Tu Ruta de Brunch</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" data-path="el-jardin" href="#">El Jardín</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" data-path="reseñas" href="#">Reseñas</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" data-path="visitanos" href="#">Visitanos</a></nav><div class="flex items-center gap-4"><a class="hidden sm:inline-flex items-center justify-center bg-primary-container text-on-primary font-label-lg text-label-lg px-5 py-2.5 rounded-lg hover:bg-primary transition-colors shadow-[0_2px_12px_rgba(46,50,35,0.08)]" href="https://wa.me/5491161286172" rel="noopener noreferrer" target="_blank">Pedir por WhatsApp</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full">
+<!-- ========================================== -->
+<!-- 1. HERO SECTION                            -->
+<!-- ========================================== -->
+<section class="relative w-full max-w-7xl mx-auto px-6 lg:px-12 pt-8 pb-16 lg:pb-24">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+<!-- Text Column -->
+<div class="lg:col-span-6 flex flex-col gap-6">
+<div class="inline-flex items-center gap-2 self-start px-3.5 py-1.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm tracking-widest uppercase">
+<span class="material-symbols-outlined text-secondary text-[16px]">potted_plant</span>
+<span>CAFETERÍA, BRUNCH Y PASTELERÍA · PALERMO</span>
+</div>
+<h1 class="font-display-lg text-display-lg-mobile lg:text-display-lg text-primary leading-tight font-normal">
+          Un café entre plantas
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+          Un refugio botánico en el corazón de Palermo donde el aroma a café recién calibrado convive con la calma de la naturaleza, pastelería artesanal y platos de estación.
+        </p>
+<!-- CTA Buttons -->
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container transition-all shadow-md hover:shadow-lg" href="#ruta-brunch">
+<span>Armá tu ruta de brunch</span>
+<span class="material-symbols-outlined text-[18px]">east</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-secondary text-on-secondary font-label-lg text-label-lg hover:bg-on-secondary-container transition-all shadow-sm" href="https://wa.me/5491161286172" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>Escribinos por WhatsApp</span>
+</a>
+</div>
+<!-- Trust Highlights Bar -->
+<div class="pt-6 grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div class="flex items-center gap-3 p-3 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-secondary text-[24px]">hotel_class</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-primary">4.7 ★ en Google</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">500+ reseñas</span>
+</div>
+</div>
+<div class="flex items-center gap-3 p-3 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-primary text-[24px]">location_on</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-primary">Gascón 1434</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Palermo, CABA</span>
+</div>
+</div>
+<div class="flex items-center gap-3 p-3 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-tertiary text-[24px]">schedule</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-primary">Lun a Sáb 08-20</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Dom 12-20 hs</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Hero Visual Column -->
+<div class="lg:col-span-6 relative">
+<div class="relative rounded-2xl overflow-hidden shadow-2xl bg-surface-container-high aspect-[4/3] lg:aspect-[16/11]">
+<img alt="Lush sunlit conservatory glasshouse café interior in Palermo" class="w-full h-full object-cover" src="img/79d02931454fec0d.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/30 via-transparent to-transparent pointer-events-none"></div>
+</div>
+<!-- Floating Pills -->
+<div class="absolute -top-4 -left-3 sm:left-4 z-10 px-4 py-2 rounded-full bg-secondary-fixed text-on-secondary-fixed shadow-md flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">wb_sunny</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Jardín de invierno iluminado</span>
+</div>
+<div class="absolute -bottom-4 right-4 z-10 px-4 py-2 rounded-full bg-surface-container-lowest text-primary shadow-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">local_cafe</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Cafetería de autor</span>
+</div>
+</div>
+</div>
+<!-- Botanical Trail Connector Line -->
+<div class="mt-16 flex items-center justify-center gap-3 text-secondary opacity-60">
+<div class="w-16 h-px bg-secondary"></div>
+<span class="material-symbols-outlined text-[18px]">nature</span>
+<div class="w-8 h-px bg-secondary"></div>
+<span class="material-symbols-outlined text-[16px]">local_florist</span>
+<div class="w-16 h-px bg-secondary"></div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 2. CARTA DE TEMPORADA                      -->
+<!-- ========================================== -->
+<section class="w-full bg-surface-container-low py-20 px-6 lg:px-12" id="la-carta">
+<div class="max-w-7xl mx-auto flex flex-col gap-12">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="flex flex-col gap-2 max-w-2xl">
+<span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">Nuestra Propuesta</span>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-primary font-normal">
+            Sabores del Jardín
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Café de especialidad, cocina honesta de estación y horneados frescos de cada mañana.
+          </p>
+</div>
+<!-- Interactive Category Switcher -->
+<div class="flex items-center gap-2 p-1.5 rounded-xl bg-surface-container self-start">
+<button class="px-5 py-2 rounded-lg font-label-lg text-label-lg transition-all bg-primary text-on-primary shadow-sm" id="tab-btn-cafe" onclick="switchMenuTab('cafe')" type="button">
+            Café
+          </button>
+<button class="px-5 py-2 rounded-lg font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-primary" id="tab-btn-brunch" onclick="switchMenuTab('brunch')" type="button">
+            Brunch
+          </button>
+<button class="px-5 py-2 rounded-lg font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-primary" id="tab-btn-pasteleria" onclick="switchMenuTab('pasteleria')" type="button">
+            Pastelería
+          </button>
+</div>
+</div>
+<!-- Menu Content Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+<!-- Interactive List Area (7 cols) -->
+<div class="lg:col-span-7 flex flex-col">
+<!-- TAB 1: CAFÉ -->
+<div class="flex flex-col gap-4" id="tab-content-cafe">
+<!-- Item -->
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-1.5">
+<div class="flex items-baseline justify-between gap-4">
+<span class="font-title-lg text-title-lg text-primary">Espresso Doble</span>
+<span class="font-title-lg text-title-lg text-secondary whitespace-nowrap">$3.200</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Notas a chocolate y avellana. Extracción equilibrada y cuerpo aterciopelado.</p>
+</div>
+<!-- Item -->
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-1.5">
+<div class="flex items-baseline justify-between gap-4">
+<span class="font-title-lg text-title-lg text-primary">Flat White</span>
+<span class="font-title-lg text-title-lg text-secondary whitespace-nowrap">$4.200</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Doble ristretto, leche texturizada sedosa y microespuma fina servido en cerámica artesanal.</p>
+</div>
+<!-- Item -->
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-1.5">
+<div class="flex items-baseline justify-between gap-4">
+<span class="font-title-lg text-title-lg text-primary">Filtrado V60 de Origen</span>
+<span class="font-title-lg text-title-lg text-secondary whitespace-nowrap">$4.600</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Taza limpia, notas florales y cítricas. Grano seleccionado de finca servido a temperatura óptima.</p>
+</div>
+<!-- Item -->
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-1.5">
+<div class="flex items-baseline justify-between gap-4">
+<span class="font-title-lg text-title-lg text-primary">Cold Brew Botánico</span>
+<span class="font-title-lg text-title-lg text-secondary whitespace-nowrap">$4.500</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Maceración en frío de 18 horas con toque sutil de naranja deshidratada y hielo puro.</p>
+</div>
+<!-- Item -->
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-1.5">
+<div class="flex items-baseline justify-between gap-4">
+<span class="font-title-lg text-title-lg text-primary">Iced Matcha Latte</span>
+<span class="font-title-lg text-title-lg text-secondary whitespace-nowrap">$4.800</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Grado ceremonial batido al momento, con leche de avena o almendras.</p>
+</div>
+<!-- Item -->
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-1.5">
+<div class="flex items-baseline justify-between gap-4">
+<span class="font-title-lg text-title-lg text-primary">Latte Vainilla &amp; Lavanda</span>
+<span class="font-title-lg text-title-lg text-secondary whitespace-nowrap">$4.600</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Almíbar artesanal infusionado en casa con flores de lavanda del patio y vainas naturales.</p>
+</div>
+</div>
+<!-- TAB 2: BRUNCH (Hidden by default) -->
+<div class="hidden flex-col gap-4" id="tab-content-brunch">
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-1.5">
+<div class="flex items-baseline justify-between gap-4">
+<span class="font-title-lg text-title-lg text-primary">Tostón de Palta &amp; Huevo Poché</span>
+<span class="font-title-lg text-title-lg text-secondary whitespace-nowrap">$8.600</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pan de masa madre tostado, emulsión de palta fresca, huevo de campo poché, semillas tostadas y brotes vivos.</p>
+</div>
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-1.5">
+<div class="flex items-baseline justify-between gap-4">
+<span class="font-title-lg text-title-lg text-primary">Tostón Crudo, Burrata &amp; Rúcula</span>
+<span class="font-title-lg text-title-lg text-secondary whitespace-nowrap">$9.800</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Prosciutto estacionado, corazón de burrata cremosa, rúcula fresca y reducción de oliva virgen extra.</p>
+</div>
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-1.5">
+<div class="flex items-baseline justify-between gap-4">
+<span class="font-title-lg text-title-lg text-primary">Sándwich Tibio de Hongos &amp; Queso Brie</span>
+<span class="font-title-lg text-title-lg text-secondary whitespace-nowrap">$9.400</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Gírgolas salteadas con hierbas, queso brie fundido, pan brioche artesanal prensado.</p>
+</div>
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-1.5">
+<div class="flex items-baseline justify-between gap-4">
+<span class="font-title-lg text-title-lg text-primary">Shakshuka del Patio</span>
+<span class="font-title-lg text-title-lg text-secondary whitespace-nowrap">$8.900</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Huevos de campo escalfados en salsa especiada de tomates asados y pimientos dulces, servida en cazuela de hierro con tostadas.</p>
+</div>
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-1.5">
+<div class="flex items-baseline justify-between gap-4">
+<span class="font-title-lg text-title-lg text-primary">Bowl Fresco de Quinoa &amp; Vegetales</span>
+<span class="font-title-lg text-title-lg text-secondary whitespace-nowrap">$8.400</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Palta, tomates cherry confitados, hummus suave de garbanzos, pepino crocante y vinagreta de limón.</p>
+</div>
+</div>
+<!-- TAB 3: PASTELERÍA (Hidden by default) -->
+<div class="hidden flex-col gap-4" id="tab-content-pasteleria">
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-1.5">
+<div class="flex items-baseline justify-between gap-4">
+<span class="font-title-lg text-title-lg text-primary">Croissant de Almendras</span>
+<span class="font-title-lg text-title-lg text-secondary whitespace-nowrap">$3.800</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Hojaldre 100% manteca con doble fermentación, relleno de crema frangipane y almendras fileteadas tostadas.</p>
+</div>
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-1.5">
+<div class="flex items-baseline justify-between gap-4">
+<span class="font-title-lg text-title-lg text-primary">Roll de Canela Glaseado</span>
+<span class="font-title-lg text-title-lg text-secondary whitespace-nowrap">$4.200</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Esponjoso, especiado con canela de Ceilán y cubierto con frosting tibio de queso crema y vainilla.</p>
+</div>
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-1.5">
+<div class="flex items-baseline justify-between gap-4">
+<span class="font-title-lg text-title-lg text-primary">Tarta Rústica de Frutos del Bosque</span>
+<span class="font-title-lg text-title-lg text-secondary whitespace-nowrap">$5.400</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Masa quebrada de harina integral con frambuesas, moras frescas y suave toque cítrico.</p>
+</div>
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-1.5">
+<div class="flex items-baseline justify-between gap-4">
+<span class="font-title-lg text-title-lg text-primary">Budín Limón, Amapola &amp; Pistacho</span>
+<span class="font-title-lg text-title-lg text-secondary whitespace-nowrap">$3.600</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Textura ultra húmeda perfumada con piel de limón natural, semillas crocantes y glaseado traslúcido.</p>
+</div>
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-1.5">
+<div class="flex items-baseline justify-between gap-4">
+<span class="font-title-lg text-title-lg text-primary">Medialunas de Manteca (c/u)</span>
+<span class="font-title-lg text-title-lg text-secondary whitespace-nowrap">$1.600</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Receta clásica porteña, almíbar perfumado con cítricos y masa suave con capas de manteca pura.</p>
+</div>
+</div>
+</div>
+<!-- Showcase Visual Cards (5 cols) -->
+<div class="lg:col-span-5 flex flex-col gap-6">
+<div class="rounded-2xl overflow-hidden bg-surface-container shadow-md group relative">
+<img alt="Gourmet brunch spread: avocado sourdough toast with poached egg and flat white latte art" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105" src="img/96aa8fa28f052f4d.jpg"/>
+<div class="p-4 bg-surface-container flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-primary">Brunch de Estación</span>
+<span class="font-body-sm text-body-sm text-secondary font-semibold">Tostón &amp; Café</span>
+</div>
+</div>
+<div class="rounded-2xl overflow-hidden bg-surface-container shadow-md group relative">
+<img alt="Artisanal bakery assortment: flaky almond croissant and pistachio cake" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105" src="img/323feabea85fa279.jpg"/>
+<div class="p-4 bg-surface-container flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-primary">Pastelería del Día</span>
+<span class="font-body-sm text-body-sm text-secondary font-semibold">Horneados Diarios</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 3. INTERACTIVE FEATURE: TU RUTA DE BRUNCH  -->
+<!-- ========================================== -->
+<section class="w-full py-20 px-6 lg:px-12 bg-surface" id="ruta-brunch">
+<div class="max-w-7xl mx-auto flex flex-col gap-12">
+<!-- Section Header -->
+<div class="text-center max-w-3xl mx-auto flex flex-col items-center gap-3">
+<span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">Experiencia Interactiva</span>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-primary font-normal">
+          Diseñá tu propia ruta de brunch
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Elegí paso a paso tu combinación favorita para disfrutar en nuestro jardín o retirar cuando pases.
+        </p>
+</div>
+<!-- Builder Layout: Steps (Left 7 cols) & Summary (Right 5 cols) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Left: Steps Selection -->
+<div class="lg:col-span-7 flex flex-col gap-10">
+<!-- PASO 1: BEBIDA -->
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center">1</span>
+<h3 class="font-headline-md text-headline-md text-primary">Paso 1 · Elegí tu Bebida</h3>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="step-drinks">
+<button class="route-item-btn p-4 rounded-xl bg-surface-container-low text-left transition-all hover:bg-surface-container flex flex-col justify-between gap-2 shadow-sm" onclick="selectRouteItem('drink', 'Flat White', 4200, this)" type="button">
+<span class="font-title-lg text-title-lg text-primary">Flat White</span>
+<div class="flex justify-between items-center w-full">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Doble ristretto sedoso</span>
+<span class="font-label-lg text-label-lg text-secondary font-bold">$4.200</span>
+</div>
+</button>
+<button class="route-item-btn p-4 rounded-xl bg-surface-container-low text-left transition-all hover:bg-surface-container flex flex-col justify-between gap-2 shadow-sm" onclick="selectRouteItem('drink', 'Filtrado V60', 4600, this)" type="button">
+<span class="font-title-lg text-title-lg text-primary">Filtrado V60</span>
+<div class="flex justify-between items-center w-full">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Café de finca floral</span>
+<span class="font-label-lg text-label-lg text-secondary font-bold">$4.600</span>
+</div>
+</button>
+<button class="route-item-btn p-4 rounded-xl bg-surface-container-low text-left transition-all hover:bg-surface-container flex flex-col justify-between gap-2 shadow-sm" onclick="selectRouteItem('drink', 'Cold Brew Botánico', 4500, this)" type="button">
+<span class="font-title-lg text-title-lg text-primary">Cold Brew Botánico</span>
+<div class="flex justify-between items-center w-full">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Macerado con naranja</span>
+<span class="font-label-lg text-label-lg text-secondary font-bold">$4.500</span>
+</div>
+</button>
+<button class="route-item-btn p-4 rounded-xl bg-surface-container-low text-left transition-all hover:bg-surface-container flex flex-col justify-between gap-2 shadow-sm" onclick="selectRouteItem('drink', 'Iced Matcha Latte', 4800, this)" type="button">
+<span class="font-title-lg text-title-lg text-primary">Iced Matcha Latte</span>
+<div class="flex justify-between items-center w-full">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Matcha ceremonial puro</span>
+<span class="font-label-lg text-label-lg text-secondary font-bold">$4.800</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Dotted Divider Line -->
+<div class="w-full flex items-center justify-center gap-2 text-outline-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+</div>
+<!-- PASO 2: PLATO PRINCIPAL -->
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center">2</span>
+<h3 class="font-headline-md text-headline-md text-primary">Paso 2 · Elegí tu Plato Principal</h3>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="step-mains">
+<button class="route-item-btn p-4 rounded-xl bg-surface-container-low text-left transition-all hover:bg-surface-container flex flex-col justify-between gap-2 shadow-sm" onclick="selectRouteItem('main', 'Tostón Palta &amp; Huevo Poché', 8600, this)" type="button">
+<span class="font-title-lg text-title-lg text-primary">Tostón Palta &amp; Huevo</span>
+<div class="flex justify-between items-center w-full">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Masa madre y brotes</span>
+<span class="font-label-lg text-label-lg text-secondary font-bold">$8.600</span>
+</div>
+</button>
+<button class="route-item-btn p-4 rounded-xl bg-surface-container-low text-left transition-all hover:bg-surface-container flex flex-col justify-between gap-2 shadow-sm" onclick="selectRouteItem('main', 'Tostón Crudo, Burrata &amp; Rúcula', 9800, this)" type="button">
+<span class="font-title-lg text-title-lg text-primary">Tostón Crudo &amp; Burrata</span>
+<div class="flex justify-between items-center w-full">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Prosciutto y rúcula</span>
+<span class="font-label-lg text-label-lg text-secondary font-bold">$9.800</span>
+</div>
+</button>
+<button class="route-item-btn p-4 rounded-xl bg-surface-container-low text-left transition-all hover:bg-surface-container flex flex-col justify-between gap-2 shadow-sm" onclick="selectRouteItem('main', 'Sándwich Hongos &amp; Brie', 9400, this)" type="button">
+<span class="font-title-lg text-title-lg text-primary">Sándwich Hongos &amp; Brie</span>
+<div class="flex justify-between items-center w-full">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Gírgolas y brioche tibio</span>
+<span class="font-label-lg text-label-lg text-secondary font-bold">$9.400</span>
+</div>
+</button>
+<button class="route-item-btn p-4 rounded-xl bg-surface-container-low text-left transition-all hover:bg-surface-container flex flex-col justify-between gap-2 shadow-sm" onclick="selectRouteItem('main', 'Bowl Quinoa &amp; Vegetales', 8400, this)" type="button">
+<span class="font-title-lg text-title-lg text-primary">Bowl Quinoa &amp; Vegetales</span>
+<div class="flex justify-between items-center w-full">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Hummus, palta y semillas</span>
+<span class="font-label-lg text-label-lg text-secondary font-bold">$8.400</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Dotted Divider Line -->
+<div class="w-full flex items-center justify-center gap-2 text-outline-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+</div>
+<!-- PASO 3: DULCE -->
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center">3</span>
+<h3 class="font-headline-md text-headline-md text-primary">Paso 3 · Elegí Algo Dulce</h3>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="step-sweets">
+<button class="route-item-btn p-4 rounded-xl bg-surface-container-low text-left transition-all hover:bg-surface-container flex flex-col justify-between gap-2 shadow-sm" onclick="selectRouteItem('sweet', 'Croissant de Almendras', 3800, this)" type="button">
+<span class="font-title-lg text-title-lg text-primary">Croissant de Almendras</span>
+<div class="flex justify-between items-center w-full">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Crema frangipane</span>
+<span class="font-label-lg text-label-lg text-secondary font-bold">$3.800</span>
+</div>
+</button>
+<button class="route-item-btn p-4 rounded-xl bg-surface-container-low text-left transition-all hover:bg-surface-container flex flex-col justify-between gap-2 shadow-sm" onclick="selectRouteItem('sweet', 'Roll de Canela Glaseado', 4200, this)" type="button">
+<span class="font-title-lg text-title-lg text-primary">Roll de Canela Glaseado</span>
+<div class="flex justify-between items-center w-full">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Frosting cremoso</span>
+<span class="font-label-lg text-label-lg text-secondary font-bold">$4.200</span>
+</div>
+</button>
+<button class="route-item-btn p-4 rounded-xl bg-surface-container-low text-left transition-all hover:bg-surface-container flex flex-col justify-between gap-2 shadow-sm" onclick="selectRouteItem('sweet', 'Tarta Rústica Frutos Rojos', 5400, this)" type="button">
+<span class="font-title-lg text-title-lg text-primary">Tarta Frutos Rojos</span>
+<div class="flex justify-between items-center w-full">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Frambuesas y moras</span>
+<span class="font-label-lg text-label-lg text-secondary font-bold">$5.400</span>
+</div>
+</button>
+<button class="route-item-btn p-4 rounded-xl bg-surface-container-low text-left transition-all hover:bg-surface-container flex flex-col justify-between gap-2 shadow-sm" onclick="selectRouteItem('sweet', 'Budín Limón &amp; Pistacho', 3600, this)" type="button">
+<span class="font-title-lg text-title-lg text-primary">Budín Limón &amp; Pistacho</span>
+<div class="flex justify-between items-center w-full">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Glaseado cítrico fresco</span>
+<span class="font-label-lg text-label-lg text-secondary font-bold">$3.600</span>
+</div>
+</button>
+</div>
+</div>
+</div>
+<!-- Right: Live Summary Sticky Card -->
+<div class="lg:col-span-5 sticky top-28">
+<div class="rounded-2xl p-6 lg:p-8 bg-surface-container-lowest shadow-xl flex flex-col gap-6">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[24px]">local_cafe</span>
+<span class="font-headline-md text-headline-md text-primary">Resumen de tu Ruta</span>
+</div>
+<span class="px-3 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm">Combo 3 pasos</span>
+</div>
+<!-- Chosen Items List -->
+<div class="flex flex-col gap-3 py-2">
+<div class="flex items-center justify-between p-3 rounded-lg bg-surface-container-low">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">1. Bebida</span>
+<span class="font-title-lg text-title-lg text-primary" id="summary-drink">Seleccioná una bebida</span>
+</div>
+<span class="font-label-lg text-label-lg text-secondary" id="price-drink">$0</span>
+</div>
+<div class="flex items-center justify-between p-3 rounded-lg bg-surface-container-low">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">2. Plato</span>
+<span class="font-title-lg text-title-lg text-primary" id="summary-main">Seleccioná un plato</span>
+</div>
+<span class="font-label-lg text-label-lg text-secondary" id="price-main">$0</span>
+</div>
+<div class="flex items-center justify-between p-3 rounded-lg bg-surface-container-low">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">3. Dulce</span>
+<span class="font-title-lg text-title-lg text-primary" id="summary-sweet">Seleccioná algo dulce</span>
+</div>
+<span class="font-label-lg text-label-lg text-secondary" id="price-sweet">$0</span>
+</div>
+</div>
+<!-- Total Price Display -->
+<div class="flex items-baseline justify-between p-4 rounded-xl bg-surface-container">
+<span class="font-headline-md text-headline-md text-primary">Total Estimado</span>
+<span class="font-headline-lg text-headline-lg text-secondary font-bold" id="summary-total">$0</span>
+</div>
+<!-- Options: Dine In / Take Away -->
+<div class="flex flex-col gap-2">
+<span class="font-label-lg text-label-lg text-primary">Modalidad:</span>
+<div class="grid grid-cols-2 gap-2">
+<label class="flex items-center gap-2 p-3 rounded-lg bg-surface-container-low cursor-pointer">
+<input checked="" class="accent-primary" name="order_type" onchange="updateSummary()" type="radio" value="Para tomar acá (Mesa en el jardín)"/>
+<span class="font-body-sm text-body-sm text-on-surface">En el jardín</span>
+</label>
+<label class="flex items-center gap-2 p-3 rounded-lg bg-surface-container-low cursor-pointer">
+<input class="accent-primary" name="order_type" onchange="updateSummary()" type="radio" value="Para llevar (Take-away)"/>
+<span class="font-body-sm text-body-sm text-on-surface">Take-away</span>
+</label>
+</div>
+</div>
+<!-- Customer Details Input -->
+<div class="flex flex-col gap-3">
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="client-name">Tu Nombre y Apellido</label>
+<input class="px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container" id="client-name" oninput="updateSummary()" placeholder="Ej: Valentina Morales" type="text"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="client-notes">Comentarios / Horario estimado (opcional)</label>
+<input class="px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container" id="client-notes" oninput="updateSummary()" placeholder="Ej: Llego en 20 min / Leche de almendras" type="text"/>
+</div>
+</div>
+<!-- WhatsApp Preview & Action Button -->
+<div class="flex flex-col gap-3 pt-2">
+<div class="p-3 rounded-lg bg-surface-container-high/60">
+<span class="font-label-sm text-label-sm text-secondary block mb-1">Vista previa del mensaje:</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic" id="whatsapp-preview-text">
+                  Elegí tus opciones para armar el mensaje de WhatsApp.
+                </p>
+</div>
+<a class="w-full py-4 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-lg hover:bg-primary-container transition-all" href="https://wa.me/5491161286172" id="btn-whatsapp-order" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Pedir por WhatsApp</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 4. GALERÍA DE ESPACIOS                     -->
+<!-- ========================================== -->
+<section class="w-full bg-surface-container-low py-20 px-6 lg:px-12" id="el-jardin">
+<div class="max-w-7xl mx-auto flex flex-col gap-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div class="flex flex-col gap-2 max-w-xl">
+<span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">Atmósfera Botánica</span>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-primary font-normal">
+            Rincones del Jardín
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Luz natural filtrada, macetas de terracota y especies tropicales que invitan a bajar el ritmo en Palermo.
+        </p>
+</div>
+<!-- Curated Mosaic Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-stretch">
+<!-- Large Main Feature (7 cols) -->
+<div class="md:col-span-7 rounded-2xl overflow-hidden shadow-md group relative min-h-[360px] lg:min-h-[460px]">
+<img alt="Conservatory garden café in Palermo with hanging ferns and skylight" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="img/79d02931454fec0d.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent flex flex-col justify-end p-6">
+<span class="font-title-lg text-title-lg text-on-primary">El Invernadero Central</span>
+<p class="font-body-sm text-body-sm text-inverse-on-surface">Helechos colgantes, ficus y luz natural durante todo el día.</p>
+</div>
+</div>
+<!-- Right Stack (5 cols) -->
+<div class="md:col-span-5 grid grid-cols-1 gap-6">
+<div class="rounded-2xl overflow-hidden shadow-md group relative min-h-[220px]">
+<img alt="Cozy patio corner with terracotta pots and matcha latte" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="img/18bfa1b369e9b8fe.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent flex flex-col justify-end p-5">
+<span class="font-label-lg text-label-lg text-on-primary">Patio de Terracota</span>
+<p class="font-body-sm text-body-sm text-inverse-on-surface">Mesas de mármol y calma al aire libre.</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="rounded-xl overflow-hidden shadow-sm group relative h-48">
+<img alt="Brunch plate with latte art" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="img/96aa8fa28f052f4d.jpg"/>
+<div class="absolute inset-0 bg-primary/20 hover:bg-transparent transition-colors"></div>
+</div>
+<div class="rounded-xl overflow-hidden shadow-sm group relative h-48">
+<img alt="Pastries and artisanal cake" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="img/323feabea85fa279.jpg"/>
+<div class="absolute inset-0 bg-primary/20 hover:bg-transparent transition-colors"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 5. RESEÑAS DE LA COMUNIDAD                 -->
+<!-- ========================================== -->
+<section class="w-full py-20 px-6 lg:px-12 bg-surface" id="reseñas">
+<div class="max-w-7xl mx-auto flex flex-col gap-12">
+<!-- Section Header -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-6 pb-4">
+<div class="flex flex-col gap-2">
+<span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">Voces del Jardín</span>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-primary font-normal">
+            Reseñas de la Comunidad
+          </h2>
+</div>
+<div class="flex items-center gap-3 px-5 py-3 rounded-2xl bg-surface-container-low self-start">
+<span class="material-symbols-outlined text-secondary text-[28px]">stars</span>
+<div class="flex flex-col">
+<span class="font-title-lg text-title-lg text-primary font-bold">4,7 ★ en Google</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Más de 500 opiniones de clientes</span>
+</div>
+</div>
+</div>
+<!-- Testimonials Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="p-8 rounded-2xl bg-surface-container-lowest shadow-md flex flex-col justify-between gap-6">
+<div class="flex flex-col gap-4">
+<div class="flex text-secondary gap-1">
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic">
+              "El jardín es un oasis en pleno Palermo. El Flat White impecable y el tostón con burrata es un viaje de ida. La atención es súper amable."
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-4">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-label-lg text-label-lg">
+              CR
+            </div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-primary">Camila R.</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Palermo</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="p-8 rounded-2xl bg-surface-container-lowest shadow-md flex flex-col justify-between gap-6">
+<div class="flex flex-col gap-4">
+<div class="flex text-secondary gap-1">
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic">
+              "Venir a desayunar un sábado rodeado de plantas y luz natural te cambia el fin de semana. El croissant de almendras y el café filtrado son increíbles."
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-4">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-label-lg text-label-lg">
+              MG
+            </div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-primary">Martín G.</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Vecino de Gascón</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="p-8 rounded-2xl bg-surface-container-lowest shadow-md flex flex-col justify-between gap-6">
+<div class="flex flex-col gap-4">
+<div class="flex text-secondary gap-1">
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic">
+              "Hermosa atmósfera, la música suave, la pastelería fresca recién horneada y el matcha latte de los mejores de Buenos Aires."
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-4">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-label-lg text-label-lg">
+              LV
+            </div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-primary">Lucía V.</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Colegiales</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 6. VISÍTANOS EN PALERMO                    -->
+<!-- ========================================== -->
+<section class="w-full bg-surface-container-low py-20 px-6 lg:px-12" id="visitanos">
+<div class="max-w-7xl mx-auto flex flex-col gap-12">
+<div class="flex flex-col gap-2 max-w-xl">
+<span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">Encuentro en Palermo</span>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-primary font-normal">
+          Visitanos en el Jardín
+        </h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+<!-- Info Card (5 cols) -->
+<div class="lg:col-span-5 p-8 rounded-2xl bg-surface-container-lowest shadow-lg flex flex-col justify-between gap-8">
+<div class="flex flex-col gap-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary text-[26px] mt-0.5">location_on</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-primary">Dirección</span>
+<span class="font-body-md text-body-md text-on-surface">Gascón 1434, Palermo</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Ciudad Autónoma de Buenos Aires</span>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary text-[26px] mt-0.5">schedule</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-primary">Horarios de Apertura</span>
+<span class="font-body-md text-body-md text-on-surface">Lunes a Sábados: 08:00 - 20:00 hs</span>
+<span class="font-body-md text-body-md text-on-surface">Domingos: 12:00 - 20:00 hs</span>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary text-[26px] mt-0.5">call</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-primary">Teléfono &amp; WhatsApp</span>
+<span class="font-body-md text-body-md text-on-surface">011 15-6128-6172</span>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary text-[26px] mt-0.5">photo_camera</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-primary">Instagram</span>
+<a class="font-body-md text-body-md text-secondary hover:underline" href="https://instagram.com/rutajardin.cafe" rel="noopener noreferrer" target="_blank">
+                  @rutajardin.cafe
+                </a>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col sm:flex-row gap-3 pt-2">
+<a class="flex-1 py-3 px-5 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg text-center hover:bg-primary-container transition-all flex items-center justify-center gap-2" href="https://www.google.com/maps/search/?api=1&amp;query=Ruta%20Jard%C3%ADn%20Caf%C3%A9%20Gasc%C3%B3n%201434" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">directions</span>
+<span>Cómo llegar</span>
+</a>
+<a class="flex-1 py-3 px-5 rounded-lg bg-secondary text-on-secondary font-label-lg text-label-lg text-center hover:bg-on-secondary-container transition-all flex items-center justify-center gap-2" href="https://wa.me/5491161286172" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>WhatsApp</span>
+</a>
+</div>
+</div>
+<!-- Stylized Vector Map Card (7 cols) -->
+<div class="lg:col-span-7 rounded-2xl bg-surface-container overflow-hidden shadow-lg p-6 lg:p-8 flex flex-col justify-between gap-6 relative min-h-[420px]">
+<div class="flex items-center justify-between z-10">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">explore</span>
+<span class="font-label-lg text-label-lg text-primary uppercase tracking-wider">Plano del Barrio · Palermo</span>
+</div>
+<span class="px-3 py-1 rounded-full bg-surface-container-lowest text-secondary font-label-sm text-label-sm font-semibold">
+              Entre Gorriti &amp; Honduras
+            </span>
+</div>
+<!-- Stylized Aesthetic Map Graphic -->
+<div class="w-full my-auto py-8 flex flex-col items-center justify-center relative">
+<svg class="w-full max-w-lg h-auto text-primary" fill="none" viewbox="0 0 600 300" xmlns="http://www.w3.org/2000/svg">
+<!-- Street Grid -->
+<!-- Horizontal Gascón -->
+<rect class="fill-surface-container-high" height="40" rx="4" width="560" x="20" y="130"></rect>
+<text class="fill-on-surface-variant font-label-sm" font-size="12" font-weight="600" x="35" y="155">CALLE GASCÓN</text>
+<!-- Vertical Streets -->
+<rect class="fill-surface-container-high" height="260" rx="4" width="45" x="90" y="20"></rect>
+<text class="fill-on-surface-variant font-label-sm" font-size="11" font-weight="600" text-anchor="middle" transform="rotate(-90 112 50)" x="112" y="50">GORRITI</text>
+<rect class="fill-surface-container-high" height="260" rx="4" width="45" x="460" y="20"></rect>
+<text class="fill-on-surface-variant font-label-sm" font-size="11" font-weight="600" text-anchor="middle" transform="rotate(-90 482 60)" x="482" y="60">HONDURAS</text>
+<!-- Café Landmark Pin -->
+<circle class="fill-primary" cx="280" cy="150" r="28"></circle>
+<circle class="stroke-primary/30" cx="280" cy="150" r="38" stroke-dasharray="4 4" stroke-width="2"></circle>
+<!-- Pin Icon and Label -->
+<path d="M280 138 C275 138 271 142 271 147 C271 154 280 162 280 162 C280 162 289 154 289 147 C289 142 285 138 280 138 Z" fill="#fdf9f0"></path>
+<circle cx="280" cy="146" fill="#2e5e3e" r="3"></circle>
+</svg>
+<!-- Floating Landmark Badge -->
+<div class="mt-4 px-4 py-2 rounded-xl bg-surface-container-lowest shadow-md flex items-center gap-3">
+<span class="w-3 h-3 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-lg text-label-lg text-primary">Ruta Jardín Café · Gascón 1434</span>
+</div>
+</div>
+<!-- Bottom Micro Details -->
+<div class="flex flex-wrap items-center justify-between gap-4 pt-4 border-t-0 z-10">
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">pedal_bike</span>
+              A 3 cuadras de Plaza Armenia
+            </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">nature_people</span>
+              Refugio con patio abierto
+            </span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- INLINE INTERACTION JAVASCRIPT              -->
+<!-- ========================================== -->
+<script>
+    // Tab switching for Carta de Temporada
+    function switchMenuTab(tabName) {
+      const tabs = ['cafe', 'brunch', 'pasteleria'];
+      tabs.forEach(tab => {
+        const content = document.getElementById('tab-content-' + tab);
+        const btn = document.getElementById('tab-btn-' + tab);
+        if (tab === tabName) {
+          content.classList.remove('hidden');
+          content.classList.add('flex');
+          btn.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+          btn.classList.remove('text-on-surface-variant');
+        } else {
+          content.classList.add('hidden');
+          content.classList.remove('flex');
+          btn.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+          btn.classList.add('text-on-surface-variant');
+        }
+      });
+    }
+
+    // Ruta de Brunch Interactive Builder State
+    const routeOrder = {
+      drink: null,
+      drinkPrice: 0,
+      main: null,
+      mainPrice: 0,
+      sweet: null,
+      sweetPrice: 0
+    };
+
+    function selectRouteItem(step, name, price, btnElement) {
+      // Update state
+      routeOrder[step] = name;
+      routeOrder[step + 'Price'] = price;
+
+      // Update UI button highlights in group
+      const parentContainer = btnElement.parentElement;
+      const allButtons = parentContainer.querySelectorAll('.route-item-btn');
+      allButtons.forEach(btn => {
+        btn.classList.remove('bg-primary-container', 'text-on-primary');
+        btn.classList.add('bg-surface-container-low');
+        const priceEl = btn.querySelector('.text-secondary');
+        if (priceEl) priceEl.classList.remove('text-secondary-fixed');
+      });
+
+      btnElement.classList.remove('bg-surface-container-low');
+      btnElement.classList.add('bg-primary-container', 'text-on-primary');
+      const innerPrice = btnElement.querySelector('.text-secondary');
+      if (innerPrice) innerPrice.classList.add('text-secondary-fixed');
+
+      updateSummary();
+    }
+
+    function updateSummary() {
+      // Update items in summary card
+      const drinkEl = document.getElementById('summary-drink');
+      const priceDrinkEl = document.getElementById('price-drink');
+      if (routeOrder.drink) {
+        drinkEl.textContent = routeOrder.drink;
+        priceDrinkEl.textContent = '$' + routeOrder.drinkPrice.toLocaleString('es-AR');
+      }
+
+      const mainEl = document.getElementById('summary-main');
+      const priceMainEl = document.getElementById('price-main');
+      if (routeOrder.main) {
+        mainEl.textContent = routeOrder.main;
+        priceMainEl.textContent = '$' + routeOrder.mainPrice.toLocaleString('es-AR');
+      }
+
+      const sweetEl = document.getElementById('summary-sweet');
+      const priceSweetEl = document.getElementById('price-sweet');
+      if (routeOrder.sweet) {
+        sweetEl.textContent = routeOrder.sweet;
+        priceSweetEl.textContent = '$' + routeOrder.sweetPrice.toLocaleString('es-AR');
+      }
+
+      const total = routeOrder.drinkPrice + routeOrder.mainPrice + routeOrder.sweetPrice;
+      document.getElementById('summary-total').textContent = '$' + total.toLocaleString('es-AR');
+
+      // Modalidad
+      const selectedTypeEl = document.querySelector('input[name="order_type"]:checked');
+      const orderType = selectedTypeEl ? selectedTypeEl.value : 'Para tomar acá';
+
+      // Name & Notes
+      const clientName = document.getElementById('client-name').value.trim() || 'un cliente';
+      const clientNotes = document.getElementById('client-notes').value.trim();
+
+      // Build Message
+      const drinkText = routeOrder.drink || 'A confirmar';
+      const mainText = routeOrder.main || 'A confirmar';
+      const sweetText = routeOrder.sweet || 'A confirmar';
+
+      let msg = `¡Hola Ruta Jardín! Quiero pedir mi combo de brunch:\n` +
+                `1) ${drinkText}\n` +
+                `2) ${mainText}\n` +
+                `3) ${sweetText}\n` +
+                `Modalidad: ${orderType} a nombre de ${clientName}.`;
+
+      if (total > 0) {
+        msg += ` Total: $${total.toLocaleString('es-AR')}.`;
+      }
+      if (clientNotes) {
+        msg += ` Nota: ${clientNotes}.`;
+      }
+      msg += ` ¿Tienen disponibilidad?`;
+
+      // Update Preview Text
+      document.getElementById('whatsapp-preview-text').textContent = `"${msg.replace(/\n/g, ' ')}"`;
+
+      // Update Button Link
+      const btnWA = document.getElementById('btn-whatsapp-order');
+      btnWA.href = 'https://wa.me/5491161286172?text=' + encodeURIComponent(msg);
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-low mt-16"><div class="max-w-7xl mx-auto px-6 lg:px-12 py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12"><div class="flex flex-col gap-3"><div class="flex items-center gap-3"><span class="font-headline-md text-headline-md text-primary">Ruta Jardín Café</span></div><p class="font-body-md text-body-md text-on-surface-variant italic">Un refugio botánico y sensorial en Palermo. Café de especialidad entre follaje vivo y sosiego.</p><div class="pt-2"><a class="inline-flex items-center justify-center bg-primary text-on-primary font-label-lg text-label-lg px-4 py-2 rounded-lg hover:bg-primary-container transition-colors" href="https://wa.me/5491161286172" rel="noopener noreferrer" target="_blank">WhatsApp Directo</a></div></div><div class="flex flex-col gap-2"><span class="font-label-lg text-label-lg text-primary uppercase tracking-wider">Ubicación &amp; Horarios</span><p class="font-body-sm text-body-sm text-on-surface-variant">Gascón 1434, Palermo, CABA</p><p class="font-body-sm text-body-sm text-on-surface-variant">Lun a Sáb 08:00 - 20:00<br/>Dom 12:00 - 20:00</p><div class="pt-1"><a class="font-label-sm text-label-sm text-secondary hover:text-primary transition-colors underline decoration-secondary underline-offset-4" href="https://www.google.com/maps/search/?api=1&amp;query=Ruta%20Jard%C3%ADn%20Caf%C3%A9%20Gasc%C3%B3n%201434" rel="noopener noreferrer" target="_blank">Ver en Google Maps</a></div></div><div class="flex flex-col gap-2"><span class="font-label-lg text-label-lg text-primary uppercase tracking-wider">Contacto &amp; Redes</span><p class="font-body-sm text-body-sm text-on-surface-variant">Teléfono: 011 15-6128-6172</p><p class="font-body-sm text-body-sm text-on-surface-variant">Instagram: <a class="text-secondary hover:underline" href="https://instagram.com/rutajardin.cafe" rel="noopener noreferrer" target="_blank">@rutajardin.cafe</a></p><p class="font-body-sm text-body-sm text-on-surface-variant">Palermo SoHo, Buenos Aires</p></div><div class="flex flex-col gap-3"><span class="font-label-lg text-label-lg text-primary uppercase tracking-wider">Explorá el Jardín</span><ul class="flex flex-col gap-2"><li class="font-body-sm text-body-sm text-on-surface-variant">Café de Finca Seleccionado</li><li class="font-body-sm text-body-sm text-on-surface-variant">Pastelería de Autor &amp; Masa Madre</li><li class="font-body-sm text-body-sm text-on-surface-variant">Patio de Helechos &amp; Plantas Nativas</li></ul></div></div><div class="bg-surface-container py-6"><div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col sm:flex-row items-center justify-between gap-4"><p class="font-label-sm text-label-sm text-on-surface-variant">Ruta Jardín Café © 2026. Todos los derechos reservados.</p><p class="font-label-sm text-label-sm text-on-surface-variant">Palermo, Ciudad Autónoma de Buenos Aires</p></div></div></footer><aside class="fixed bottom-6 right-6 z-50"><a aria-label="Pedir por WhatsApp" class="w-14 h-14 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-[0_4px_20px_rgba(46,50,35,0.25)] hover:scale-105 hover:bg-primary transition-all duration-300" href="https://wa.me/5491161286172" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[28px]">chat</span></a></aside></body></html>

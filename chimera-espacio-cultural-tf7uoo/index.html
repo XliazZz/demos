@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"tertiary-fixed-dim":"#f0c038","surface-container-low":"#f8f3ea","secondary-fixed-dim":"#ffb4a3","on-background":"#1d1c16","surface-variant":"#e7e2d9","primary-fixed-dim":"#b9c3ff","inverse-primary":"#b9c3ff","outline":"#757686","on-surface-variant":"#444654","background":"#fef9f0","on-tertiary":"#ffffff","surface-container-lowest":"#ffffff","on-secondary":"#ffffff","on-primary-fixed-variant":"#0d36ba","tertiary":"#4f3c00","on-error-container":"#93000a","primary":"#002dad","inverse-on-surface":"#f5f0e7","on-surface":"#1d1c16","on-secondary-fixed":"#3d0600","secondary-container":"#fd7454","on-error":"#ffffff","surface-container-highest":"#e7e2d9","on-secondary-container":"#6b1200","outline-variant":"#c5c5d7","tertiary-fixed":"#ffdf94","on-primary":"#ffffff","on-tertiary-fixed":"#251a00","primary-fixed":"#dee1ff","error-container":"#ffdad6","on-primary-fixed":"#001257","surface-container":"#f2ede4","surface-dim":"#ded9d1","on-primary-container":"#bfc8ff","on-tertiary-container":"#f5c53d","error":"#ba1a1a","surface-tint":"#3351d2","surface-container-high":"#ece8df","primary-container":"#2747c9","on-secondary-fixed-variant":"#882007","surface":"#fef9f0","surface-bright":"#fef9f0","tertiary-container":"#6b5200","secondary":"#a9371d","secondary-fixed":"#ffdad2","inverse-surface":"#32302a","on-tertiary-fixed-variant":"#594400"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-xl":"2.5rem","gutter":"1.5rem","space-lg":"1.5rem","space-md":"1rem","margin-mobile":"1.25rem","margin":"3rem","space-xs":"0.25rem","space-sm":"0.5rem","gutter-mobile":"1rem"},"fontFamily":{"body-sm":["Plus Jakarta Sans"],"display-lg-mobile":["Syne"],"label-lg":["Plus Jakarta Sans"],"display-md":["Syne"],"headline-sm":["Syne"],"body-md":["Plus Jakarta Sans"],"headline-lg":["Syne"],"label-sm":["Plus Jakarta Sans"],"headline-md":["Syne"],"label-md":["Plus Jakarta Sans"],"display-md-mobile":["Syne"],"display-lg":["Syne"],"body-lg":["Plus Jakarta Sans"]},"fontSize":{"body-sm":["14px",{"lineHeight":"20px","fontWeight":"400"}],"display-lg-mobile":["38px",{"lineHeight":"42px","letterSpacing":"-0.02em","fontWeight":"800"}],"label-lg":["14px",{"lineHeight":"18px","letterSpacing":"0.02em","fontWeight":"600"}],"display-md":["42px",{"lineHeight":"46px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-sm":["20px",{"lineHeight":"26px","fontWeight":"600"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-lg":["32px",{"lineHeight":"38px","letterSpacing":"-0.01em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.06em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"30px","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"600"}],"display-md-mobile":["32px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"display-lg":["56px",{"lineHeight":"60px","letterSpacing":"-0.03em","fontWeight":"800"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed relative"><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Chimera · Espacio cultural y café. No es el sitio oficial.</div><header class="fixed top-0 left-0 w-full z-50 bg-surface/90 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between"><a class="flex items-center gap-2 group" data-path="inicio" href="#"><span class="font-display-md text-display-md text-on-surface tracking-tighter uppercase font-bold group-hover:text-primary transition-colors">Chimera</span><span class="hidden sm:inline-block font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant bg-surface-container px-2 py-0.5 rounded">Villa Crespo</span></a><nav class="hidden xl:flex items-center gap-6" data-active-classes="text-primary font-bold"><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="que-es" href="#que-es">Qué es</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="agenda-talleres" href="#agenda-talleres">Agenda &amp; Talleres</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="cafe" href="#cafe">Café</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="propone-tu-muestra" href="#propone-tu-muestra">Proponé tu Muestra</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="galeria" href="#galeria">Galería</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="ubicacion" href="#ubicacion">Ubicación</a></nav><div class="flex items-center gap-4"><a class="hidden md:inline-flex items-center justify-center font-label-md text-label-md uppercase tracking-wider px-5 py-2.5 rounded bg-primary text-on-primary hover:bg-primary-container transition-all shadow-[2px_2px_0px_0px_#1d1c16]" href="https://wa.me/5491141774554" rel="noopener noreferrer" target="_blank">Escribinos por WhatsApp</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full overflow-x-hidden selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- ========================================== -->
+<!-- 1. HERO SECTION: EDITORIAL COLLAGE         -->
+<!-- ========================================== -->
+<section class="relative w-full px-6 lg:px-12 py-12 lg:py-20 max-w-7xl mx-auto">
+<!-- Hybrid Chimera Background Accent Graphic (Subtle Vector Line-Art) -->
+<div class="absolute right-4 top-10 pointer-events-none opacity-10 select-none hidden lg:block -z-10">
+<svg class="text-on-surface" fill="none" height="420" viewbox="0 0 200 200" width="420">
+<path d="M40 160 C 40 80, 110 50, 160 40 C 130 90, 140 140, 100 160 C 70 175, 45 170, 40 160 Z" stroke="currentColor" stroke-dasharray="4 3" stroke-width="1.5"></path>
+<path d="M70 70 Q 110 30, 150 70 T 90 130" stroke="currentColor" stroke-width="1.5"></path>
+<circle cx="130" cy="65" fill="currentColor" r="5"></circle>
+<path d="M120 45 C 135 25, 165 20, 175 45 C 160 55, 140 50, 120 45 Z" stroke="currentColor" stroke-width="1"></path>
+<path d="M30 110 Q 55 120, 75 105" stroke="currentColor" stroke-width="1.5"></path>
+</svg>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+<!-- Left Column: Editorial Content -->
+<div class="lg:col-span-7 flex flex-col gap-6">
+<!-- Overline Tag & Rating Pill -->
+<div class="flex flex-wrap items-center gap-3">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 bg-surface-container text-on-surface font-label-sm text-label-sm uppercase tracking-widest rounded-lg shadow-sm">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+            Espacio cultural · Villa Crespo
+          </span>
+<span class="inline-flex items-center gap-1 px-3 py-1 bg-surface-container-high text-tertiary font-label-sm text-label-sm uppercase tracking-wider rounded-lg">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed-dim" style="font-variation-settings: 'FILL' 1;">star</span>
+<strong>4,9</strong> en Google (190+ reseñas)
+          </span>
+</div>
+<!-- Main Display Headline -->
+<h1 class="font-display-lg text-display-md lg:text-display-lg text-on-surface uppercase tracking-tight">
+          Arte, café <span class="italic text-primary">&amp;</span> encuentros en Villa Crespo
+        </h1>
+<!-- Manifesto Subtitle -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl leading-relaxed">
+          Un refugio para desacelerar, agarrar un pincel o un cuaderno, descubrir muestras de artistas independientes y compartir un café entre charlas y libros.
+        </p>
+<!-- CTAs -->
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider shadow-[3px_3px_0px_0px_#1d1c16] hover:translate-x-0.5 hover:translate-y-0.5 transition-all" href="#agenda-talleres">
+<span class="material-symbols-outlined text-[18px]">brush</span>
+            Ver agenda de talleres
+          </a>
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-surface-container text-on-surface hover:bg-secondary-container hover:text-on-secondary-container font-label-md text-label-md uppercase tracking-wider shadow-[3px_3px_0px_0px_#1d1c16] hover:translate-x-0.5 hover:translate-y-0.5 transition-all" href="https://wa.me/5491141774554" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+            Escribinos por WhatsApp
+          </a>
+</div>
+<!-- Micro status ribbon -->
+<div class="flex items-center gap-3 pt-3 text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+<span>Abierto hoy · Lun a Vie hasta 21:00 hs · Sáb hasta 00:00 hs</span>
+<span class="text-outline-variant">/</span>
+<span>Tres Arroyos 402</span>
+</div>
+</div>
+<!-- Right Column: Asymmetric Collage (Paper / Tape Stacking) -->
+<div class="lg:col-span-5 relative flex items-center justify-center min-h-[460px] lg:min-h-[520px]">
+<!-- Background Layer: Main Workshop Photo -->
+<div class="relative w-72 sm:w-80 h-96 bg-surface-container-high rounded-xl overflow-hidden shadow-[6px_6px_0px_0px_#1d1c16] transform -rotate-2 hover:rotate-0 transition-transform duration-300">
+<img alt="Taller de pintura y acuarela en Chimera" class="w-full h-full object-cover" src="img/281fb70a4243d0a9.jpg"/>
+<!-- Artsy Paper Annotation -->
+<div class="absolute bottom-3 left-3 bg-surface text-on-surface font-label-sm text-label-sm uppercase tracking-widest px-2.5 py-1 rounded shadow-md">
+            Taller de óleo en vivo
+          </div>
+</div>
+<!-- Overlapping Card: Coffee & Sketchbook with Paperclip/Tape Vibe -->
+<div class="absolute -bottom-6 -left-2 sm:left-2 w-52 sm:w-60 h-64 bg-surface-container-low rounded-xl overflow-hidden shadow-[5px_5px_0px_0px_#1d1c16] transform rotate-3 hover:rotate-1 transition-transform duration-300 z-10">
+<img alt="Café de especialidad y cuaderno de bocetos" class="w-full h-full object-cover" src="img/6c9c9e0dfe59a982.jpg"/>
+<!-- Tape motif -->
+<div class="absolute -top-3 left-1/2 -translate-x-1/2 w-16 h-5 bg-tertiary-fixed-dim/80 backdrop-blur-sm -rotate-6 shadow-xs"></div>
+<div class="absolute bottom-3 right-3 bg-surface-container-lowest text-on-surface font-label-sm text-label-sm uppercase tracking-widest px-2 py-0.5 rounded shadow">
+            Café &amp; bocetos
+          </div>
+</div>
+<!-- Floating Badge Stamp -->
+<div class="absolute -top-4 -right-2 sm:right-6 w-24 h-24 rounded-full bg-secondary text-on-secondary flex flex-col items-center justify-center text-center p-2 shadow-[3px_3px_0px_0px_#1d1c16] rotate-12 z-20">
+<span class="font-display-md text-headline-sm font-black leading-none">100%</span>
+<span class="font-label-sm text-[10px] uppercase tracking-tighter leading-tight mt-1">Independiente &amp; Barrial</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 2. QUÉ ES CHIMERA (MANIFESTO & PILARES)     -->
+<!-- ========================================== -->
+<section class="w-full bg-surface-container-low py-16 lg:py-24" id="que-es">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-12">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="max-w-2xl flex flex-col gap-3">
+<span class="font-label-md text-label-md uppercase tracking-widest text-secondary font-bold">Manifiesto &amp; Concepto</span>
+<h2 class="font-headline-lg text-headline-lg lg:text-display-md text-on-surface uppercase tracking-tight">
+            Un punto de cruce entre el taller de arte y el café de barrio
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm">
+          Chimera nació para disolver las barreras entre el espectador y el creador. No somos una galería solemne ni una cafetería de paso: somos una casa abierta en Villa Crespo.
+        </p>
+</div>
+<!-- 4 Pillars Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Pillar 1 -->
+<div class="bg-surface p-6 rounded-xl shadow-[4px_4px_0px_0px_#1d1c16] flex flex-col justify-between group hover:-translate-y-1 transition-transform duration-200">
+<div class="flex flex-col gap-4">
+<div class="w-12 h-12 rounded-lg bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">palette</span>
+</div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">01 / Formación</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Talleres para todos los niveles</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Grupos reducidos de cerámica, acuarela, dibujo botánico y collage analógico. Materiales incluidos o guía desde cero para animarte sin presiones.
+            </p>
+</div>
+<div class="pt-6">
+<a class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold inline-flex items-center gap-1 group-hover:gap-2 transition-all" href="#agenda-talleres">
+              Explorar clases <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Pillar 2 -->
+<div class="bg-surface p-6 rounded-xl shadow-[4px_4px_0px_0px_#1d1c16] flex flex-col justify-between group hover:-translate-y-1 transition-transform duration-200">
+<div class="flex flex-col gap-4">
+<div class="w-12 h-12 rounded-lg bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[24px]">gallery_thumbnail</span>
+</div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">02 / Espacio expositivo</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Galería viva y accesible</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Muestras rotativas bimestrales de ilustración, pintura y fotografía de creadores emergentes. Obras a precios accesibles para coleccionar arte real.
+            </p>
+</div>
+<div class="pt-6">
+<a class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold inline-flex items-center gap-1 group-hover:gap-2 transition-all" href="#propone-tu-muestra">
+              Proponé obra <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Pillar 3 -->
+<div class="bg-surface p-6 rounded-xl shadow-[4px_4px_0px_0px_#1d1c16] flex flex-col justify-between group hover:-translate-y-1 transition-transform duration-200">
+<div class="flex flex-col gap-4">
+<div class="w-12 h-12 rounded-lg bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[24px]">local_cafe</span>
+</div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-tertiary font-bold">03 / Barra de origen</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Café para leer y bocetar</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Granos de especialidad tostados en CABA, pastelería casera y mesadas amplias de madera con enchufes, buena luz natural y silencio matutino.
+            </p>
+</div>
+<div class="pt-6">
+<a class="font-label-sm text-label-sm uppercase tracking-wider text-tertiary font-bold inline-flex items-center gap-1 group-hover:gap-2 transition-all" href="#cafe">
+              Ver la carta <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Pillar 4 -->
+<div class="bg-surface p-6 rounded-xl shadow-[4px_4px_0px_0px_#1d1c16] flex flex-col justify-between group hover:-translate-y-1 transition-transform duration-200">
+<div class="flex flex-col gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-variant flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[24px]">music_note</span>
+</div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant font-bold">04 / Comunidad</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Encuentros y música íntima</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Veladas acústicas, lecturas de poesía, ferias gráficas y presentaciones de fanzines los fines de semana al calor de un vino o una infusión.
+            </p>
+</div>
+<div class="pt-6">
+<a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-bold inline-flex items-center gap-1 group-hover:gap-2 transition-all" href="https://wa.me/5491141774554" rel="noopener noreferrer" target="_blank">
+              Consultar fechas <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 3. SIGNATURE: AGENDA & TALLERES + FILTROS -->
+<!-- ========================================== -->
+<section class="w-full py-16 lg:py-24 max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-10" id="agenda-talleres">
+<!-- Header with disclaimer badge -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm uppercase tracking-wider rounded">
+            Programación semanal
+          </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">
+            · Agenda orientativa
+          </span>
+</div>
+<h2 class="font-headline-lg text-headline-lg lg:text-display-md text-on-surface uppercase tracking-tight">
+          Talleres, clínicas &amp; actividades
+        </h2>
+</div>
+<!-- Category Filter Tabs -->
+<div class="flex flex-wrap gap-2" id="workshop-filter-container">
+<button class="workshop-filter-btn active-filter px-4 py-2 rounded-lg font-label-sm text-label-sm uppercase tracking-wider bg-primary text-on-primary shadow-[2px_2px_0px_0px_#1d1c16] transition-all" data-filter="all" type="button">
+          Todos
+        </button>
+<button class="workshop-filter-btn px-4 py-2 rounded-lg font-label-sm text-label-sm uppercase tracking-wider bg-surface-container text-on-surface hover:bg-surface-container-high shadow-[2px_2px_0px_0px_#1d1c16] transition-all" data-filter="dibujo" type="button">
+          Dibujo &amp; Pintura
+        </button>
+<button class="workshop-filter-btn px-4 py-2 rounded-lg font-label-sm text-label-sm uppercase tracking-wider bg-surface-container text-on-surface hover:bg-surface-container-high shadow-[2px_2px_0px_0px_#1d1c16] transition-all" data-filter="ceramica" type="button">
+          Cerámica
+        </button>
+<button class="workshop-filter-btn px-4 py-2 rounded-lg font-label-sm text-label-sm uppercase tracking-wider bg-surface-container text-on-surface hover:bg-surface-container-high shadow-[2px_2px_0px_0px_#1d1c16] transition-all" data-filter="collage" type="button">
+          Collage &amp; Textil
+        </button>
+<button class="workshop-filter-btn px-4 py-2 rounded-lg font-label-sm text-label-sm uppercase tracking-wider bg-surface-container text-on-surface hover:bg-surface-container-high shadow-[2px_2px_0px_0px_#1d1c16] transition-all" data-filter="muestras" type="button">
+          Muestras &amp; Música
+        </button>
+</div>
+</div>
+<!-- Workshop Cards Grid (Perforated ticket strip feeling) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="workshops-grid">
+<!-- Card 1: Acuarela Botánica -->
+<div class="workshop-card bg-surface-container-lowest p-6 rounded-xl shadow-[4px_4px_0px_0px_#1d1c16] flex flex-col justify-between relative overflow-hidden" data-category="dibujo">
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider bg-primary-fixed text-primary px-2.5 py-0.5 rounded font-bold">
+              Dibujo &amp; Pintura
+            </span>
+<span class="font-label-sm text-label-sm text-secondary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">group</span> Cupos limitados (6)
+            </span>
+</div>
+<div>
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant block mb-1">
+              Lunes · 18:30 a 20:30 hs
+            </span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Acuarela Botánica &amp; Tintas Naturales</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Estudio morfológico de flores y hojas de estación. Trabajo con pigmentos botánicos elaborados artesanalmente en el taller. Incluye block de papel 300g y pinceles.
+          </p>
+</div>
+<div class="mt-6 pt-4 border-t-2 border-dashed border-surface-variant flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Arancel por clase</span>
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">$16.500 <span class="font-label-sm text-label-sm font-normal">ARS</span></span>
+</div>
+<button class="px-4 py-2 rounded bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-wider shadow-[2px_2px_0px_0px_#1d1c16] hover:bg-primary-container transition-all" onclick="selectWorkshop('Acuarela Botánica &amp; Tintas Naturales (Lun 18:30)')" type="button">
+            Inscribirme
+          </button>
+</div>
+</div>
+<!-- Card 2: Modelado Cerámico Manual -->
+<div class="workshop-card bg-surface-container-lowest p-6 rounded-xl shadow-[4px_4px_0px_0px_#1d1c16] flex flex-col justify-between relative overflow-hidden" data-category="ceramica">
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider bg-tertiary-fixed text-tertiary px-2.5 py-0.5 rounded font-bold">
+              Cerámica
+            </span>
+<span class="font-label-sm text-label-sm text-secondary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">group</span> Últimos 3 cupos
+            </span>
+</div>
+<div>
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant block mb-1">
+              Martes · 17:00 a 19:30 hs
+            </span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Modelado Cerámico Manual &amp; Esmaltado</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Técnicas de pellizco, colombines y plancha para tazas utilitarias y piezas escultóricas. Incluye pasta, dos horneadas y esmaltes libres de plomo.
+          </p>
+</div>
+<div class="mt-6 pt-4 border-t-2 border-dashed border-surface-variant flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Arancel por clase</span>
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">$19.500 <span class="font-label-sm text-label-sm font-normal">ARS</span></span>
+</div>
+<button class="px-4 py-2 rounded bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-wider shadow-[2px_2px_0px_0px_#1d1c16] hover:bg-primary-container transition-all" onclick="selectWorkshop('Modelado Cerámico Manual (Mar 17:00)')" type="button">
+            Inscribirme
+          </button>
+</div>
+</div>
+<!-- Card 3: Laboratorio de Collage Analógico -->
+<div class="workshop-card bg-surface-container-lowest p-6 rounded-xl shadow-[4px_4px_0px_0px_#1d1c16] flex flex-col justify-between relative overflow-hidden" data-category="collage">
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider bg-secondary-fixed text-secondary px-2.5 py-0.5 rounded font-bold">
+              Collage &amp; Textil
+            </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">inventory_2</span> Materiales provistos
+            </span>
+</div>
+<div>
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant block mb-1">
+              Jueves · 18:00 a 20:30 hs
+            </span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Laboratorio de Collage Analógico &amp; Fanzine</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Composición visual con archivos gráficos de los años 60 a 90, serigrafía textil sobre papel y autoedición en formato pliego plegado.
+          </p>
+</div>
+<div class="mt-6 pt-4 border-t-2 border-dashed border-surface-variant flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Arancel por clase</span>
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">$14.500 <span class="font-label-sm text-label-sm font-normal">ARS</span></span>
+</div>
+<button class="px-4 py-2 rounded bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-wider shadow-[2px_2px_0px_0px_#1d1c16] hover:bg-primary-container transition-all" onclick="selectWorkshop('Collage Analógico &amp; Fanzine (Jue 18:00)')" type="button">
+            Inscribirme
+          </button>
+</div>
+</div>
+<!-- Card 4: Dibujo de Modelo Vivo -->
+<div class="workshop-card bg-surface-container-lowest p-6 rounded-xl shadow-[4px_4px_0px_0px_#1d1c16] flex flex-col justify-between relative overflow-hidden" data-category="dibujo">
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider bg-primary-fixed text-primary px-2.5 py-0.5 rounded font-bold">
+              Dibujo &amp; Pintura
+            </span>
+<span class="font-label-sm text-label-sm text-secondary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">local_cafe</span> Incluye café
+            </span>
+</div>
+<div>
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant block mb-1">
+              Sábado · 11:00 a 13:30 hs
+            </span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Sesión Matinal: Croquis &amp; Modelo Vivo</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Poses cortas y prolongadas con luz natural sobre la claraboya del espacio. Espacio para experimentar con carbonilla, sanguina y tintas chinas.
+          </p>
+</div>
+<div class="mt-6 pt-4 border-t-2 border-dashed border-surface-variant flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Arancel por clase</span>
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">$15.000 <span class="font-label-sm text-label-sm font-normal">ARS</span></span>
+</div>
+<button class="px-4 py-2 rounded bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-wider shadow-[2px_2px_0px_0px_#1d1c16] hover:bg-primary-container transition-all" onclick="selectWorkshop('Croquis &amp; Modelo Vivo (Sáb 11:00)')" type="button">
+            Inscribirme
+          </button>
+</div>
+</div>
+<!-- Card 5: Bordado Contemporáneo -->
+<div class="workshop-card bg-surface-container-lowest p-6 rounded-xl shadow-[4px_4px_0px_0px_#1d1c16] flex flex-col justify-between relative overflow-hidden" data-category="collage">
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider bg-secondary-fixed text-secondary px-2.5 py-0.5 rounded font-bold">
+              Collage &amp; Textil
+            </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check</span> Principiantes
+            </span>
+</div>
+<div>
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant block mb-1">
+              Sábado · 16:00 a 18:30 hs
+            </span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Bordado Experimental sobre Lienzo</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Puntadas clásicas combinadas con pedrería, hilos de algodón teñidos con yerba mate y té negro. Te llevás tu bastidor terminado.
+          </p>
+</div>
+<div class="mt-6 pt-4 border-t-2 border-dashed border-surface-variant flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Arancel por clase</span>
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">$17.000 <span class="font-label-sm text-label-sm font-normal">ARS</span></span>
+</div>
+<button class="px-4 py-2 rounded bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-wider shadow-[2px_2px_0px_0px_#1d1c16] hover:bg-primary-container transition-all" onclick="selectWorkshop('Bordado Experimental (Sáb 16:00)')" type="button">
+            Inscribirme
+          </button>
+</div>
+</div>
+<!-- Card 6: Noche Acústica & Poesía -->
+<div class="workshop-card bg-surface-container-lowest p-6 rounded-xl shadow-[4px_4px_0px_0px_#1d1c16] flex flex-col justify-between relative overflow-hidden" data-category="muestras">
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider bg-surface-variant text-on-surface px-2.5 py-0.5 rounded font-bold">
+              Muestras &amp; Música
+            </span>
+<span class="font-label-sm text-label-sm text-secondary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">wine_bar</span> Barra abierta
+            </span>
+</div>
+<div>
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant block mb-1">
+              Sábado · 19:30 a 21:30 hs
+            </span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Ciclo Chimera Acústico + Lecturas</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Canciones desenchufadas, lectura de poemas en voz alta y copa de bienvenida. Un espacio distendido para cerrar la semana entre amigos y artistas.
+          </p>
+</div>
+<div class="mt-6 pt-4 border-t-2 border-dashed border-surface-variant flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Bono contribución</span>
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">$6.500 <span class="font-label-sm text-label-sm font-normal">ARS</span></span>
+</div>
+<button class="px-4 py-2 rounded bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-wider shadow-[2px_2px_0px_0px_#1d1c16] hover:bg-primary-container transition-all" onclick="selectWorkshop('Ciclo Chimera Acústico (Sáb 19:30)')" type="button">
+            Reservar lugar
+          </button>
+</div>
+</div>
+</div>
+<!-- Mini Formulario de Inscripción Dinámico -->
+<div class="w-full bg-surface-container p-8 lg:p-10 rounded-2xl shadow-[4px_4px_0px_0px_#1d1c16] mt-6" id="formulario-inscripcion">
+<div class="max-w-3xl flex flex-col gap-6">
+<div class="flex flex-col gap-2">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Reserva directa</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Completá tus datos y envialos por WhatsApp</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Te respondemos al toque con la confirmación de cupo y los datos para transferir la seña.
+          </p>
+</div>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-5" id="inscription-form" onsubmit="handleFormSubmit(event)">
+<!-- Nombre y apellido -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-semibold" for="form-name">Tu nombre y apellido</label>
+<input class="px-4 py-3 rounded-lg bg-surface text-on-surface placeholder:text-outline shadow-sm focus:outline-none focus:ring-2 focus:ring-primary font-body-sm text-body-sm" id="form-name" placeholder="Ej: Lucía Morales" required="" type="text"/>
+</div>
+<!-- Taller seleccionado -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-semibold" for="form-workshop">Taller seleccionado</label>
+<select class="px-4 py-3 rounded-lg bg-surface text-on-surface shadow-sm focus:outline-none focus:ring-2 focus:ring-primary font-body-sm text-body-sm" id="form-workshop" required="">
+<option value="Acuarela Botánica &amp; Tintas Naturales (Lun 18:30)">Acuarela Botánica &amp; Tintas Naturales (Lun 18:30)</option>
+<option value="Modelado Cerámico Manual (Mar 17:00)">Modelado Cerámico Manual (Mar 17:00)</option>
+<option value="Collage Analógico &amp; Fanzine (Jue 18:00)">Collage Analógico &amp; Fanzine (Jue 18:00)</option>
+<option value="Croquis &amp; Modelo Vivo (Sáb 11:00)">Croquis &amp; Modelo Vivo (Sáb 11:00)</option>
+<option value="Bordado Experimental (Sáb 16:00)">Bordado Experimental (Sáb 16:00)</option>
+<option value="Ciclo Chimera Acústico (Sáb 19:30)">Ciclo Chimera Acústico (Sáb 19:30)</option>
+<option value="Consulta por otros talleres">Quiero consultar por otras propuestas...</option>
+</select>
+</div>
+<!-- ¿Primera vez? -->
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-semibold">¿Es tu primera vez en Chimera?</span>
+<div class="flex items-center gap-4 h-[48px]">
+<label class="flex items-center gap-2 cursor-pointer font-body-sm text-body-sm">
+<input checked="" class="w-4 h-4 accent-primary" name="first-time" type="radio" value="Sí, primera vez"/>
+<span>Sí, primera vez</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer font-body-sm text-body-sm">
+<input class="w-4 h-4 accent-primary" name="first-time" type="radio" value="Ya fui anteriormente"/>
+<span>Ya fui anteriormente</span>
+</label>
+</div>
+</div>
+<!-- Mensaje o duda breve -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-semibold" for="form-note">Consulta o comentario (opcional)</label>
+<input class="px-4 py-3 rounded-lg bg-surface text-on-surface placeholder:text-outline shadow-sm focus:outline-none focus:ring-2 focus:ring-primary font-body-sm text-body-sm" id="form-note" placeholder="Ej: ¿Hay que llevar materiales propios?" type="text"/>
+</div>
+<!-- Submit CTA -->
+<div class="md:col-span-2 pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-emerald-600">lock</span>
+              Te redirige de inmediato a una conversación con nosotros en WhatsApp.
+            </p>
+<button id="inscribir-wa-btn" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-lg bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider shadow-[3px_3px_0px_0px_#1d1c16] hover:bg-primary-container transition-all" type="submit">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+              Inscribirme por WhatsApp
+            </button>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 4. CARTA DEL CAFÉ & PASTELERÍA             -->
+<!-- ========================================== -->
+<section class="w-full bg-surface-container-high py-16 lg:py-24" id="cafe">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-12">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="max-w-xl flex flex-col gap-3">
+<span class="font-label-md text-label-md uppercase tracking-widest text-tertiary font-bold">Barra de especialidad &amp; cocina</span>
+<h2 class="font-headline-lg text-headline-lg lg:text-display-md text-on-surface uppercase tracking-tight">
+            Carta curada para acompañar la jornada
+          </h2>
+</div>
+<div class="bg-surface px-4 py-3 rounded-lg shadow-sm flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px]">eco</span>
+<span class="font-body-sm text-body-sm text-on-surface">Leche vegetal sin recargo · Granos de pequeños productores</span>
+</div>
+</div>
+<!-- Menu Grid: Split Coffee & Pastry -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+<!-- Coffee Column -->
+<div class="bg-surface p-8 rounded-xl shadow-[4px_4px_0px_0px_#1d1c16] flex flex-col gap-6">
+<div class="flex items-center justify-between pb-3 border-b-2 border-dashed border-surface-variant">
+<span class="font-headline-sm text-headline-sm text-on-surface uppercase font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">coffee</span>
+              Café de Especialidad
+            </span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Tostado local</span>
+</div>
+<div class="flex flex-col gap-5">
+<!-- Item 1 -->
+<div class="flex items-baseline justify-between gap-4">
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-lg font-bold text-on-surface">Flat White</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Doble shot de espresso + leche emulsionada con textura sedosa.</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold text-primary shrink-0">$3.800</span>
+</div>
+<!-- Item 2 -->
+<div class="flex items-baseline justify-between gap-4">
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-lg font-bold text-on-surface">Filtrado V60 de Origen</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Café de Colombia/Etiopía rotativo, extracción pausada en mesa.</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold text-primary shrink-0">$4.200</span>
+</div>
+<!-- Item 3 -->
+<div class="flex items-baseline justify-between gap-4">
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-lg font-bold text-on-surface">Cold Brew de la Casa</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Infusionado en frío por 18 horas con rodaja de naranja fresca.</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold text-primary shrink-0">$4.100</span>
+</div>
+<!-- Item 4 -->
+<div class="flex items-baseline justify-between gap-4">
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-lg font-bold text-on-surface">Espresso Doble</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Intenso, notas a cacao amargo y avellanas tostadas.</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold text-primary shrink-0">$2.900</span>
+</div>
+</div>
+</div>
+<!-- Pastry Column -->
+<div class="bg-surface p-8 rounded-xl shadow-[4px_4px_0px_0px_#1d1c16] flex flex-col gap-6">
+<div class="flex items-center justify-between pb-3 border-b-2 border-dashed border-surface-variant">
+<span class="font-headline-sm text-headline-sm text-on-surface uppercase font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">bakery_dining</span>
+              Pastelería de Horno &amp; Salado
+            </span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Elaboración artesanal</span>
+</div>
+<div class="flex flex-col gap-5">
+<!-- Item 1 -->
+<div class="flex items-baseline justify-between gap-4">
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-lg font-bold text-on-surface">Tarta rústica de manzanas &amp; canela</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Masa quebrada crocante con compota especiada y crumble de almendras.</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold text-secondary shrink-0">$4.600</span>
+</div>
+<!-- Item 2 -->
+<div class="flex items-baseline justify-between gap-4">
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-lg font-bold text-on-surface">Alfajor de nuez y dulce de leche</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Tapas tiernas de nueces tostadas y dulce de leche repostero casero.</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold text-secondary shrink-0">$3.200</span>
+</div>
+<!-- Item 3 -->
+<div class="flex items-baseline justify-between gap-4">
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-lg font-bold text-on-surface">Tostón de masa madre con palta</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Pan campesino tostado, palta pisada, semillas de sésamo tostadas y oliva.</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold text-secondary shrink-0">$7.900</span>
+</div>
+<!-- Item 4 -->
+<div class="flex items-baseline justify-between gap-4">
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-lg font-bold text-on-surface">Chipá de queso calentito (x3)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Horneados en el momento con abundante queso reggianito y sardo.</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold text-secondary shrink-0">$2.400</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Additional Footnote for Saturday Evenings -->
+<div class="p-4 bg-tertiary-fixed/30 rounded-lg flex items-center justify-between flex-wrap gap-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[20px]">wine_bar</span>
+<span class="font-body-sm text-body-sm text-on-surface">
+<strong>Trasnoche de sábados:</strong> Servimos copas de vino orgánico seleccionado de bodegas independientes hasta las 00:00 hs.
+          </span>
+</div>
+<a class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold hover:underline" href="https://wa.me/5491141774554?text=Hola%20Chimera!%20Quiero%20consultar%20por%20la%20carta%20o%20reservar%20mesa" rel="noopener noreferrer" target="_blank">
+          Pedir mesa por WhatsApp →
+        </a>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 5. PROPONÉ TU MUESTRA / ALQUILER ESPACIO   -->
+<!-- ========================================== -->
+<section class="w-full py-16 lg:py-24 max-w-7xl mx-auto px-6 lg:px-12" id="propone-tu-muestra">
+<div class="bg-surface-container-low rounded-2xl p-8 lg:p-14 shadow-[6px_6px_0px_0px_#1d1c16] grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<div class="lg:col-span-7 flex flex-col gap-5">
+<span class="font-label-md text-label-md uppercase tracking-widest text-secondary font-bold">Convocatoria abierta &amp; Eventos</span>
+<h2 class="font-headline-lg text-headline-lg lg:text-display-md text-on-surface uppercase tracking-tight">
+          ¿Sos artista o querés dictar un taller?
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+          Nuestras paredes y mesas están pensadas para circular arte vivo. Recibimos propuestas expositivas de creadores de todas las disciplinas, lanzamientos de libros independientes y talleres privados.
+        </p>
+<!-- Technical specs chips -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+<div class="flex items-center gap-2 text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">done</span>
+            Rieles de iluminación cálida focalizada
+          </div>
+<div class="flex items-center gap-2 text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">done</span>
+            Paredes aptas para colgado profesional
+          </div>
+<div class="flex items-center gap-2 text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">done</span>
+            Capacidad para hasta 35 personas
+          </div>
+<div class="flex items-center gap-2 text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">done</span>
+            Servicio de cafetería y vajilla disponible
+          </div>
+</div>
+<div class="pt-4">
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-secondary text-on-secondary font-label-md text-label-md uppercase tracking-wider shadow-[3px_3px_0px_0px_#1d1c16] hover:translate-x-0.5 hover:translate-y-0.5 transition-all" href="https://wa.me/5491141774554?text=Hola%20Chimera!%20Tengo%20un%20proyecto%20o%20quiero%20proponer%20una%20muestra%20en%20el%20espacio" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+            Conversar con el equipo
+          </a>
+</div>
+</div>
+<!-- Right image highlight -->
+<div class="lg:col-span-5 relative">
+<div class="w-full h-80 rounded-xl overflow-hidden shadow-[4px_4px_0px_0px_#1d1c16]">
+<img alt="Muro de galería de Chimera con cuadros y grabados" class="w-full h-full object-cover" src="img/0f225fe5d53ad7a6.jpg"/>
+</div>
+<div class="absolute -bottom-4 -right-2 bg-surface text-on-surface px-4 py-2 rounded-lg shadow-md font-label-sm text-label-sm uppercase tracking-wider">
+          Muestras bimestrales
+        </div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 6. GALERÍA VISUAL: MOMENTOS EN CHIMERA     -->
+<!-- ========================================== -->
+<section class="w-full bg-surface-container py-16 lg:py-24" id="galeria">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-10">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="flex flex-col gap-2">
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary font-bold">Registro fotográfico</span>
+<h2 class="font-headline-lg text-headline-lg lg:text-display-md text-on-surface uppercase tracking-tight">
+            Momentos en Chimera
+          </h2>
+</div>
+<a class="inline-flex items-center gap-1.5 font-label-md text-label-md uppercase tracking-wider text-on-surface hover:text-primary transition-colors" href="https://instagram.com/chimera.arte" rel="noopener noreferrer" target="_blank">
+<span>Seguinos en Instagram @chimera.arte</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</div>
+<!-- Masonry-like Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Photo 1: Big Workshop -->
+<div class="md:col-span-7 h-80 lg:h-96 rounded-xl overflow-hidden shadow-[4px_4px_0px_0px_#1d1c16] relative group">
+<img alt="Alumnos en el taller de pintura compartiendo pinceles y colores" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="img/281fb70a4243d0a9.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<span class="text-surface font-label-md text-label-md uppercase tracking-wider">Clase abierta de pintura y acuarela</span>
+</div>
+</div>
+<!-- Photo 2: Gallery wall -->
+<div class="md:col-span-5 h-80 lg:h-96 rounded-xl overflow-hidden shadow-[4px_4px_0px_0px_#1d1c16] relative group">
+<img alt="Paredes de la galería con cuadros y grabados iluminados" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="img/0f225fe5d53ad7a6.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<span class="text-surface font-label-md text-label-md uppercase tracking-wider">Muro de muestras y venta de obra</span>
+</div>
+</div>
+<!-- Photo 3: Coffee and Notebook -->
+<div class="md:col-span-5 h-80 lg:h-96 rounded-xl overflow-hidden shadow-[4px_4px_0px_0px_#1d1c16] relative group">
+<img alt="Taza de flat white con latte art y libreta con bocetos botánicos" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="img/6c9c9e0dfe59a982.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<span class="text-surface font-label-md text-label-md uppercase tracking-wider">Rincón de dibujo y café de autor</span>
+</div>
+</div>
+<!-- Photo 4: Night / Acoustic Live -->
+<div class="md:col-span-7 h-80 lg:h-96 rounded-xl overflow-hidden shadow-[4px_4px_0px_0px_#1d1c16] relative group">
+<img alt="Velada íntima con música acústica y gente disfrutando una copa" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="img/219d4f71dc558217.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<span class="text-surface font-label-md text-label-md uppercase tracking-wider">Encuentros y eventos</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 7. RESEÑAS DE LA COMUNIDAD                -->
+<!-- ========================================== -->
+<section class="w-full py-16 lg:py-24 max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-10">
+<div class="flex flex-col items-center text-center gap-3">
+<div class="flex items-center gap-1 text-tertiary-fixed-dim">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg lg:text-display-md text-on-surface uppercase tracking-tight">
+        4,9 en Google · La voz de la comunidad
+      </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-lg">
+        Más de 190 opiniones de talleristas, vecinos del barrio y artistas que eligen Chimera semana tras semana.
+      </p>
+</div>
+<!-- Review Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
+<!-- Review 1 -->
+<div class="bg-surface-container-low p-6 rounded-xl shadow-[4px_4px_0px_0px_#1d1c16] flex flex-col justify-between">
+<div class="flex flex-col gap-3">
+<div class="flex text-tertiary-fixed-dim">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic">
+            «Empecé el taller de cerámica sin saber nada de arcilla y la paciencia de los profes es increíble. El café de especialidad que te sirven mientras trabajás es de primer nivel. Un oasis en Villa Crespo.»
+          </p>
+</div>
+<div class="pt-6 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center font-bold text-primary font-label-md text-label-md">
+            MF
+          </div>
+<div>
+<span class="font-headline-sm text-body-md font-bold text-on-surface block">Martina Ferreyra</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Alumna de Cerámica · Reseña de Google</span>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-surface-container-low p-6 rounded-xl shadow-[4px_4px_0px_0px_#1d1c16] flex flex-col justify-between">
+<div class="flex flex-col gap-3">
+<div class="flex text-tertiary-fixed-dim">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic">
+            «El ambiente es insuperable. Voy seguido por las mañanas a leer y dibujar en las mesas grandes con un flat white y una porción de tarta de manzana. Hay silencio, buena música y mucha calidez humana.»
+          </p>
+</div>
+<div class="pt-6 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center font-bold text-secondary font-label-md text-label-md">
+            JS
+          </div>
+<div>
+<span class="font-headline-sm text-body-md font-bold text-on-surface block">Joaquín Santillán</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Ilustrador y vecino · Reseña de Google</span>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="bg-surface-container-low p-6 rounded-xl shadow-[4px_4px_0px_0px_#1d1c16] flex flex-col justify-between">
+<div class="flex flex-col gap-3">
+<div class="flex text-tertiary-fixed-dim">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic">
+            «Tuvimos la oportunidad de hacer una muestra colectiva en sus muros y el trato del espacio fue impecable: iluminación profesional, difusión y una inauguración con copa en mano hermosa.»
+          </p>
+</div>
+<div class="pt-6 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center font-bold text-tertiary font-label-md text-label-md">
+            CG
+          </div>
+<div>
+<span class="font-headline-sm text-body-md font-bold text-on-surface block">Camila Grigera</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Artista expositora · Reseña de Google</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 8. VISITANOS EN VILLA CRESPO (UBICACIÓN)   -->
+<!-- ========================================== -->
+<section class="w-full bg-surface-container-high py-16 lg:py-24" id="ubicacion">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-10">
+<div class="flex flex-col gap-2">
+<span class="font-label-md text-label-md uppercase tracking-widest text-secondary font-bold">Cómo llegar &amp; Horarios</span>
+<h2 class="font-headline-lg text-headline-lg lg:text-display-md text-on-surface uppercase tracking-tight">
+          Te esperamos en Villa Crespo
+        </h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+<!-- Info Column -->
+<div class="lg:col-span-5 bg-surface p-8 rounded-xl shadow-[4px_4px_0px_0px_#1d1c16] flex flex-col justify-between gap-6">
+<div class="flex flex-col gap-5">
+<!-- Address -->
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[24px] mt-0.5">location_on</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Dirección</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Tres Arroyos 402</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant"> Villa Crespo, CABA</span>
+</div>
+</div>
+<!-- Hours -->
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[24px] mt-0.5">schedule</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Horarios de apertura</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold">Lunes a Viernes: 10:00 a 21:00 hs</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold">Sábados: 10:00 a 00:00 hs</span>
+<span class="font-body-sm text-body-sm text-secondary mt-1">Domingos cerrado por descanso y montaje de muestras.</span>
+</div>
+</div>
+<!-- Public transit -->
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[24px] mt-0.5">directions_subway</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Transporte cercano</span>
+<span class="font-body-sm text-body-sm text-on-surface">A 4 cuadras de Av. Corrientes y Estación Malabia (Subte B).</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Líneas de colectivo: 19, 24, 71, 109, 110, 141.</span>
+</div>
+</div>
+</div>
+<!-- CTAs -->
+<div class="flex flex-col sm:flex-row gap-3 pt-4 border-t-2 border-dashed border-surface-variant">
+<a class="flex-1 inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded bg-on-surface text-surface font-label-md text-label-md uppercase tracking-wider shadow-[2px_2px_0px_0px_#1d1c16] hover:bg-primary transition-all" href="https://www.google.com/maps/search/?api=1&amp;query=Chimera%20Tres%20Arroyos%20402" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">map</span>
+              Cómo llegar
+            </a>
+<a class="flex-1 inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider shadow-[2px_2px_0px_0px_#1d1c16] hover:bg-primary-container transition-all" href="https://wa.me/5491141774554" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+              WhatsApp
+            </a>
+</div>
+</div>
+<!-- Stylized Visual Map Representation -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-xl shadow-[4px_4px_0px_0px_#1d1c16] p-6 flex flex-col justify-between relative overflow-hidden min-h-[380px]">
+<!-- Vector Map Scheme -->
+<div class="relative w-full h-full flex items-center justify-center py-6">
+<svg class="w-full h-64 text-outline-variant" fill="none" viewbox="0 0 600 320">
+<!-- Street lines -->
+<line stroke="currentColor" stroke-linecap="round" stroke-width="8" x1="50" x2="550" y1="160" y2="160"></line>
+<line stroke="currentColor" stroke-linecap="round" stroke-width="8" x1="300" x2="300" y1="30" y2="290"></line>
+<line stroke="currentColor" stroke-dasharray="6 6" stroke-width="4" x1="120" x2="120" y1="30" y2="290"></line>
+<line stroke="currentColor" stroke-dasharray="6 6" stroke-width="4" x1="480" x2="480" y1="30" y2="290"></line>
+<!-- Street labels -->
+<text class="fill-on-surface-variant font-label-sm text-[12px] uppercase tracking-wider" x="320" y="70">Ramírez de Velasco</text>
+<text class="fill-on-surface-variant font-label-sm text-[12px] uppercase tracking-wider" x="70" y="145">Tres Arroyos</text>
+<text class="fill-secondary font-label-sm text-[12px] uppercase tracking-wider" x="490" y="270">Av. Corrientes (Subte B)</text>
+<!-- Central Node: Chimera -->
+<circle class="fill-primary/20 animate-ping" cx="300" cy="160" r="28"></circle>
+<circle class="fill-primary" cx="300" cy="160" r="16"></circle>
+<circle class="fill-on-primary" cx="300" cy="160" r="6"></circle>
+</svg>
+<!-- Map Floating Card Badge -->
+<div class="absolute top-4 left-4 bg-surface text-on-surface p-3 rounded-lg shadow-[2px_2px_0px_0px_#1d1c16] flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center font-bold">
+                C
+              </div>
+<div>
+<span class="font-headline-sm text-body-md font-bold block leading-tight">Chimera</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tres Arroyos 402, Villa Crespo</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-surface-variant flex-wrap gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant">
+              Coordenadas: 34.5985° S, 58.4412° W
+            </span>
+<a class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider hover:underline flex items-center gap-1" href="https://www.google.com/maps/search/?api=1&amp;query=Chimera%20Tres%20Arroyos%20402" rel="noopener noreferrer" target="_blank">
+              Abrir en Google Maps <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Interactive Client-side Scripting -->
+<script>
+  // Workshop Filter Handling
+  document.addEventListener('DOMContentLoaded', () => {
+    const filterButtons = document.querySelectorAll('.workshop-filter-btn');
+    const workshopCards = document.querySelectorAll('.workshop-card');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Toggle active style
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-primary', 'text-on-primary');
+          b.classList.add('bg-surface-container', 'text-on-surface');
+        });
+        btn.classList.remove('bg-surface-container', 'text-on-surface');
+        btn.classList.add('bg-primary', 'text-on-primary');
+
+        const filter = btn.getAttribute('data-filter');
+
+        workshopCards.forEach(card => {
+          const category = card.getAttribute('data-category');
+          if (filter === 'all' || category === filter) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  });
+
+  // Select workshop from card button & smooth scroll to form
+  function selectWorkshop(workshopName) {
+    const select = document.getElementById('form-workshop');
+    if (select) {
+      let optionExists = false;
+      for (let i = 0; i < select.options.length; i++) {
+        if (select.options[i].value === workshopName) {
+          select.selectedIndex = i;
+          optionExists = true;
+          break;
+        }
+      }
+      if (!optionExists) {
+        select.value = workshopName;
+      }
+    }
+
+    const formElement = document.getElementById('formulario-inscripcion');
+    if (formElement) {
+      formElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      // Quick visual feedback highlight
+      formElement.classList.add('ring-2', 'ring-primary');
+      setTimeout(() => {
+        formElement.classList.remove('ring-2', 'ring-primary');
+      }, 1500);
+    }
+  }
+
+  // Handle Form Submission and redirect directly to WhatsApp with pre-filled message
+  function handleFormSubmit(event) {
+    event.preventDefault();
+    const name = document.getElementById('form-name').value.trim();
+    const workshop = document.getElementById('form-workshop').value;
+    const firstTimeChecked = document.querySelector('input[name="first-time"]:checked');
+    const firstTime = firstTimeChecked ? firstTimeChecked.value : 'No especificado';
+    const note = document.getElementById('form-note').value.trim();
+
+    let message = `Hola Chimera! Mi nombre es ${name}. Quiero consultar / inscribirme al taller: "${workshop}". (${firstTime}).`;
+    if (note) {
+      message += ` Consulta: ${note}`;
+    }
+
+    const encodedMessage = encodeURIComponent(message);
+    const whatsappUrl = `https://wa.me/5491141774554?text=${encodedMessage}`;
+
+    window.open(whatsappUrl, '_blank');
+  }
+</script></main><aside class="fixed bottom-6 right-6 z-40"><a aria-label="Chat de WhatsApp" class="flex items-center gap-2 bg-primary text-on-primary px-4 py-3 rounded-full shadow-[3px_3px_0px_0px_#1d1c16] hover:translate-x-0.5 hover:translate-y-0.5 transition-all" href="https://wa.me/5491141774554" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">chat</span><span class="font-label-md text-label-md uppercase tracking-wider hidden sm:inline">WhatsApp</span></a></aside><footer class="w-full bg-surface-container-low"><div class="max-w-7xl mx-auto px-6 lg:px-12 py-16"><div class="grid grid-cols-1 md:grid-cols-12 gap-10"><div class="md:col-span-5 flex flex-col gap-4"><span class="font-display-md text-display-md font-bold uppercase tracking-tight text-on-surface">Chimera</span><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Espacio cultural, editorial independiente y café de especialidad. Un refugio de cruce artístico y pensamiento crítico en el corazón de Villa Crespo.</p></div><div class="md:col-span-4 flex flex-col gap-3"><span class="font-label-md text-label-md uppercase tracking-widest text-secondary font-bold">Visitanos &amp; Horarios</span><p class="font-body-md text-body-md text-on-surface">Tres Arroyos 402, Villa Crespo, CABA</p><p class="font-body-sm text-body-sm text-on-surface-variant">Lun a Vie 10:00 - 21:00 · Sáb 10:00 - 00:00</p></div><div class="md:col-span-3 flex flex-col gap-3"><span class="font-label-md text-label-md uppercase tracking-widest text-primary font-bold">Contacto &amp; Redes</span><p class="font-body-md text-body-md text-on-surface">011 15-4177-4554</p><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors flex items-center gap-1.5" href="https://instagram.com/chimera.arte" rel="noopener noreferrer" target="_blank">@chimera.arte</a></div></div><div class="mt-16 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4"><p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Chimera © 2026. Todos los derechos reservados.</p><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Villa Crespo · Buenos Aires</span></div></div></footer></body></html>
