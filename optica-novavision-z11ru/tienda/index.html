@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"/><meta name="robots" content="noindex, nofollow"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Óptica NovaVisión · Tienda</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{primary:"#00152f","primary-container":"#0f2a4a","primary-fixed":"#d4e3ff",secondary:"#0061a6","secondary-fixed":"#d2e4ff",surface:"#f7fafd","surface-low":"#f1f4f7","surface-mid":"#ebeef1","on-surface":"#181c1e",muted:"#43474e",gold:"#b08b36","gold-soft":"#ffdf9e",ok:"#1b7f4b",err:"#ba1a1a"},fontFamily:{sans:["Manrope","system-ui","sans-serif"]}}}}</script>
+<style>
+html{scroll-behavior:smooth}body{overscroll-behavior:none}
+.ms{font-family:'Material Symbols Outlined';font-weight:normal;font-style:normal;line-height:1;display:inline-block;vertical-align:middle;font-size:20px}
+.chip[aria-pressed=true]{background:#00152f;color:#fff}
+.opt[aria-pressed=true]{background:#0061a6;color:#fff;border-color:#0061a6}
+.swatch[aria-pressed=true]{outline:2px solid #0061a6;outline-offset:2px}
+[hidden]{display:none!important}
+@keyframes spin{to{transform:rotate(360deg)}}.spin{animation:spin 1s linear infinite}
+</style>
+</head>
+<body class="bg-surface font-sans text-on-surface text-[15px]">
+<div style="pointer-events:none;position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de tienda online hecha por Elias para Óptica NovaVisión. Pagos simulados: no se cobra nada.</div>
+
+<header class="fixed top-0 inset-x-0 z-40 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,.05)]">
+  <div class="h-16 max-w-7xl mx-auto px-4 lg:px-10 flex items-center justify-between gap-3">
+    <a href="#" class="font-semibold text-lg tracking-tight text-primary shrink-0">Óptica NovaVisión</a>
+    <nav class="hidden md:flex gap-6 text-[13px] font-semibold text-muted">
+      <a href="#catalogo" data-go="sol" class="hover:text-primary">Anteojos de sol</a>
+      <a href="#catalogo" data-go="receta" class="hover:text-primary">Anteojos de receta</a>
+      <a href="#como-comprar" class="hover:text-primary">Cómo comprar</a>
+      <a href="#faq" class="hover:text-primary">Preguntas</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <button id="open-admin" class="hidden sm:inline-flex items-center gap-1 text-[13px] font-semibold text-primary px-3 py-2 rounded-lg hover:bg-surface-mid"><span class="ms text-[18px]">dashboard</span>Panel del negocio</button>
+      <button id="open-cart" class="relative inline-flex items-center gap-2 bg-secondary text-white text-[13px] font-semibold px-3 py-2 rounded-lg hover:bg-primary-container" aria-label="Abrir carrito">
+        <span class="ms text-[20px]">shopping_bag</span><span class="hidden sm:inline">Carrito</span>
+        <span id="cart-count" class="min-w-5 h-5 px-1 rounded-full bg-gold-soft text-primary text-[11px] font-bold flex items-center justify-center">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="pt-16">
+  <!-- HERO -->
+  <section class="max-w-7xl mx-auto px-4 lg:px-10 py-10 lg:py-16 grid lg:grid-cols-12 gap-8 items-center">
+    <div class="lg:col-span-6 space-y-5">
+      <span class="inline-flex items-center gap-2 bg-surface-low px-3 py-1 rounded-full text-[11px] font-semibold uppercase tracking-wider text-primary"><span class="w-2 h-2 rounded-full bg-secondary"></span>Tienda online · Envíos a todo el país</span>
+      <h1 class="text-4xl lg:text-6xl font-light tracking-tight text-primary leading-tight">Tus anteojos,<br/>sin salir de casa</h1>
+      <p class="text-muted text-base lg:text-lg max-w-xl">Elegí el armazón, configurá tus cristales, subí tu receta y pagá con Mercado Pago. Nosotros los armamos en laboratorio y te los mandamos listos.</p>
+      <div class="flex flex-col sm:flex-row gap-3">
+        <a href="#catalogo" data-go="receta" class="inline-flex justify-center items-center gap-2 bg-secondary text-white font-semibold px-5 py-3 rounded-lg hover:bg-primary-container"><span class="ms">visibility</span>Anteojos de receta</a>
+        <a href="#catalogo" data-go="sol" class="inline-flex justify-center items-center gap-2 bg-white text-primary font-semibold px-5 py-3 rounded-lg shadow-sm hover:bg-surface-mid"><span class="ms text-gold">wb_sunny</span>Anteojos de sol</a>
+      </div>
+      <p class="text-[13px] text-muted flex items-center gap-1"><span class="ms text-[18px] text-gold" style="font-variation-settings:'FILL' 1">star</span><b class="text-primary">5,0 en Google</b> · más de 750 reseñas de clientes</p>
+    </div>
+    <div class="lg:col-span-6 relative">
+      <img src="../img/572de662c2846b17.jpg" alt="Clienta usando anteojos de NovaVisión" class="w-full h-[320px] sm:h-[440px] object-cover rounded-2xl shadow-xl"/>
+    </div>
+  </section>
+
+  <!-- BENEFICIOS -->
+  <section class="bg-primary-container text-white">
+    <div class="max-w-7xl mx-auto px-4 lg:px-10 py-6 grid grid-cols-2 lg:grid-cols-4 gap-4 text-[13px]">
+      <div class="flex items-center gap-3"><span class="ms text-secondary-fixed">local_shipping</span><span><b>Envío gratis</b> desde $150.000</span></div>
+      <div class="flex items-center gap-3"><span class="ms text-secondary-fixed">credit_card</span><span><b>3 cuotas sin interés</b> con Mercado Pago</span></div>
+      <div class="flex items-center gap-3"><span class="ms text-secondary-fixed">savings</span><span><b>10% off</b> pagando por transferencia</span></div>
+      <div class="flex items-center gap-3"><span class="ms text-secondary-fixed">verified_user</span><span><b>Garantía</b> en armazón y cristales</span></div>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO -->
+  <section id="catalogo" class="max-w-7xl mx-auto px-4 lg:px-10 py-12 lg:py-20 scroll-mt-16">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+      <div>
+        <span class="text-[11px] font-semibold uppercase tracking-wider text-secondary">Catálogo</span>
+        <h2 class="text-3xl lg:text-4xl font-light text-primary">Elegí tu armazón</h2>
+      </div>
+      <div class="flex flex-wrap gap-2" role="group" aria-label="Filtrar por categoría">
+        <button class="chip px-4 py-2 rounded-full bg-white text-primary text-[13px] font-semibold shadow-sm" data-cat="todos" aria-pressed="true">Todos</button>
+        <button class="chip px-4 py-2 rounded-full bg-white text-primary text-[13px] font-semibold shadow-sm" data-cat="sol" aria-pressed="false">De sol</button>
+        <button class="chip px-4 py-2 rounded-full bg-white text-primary text-[13px] font-semibold shadow-sm" data-cat="receta" aria-pressed="false">De receta</button>
+      </div>
+    </div>
+    <div id="grid" class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5"></div>
+  </section>
+
+  <!-- CÓMO COMPRAR -->
+  <section id="como-comprar" class="bg-surface-low py-12 lg:py-20 scroll-mt-16">
+    <div class="max-w-7xl mx-auto px-4 lg:px-10">
+      <span class="text-[11px] font-semibold uppercase tracking-wider text-secondary">Así de simple</span>
+      <h2 class="text-3xl lg:text-4xl font-light text-primary mb-8">Cómo comprar tus anteojos de receta</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-white rounded-xl p-5 space-y-2"><span class="text-3xl font-light text-secondary">01</span><h3 class="font-semibold text-primary">Elegí el armazón</h3><p class="text-muted text-sm">Mirá los modelos, colores y medidas.</p></div>
+        <div class="bg-white rounded-xl p-5 space-y-2"><span class="text-3xl font-light text-secondary">02</span><h3 class="font-semibold text-primary">Configurá los cristales</h3><p class="text-muted text-sm">Monofocal, bifocal o multifocal, con los tratamientos que quieras. El precio se actualiza al instante.</p></div>
+        <div class="bg-white rounded-xl p-5 space-y-2"><span class="text-3xl font-light text-secondary">03</span><h3 class="font-semibold text-primary">Subí tu receta y pagá</h3><p class="text-muted text-sm">Foto de la receta o la mandás por WhatsApp. Pagás con Mercado Pago o transferencia.</p></div>
+        <div class="bg-white rounded-xl p-5 space-y-2"><span class="text-3xl font-light text-secondary">04</span><h3 class="font-semibold text-primary">Te llegan listos</h3><p class="text-muted text-sm">Revisamos la receta, los armamos en laboratorio y te avisamos cuando salen.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="max-w-3xl mx-auto px-4 lg:px-10 py-12 lg:py-20 scroll-mt-16">
+    <h2 class="text-3xl font-light text-primary mb-6">Preguntas frecuentes</h2>
+    <div class="space-y-3">
+      <details class="bg-white rounded-xl p-5 shadow-sm"><summary class="font-semibold text-primary cursor-pointer">¿Qué pasa si mi receta no está clara?</summary><p class="text-muted text-sm mt-3">Antes de mandar tus anteojos al laboratorio revisamos la receta. Si falta algún dato te escribimos por WhatsApp.</p></details>
+      <details class="bg-white rounded-xl p-5 shadow-sm"><summary class="font-semibold text-primary cursor-pointer">¿Cuánto tarda el envío?</summary><p class="text-muted text-sm mt-3">Anteojos de sol: 24 a 72 h. De receta: entre 5 y 7 días hábiles, porque se arman a medida.</p></details>
+      <details class="bg-white rounded-xl p-5 shadow-sm"><summary class="font-semibold text-primary cursor-pointer">¿Y si no me queda bien el armazón?</summary><p class="text-muted text-sm mt-3">Tenés 30 días para cambiar los anteojos de sol. Si son de receta, te hacemos el ajuste sin cargo.</p></details>
+    </div>
+    <a href="https://wa.me/5491133607463" target="_blank" rel="noopener noreferrer" class="mt-6 inline-flex items-center gap-2 text-secondary font-semibold"><span class="ms">chat</span>¿Otra duda? Escribinos por WhatsApp</a>
+  </section>
+</main>
+
+<footer class="bg-primary-container text-white py-8 pb-20">
+  <div class="max-w-7xl mx-auto px-4 lg:px-10 flex flex-col md:flex-row justify-between gap-3 text-sm">
+    <p class="font-semibold">Óptica NovaVisión © 2026 · Tienda online</p>
+    <p class="text-primary-fixed">WhatsApp 011 15-3360-7463 · Envíos a todo el país</p>
+  </div>
+</footer>
+
+<!-- Overlay compartido -->
+<div id="overlay" class="fixed inset-0 z-50 bg-black/40" hidden></div>
+
+<!-- MODAL PRODUCTO -->
+<div id="product-modal" role="dialog" aria-modal="true" aria-labelledby="pm-name" class="fixed inset-0 z-50 overflow-y-auto p-0 sm:p-6" hidden>
+  <div class="bg-white sm:rounded-2xl max-w-4xl mx-auto min-h-full sm:min-h-0 shadow-2xl grid md:grid-cols-2">
+    <div class="bg-surface-low p-6 flex flex-col items-center justify-center relative sm:rounded-l-2xl">
+      <button data-close class="absolute top-3 right-3 md:hidden w-10 h-10 rounded-full bg-white flex items-center justify-center" aria-label="Cerrar"><span class="ms">close</span></button>
+      <div id="pm-img" class="w-full max-w-sm"></div>
+      <div id="pm-swatches" class="flex gap-3 mt-4" role="group" aria-label="Color"></div>
+      <p id="pm-color" class="text-[13px] text-muted mt-2"></p>
+    </div>
+    <div class="p-6 pb-20 sm:pb-6 space-y-5">
+      <div class="flex justify-between items-start gap-3">
+        <div><p id="pm-brand" class="text-[11px] font-semibold uppercase tracking-wider text-secondary"></p><h3 id="pm-name" class="text-2xl font-semibold text-primary"></h3></div>
+        <button data-close class="hidden md:flex w-9 h-9 rounded-full hover:bg-surface-mid items-center justify-center" aria-label="Cerrar"><span class="ms">close</span></button>
+      </div>
+      <p id="pm-desc" class="text-muted text-sm"></p>
+      <ul id="pm-specs" class="text-[13px] text-primary grid grid-cols-2 gap-2"></ul>
+
+      <label id="pm-grad-wrap" class="flex items-center gap-3 bg-surface-low p-3 rounded-lg cursor-pointer"><input id="pm-grad" type="checkbox" class="w-4 h-4 accent-secondary"/><span class="text-sm text-primary font-semibold">Los quiero con mi graduación</span></label>
+
+      <div id="pm-lens" class="space-y-4">
+        <div><p class="text-sm font-semibold text-primary mb-2">Tipo de cristal</p><div id="pm-lens-opts" class="grid grid-cols-3 gap-2"></div></div>
+        <div><p class="text-sm font-semibold text-primary mb-2">Tratamientos</p><div id="pm-extras" class="grid grid-cols-2 gap-2"></div></div>
+        <div><p class="text-sm font-semibold text-primary mb-2">Tu receta</p>
+          <div class="grid grid-cols-2 gap-2">
+            <label class="opt border border-surface-mid rounded-lg p-3 text-[13px] font-semibold text-primary cursor-pointer text-center" id="rx-upload-btn" aria-pressed="false"><span class="ms text-[18px]">upload</span> Subir foto<input id="rx-file" type="file" accept="image/*,application/pdf" class="sr-only"/></label>
+            <button type="button" class="opt border border-surface-mid rounded-lg p-3 text-[13px] font-semibold text-primary" id="rx-later" aria-pressed="false"><span class="ms text-[18px]">chat</span> La mando por WhatsApp</button>
+          </div>
+          <p id="rx-status" class="text-[12px] text-muted mt-2">La revisamos antes de mandar los cristales al laboratorio.</p>
+        </div>
+      </div>
+
+      <div class="border-t border-surface-mid pt-4 space-y-3">
+        <div class="flex justify-between items-end">
+          <div><p class="text-[12px] text-muted">Total de este anteojo</p><p id="pm-price" class="text-3xl font-semibold text-primary"></p></div>
+          <p id="pm-cuotas" class="text-[12px] text-ok font-semibold text-right"></p>
+        </div>
+        <p id="pm-stock" class="text-[12px]"></p>
+        <p id="pm-error" class="text-[13px] text-err font-semibold" role="alert"></p>
+        <button id="pm-add" class="w-full inline-flex justify-center items-center gap-2 bg-secondary text-white font-semibold py-3 rounded-lg hover:bg-primary-container disabled:opacity-50"><span class="ms">add_shopping_cart</span>Agregar al carrito</button>
+        <a id="pm-notify" target="_blank" rel="noopener noreferrer" class="w-full inline-flex justify-center items-center gap-2 bg-white border border-secondary text-secondary font-semibold py-3 rounded-lg" hidden><span class="ms">notifications</span>Avisame cuando vuelva a entrar</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CARRITO -->
+<aside id="cart" role="dialog" aria-modal="true" aria-label="Carrito" class="fixed top-0 right-0 bottom-0 z-50 w-full sm:w-[420px] bg-white shadow-2xl flex flex-col" hidden>
+  <div class="flex items-center justify-between p-4 border-b border-surface-mid"><h3 class="text-lg font-semibold text-primary">Tu carrito</h3><button data-close class="w-9 h-9 rounded-full hover:bg-surface-mid flex items-center justify-center" aria-label="Cerrar"><span class="ms">close</span></button></div>
+  <div id="cart-items" class="flex-1 overflow-y-auto p-4 space-y-3"></div>
+  <div id="cart-foot" class="border-t border-surface-mid p-4 pb-16 sm:pb-4 space-y-3">
+    <div class="space-y-2" role="radiogroup" aria-label="Envío">
+      <p class="text-sm font-semibold text-primary">Envío</p>
+      <label class="flex items-center justify-between gap-2 text-sm bg-surface-low p-3 rounded-lg cursor-pointer"><span class="flex items-center gap-2"><input type="radio" name="ship" value="moto" class="accent-secondary" checked/>Moto en CABA (24-48 h)</span><span data-ship-price="moto"></span></label>
+      <label class="flex items-center justify-between gap-2 text-sm bg-surface-low p-3 rounded-lg cursor-pointer"><span class="flex items-center gap-2"><input type="radio" name="ship" value="correo" class="accent-secondary"/>Correo a todo el país</span><span data-ship-price="correo"></span></label>
+    </div>
+    <div class="text-sm space-y-1">
+      <div class="flex justify-between"><span class="text-muted">Subtotal</span><span id="c-sub"></span></div>
+      <div class="flex justify-between"><span class="text-muted">Envío</span><span id="c-ship"></span></div>
+      <div class="flex justify-between text-lg font-semibold text-primary pt-1"><span>Total</span><span id="c-total"></span></div>
+      <p id="c-free" class="text-[12px] text-ok font-semibold"></p>
+    </div>
+    <button id="go-checkout" class="w-full bg-secondary text-white font-semibold py-3 rounded-lg hover:bg-primary-container">Finalizar compra</button>
+  </div>
+</aside>
+
+<!-- CHECKOUT -->
+<div id="checkout" role="dialog" aria-modal="true" aria-label="Finalizar compra" class="fixed inset-0 z-50 overflow-y-auto p-0 sm:p-6" hidden>
+  <div class="bg-white sm:rounded-2xl max-w-2xl mx-auto min-h-full sm:min-h-0 shadow-2xl p-6 pb-20 sm:pb-6">
+    <div id="co-form-view">
+      <div class="flex justify-between items-center mb-5"><h3 class="text-xl font-semibold text-primary">Finalizar compra</h3><button data-close class="w-9 h-9 rounded-full hover:bg-surface-mid flex items-center justify-center" aria-label="Cerrar"><span class="ms">close</span></button></div>
+      <form id="co-form" class="space-y-4" novalidate>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <label class="text-sm text-primary font-semibold">Nombre y apellido<input name="nombre" required autocomplete="name" class="mt-1 w-full border border-surface-mid rounded-lg px-3 py-2 font-normal"/></label>
+          <label class="text-sm text-primary font-semibold">WhatsApp<input name="tel" required type="tel" autocomplete="tel" class="mt-1 w-full border border-surface-mid rounded-lg px-3 py-2 font-normal"/></label>
+          <label class="text-sm text-primary font-semibold sm:col-span-2">Email<input name="email" required type="email" autocomplete="email" class="mt-1 w-full border border-surface-mid rounded-lg px-3 py-2 font-normal"/></label>
+          <label class="text-sm text-primary font-semibold sm:col-span-2">Dirección de envío<input name="dir" required autocomplete="street-address" placeholder="Calle, número, piso, localidad" class="mt-1 w-full border border-surface-mid rounded-lg px-3 py-2 font-normal"/></label>
+        </div>
+        <div class="space-y-2" role="radiogroup" aria-label="Forma de pago">
+          <p class="text-sm font-semibold text-primary">Forma de pago</p>
+          <label class="flex items-center justify-between gap-2 text-sm border border-surface-mid p-3 rounded-lg cursor-pointer"><span class="flex items-center gap-2"><input type="radio" name="pago" value="mp" class="accent-secondary" checked/>Mercado Pago · tarjeta, débito o dinero en cuenta</span><span class="text-ok text-[12px] font-semibold">3 cuotas s/i</span></label>
+          <label class="flex items-center justify-between gap-2 text-sm border border-surface-mid p-3 rounded-lg cursor-pointer"><span class="flex items-center gap-2"><input type="radio" name="pago" value="transf" class="accent-secondary"/>Transferencia bancaria</span><span class="text-ok text-[12px] font-semibold">10% off</span></label>
+        </div>
+        <div id="co-summary" class="bg-surface-low rounded-lg p-4 text-sm space-y-1"></div>
+        <p id="co-error" class="text-[13px] text-err font-semibold" role="alert"></p>
+        <button class="w-full inline-flex justify-center items-center gap-2 bg-secondary text-white font-semibold py-3 rounded-lg hover:bg-primary-container"><span class="ms">lock</span><span id="co-pay-label">Pagar con Mercado Pago</span></button>
+        <p class="text-[12px] text-muted text-center">Demo: el pago es simulado y no se cobra nada.</p>
+      </form>
+    </div>
+    <div id="co-loading" class="py-20 text-center space-y-4" hidden><span class="ms spin text-5xl text-secondary">progress_activity</span><p class="text-primary font-semibold">Procesando el pago…</p></div>
+    <div id="co-done" class="py-10 text-center space-y-4" hidden>
+      <span class="ms text-6xl text-ok" style="font-variation-settings:'FILL' 1">check_circle</span>
+      <h3 class="text-2xl font-semibold text-primary">¡Pedido <span id="co-num"></span> confirmado!</h3>
+      <p class="text-muted max-w-md mx-auto">Te mandamos el detalle por email. Si tu pedido tiene receta, la revisamos y te avisamos por WhatsApp cuando entra al laboratorio.</p>
+      <div class="flex flex-col sm:flex-row gap-3 justify-center pt-2">
+        <button id="co-see-admin" class="inline-flex justify-center items-center gap-2 bg-primary text-white font-semibold px-5 py-3 rounded-lg"><span class="ms">dashboard</span>Ver cómo le llega a la óptica</button>
+        <button data-close class="px-5 py-3 rounded-lg font-semibold text-primary hover:bg-surface-mid">Seguir mirando</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PANEL DEL NEGOCIO -->
+<div id="admin" role="dialog" aria-modal="true" aria-label="Panel del negocio" class="fixed inset-0 z-50 overflow-y-auto p-0 sm:p-6" hidden>
+  <div class="bg-surface sm:rounded-2xl max-w-5xl mx-auto min-h-full sm:min-h-0 shadow-2xl">
+    <div class="bg-primary text-white p-5 sm:rounded-t-2xl flex justify-between items-center gap-3">
+      <div><p class="text-[11px] uppercase tracking-wider text-primary-fixed font-semibold">Panel del negocio · vista de la óptica</p><h3 class="text-xl font-semibold">NovaVisión · Administración</h3></div>
+      <button data-close class="w-9 h-9 rounded-full hover:bg-white/10 flex items-center justify-center" aria-label="Cerrar"><span class="ms">close</span></button>
+    </div>
+    <div class="p-5 space-y-5">
+      <div id="ad-stats" class="grid grid-cols-3 gap-3"></div>
+      <div class="flex gap-2" role="tablist">
+        <button class="chip px-4 py-2 rounded-full bg-white text-primary text-[13px] font-semibold shadow-sm" data-tab="pedidos" aria-pressed="true">Pedidos</button>
+        <button class="chip px-4 py-2 rounded-full bg-white text-primary text-[13px] font-semibold shadow-sm" data-tab="productos" aria-pressed="false">Productos, precios y stock</button>
+      </div>
+      <div id="ad-pedidos" class="space-y-3"></div>
+      <div id="ad-productos" class="bg-white rounded-xl shadow-sm overflow-x-auto" hidden></div>
+      <p class="text-[12px] text-muted">Los cambios de precio y stock se ven al instante en la tienda. <button id="ad-reset" class="underline">Reiniciar demo</button></p>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  const WA = '5491133607463';
+  const ars = n => '$' + Math.round(n).toLocaleString('es-AR');
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const $ = id => document.getElementById(id);
+
+  // Precios de ejemplo: se reemplazan por los de la óptica.
+  const LENSES = [{n:'Monofocal',p:0},{n:'Bifocal',p:45000},{n:'Multifocal',p:95000}];
+  const EXTRAS = [{n:'Antirreflex',p:18000},{n:'Filtro luz azul',p:22000},{n:'Fotocromático',p:38000},{n:'Alto índice (más finos)',p:32000}];
+  const SUN_GRAD = 40000; // cristales de sol graduados
+  const SHIP = {moto:4500, correo:7900}, FREE_FROM = 150000;
+
+  const SEED_PRODUCTS = [
+    {id:'lisboa',cat:'sol',name:'Lisboa',brand:'Colección Sol',shape:'aviator',price:89900,stock:6,visible:true,desc:'Aviador clásico de metal liviano con cristales polarizados que cortan el reflejo del agua y del asfalto.',specs:['Polarizado','UV400','Metal','Calibre 58'],colors:[{n:'Dorado',f:'#b8913a',l:'#3f5d3a'},{n:'Plateado',f:'#9aa3ad',l:'#3b4250'}]},
+    {id:'tulum',cat:'sol',name:'Tulum',brand:'Colección Sol',shape:'wayfarer',price:74900,stock:2,visible:true,desc:'El formato que le queda bien a casi todos. Acetato firme y cristales grises que no alteran los colores.',specs:['UV400','Acetato','Unisex','Calibre 52'],colors:[{n:'Negro',f:'#1d1d1f',l:'#2e3238'},{n:'Carey',f:'#7a4a24',l:'#4a3a2a'}]},
+    {id:'niza',cat:'sol',name:'Niza',brand:'Colección Sol',shape:'cateye',price:82500,stock:4,visible:true,desc:'Cat-eye suave con cristales degradé marrón. Elegante para el día a día.',specs:['UV400','Degradé','Acetato','Calibre 54'],colors:[{n:'Negro',f:'#1d1d1f',l:'#5a3f2c'},{n:'Nude',f:'#c9a08c',l:'#6b4a35'}]},
+    {id:'bruma',cat:'sol',name:'Bruma',brand:'Colección Sol',shape:'round',price:69900,stock:0,visible:true,desc:'Redondo de metal fino con cristales verde oscuro, estilo retro.',specs:['UV400','Metal','Retro','Calibre 50'],colors:[{n:'Dorado',f:'#b8913a',l:'#2f4a35'}]},
+    {id:'palermo',cat:'receta',name:'Palermo',brand:'Colección Receta',shape:'rect',price:64900,stock:8,visible:true,desc:'Rectangular de acetato, sobrio y resistente. Ideal para graduaciones altas.',specs:['Acetato','Bisagra flex','Calibre 53','Puente 18'],colors:[{n:'Negro',f:'#1d1d1f'},{n:'Carey',f:'#7a4a24'},{n:'Cristal',f:'#b9c3cc'}]},
+    {id:'lucca',cat:'receta',name:'Lucca',brand:'Colección Receta',shape:'round',price:92000,stock:3,visible:true,desc:'Titanio ultraliviano: casi no se siente puesto. Redondo y con plaquetas regulables.',specs:['Titanio','12 gramos','Calibre 49','Plaquetas'],colors:[{n:'Dorado',f:'#b8913a'},{n:'Plateado',f:'#9aa3ad'}]},
+    {id:'aurora',cat:'receta',name:'Aurora',brand:'Colección Receta',shape:'cateye',price:71500,stock:5,visible:true,desc:'Cat-eye delicado en acetato pulido. Levanta la mirada sin ser exagerado.',specs:['Acetato','Bisagra flex','Calibre 52','Puente 17'],colors:[{n:'Carey',f:'#7a4a24'},{n:'Bordó',f:'#6d1f2e'}]},
+    {id:'oslo',cat:'receta',name:'Oslo',brand:'Colección Receta',shape:'wayfarer',price:58900,stock:10,visible:true,desc:'Formato clásico y liviano, el más elegido para usar todo el día frente a la compu.',specs:['TR90 flexible','Liviano','Calibre 54','Puente 18'],colors:[{n:'Azul',f:'#1f3a6b'},{n:'Negro',f:'#1d1d1f'}]}
+  ];
+  const SEED_ORDERS = [
+    {num:'NV-1041',fecha:'28/11 18:42',cliente:'Sofía L.',items:['Oslo Azul · Monofocal + Antirreflex'],total:85400,envio:'Moto CABA',pago:'Mercado Pago',receta:'Adjunta',estado:'En laboratorio'},
+    {num:'NV-1040',fecha:'27/11 11:05',cliente:'Diego R.',items:['Lisboa Dorado'],total:97800,envio:'Correo · Rosario',pago:'Transferencia',receta:'—',estado:'Enviado'}
+  ];
+  const ESTADOS = ['Nuevo','Receta en revisión','En laboratorio','Enviado','Entregado'];
+
+  // shortcut: el estado vive en localStorage del visitante; en la tienda real va en el backend.
+  let S;
+  function load() { try { S = JSON.parse(localStorage.getItem('nv-tienda')); } catch (e) {} if (!S || !S.products) S = {products: structuredClone(SEED_PRODUCTS), orders: structuredClone(SEED_ORDERS), cart: [], next: 1042}; }
+  function save() { try { localStorage.setItem('nv-tienda', JSON.stringify(S)); } catch (e) {} }
+  load();
+  const prod = id => S.products.find(p => p.id === id);
+
+  // Dibujo del armazón (en la web real van las fotos de cada modelo).
+  const SHAPES = {
+    round: 'M55 12a30 30 0 1 0 .1 0Z',
+    rect: 'M30 18h52q8 0 8 8v30q0 8-8 8H30q-8 0-8-8V26q0-8 8-8Z',
+    wayfarer: 'M18 18h74l-6 38q-2 10-14 10H38q-12 0-15-10Z',
+    cateye: 'M14 16q20 4 44 4h30q4 0 3 6l-4 26q-3 14-18 14H42q-16 0-22-14Z',
+    aviator: 'M22 20q34-8 68 0 4 22-10 38-14 12-32 6-26-10-26-44Z'
+  };
+  function glasses(shape, c, cat) {
+    const lens = c.l || '#cfe3f7', op = c.l ? .85 : .35, d = SHAPES[shape], gid = ('g' + shape + cat + c.f + lens).replace(/\W/g, '');
+    return `<svg viewBox="0 0 200 84" class="w-full h-auto" role="img" aria-label="Armazón ${shape}">
+      <defs><linearGradient id="${gid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${lens}" stop-opacity="${op}"/><stop offset="1" stop-color="${lens}" stop-opacity="${cat === 'sol' ? op * .75 : op * .5}"/></linearGradient></defs>
+      <g fill="url(#${gid})" stroke="${c.f}" stroke-width="6" stroke-linejoin="round">
+        <path d="${d}"/><path d="${d}" transform="translate(200 0) scale(-1 1)"/></g>
+      <path d="M88 30q12-10 24 0" fill="none" stroke="${c.f}" stroke-width="5" stroke-linecap="round"/>
+      ${shape === 'aviator' ? `<path d="M86 19h28" stroke="${c.f}" stroke-width="3"/>` : ''}
+      <path d="M18 24 4 20M182 24l14-4" stroke="${c.f}" stroke-width="5" stroke-linecap="round"/>
+      <path d="M34 28q8-6 18-6" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/></svg>`;
+  }
+  const stockLabel = p => p.stock === 0 ? '<span class="text-err font-semibold">Sin stock</span>' : p.stock <= 3 ? `<span class="text-gold font-semibold">¡Últimas ${p.stock}!</span>` : `<span class="text-ok font-semibold">En stock</span>`;
+
+  // ---------- Catálogo ----------
+  let cat = 'todos';
+  function renderGrid() {
+    $('grid').innerHTML = S.products.filter(p => p.visible && (cat === 'todos' || p.cat === cat)).map(p => `
+      <button class="text-left bg-white rounded-xl shadow-sm hover:shadow-lg transition-shadow overflow-hidden group" data-open="${p.id}">
+        <div class="bg-surface-low p-4 sm:p-6 relative"><span class="absolute top-2 left-2 text-[10px] uppercase font-bold tracking-wider px-2 py-1 rounded-full ${p.cat === 'sol' ? 'bg-gold-soft text-primary' : 'bg-secondary-fixed text-primary'}">${p.cat === 'sol' ? 'Sol' : 'Receta'}</span>
+          <div class="group-hover:scale-105 transition-transform pt-3">${glasses(p.shape, p.colors[0], p.cat)}</div></div>
+        <div class="p-3 sm:p-4 space-y-1">
+          <p class="font-semibold text-primary">${p.name}</p>
+          <p class="text-[12px] text-muted">${p.colors.length} color${p.colors.length > 1 ? 'es' : ''} · ${stockLabel(p)}</p>
+          <p class="text-lg font-semibold text-primary">${ars(p.price)}${p.cat === 'receta' ? '<span class="text-[11px] font-normal text-muted"> armazón</span>' : ''}</p>
+          <p class="text-[11px] text-ok font-semibold">3 cuotas de ${ars(p.price / 3)}</p>
+        </div></button>`).join('') || '<p class="text-muted col-span-full">No hay productos en esta categoría.</p>';
+  }
+  function setCat(c) { cat = c; document.querySelectorAll('[data-cat]').forEach(b => b.setAttribute('aria-pressed', b.dataset.cat === c)); renderGrid(); }
+  document.querySelectorAll('[data-cat]').forEach(b => b.onclick = () => setCat(b.dataset.cat));
+  document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', () => setCat(a.dataset.go)));
+  $('grid').onclick = e => { const b = e.target.closest('[data-open]'); if (b) openProduct(b.dataset.open); };
+
+  // ---------- Paneles ----------
+  let lastFocus;
+  function show(id) { lastFocus = document.activeElement; ['product-modal', 'cart', 'checkout', 'admin'].forEach(x => $(x).hidden = x !== id); $('overlay').hidden = false; document.body.style.overflow = 'hidden'; $(id).querySelector('button,input,a')?.focus(); }
+  function hideAll() { ['product-modal', 'cart', 'checkout', 'admin', 'overlay'].forEach(x => $(x).hidden = true); document.body.style.overflow = ''; lastFocus?.focus(); }
+  document.addEventListener('click', e => { if (e.target.closest('[data-close]') || e.target.id === 'overlay' || ['product-modal', 'checkout', 'admin'].includes(e.target.id)) hideAll(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') hideAll(); });
+
+  // ---------- Producto ----------
+  let cur;
+  function openProduct(id) {
+    const p = prod(id);
+    cur = {p, color: 0, grad: p.cat === 'receta', lens: 0, extras: new Set(p.cat === 'receta' ? [0] : []), rx: null, rxName: ''};
+    $('pm-brand').textContent = p.brand; $('pm-name').textContent = p.name; $('pm-desc').textContent = p.desc;
+    $('pm-specs').innerHTML = p.specs.map(s => `<li class="flex items-center gap-1"><span class="ms text-[16px] text-secondary">check</span>${s}</li>`).join('');
+    $('pm-swatches').innerHTML = p.colors.map((c, i) => `<button class="swatch w-8 h-8 rounded-full border-2 border-white shadow" style="background:${c.f}" data-i="${i}" aria-label="${c.n}" aria-pressed="${i === 0}"></button>`).join('');
+    $('pm-grad-wrap').hidden = p.cat === 'receta'; $('pm-grad').checked = false;
+    $('pm-lens-opts').innerHTML = LENSES.map((l, i) => `<button type="button" class="opt border border-surface-mid rounded-lg p-2 text-[13px] font-semibold text-primary" data-lens="${i}">${l.n}<span class="block text-[11px] font-normal">${l.p ? '+' + ars(l.p) : 'incluido'}</span></button>`).join('');
+    $('pm-extras').innerHTML = EXTRAS.map((x, i) => `<label class="flex items-start gap-2 bg-surface-low p-2 rounded-lg text-[13px] text-primary cursor-pointer"><input type="checkbox" class="accent-secondary mt-1" data-extra="${i}"/><span>${x.n}<span class="block text-[11px] text-muted">+${ars(x.p)}</span></span></label>`).join('');
+    $('rx-file').value = '';
+    const msg = `Hola NovaVisión! Quiero que me avisen cuando vuelva a entrar el modelo ${p.name}.`;
+    $('pm-notify').href = `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
+    show('product-modal'); updateProduct();
+  }
+  function lineTotal() {
+    const {p} = cur; if (!cur.grad) return p.price;
+    let t = p.price + LENSES[cur.lens].p + (p.cat === 'sol' ? SUN_GRAD : 0);
+    cur.extras.forEach(i => t += EXTRAS[i].p); return t;
+  }
+  function updateProduct() {
+    const {p} = cur, c = p.colors[cur.color], t = lineTotal();
+    $('pm-img').innerHTML = glasses(p.shape, c, p.cat); $('pm-color').textContent = 'Color: ' + c.n;
+    document.querySelectorAll('#pm-swatches .swatch').forEach(b => b.setAttribute('aria-pressed', +b.dataset.i === cur.color));
+    $('pm-lens').hidden = !cur.grad;
+    document.querySelectorAll('[data-lens]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.lens === cur.lens));
+    document.querySelectorAll('[data-extra]').forEach(cb => cb.checked = cur.extras.has(+cb.dataset.extra));
+    $('rx-upload-btn').setAttribute('aria-pressed', cur.rx === 'file'); $('rx-later').setAttribute('aria-pressed', cur.rx === 'wa');
+    $('rx-status').textContent = cur.rx === 'file' ? '✓ ' + cur.rxName + ' — la revisamos antes de mandarla al laboratorio.' : cur.rx === 'wa' ? '✓ Después de pagar te escribimos para que nos la mandes.' : 'La revisamos antes de mandar los cristales al laboratorio.';
+    $('pm-price').textContent = ars(t); $('pm-cuotas').textContent = '3 cuotas sin interés de ' + ars(t / 3);
+    $('pm-stock').innerHTML = stockLabel(p) + (p.stock ? ` <span class="text-muted">· ${p.cat === 'receta' || cur.grad ? 'listos en 5-7 días hábiles' : 'sale en 24 h'}</span>` : '');
+    $('pm-add').hidden = !p.stock; $('pm-notify').hidden = !!p.stock; $('pm-error').textContent = '';
+  }
+  $('pm-swatches').onclick = e => { const b = e.target.closest('.swatch'); if (b) { cur.color = +b.dataset.i; updateProduct(); } };
+  $('pm-grad').onchange = e => { cur.grad = e.target.checked; updateProduct(); };
+  $('pm-lens-opts').onclick = e => { const b = e.target.closest('[data-lens]'); if (b) { cur.lens = +b.dataset.lens; updateProduct(); } };
+  $('pm-extras').onchange = e => { const i = +e.target.dataset.extra; e.target.checked ? cur.extras.add(i) : cur.extras.delete(i); updateProduct(); };
+  $('rx-file').onchange = e => { const f = e.target.files[0]; if (f) { cur.rx = 'file'; cur.rxName = f.name; updateProduct(); } };
+  $('rx-later').onclick = () => { cur.rx = 'wa'; updateProduct(); };
+  $('pm-add').onclick = () => {
+    if (cur.grad && !cur.rx) { $('pm-error').textContent = 'Elegí cómo nos pasás la receta.'; return; }
+    const {p} = cur, inCart = S.cart.filter(i => i.id === p.id).reduce((a, i) => a + i.qty, 0);
+    if (inCart >= p.stock) { $('pm-error').textContent = `Solo quedan ${p.stock} en stock.`; return; }
+    const det = cur.grad ? [LENSES[cur.lens].n, ...[...cur.extras].sort().map(i => EXTRAS[i].n)].join(' + ') : '';
+    S.cart.push({id: p.id, color: p.colors[cur.color].n, det, rx: cur.grad ? (cur.rx === 'file' ? 'Adjunta' : 'Por WhatsApp') : '', unit: lineTotal(), qty: 1});
+    save(); renderCart(); show('cart');
+  };
+
+  // ---------- Carrito ----------
+  const subtotal = () => S.cart.reduce((a, i) => a + i.unit * i.qty, 0);
+  const ship = () => subtotal() >= FREE_FROM ? 0 : SHIP[document.querySelector('[name=ship]:checked').value];
+  function renderCart() {
+    $('cart-count').textContent = S.cart.reduce((a, i) => a + i.qty, 0);
+    $('cart-foot').hidden = !S.cart.length;
+    $('cart-items').innerHTML = S.cart.length ? S.cart.map((i, k) => { const p = prod(i.id), c = p.colors.find(c => c.n === i.color) || p.colors[0]; return `
+      <div class="flex gap-3 bg-surface-low rounded-xl p-3">
+        <div class="w-20 shrink-0 bg-white rounded-lg p-1 flex items-center">${glasses(p.shape, c, p.cat)}</div>
+        <div class="flex-1 min-w-0 text-sm space-y-1">
+          <div class="flex justify-between gap-2"><p class="font-semibold text-primary">${p.name} · ${i.color}</p><button data-del="${k}" class="text-muted hover:text-err" aria-label="Quitar ${p.name}"><span class="ms text-[18px]">delete</span></button></div>
+          ${i.det ? `<p class="text-[12px] text-muted">${i.det}</p><p class="text-[12px] text-muted">Receta: ${i.rx}</p>` : ''}
+          <div class="flex justify-between items-center"><div class="flex items-center gap-1"><button data-q="${k}" data-d="-1" class="w-7 h-7 rounded bg-white" aria-label="Restar">−</button><span class="w-6 text-center">${i.qty}</span><button data-q="${k}" data-d="1" class="w-7 h-7 rounded bg-white" aria-label="Sumar">+</button></div><span class="font-semibold text-primary">${ars(i.unit * i.qty)}</span></div>
+        </div></div>`; }).join('') : '<div class="text-center text-muted py-16 space-y-2"><span class="ms text-5xl">shopping_bag</span><p>Tu carrito está vacío.</p></div>';
+    const sub = subtotal(), sh = ship();
+    document.querySelectorAll('[data-ship-price]').forEach(s => s.textContent = sub >= FREE_FROM ? 'Gratis' : ars(SHIP[s.dataset.shipPrice]));
+    $('c-sub').textContent = ars(sub); $('c-ship').textContent = sh ? ars(sh) : 'Gratis'; $('c-total').textContent = ars(sub + sh);
+    $('c-free').textContent = sub >= FREE_FROM ? '¡Tenés envío gratis!' : `Te faltan ${ars(FREE_FROM - sub)} para el envío gratis.`;
+  }
+  $('cart-items').onclick = e => {
+    const d = e.target.closest('[data-del]'), q = e.target.closest('[data-q]');
+    if (d) S.cart.splice(+d.dataset.del, 1);
+    else if (q) { const i = S.cart[+q.dataset.q], stock = prod(i.id).stock, others = S.cart.filter(x => x !== i && x.id === i.id).reduce((a, x) => a + x.qty, 0);
+      i.qty = Math.max(1, Math.min(i.qty + +q.dataset.d, stock - others)); }
+    else return; save(); renderCart();
+  };
+  document.querySelectorAll('[name=ship]').forEach(r => r.onchange = renderCart);
+  $('open-cart').onclick = () => { renderCart(); show('cart'); };
+
+  // ---------- Checkout ----------
+  const pago = () => document.querySelector('[name=pago]:checked').value;
+  function renderSummary() {
+    const sub = subtotal(), sh = ship(), off = pago() === 'transf' ? (sub + sh) * .1 : 0;
+    $('co-summary').innerHTML = S.cart.map(i => `<div class="flex justify-between gap-2"><span>${i.qty}× ${prod(i.id).name} ${i.color}${i.det ? ' · ' + i.det : ''}</span><span class="shrink-0">${ars(i.unit * i.qty)}</span></div>`).join('') +
+      `<div class="flex justify-between text-muted pt-2 border-t border-surface-mid mt-2"><span>Envío</span><span>${sh ? ars(sh) : 'Gratis'}</span></div>` +
+      (off ? `<div class="flex justify-between text-ok font-semibold"><span>10% off transferencia</span><span>−${ars(off)}</span></div>` : '') +
+      `<div class="flex justify-between text-lg font-semibold text-primary"><span>Total</span><span>${ars(sub + sh - off)}</span></div>` +
+      (pago() === 'mp' ? `<p class="text-[12px] text-ok font-semibold text-right">o 3 cuotas sin interés de ${ars((sub + sh) / 3)}</p>` : '');
+    $('co-pay-label').textContent = pago() === 'mp' ? 'Pagar con Mercado Pago' : 'Confirmar y ver datos para transferir';
+    return sub + sh - off;
+  }
+  document.querySelectorAll('[name=pago]').forEach(r => r.onchange = renderSummary);
+  $('go-checkout').onclick = () => { if (!S.cart.length) return; ['co-loading', 'co-done'].forEach(x => $(x).hidden = true); $('co-form-view').hidden = false; $('co-error').textContent = ''; renderSummary(); show('checkout'); };
+  $('co-form').onsubmit = e => {
+    e.preventDefault(); const f = e.target;
+    if (!f.checkValidity()) { $('co-error').textContent = 'Completá todos los datos (revisá el email).'; f.querySelector(':invalid').focus(); return; }
+    const total = renderSummary(), now = new Date(), d = new FormData(f);
+    const order = {num: 'NV-' + S.next++, fecha: now.toLocaleDateString('es-AR', {day: '2-digit', month: '2-digit'}) + ' ' + now.toTimeString().slice(0, 5), cliente: d.get('nombre'),
+      items: S.cart.map(i => `${i.qty > 1 ? i.qty + '× ' : ''}${prod(i.id).name} ${i.color}${i.det ? ' · ' + i.det : ''}`), total,
+      envio: document.querySelector('[name=ship]:checked').value === 'moto' ? 'Moto CABA' : 'Correo', pago: pago() === 'mp' ? 'Mercado Pago' : 'Transferencia',
+      receta: S.cart.some(i => i.rx === 'Por WhatsApp') ? 'Pedir por WhatsApp' : S.cart.some(i => i.rx) ? 'Adjunta' : '—', estado: S.cart.some(i => i.rx) ? 'Receta en revisión' : 'Nuevo'};
+    S.cart.forEach(i => { prod(i.id).stock -= i.qty; });
+    S.orders.unshift(order); S.cart = []; save();
+    $('co-form-view').hidden = true; $('co-loading').hidden = false;
+    setTimeout(() => { $('co-loading').hidden = true; $('co-done').hidden = false; $('co-num').textContent = '#' + order.num; renderCart(); renderGrid(); f.reset(); }, 1400);
+  };
+  $('co-see-admin').onclick = () => openAdmin();
+
+  // ---------- Panel del negocio ----------
+  let tab = 'pedidos';
+  function openAdmin() { renderAdmin(); show('admin'); }
+  function renderAdmin() {
+    const tot = S.orders.reduce((a, o) => a + o.total, 0);
+    $('ad-stats').innerHTML = [['Ventas del mes', ars(tot)], ['Pedidos', S.orders.length], ['Ticket promedio', ars(tot / (S.orders.length || 1))]].map(([k, v]) => `<div class="bg-white rounded-xl p-4 shadow-sm"><p class="text-[11px] text-muted uppercase font-semibold">${k}</p><p class="text-lg sm:text-2xl font-semibold text-primary">${v}</p></div>`).join('');
+    document.querySelectorAll('[data-tab]').forEach(b => b.setAttribute('aria-pressed', b.dataset.tab === tab));
+    $('ad-pedidos').hidden = tab !== 'pedidos'; $('ad-productos').hidden = tab !== 'productos';
+    $('ad-pedidos').innerHTML = S.orders.map((o, k) => `
+      <div class="bg-white rounded-xl p-4 shadow-sm grid sm:grid-cols-[1fr_auto] gap-3 ${k === 0 && o.estado !== 'Enviado' && o.estado !== 'Entregado' ? 'ring-2 ring-secondary' : ''}">
+        <div class="text-sm space-y-1 min-w-0">
+          <p class="font-semibold text-primary">#${o.num} · ${esc(o.cliente)} <span class="text-muted font-normal text-[12px]">${o.fecha}</span></p>
+          ${o.items.map(i => `<p class="text-muted text-[13px]">${esc(i)}</p>`).join('')}
+          <p class="text-[12px] text-muted">${o.envio} · ${o.pago} · Receta: <b class="${o.receta === 'Pedir por WhatsApp' ? 'text-gold' : 'text-primary'}">${o.receta}</b></p>
+        </div>
+        <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2">
+          <p class="text-lg font-semibold text-primary">${ars(o.total)}</p>
+          <select data-estado="${k}" class="text-[13px] border border-surface-mid rounded-lg px-2 py-1" aria-label="Estado del pedido ${o.num}">${ESTADOS.map(s => `<option ${s === o.estado ? 'selected' : ''}>${s}</option>`).join('')}</select>
+        </div></div>`).join('');
+    $('ad-productos').innerHTML = `<table class="w-full text-sm min-w-[520px]"><thead class="text-left text-[11px] uppercase text-muted"><tr><th class="p-3">Modelo</th><th class="p-3">Precio</th><th class="p-3">Stock</th><th class="p-3">Visible</th></tr></thead><tbody>` +
+      S.products.map((p, k) => `<tr class="border-t border-surface-mid"><td class="p-3"><div class="flex items-center gap-3"><div class="w-14">${glasses(p.shape, p.colors[0], p.cat)}</div><div><p class="font-semibold text-primary">${p.name}</p><p class="text-[11px] text-muted">${p.cat === 'sol' ? 'Sol' : 'Receta'}</p></div></div></td>
+        <td class="p-3"><input data-k="${k}" data-f="price" type="number" min="0" step="100" value="${p.price}" class="w-28 border border-surface-mid rounded-lg px-2 py-1" aria-label="Precio de ${p.name}"/></td>
+        <td class="p-3"><input data-k="${k}" data-f="stock" type="number" min="0" value="${p.stock}" class="w-20 border border-surface-mid rounded-lg px-2 py-1" aria-label="Stock de ${p.name}"/></td>
+        <td class="p-3"><input data-k="${k}" data-f="visible" type="checkbox" ${p.visible ? 'checked' : ''} class="w-4 h-4 accent-secondary" aria-label="Mostrar ${p.name} en la tienda"/></td></tr>`).join('') + '</tbody></table>';
+  }
+  document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => { tab = b.dataset.tab; renderAdmin(); });
+  $('ad-pedidos').onchange = e => { const k = e.target.dataset.estado; if (k != null) { S.orders[+k].estado = e.target.value; save(); } };
+  $('ad-productos').onchange = e => {
+    const t = e.target, p = S.products[+t.dataset.k]; if (!p) return;
+    if (t.dataset.f === 'visible') p.visible = t.checked;
+    else { const v = Math.max(0, Math.round(+t.value || 0)); p[t.dataset.f] = v; t.value = v; }
+    save(); renderGrid(); // sin renderAdmin: redibujar la tabla durante el blur del input rompe el DOM
+  };
+  $('ad-reset').onclick = () => { try { localStorage.removeItem('nv-tienda'); } catch (e) {} S = null; load(); renderGrid(); renderCart(); renderAdmin(); };
+  $('open-admin').onclick = openAdmin;
+
+  renderGrid(); renderCart();
+})();
+</script>
+</body></html>
