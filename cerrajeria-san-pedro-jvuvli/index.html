@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-surface-variant":"#44474d","surface-container-lowest":"#ffffff","surface-variant":"#e0e3e7","background":"#f7fafe","on-error-container":"#93000a","surface-container-highest":"#e0e3e7","tertiary":"#2a0002","on-secondary-container":"#795a01","inverse-on-surface":"#eef1f5","on-primary-container":"#798dad","outline-variant":"#c4c6ce","inverse-primary":"#b3c8ea","on-background":"#181c1f","inverse-surface":"#2d3134","error":"#ba1a1a","secondary":"#785a00","on-secondary-fixed-variant":"#5b4300","secondary-container":"#ffd577","surface-bright":"#f7fafe","surface-dim":"#d7dade","on-tertiary":"#ffffff","on-primary":"#ffffff","on-error":"#ffffff","surface-tint":"#4b5f7d","primary":"#000f25","on-tertiary-container":"#f05856","tertiary-fixed":"#ffdad7","surface-container-low":"#f1f4f8","on-tertiary-fixed":"#410005","on-primary-fixed-variant":"#344864","surface":"#f7fafe","secondary-fixed":"#ffdf9c","secondary-fixed-dim":"#eac166","surface-container-high":"#e5e8ec","primary-fixed":"#d4e3ff","on-secondary-fixed":"#251a00","on-primary-fixed":"#041c37","tertiary-container":"#520007","tertiary-fixed-dim":"#ffb3ae","on-tertiary-fixed-variant":"#8f0d19","primary-container":"#0f2540","primary-fixed-dim":"#b3c8ea","on-surface":"#181c1f","on-secondary":"#ffffff","error-container":"#ffdad6","surface-container":"#ebeef2","outline":"#74777e"},borderRadius:{DEFAULT:"0.125rem",lg:"0.25rem",xl:"0.5rem",full:"0.75rem"},spacing:{margin:"2rem","space-lg":"1.5rem",gutter:"1.5rem","gutter-mobile":"1rem","margin-mobile":"1rem","space-md":"1rem","space-xl":"2.5rem","space-sm":"0.5rem","space-xs":"0.25rem"},fontFamily:{"body-lg":["Space Grotesk"],"headline-lg":["Space Grotesk"],"headline-lg-mobile":["Space Grotesk"],"headline-md":["Space Grotesk"],display:["Space Grotesk"],"headline-sm":["Space Grotesk"],"label-md":["Space Grotesk"],"display-mobile":["Space Grotesk"],"label-lg":["Space Grotesk"],"body-md":["Space Grotesk"],"body-sm":["Space Grotesk"],"label-sm":["Space Grotesk"]},fontSize:{"body-lg":["18px",{lineHeight:"28px",letterSpacing:"0em",fontWeight:"400"}],"headline-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.01em",fontWeight:"700"}],"headline-lg-mobile":["26px",{lineHeight:"34px",letterSpacing:"0em",fontWeight:"700"}],"headline-md":["24px",{lineHeight:"32px",letterSpacing:"0em",fontWeight:"600"}],display:["48px",{lineHeight:"56px",letterSpacing:"-0.02em",fontWeight:"700"}],"headline-sm":["20px",{lineHeight:"28px",letterSpacing:"0em",fontWeight:"600"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.06em",fontWeight:"600"}],"display-mobile":["36px",{lineHeight:"44px",letterSpacing:"-0.01em",fontWeight:"700"}],"label-lg":["14px",{lineHeight:"20px",letterSpacing:"0.04em",fontWeight:"700"}],"body-md":["16px",{lineHeight:"24px",letterSpacing:"0em",fontWeight:"400"}],"body-sm":["14px",{lineHeight:"20px",letterSpacing:"0.01em",fontWeight:"400"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.08em",fontWeight:"600"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Cerrajería San Pedro. No es el sitio oficial.</div><header class="fixed top-0 left-0 right-0 w-full z-50 bg-primary-container text-on-primary shadow-[0_1px_8px_rgba(0,0,0,0.12)]"><div class="h-20 max-w-[1200px] mx-auto px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-10 h-10 rounded bg-secondary-container flex items-center justify-center"><span class="material-symbols-outlined text-on-secondary-container text-[24px]">key</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-primary leading-tight tracking-tight uppercase">San Pedro</span><span class="font-label-sm text-label-sm text-secondary-fixed-dim uppercase tracking-wider">Cerrajería · Caballito</span></div></div><nav class="hidden xl:flex items-center gap-space-md" data-active-classes="text-secondary-fixed font-bold border-b-2 border-secondary-container"><a aria-current="page" class="transition-colors py-space-xs text-secondary-fixed font-bold border-b-2 border-secondary-container" data-path="servicios" href="#servicios">Servicios</a><a class="font-label-lg text-label-lg text-inverse-on-surface hover:text-secondary-fixed transition-colors py-space-xs" data-path="hogar-edificios" href="#hogar-edificios">Hogar &amp; Edificios</a><a class="font-label-lg text-label-lg text-inverse-on-surface hover:text-secondary-fixed transition-colors py-space-xs" data-path="automotor" href="#automotor">Automotor</a><a class="font-label-lg text-label-lg text-inverse-on-surface hover:text-secondary-fixed transition-colors py-space-xs" data-path="pedi-presupuesto" href="#pedi-presupuesto">Pedí Presupuesto</a><a class="font-label-lg text-label-lg text-inverse-on-surface hover:text-secondary-fixed transition-colors py-space-xs" data-path="como-trabajamos" href="#como-trabajamos">Cómo Trabajamos</a><a class="font-label-lg text-label-lg text-inverse-on-surface hover:text-secondary-fixed transition-colors py-space-xs" data-path="consejos" href="#consejos">Consejos</a><a class="font-label-lg text-label-lg text-inverse-on-surface hover:text-secondary-fixed transition-colors py-space-xs" data-path="ubicacion" href="#ubicacion">Ubicación</a></nav><div class="flex items-center gap-space-md"><a class="hidden md:flex flex-col text-right" href="tel:01128159238"><span class="font-label-sm text-label-sm text-secondary-fixed uppercase">Llamada Directa</span><span class="font-label-lg text-label-lg text-on-primary tracking-wide">011 2815-9238</span></a><a class="bg-secondary-container text-on-secondary-container hover:bg-secondary-fixed font-label-lg text-label-lg uppercase px-space-md py-space-xs rounded transition-colors shadow-[0_2px_4px_rgba(15,37,64,0.1)] flex items-center gap-space-xs" href="https://wa.me/5491128159238" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span><span>Pedir por WhatsApp</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full text-on-surface">
+<!-- TOP ANNOUNCEMENT BAR -->
+<section class="w-full bg-primary text-inverse-on-surface py-space-xs px-margin">
+<div class="max-w-[1200px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-space-xs font-label-sm text-label-sm tracking-wider uppercase">
+<div class="flex items-center gap-space-xs">
+<span class="inline-block w-2 h-2 rounded-full bg-secondary-container"></span>
+<span class="text-secondary-fixed">Cerrajería Integral en Caballito</span>
+<span class="text-outline-variant hidden sm:inline">·</span>
+<span class="text-inverse-on-surface hidden sm:inline">Av. Rivadavia 5418</span>
+</div>
+<div class="flex items-center gap-space-md text-outline-variant font-label-sm text-label-sm">
+<span>Lun a Vie 09:00 - 19:00 hs</span>
+<span>·</span>
+<span>Sáb 09:00 - 13:00 hs</span>
+</div>
+</div>
+</section>
+<!-- HERO SECTION -->
+<section class="relative w-full bg-surface-container-low overflow-hidden py-space-xl">
+<div class="max-w-[1200px] mx-auto px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<!-- Left Column: Copy & Trust Tokens -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center gap-1.5 px-space-xs py-1 rounded bg-secondary-container/40 text-on-secondary-fixed-variant font-label-md text-label-md tracking-wider uppercase">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+              Caballito · CABA
+            </span>
+<span class="text-outline-variant font-label-sm text-label-sm uppercase tracking-wider">Av. Rivadavia 5418</span>
+</div>
+<h1 class="font-display text-display text-primary leading-tight">
+            Llaves y cerraduras para tu casa y tu auto.
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-[620px]">
+            Aperturas cuidadas sin roturas innecesarias, cambio y colocación de cerraduras de alta seguridad, duplicados en el acto y llaves codificadas del automotor en Caballito.
+          </p>
+<!-- CTAs -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-sm pt-space-xs">
+<a class="bg-primary text-on-primary hover:bg-primary-container px-space-lg py-space-sm rounded font-label-lg text-label-lg uppercase tracking-wide shadow-md transition-all flex items-center justify-center gap-space-xs" href="#pedi-presupuesto">
+<span class="material-symbols-outlined text-[20px] text-secondary-fixed">calculate</span>
+              Pedí tu presupuesto
+            </a>
+<a class="bg-secondary-container text-on-secondary-container hover:bg-secondary-fixed px-space-lg py-space-sm rounded font-label-lg text-label-lg uppercase tracking-wide transition-all flex items-center justify-center gap-space-xs shadow-sm" href="https://wa.me/5491128159238" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+              WhatsApp Directo
+            </a>
+</div>
+<!-- Quick badges -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-xs pt-space-md">
+<div class="bg-surface-container-lowest p-space-xs rounded shadow-sm flex flex-col">
+<span class="material-symbols-outlined text-secondary text-[20px]">flash_on</span>
+<span class="font-label-sm text-label-sm uppercase text-primary font-bold mt-1">Copias en el acto</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Estándar y seguridad</span>
+</div>
+<div class="bg-surface-container-lowest p-space-xs rounded shadow-sm flex flex-col">
+<span class="material-symbols-outlined text-secondary text-[20px]">shield</span>
+<span class="font-label-sm text-label-sm uppercase text-primary font-bold mt-1">Alta Seguridad</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Europerfil y cerrojos</span>
+</div>
+<div class="bg-surface-container-lowest p-space-xs rounded shadow-sm flex flex-col">
+<span class="material-symbols-outlined text-secondary text-[20px]">directions_car</span>
+<span class="font-label-sm text-label-sm uppercase text-primary font-bold mt-1">Automotor</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Chips y telemandos</span>
+</div>
+<div class="bg-surface-container-lowest p-space-xs rounded shadow-sm flex flex-col">
+<span class="material-symbols-outlined text-secondary text-[20px]">store</span>
+<span class="font-label-sm text-label-sm uppercase text-primary font-bold mt-1">Mostrador y Visita</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Taller a la calle</span>
+</div>
+</div>
+</div>
+<!-- Right Column: Machined Precision Visual -->
+<div class="lg:col-span-5 relative mt-space-md lg:mt-0">
+<div class="relative bg-surface-container rounded-xl overflow-hidden shadow-xl">
+<img alt="Máquina fresadora de precisión cortando llave de latón con chispas en taller de Cerrajería San Pedro Caballito" class="w-full h-[440px] object-cover" src="img/7f046ba94def761a.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+<!-- Overlaid Trust Floating Card -->
+<div class="absolute bottom-4 left-4 right-4 bg-surface-container-lowest/95 backdrop-blur-md p-space-sm rounded-lg shadow-lg flex items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<div class="w-10 h-10 rounded bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container text-[22px]">star</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-primary font-bold">4,9 ★ en Google</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Más de 350 reseñas en Caballito</span>
+</div>
+</div>
+<a class="px-space-xs py-1 rounded bg-surface-container font-label-sm text-label-sm text-primary hover:bg-surface-variant transition-colors flex items-center gap-1" href="https://www.google.com/maps/search/?api=1&amp;query=Cerrajer%C3%ADa%20San%20Pedro%20Rivadavia%205418" rel="noopener noreferrer" target="_blank">
+<span>Ver</span>
+<span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CATEGORÍAS DE SERVICIOS -->
+<section class="w-full py-space-xl bg-surface" id="servicios">
+<div class="max-w-[1200px] mx-auto px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm mb-space-lg">
+<div>
+<span class="font-label-md text-label-md uppercase tracking-wider text-secondary font-bold">Especialidades Técnicas</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mt-1">Servicios Integrales</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-[480px]">
+          Soluciones mecánicas y electrónicas en Caballito. Atención en mostrador para casas, departamentos y autos.
+        </p>
+</div>
+<!-- Bento Grid / Two Big Pillars -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-space-lg">
+<!-- Pillar 1: Hogar & Edificios -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md p-space-md lg:p-space-lg flex flex-col justify-between" id="hogar-edificios">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-xs">
+<div class="w-9 h-9 rounded bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">home</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary">Hogar &amp; Edificios</h3>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm uppercase">Cerrajería Residencial</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm mb-space-md">
+<div class="rounded-lg overflow-hidden h-36 bg-surface-container">
+<img alt="Técnico cerrajero instalando cerradura de seguridad sobre puerta de madera en departamento" class="w-full h-full object-cover" src="img/9916a99020dc1145.jpg"/>
+</div>
+<div class="rounded-lg overflow-hidden h-36 bg-surface-container">
+<img alt="Cilindro europerfil de alta precisión con llave de seguridad colocada en cerradura" class="w-full h-full object-cover" src="img/91e357a022e96671.jpg"/>
+</div>
+</div>
+<ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Apertura de puertas:</strong> Casas, departamentos, oficinas y puertas blindadas con técnicas no destructivas.</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Cambio de combinación y cilindros:</strong> Sustitución inmediata ante extravío o mudanza para recuperar tu tranquilidad.</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Cerraduras de alta seguridad:</strong> Sistemas multipunto, cerrojos pasadores independientes y cilindros europerfil antiganzúa.</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Duplicados de llaves:</strong> Modelos estándar, computadas de puntos, doble paleta forjadas y maestreadas.</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Mantenimiento para consorcios:</strong> Ajuste de cerraduras de acceso principal, cierrapuertas hidráulicos y llaves maestras.</span>
+</li>
+</ul>
+</div>
+<div class="pt-space-md mt-space-sm">
+<a class="w-full bg-surface-container hover:bg-surface-variant text-primary font-label-lg text-label-lg uppercase py-space-xs rounded flex items-center justify-center gap-space-xs transition-colors" href="https://wa.me/5491128159238?text=Hola%20Cerrajer%C3%ADa%20San%20Pedro,%20quisiera%20consultar%20por%20un%20servicio%20para%20mi%20casa%20o%20edificio." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+              Consultar por Hogar &amp; Consorcios
+            </a>
+</div>
+</div>
+<!-- Pillar 2: Automotor -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md p-space-md lg:p-space-lg flex flex-col justify-between" id="automotor">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-xs">
+<div class="w-9 h-9 rounded bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">directions_car</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary">Cerrajería del Automotor</h3>
+</div>
+<span class="px-2 py-0.5 rounded bg-secondary-container/50 text-on-secondary-fixed-variant font-label-sm text-label-sm uppercase">Llaves Codificadas</span>
+</div>
+<div class="rounded-lg overflow-hidden h-36 bg-surface-container mb-space-md">
+<img alt="Llave de auto tipo navaja con telemando y chip codificado sobre mesa de trabajo de cerrajería" class="w-full h-full object-cover" src="img/6fe0e8fbe1439e09.jpg"/>
+</div>
+<ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Duplicado con chip transponder:</strong> Copias electrónicas programadas con escáner para arranque de motor sin errores de inmovilizador.</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Telemandos y llaves navaja:</strong> Duplicación y sincronización de mandos a distancia para apertura y cierre centralizado.</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Cambio de carcasas y botoneras:</strong> Renovación de plásticos rotos o gastados conservando el circuito electrónico original.</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Apertura técnica de vehículos:</strong> Acceso seguro a habitáculo o baúl bloqueado sin afectar burletes, pinturas ni cerrojos.</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Cobertura multimarca:</strong> Atención para las principales marcas nacionales e importadas del parque automotor argentino.</span>
+</li>
+</ul>
+</div>
+<div class="pt-space-md mt-space-sm">
+<a class="w-full bg-surface-container hover:bg-surface-variant text-primary font-label-lg text-label-lg uppercase py-space-xs rounded flex items-center justify-center gap-space-xs transition-colors" href="https://wa.me/5491128159238?text=Hola%20Cerrajer%C3%ADa%20San%20Pedro,%20necesito%20cotizar%20un%20duplicado%20o%20reparaci%C3%B3n%20para%20la%20llave%20de%20mi%20auto." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+              Consultar por Llaves de Auto
+            </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- INTERACTIVE FEATURE: PEDÍ TU PRESUPUESTO -->
+<section class="w-full py-space-xl bg-surface-container-low" id="pedi-presupuesto">
+<div class="max-w-[1200px] mx-auto px-margin">
+<div class="text-center max-w-[700px] mx-auto mb-space-lg">
+<span class="font-label-md text-label-md uppercase tracking-wider text-secondary font-bold">Sin sorpresas ni vueltas</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mt-1">Cotizá tu trabajo en segundos</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+          Elegí qué necesitás resolver, completá los datos clave y generá directamente el mensaje listo para enviarnos por WhatsApp con foto adjunta.
+        </p>
+</div>
+<!-- Generator Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-xl p-space-md lg:p-space-lg max-w-[940px] mx-auto">
+<form class="flex flex-col gap-space-lg" id="quote-form" onsubmit="event.preventDefault();">
+<!-- Step 1: Service selector chips -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-lg text-label-lg uppercase text-primary tracking-wide">
+              1. Seleccioná el tipo de servicio:
+            </label>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-space-xs" id="service-options">
+<button class="service-chip active text-left p-space-xs rounded bg-primary text-on-primary font-label-md text-label-md transition-all flex items-center gap-space-xs" data-val="Copia de llave común" type="button">
+<span class="material-symbols-outlined text-[18px]">vpn_key</span>
+<span>Llave común</span>
+</button>
+<button class="service-chip text-left p-space-xs rounded bg-surface-container hover:bg-surface-variant text-primary font-label-md text-label-md transition-all flex items-center gap-space-xs" data-val="Llave de seguridad / computada" type="button">
+<span class="material-symbols-outlined text-[18px]">lock_reset</span>
+<span>Llave seguridad</span>
+</button>
+<button class="service-chip text-left p-space-xs rounded bg-surface-container hover:bg-surface-variant text-primary font-label-md text-label-md transition-all flex items-center gap-space-xs" data-val="Llave de auto / codificada" type="button">
+<span class="material-symbols-outlined text-[18px]">directions_car</span>
+<span>Llave de auto / chip</span>
+</button>
+<button class="service-chip text-left p-space-xs rounded bg-surface-container hover:bg-surface-variant text-primary font-label-md text-label-md transition-all flex items-center gap-space-xs" data-val="Cambio de cerradura" type="button">
+<span class="material-symbols-outlined text-[18px]">build</span>
+<span>Cambio de cerradura</span>
+</button>
+<button class="service-chip text-left p-space-xs rounded bg-surface-container hover:bg-surface-variant text-primary font-label-md text-label-md transition-all flex items-center gap-space-xs" data-val="Apertura de puerta" type="button">
+<span class="material-symbols-outlined text-[18px]">door_front</span>
+<span>Apertura de puerta</span>
+</button>
+<button class="service-chip text-left p-space-xs rounded bg-surface-container hover:bg-surface-variant text-primary font-label-md text-label-md transition-all flex items-center gap-space-xs" data-val="Otro servicio de cerrajería" type="button">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+<span>Otro servicio</span>
+</button>
+</div>
+</div>
+<!-- Step 2: Dynamic Conditional inputs -->
+<div class="flex flex-col gap-space-md">
+<!-- Automotive Fields (Conditional) -->
+<div class="hidden p-space-md rounded-lg bg-surface-container-low flex flex-col gap-space-sm" id="automotive-fields">
+<span class="font-label-md text-label-md uppercase text-secondary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">directions_car</span>
+                Datos del vehículo
+              </span>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm">
+<div>
+<label class="block font-label-sm text-label-sm uppercase text-on-surface-variant mb-1">Marca</label>
+<input class="w-full bg-surface-container-lowest p-space-xs rounded font-body-sm text-body-sm text-primary focus:outline-none" id="auto-make" placeholder="Ej: Volkswagen, Fiat, Ford" type="text"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm uppercase text-on-surface-variant mb-1">Modelo</label>
+<input class="w-full bg-surface-container-lowest p-space-xs rounded font-body-sm text-body-sm text-primary focus:outline-none" id="auto-model" placeholder="Ej: Gol Trend, Cronos, Fiesta" type="text"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm uppercase text-on-surface-variant mb-1">Año aproximado</label>
+<input class="w-full bg-surface-container-lowest p-space-xs rounded font-body-sm text-body-sm text-primary focus:outline-none" id="auto-year" placeholder="Ej: 2018" type="text"/>
+</div>
+</div>
+</div>
+<!-- Door Type Fields (Conditional) -->
+<div class="hidden p-space-md rounded-lg bg-surface-container-low flex flex-col gap-space-sm" id="door-fields">
+<span class="font-label-md text-label-md uppercase text-secondary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">door_front</span>
+                Tipo de puerta o acceso
+              </span>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-xs">
+<label class="cursor-pointer bg-surface-container-lowest p-space-xs rounded flex items-center gap-space-xs font-body-sm text-body-sm">
+<input checked="" class="text-primary" name="door-type" type="radio" value="Puerta de madera"/>
+<span>Madera</span>
+</label>
+<label class="cursor-pointer bg-surface-container-lowest p-space-xs rounded flex items-center gap-space-xs font-body-sm text-body-sm">
+<input class="text-primary" name="door-type" type="radio" value="Puerta metálica / chapa"/>
+<span>Chapa / Metal</span>
+</label>
+<label class="cursor-pointer bg-surface-container-lowest p-space-xs rounded flex items-center gap-space-xs font-body-sm text-body-sm">
+<input class="text-primary" name="door-type" type="radio" value="Puerta blindada / Consorcio"/>
+<span>Blindada / Consorcio</span>
+</label>
+<label class="cursor-pointer bg-surface-container-lowest p-space-xs rounded flex items-center gap-space-xs font-body-sm text-body-sm">
+<input class="text-primary" name="door-type" type="radio" value="Portón"/>
+<span>Portón</span>
+</label>
+</div>
+</div>
+<!-- General Fields -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<div>
+<label class="block font-label-sm text-label-sm uppercase text-on-surface-variant mb-1">Tu nombre o contacto</label>
+<input class="w-full bg-surface-container-low p-space-xs rounded font-body-sm text-body-sm text-primary focus:outline-none" id="user-name" placeholder="Ej: Juan de Caballito" type="text"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm uppercase text-on-surface-variant mb-1">Detalle o consulta adicional (opcional)</label>
+<input class="w-full bg-surface-container-low p-space-xs rounded font-body-sm text-body-sm text-primary focus:outline-none" id="user-detail" placeholder="Ej: La llave gira pesada, necesito copia navaja" type="text"/>
+</div>
+</div>
+<!-- Photo Checkbox Reminder -->
+<div class="p-space-xs bg-surface-container-low rounded-lg">
+<label class="cursor-pointer flex items-center gap-space-xs select-none">
+<input class="w-4 h-4 text-primary rounded" id="has-photo" type="checkbox"/>
+<span class="font-label-md text-label-md text-primary">Tengo foto de la llave o cerradura actual</span>
+</label>
+<div class="hidden mt-2 p-space-xs bg-secondary-container/30 text-on-secondary-fixed-variant rounded font-body-sm text-body-sm flex items-center gap-space-xs" id="photo-hint">
+<span class="material-symbols-outlined text-[18px]">photo_camera</span>
+<span>¡Excelente! Al tocar el botón de WhatsApp vas a poder adjuntar la foto para que te coticemos con precisión inmediata.</span>
+</div>
+</div>
+</div>
+<!-- Step 3: Message Preview & Action Button -->
+<div class="bg-primary text-inverse-on-surface p-space-md rounded-xl flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary-fixed">Vista previa de tu consulta</span>
+<span class="font-label-sm text-label-sm text-outline-variant">Envío directo a nuestro WhatsApp</span>
+</div>
+<div class="bg-primary-container p-space-sm rounded font-body-sm text-body-sm text-inverse-on-surface font-mono whitespace-pre-wrap" id="msg-preview">
+Hola Cerrajería San Pedro, quisiera consultar presupuesto por Copia de llave común.
+            </div>
+<div class="flex flex-col sm:flex-row items-center justify-between gap-space-sm pt-space-xs">
+<div class="flex items-center gap-space-xs text-secondary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>Atendemos en mostrador y coordinamos turnos: Lun a Vie 9-19h · Sáb 9-13h</span>
+</div>
+<button class="w-full sm:w-auto bg-secondary-container hover:bg-secondary-fixed text-on-secondary-container font-label-lg text-label-lg uppercase px-space-lg py-space-sm rounded flex items-center justify-center gap-space-xs shadow transition-all" id="send-whatsapp-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Consultar por WhatsApp</span>
+</button>
+</div>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- CÓMO TRABAJAMOS -->
+<section class="w-full py-space-xl bg-surface" id="como-trabajamos">
+<div class="max-w-[1200px] mx-auto px-margin">
+<div class="text-center max-w-[640px] mx-auto mb-space-lg">
+<span class="font-label-md text-label-md uppercase tracking-wider text-secondary font-bold">Proceso Transparente</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mt-1">Cómo trabajamos</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+          Resolución ágil y prolija para que sepas en todo momento el costo, el tiempo y la técnica aplicada.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-display text-display text-secondary/30 font-bold">01</span>
+<span class="material-symbols-outlined text-primary text-[24px]">chat_bubble_outline</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Consulta o Foto</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Mandanos una foto o tu consulta por WhatsApp detallando qué necesitás resolver o qué cerradura tenés.
+          </p>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-display text-display text-secondary/30 font-bold">02</span>
+<span class="material-symbols-outlined text-primary text-[24px]">request_quote</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Presupuesto Claro</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Te pasamos presupuesto estimado y te asesoramos sobre la mejor opción para tu cerradura o llave.
+          </p>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-display text-display text-secondary/30 font-bold">03</span>
+<span class="material-symbols-outlined text-primary text-[24px]">storefront</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Turno o Mostrador</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Pasás por nuestro local a la calle en Av. Rivadavia 5418.
+          </p>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-display text-display text-secondary/30 font-bold">04</span>
+<span class="material-symbols-outlined text-primary text-[24px]">verified</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Entrega y Prueba</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Trabajo prolijo, ajuste exacto y entrega con prueba en mano antes de retirarte o finalizar la visita.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- CONSEJOS DE SEGURIDAD PARA EL HOGAR -->
+<section class="w-full py-space-xl bg-surface-container-low" id="consejos">
+<div class="max-w-[1200px] mx-auto px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm mb-space-lg">
+<div>
+<span class="font-label-md text-label-md uppercase tracking-wider text-secondary font-bold">Criterio Experto</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mt-1">Consejos de seguridad para tu tranquilidad</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-[440px]">
+          Recomendaciones prácticas del oficio cerrajero para prevenir robos silenciosos y roturas inesperadas.
+        </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<div class="w-10 h-10 rounded bg-surface-container flex items-center justify-center text-secondary mb-1">
+<span class="material-symbols-outlined text-[24px]">vpn_key</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Cilindro Europerfil</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Las cerraduras antiguas de doble paleta son vulnerables al ganzuado rápido (magic key). Conviene reemplazarlas por cilindros europerfil con llave computada y escudo protector.
+            </p>
+</div>
+<div class="mt-space-sm pt-space-xs font-label-sm text-label-sm text-secondary font-bold uppercase">
+            Prevención de ganzuado
+          </div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<div class="w-10 h-10 rounded bg-surface-container flex items-center justify-center text-secondary mb-1">
+<span class="material-symbols-outlined text-[24px]">lock</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Cerrojos Auxiliares</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Tener un segundo punto de bloqueo independiente con pernos de acero macizo duplica el tiempo de vulneración frente al apalancamiento en puertas de entrada.
+            </p>
+</div>
+<div class="mt-space-sm pt-space-xs font-label-sm text-label-sm text-secondary font-bold uppercase">
+            Resistencia física
+          </div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<div class="w-10 h-10 rounded bg-surface-container flex items-center justify-center text-secondary mb-1">
+<span class="material-symbols-outlined text-[24px]">build_circle</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Grafito en Polvo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Nunca apliques aceites ni lubricantes grasos dentro del tambor: aglomeran polvo y pegan los pernos internos. Utilizá exclusivamente grafito seco en polvo para lubricar.
+            </p>
+</div>
+<div class="mt-space-sm pt-space-xs font-label-sm text-label-sm text-secondary font-bold uppercase">
+            Mantenimiento correcto
+          </div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<div class="w-10 h-10 rounded bg-surface-container flex items-center justify-center text-secondary mb-1">
+<span class="material-symbols-outlined text-[24px]">key_off</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Copia de Auto a Tiempo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Hacer un duplicado con chip teniendo la llave en funcionamiento cuesta una fracción de lo que implica generar una llave desde cero ante la pérdida total del único telemando.
+            </p>
+</div>
+<div class="mt-space-sm pt-space-xs font-label-sm text-label-sm text-secondary font-bold uppercase">
+            Ahorro automotor
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- OPINIONES DE VECINOS Y CLIENTES -->
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-[1200px] mx-auto px-margin">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm mb-space-lg">
+<div>
+<span class="font-label-md text-label-md uppercase tracking-wider text-secondary font-bold">Reputación en el Barrio</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mt-1">Opiniones de vecinos de Caballito</h2>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container px-space-md py-space-xs rounded-lg shadow-sm">
+<div class="flex text-secondary-container">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-lg text-label-lg text-primary font-bold">4,9 / 5</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(+350 en Google)</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<div class="flex text-secondary mb-1">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">
+              "Llevé la llave tipo navaja de un Peugeot que se había partido la carcasa. Me cambiaron todo impecable y programaron el chip en el momento. Excelente predisposición y precio justo."
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary font-bold">Diego F.</span>
+<span class="font-label-sm text-label-sm text-outline-variant">Caballito Norte</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant text-[18px]">verified_user</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<div class="flex text-secondary mb-1">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">
+              "Nos cambiaron la combinación de la puerta del edificio sobre Av. Rivadavia. Hicieron copias para 14 unidades y funcionaron todas suaves a la primera sin tener que limar nada. Muy recomendables."
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary font-bold">Claudia R.</span>
+<span class="font-label-sm text-label-sm text-outline-variant">Av. Rivadavia al 5300</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant text-[18px]">verified_user</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<div class="flex text-secondary mb-1">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">
+              "Se me trabó el cerrojo de mi departamento cerca de Primera Junta. Me pasaron el costo estimado por WhatsApp, vinieron rápido y abrieron sin romper el marco ni la madera. Un alivio total."
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary font-bold">Mariana V.</span>
+<span class="font-label-sm text-label-sm text-outline-variant">Primera Junta, Caballito</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant text-[18px]">verified_user</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- UBICACIÓN Y HORARIOS -->
+<section class="w-full py-space-xl bg-surface-container-low" id="ubicacion">
+<div class="max-w-[1200px] mx-auto px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<!-- Info Column -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<div>
+<span class="font-label-md text-label-md uppercase tracking-wider text-secondary font-bold">Taller a la calle</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mt-1">Vení a conocernos en Caballito</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Estamos ubicados en una zona central y accesible sobre la avenida, a pocas cuadras de las estaciones de Subte A (Primera Junta y Puán).
+            </p>
+</div>
+<!-- Dirección Card -->
+<div class="bg-surface-container-lowest p-space-sm rounded-lg shadow-sm flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">location_on</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-outline-variant font-bold">Dirección</span>
+<span class="font-headline-sm text-headline-sm text-primary">Av. Rivadavia 5418</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Caballito, Ciudad Autónoma de Buenos Aires</span>
+</div>
+</div>
+<!-- Horarios Card -->
+<div class="bg-surface-container-lowest p-space-sm rounded-lg shadow-sm flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+</div>
+<div class="flex flex-col w-full">
+<span class="font-label-sm text-label-sm uppercase text-outline-variant font-bold">Horarios de atención</span>
+<div class="flex justify-between font-body-sm text-body-sm text-on-surface py-0.5 border-b border-surface-container">
+<span>Lunes a Viernes</span>
+<span class="font-bold text-primary">09:00 a 19:00 hs</span>
+</div>
+<div class="flex justify-between font-body-sm text-body-sm text-on-surface py-0.5 border-b border-surface-container">
+<span>Sábados</span>
+<span class="font-bold text-primary">09:00 a 13:00 hs</span>
+</div>
+<div class="flex justify-between font-body-sm text-body-sm text-outline-variant py-0.5">
+<span>Domingos</span>
+<span class="text-error font-medium">Cerrado</span>
+</div>
+</div>
+</div>
+<!-- Phone Card & CTA -->
+<div class="flex flex-col sm:flex-row gap-space-xs">
+<a class="flex-1 bg-surface-container-lowest hover:bg-surface-variant p-space-xs rounded-lg shadow-sm flex items-center justify-center gap-space-xs transition-colors" href="tel:01128159238">
+<span class="material-symbols-outlined text-primary text-[20px]">call</span>
+<span class="font-label-lg text-label-lg text-primary">011 2815-9238</span>
+</a>
+<a class="flex-1 bg-primary text-on-primary hover:bg-primary-container p-space-xs rounded-lg shadow-sm font-label-lg text-label-lg uppercase flex items-center justify-center gap-space-xs transition-colors" href="https://www.google.com/maps/search/?api=1&amp;query=Cerrajer%C3%ADa%20San%20Pedro%20Rivadavia%205418" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">near_me</span>
+<span>Cómo llegar</span>
+</a>
+</div>
+</div>
+<!-- Map Column -->
+<div class="lg:col-span-7">
+<div class="bg-surface-container-lowest rounded-xl shadow-xl overflow-hidden p-space-xs">
+<div class="w-full h-[380px] bg-cover bg-center rounded-lg relative overflow-hidden" data-location="Av. Rivadavia 5418, Caballito, Buenos Aires" style="background-image: url('img/e01c578cd9ee27a8.png')">
+<div class="absolute inset-0 bg-primary-container/20 pointer-events-none"></div>
+<!-- Map Pin Badge -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary text-on-primary px-space-sm py-1.5 rounded-lg shadow-xl flex items-center gap-space-xs pointer-events-auto">
+<span class="material-symbols-outlined text-secondary-container text-[20px]">location_on</span>
+<div class="flex flex-col text-left">
+<span class="font-label-sm text-label-sm uppercase font-bold text-on-primary">Cerrajería San Pedro</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed">Av. Rivadavia 5418</span>
+</div>
+</div>
+<!-- Map Overlay Info Bottom -->
+<div class="absolute bottom-3 left-3 right-3 bg-surface-container-lowest/90 backdrop-blur-sm p-space-xs rounded flex items-center justify-between text-on-surface font-label-sm text-label-sm">
+<span>Caballito · CABA</span>
+<a class="text-secondary font-bold hover:underline flex items-center gap-1" href="https://www.google.com/maps/search/?api=1&amp;query=Cerrajer%C3%ADa%20San%20Pedro%20Rivadavia%205418" rel="noopener noreferrer" target="_blank">
+                  Abrir en Google Maps
+                  <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FLOATING WHATSAPP BUTTON (Persistent bottom-right desktop & mobile) -->
+<a class="fixed bottom-6 right-6 z-40 hidden md:flex items-center gap-space-xs bg-[#25D366] text-white px-space-md py-space-sm rounded-full shadow-2xl hover:scale-105 transition-transform" href="https://wa.me/5491128159238" rel="noopener noreferrer" style="background-color: #25D366;" target="_blank">
+<span class="material-symbols-outlined text-[24px]">chat</span>
+<span class="font-label-lg text-label-lg font-bold uppercase tracking-wider">WhatsApp San Pedro</span>
+</a>
+<!-- INTERACTIVE LOGIC -->
+<script>
+    (function initLocksmithInteractive() {
+      let selectedService = 'Copia de llave común';
+      
+      const serviceChips = document.querySelectorAll('.service-chip');
+      const automotiveFields = document.getElementById('automotive-fields');
+      const doorFields = document.getElementById('door-fields');
+      const autoMake = document.getElementById('auto-make');
+      const autoModel = document.getElementById('auto-model');
+      const autoYear = document.getElementById('auto-year');
+      const hasPhoto = document.getElementById('has-photo');
+      const photoHint = document.getElementById('photo-hint');
+      const userName = document.getElementById('user-name');
+      const userDetail = document.getElementById('user-detail');
+      const msgPreview = document.getElementById('msg-preview');
+      const sendWhatsAppBtn = document.getElementById('send-whatsapp-btn');
+      
+      function updateVisibility() {
+        if (selectedService === 'Llave de auto / codificada') {
+          automotiveFields.classList.remove('hidden');
+          doorFields.classList.add('hidden');
+        } else if (
+          selectedService === 'Cambio de cerradura' || 
+          selectedService === 'Apertura de puerta' || 
+          selectedService === 'Llave de seguridad / computada'
+        ) {
+          automotiveFields.classList.add('hidden');
+          doorFields.classList.remove('hidden');
+        } else {
+          automotiveFields.classList.add('hidden');
+          doorFields.classList.add('hidden');
+        }
+      }
+
+      function getSelectedDoorType() {
+        const checked = document.querySelector('input[name="door-type"]:checked');
+        return checked ? checked.value : 'Puerta de madera';
+      }
+
+      function buildMessage() {
+        let msg = 'Hola Cerrajería San Pedro, ';
+        const nameVal = userName.value.trim();
+        if (nameVal) {
+          msg += `mi nombre es ${nameVal}. `;
+        }
+        msg += `Quisiera consultar presupuesto por: ${selectedService}.\n`;
+
+        if (selectedService === 'Llave de auto / codificada') {
+          const make = autoMake.value.trim();
+          const model = autoModel.value.trim();
+          const year = autoYear.value.trim();
+          if (make || model || year) {
+            msg += `• Vehículo: ${make} ${model} ${year}`.trim() + '\n';
+          }
+        } else if (!doorFields.classList.contains('hidden')) {
+          msg += `• Tipo de acceso: ${getSelectedDoorType()}\n`;
+        }
+
+        const detailVal = userDetail.value.trim();
+        if (detailVal) {
+          msg += `• Detalle: ${detailVal}\n`;
+        }
+
+        if (hasPhoto.checked) {
+          msg += `• Adjunto foto de la llave o cerradura actual para cotización precisa.`;
+        }
+
+        return msg.trim();
+      }
+
+      function renderPreview() {
+        const text = buildMessage();
+        msgPreview.textContent = text;
+      }
+
+      serviceChips.forEach(chip => {
+        chip.addEventListener('click', () => {
+          serviceChips.forEach(c => {
+            c.classList.remove('active', 'bg-primary', 'text-on-primary');
+            c.classList.add('bg-surface-container', 'text-primary');
+          });
+          chip.classList.add('active', 'bg-primary', 'text-on-primary');
+          chip.classList.remove('bg-surface-container');
+          selectedService = chip.getAttribute('data-val');
+          updateVisibility();
+          renderPreview();
+        });
+      });
+
+      hasPhoto.addEventListener('change', () => {
+        if (hasPhoto.checked) {
+          photoHint.classList.remove('hidden');
+        } else {
+          photoHint.classList.add('hidden');
+        }
+        renderPreview();
+      });
+
+      [userName, userDetail, autoMake, autoModel, autoYear].forEach(el => {
+        el.addEventListener('input', renderPreview);
+      });
+
+      document.querySelectorAll('input[name="door-type"]').forEach(r => {
+        r.addEventListener('change', renderPreview);
+      });
+
+      sendWhatsAppBtn.addEventListener('click', () => {
+        const text = encodeURIComponent(buildMessage());
+        const url = `https://wa.me/5491128159238?text=${text}`;
+        window.open(url, '_blank');
+      });
+
+      updateVisibility();
+      renderPreview();
+    })();
+  </script>
+</div></main><footer class="w-full bg-primary-container text-inverse-on-surface pt-space-xl pb-space-lg shadow-[0_-1px_6px_rgba(0,0,0,0.06)]"><div class="max-w-[1200px] mx-auto px-margin"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg pb-space-xl"><div class="flex flex-col gap-space-sm"><div class="flex items-center gap-space-xs"><div class="w-8 h-8 rounded bg-secondary-container flex items-center justify-center"><span class="material-symbols-outlined text-on-secondary-container text-[20px]">key</span></div><span class="font-headline-sm text-headline-sm text-on-primary uppercase tracking-tight">San Pedro</span></div><p class="font-body-sm text-body-sm text-outline-variant">Maestros cerrajeros en el barrio de Caballito. Servicio especializado en cerrajería integral, aperturas judiciales, copias computadas y transponders automotor.</p><span class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-wider">Cerrajería San Pedro © 2026</span></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-secondary-container uppercase tracking-wider">Categorías de Servicio</span><ul class="flex flex-col gap-space-xs"><li class="font-body-sm text-body-sm hover:text-on-primary transition-colors"><a href="#hogar-edificios">Aperturas de puertas</a></li><li class="font-body-sm text-body-sm hover:text-on-primary transition-colors"><a href="#hogar-edificios">Cambio y Reparación de Combinaciones</a></li><li class="font-body-sm text-body-sm hover:text-on-primary transition-colors"><a href="#hogar-edificios">Cerraduras Digitales &amp; Electrónicas</a></li><li class="font-body-sm text-body-sm hover:text-on-primary transition-colors"><a href="#automotor">Llaves Codificadas Automotor</a></li><li class="font-body-sm text-body-sm hover:text-on-primary transition-colors"><a href="#automotor">Apertura Técnica de Vehículos</a></li></ul></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-secondary-container uppercase tracking-wider">Horarios &amp; Taller</span><div class="flex flex-col gap-space-xs text-outline-variant font-body-sm text-body-sm"><span><strong class="text-inverse-on-surface">Lun a Vie:</strong> 09:00 - 19:00 hs</span><span><strong class="text-inverse-on-surface">Sáb:</strong> 09:00 - 13:00 hs</span><span><strong class="text-inverse-on-surface">Dom:</strong> Cerrado</span></div><div class="mt-space-xs"><span class="font-label-sm text-label-sm text-on-tertiary-container uppercase tracking-widest bg-tertiary-container/30 px-space-xs py-0.5 rounded"></span></div></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-secondary-container uppercase tracking-wider">Contacto &amp; Ubicación</span><div class="flex flex-col gap-space-xs font-body-sm text-body-sm"><div class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-[18px] text-secondary-fixed shrink-0">location_on</span><span>Av. Rivadavia 5418, Caballito, CABA</span></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px] text-secondary-fixed shrink-0">call</span><a class="hover:text-secondary-fixed transition-colors" href="tel:01128159238">011 2815-9238</a></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px] text-secondary-fixed shrink-0">chat</span><a class="text-secondary-fixed hover:underline" href="https://wa.me/5491128159238" rel="noopener noreferrer" target="_blank">WhatsApp Directo</a></div></div></div></div><div class="pt-space-md border-t border-primary flex flex-col md:flex-row items-center justify-between text-outline-variant font-label-sm text-label-sm gap-space-xs"><span>Seguridad para tu casa y tu auto en Caballito, CABA.</span><span>Todos los derechos reservados. Cerrajería San Pedro.</span></div></div></footer><div class="md:hidden fixed bottom-0 left-0 right-0 z-50 p-space-xs bg-primary-container shadow-[0_-2px_12px_rgba(0,0,0,0.2)] flex gap-space-xs"><a class="flex-1 bg-tertiary text-on-tertiary py-space-sm rounded font-label-lg text-label-lg uppercase flex items-center justify-center gap-space-xs" href="tel:01128159238"><span class="material-symbols-outlined text-[18px]">emergency</span>Llamar</a><a class="flex-1 bg-secondary-container text-on-secondary-container py-space-sm rounded font-label-lg text-label-lg uppercase flex items-center justify-center gap-space-xs" href="https://wa.me/5491128159238" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span>WhatsApp</a></div></body></html>
