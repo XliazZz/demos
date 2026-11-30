@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@100..900&family=Newsreader:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-error-container":"#93000a","on-secondary-fixed":"#032016","on-error":"#ffffff","surface-container-high":"#ebe8e3","secondary":"#486457","tertiary-fixed-dim":"#d8c3b3","surface-container":"#f0ede9","error-container":"#ffdad6","surface-dim":"#dcdad5","on-secondary-container":"#4e6a5d","primary-fixed":"#c1ebe6","on-tertiary-fixed":"#25190f","on-primary":"#ffffff","secondary-fixed":"#caead9","on-background":"#1c1c19","on-tertiary-fixed-variant":"#534438","on-secondary-fixed-variant":"#304c40","secondary-fixed-dim":"#aecebd","surface-tint":"#3f6562","primary-container":"#234a47","error":"#ba1a1a","surface-container-lowest":"#ffffff","tertiary-fixed":"#f5dece","background":"#fcf9f4","primary-fixed-dim":"#a6ceca","on-secondary":"#ffffff","on-surface-variant":"#414847","surface-container-low":"#f6f3ee","on-primary-container":"#90b9b4","tertiary":"#382b20","surface-variant":"#e5e2dd","inverse-surface":"#31302d","inverse-on-surface":"#f3f0eb","surface":"#fcf9f4","inverse-primary":"#a6ceca","on-tertiary-container":"#c1ad9e","tertiary-container":"#4f4135","on-primary-fixed":"#00201e","on-tertiary":"#ffffff","outline":"#717977","secondary-container":"#caead9","on-surface":"#1c1c19","outline-variant":"#c0c8c6","surface-container-highest":"#e5e2dd","surface-bright":"#fcf9f4","on-primary-fixed-variant":"#264d4a","primary":"#083331"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xl":"3rem","gutter":"1.5rem","space-xs":"0.25rem","space-sm":"0.5rem","space-lg":"1.5rem","space-md":"1rem","margin":"2rem"},"fontFamily":{"label-lg":["Manrope"],"body-sm":["Manrope"],"label-sm":["Manrope"],"body-md":["Manrope"],"display-lg-mobile":["Newsreader"],"headline-lg":["Newsreader"],"headline-sm":["Manrope"],"body-lg":["Manrope"],"headline-md":["Newsreader"],"headline-lg-mobile":["Newsreader"],"display-lg":["Newsreader"]},"fontSize":{"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.04em","fontWeight":"500"}],"body-sm":["14px",{"lineHeight":"22px","letterSpacing":"0.01em","fontWeight":"400"}],"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.06em","fontWeight":"500"}],"body-md":["16px",{"lineHeight":"26px","letterSpacing":"0.005em","fontWeight":"400"}],"display-lg-mobile":["34px",{"lineHeight":"42px","letterSpacing":"-0.015em","fontWeight":"400"}],"headline-lg":["36px",{"lineHeight":"44px","letterSpacing":"-0.015em","fontWeight":"400"}],"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"500"}],"body-lg":["18px",{"lineHeight":"28px","letterSpacing":"0.005em","fontWeight":"300"}],"headline-md":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"400"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"400"}],"display-lg":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"400"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para CuerpoEspiral · Pilates Personalizado. No es el sitio oficial.</div><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-margin flex items-center justify-between gap-gutter"><a class="flex items-center gap-space-sm shrink-0" data-path="inicio" href="#"><svg aria-hidden="true" class="w-8 h-8 text-primary" fill="none" viewbox="0 0 36 36" xmlns="http://www.w3.org/2000/svg"><path d="M18 18C18 16.3431 19.3431 15 21 15C23.2091 15 25 16.7909 25 19C25 22.3137 22.3137 25 19 25C14.5817 25 11 21.4183 11 17C11 11.4772 15.4772 7 21 7C27.6274 7 33 12.3726 33 19C33 26.732 26.732 33 19 33C10.1634 33 3 25.8366 3 17C3 9.26801 9.26801 3 17 3" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"></path></svg><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary leading-none">CuerpoEspiral</span><span class="font-label-sm text-label-sm text-secondary uppercase">Pilates Personalizado</span></div></a><nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="text-primary font-semibold"><a aria-current="page" class="transition-colors text-primary font-semibold" data-path="inicio" href="#que-es">Qué es</a><a aria-current="page" class="transition-colors text-primary font-semibold" data-path="inicio" href="#beneficios">Beneficios</a><a aria-current="page" class="transition-colors text-primary font-semibold" data-path="inicio" href="#encontra-tu-plan">Encontrá tu plan</a><a aria-current="page" class="transition-colors text-primary font-semibold" data-path="inicio" href="#aranceles">Aranceles</a><a aria-current="page" class="transition-colors text-primary font-semibold" data-path="inicio" href="#horarios">Horarios</a><a aria-current="page" class="transition-colors text-primary font-semibold" data-path="inicio" href="#faq">Preguntas</a><a aria-current="page" class="transition-colors text-primary font-semibold" data-path="inicio" href="#visitanos">Visitanos</a></nav><div class="flex items-center shrink-0"><a class="rounded-full bg-primary text-on-primary px-space-lg py-space-sm font-label-lg text-label-lg hover:bg-primary-container hover:text-on-primary transition-colors" href="https://wa.me/5491167419477" rel="noopener noreferrer" target="_blank">WhatsApp</a></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full">
+<!-- 1. HERO (#inicio) -->
+<section class="relative w-full overflow-hidden py-space-xl md:py-24" id="inicio">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<div class="lg:col-span-6 flex flex-col gap-space-lg z-10">
+<div class="flex items-center gap-space-sm">
+<svg aria-hidden="true" class="w-5 h-5 text-secondary shrink-0" fill="none" viewbox="0 0 24 24">
+<path d="M12 12C12 10.8954 12.8954 10 14 10C15.6569 10 17 11.3431 17 13C17 15.7614 14.7614 18 12 18C8.13401 18 5 14.866 5 11C5 6.02944 9.02944 2 14 2" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"></path>
+</svg>
+<span class="font-label-sm text-label-sm text-secondary uppercase">Aráoz 26 · Villa Crespo</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-primary">
+            Pilates a tu medida
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+            Clases personalizadas en Villa Crespo. Un espacio luminoso y tranquilo para moverte con conciencia, cuidar tu postura y habitar tu cuerpo a tu propio ritmo.
+          </p>
+<div class="flex flex-wrap items-center gap-space-md pt-space-sm">
+<a class="rounded-full bg-primary text-on-primary px-space-lg py-3 font-label-lg text-label-lg shadow-sm hover:bg-primary-container hover:shadow-md transition-all" href="#encontra-tu-plan">
+              Encontrá tu plan
+            </a>
+<a class="rounded-full bg-surface-container text-primary px-space-lg py-3 font-label-lg text-label-lg hover:bg-secondary-container hover:text-on-secondary-container transition-all" href="https://wa.me/5491167419477" rel="noopener noreferrer" target="_blank">
+              Vení a probar
+            </a>
+</div>
+</div>
+<div class="lg:col-span-6 relative">
+<div class="relative rounded-xl overflow-hidden shadow-xl bg-surface-container-low">
+<img alt="Estudio de Pilates luminoso en Villa Crespo con pisos de madera, plantas y luz natural" class="w-full h-[360px] md:h-[480px] object-cover" src="img/6093590f66b71c8e.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/15 via-transparent to-transparent pointer-events-none"></div>
+</div>
+<svg aria-hidden="true" class="hidden md:block absolute -bottom-8 -left-8 w-28 h-28 text-secondary/30 pointer-events-none" fill="none" viewbox="0 0 100 100">
+<path d="M50 50C50 45.5817 53.5817 42 58 42C64.6274 42 70 47.3726 70 54C70 63.9411 61.9411 72 52 72C38.7452 72 28 61.2548 28 48C28 31.4315 41.4315 18 58 18C77.8823 18 94 34.1177 94 54" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"></path>
+</svg>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. QUÉ ES PILATES PERSONALIZADO (#que-es) -->
+<section class="w-full bg-surface-container-low py-space-xl md:py-24" id="que-es">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<div class="lg:col-span-6 order-2 lg:order-1">
+<div class="rounded-xl overflow-hidden shadow-md bg-surface-container-lowest">
+<img alt="Acompañamiento personalizado en reformer dentro del estudio" class="w-full h-[340px] md:h-[440px] object-cover" src="img/cefe34c8d7aee577.jpg"/>
+</div>
+</div>
+<div class="lg:col-span-6 order-1 lg:order-2 flex flex-col gap-space-md">
+<span class="font-label-sm text-label-sm text-secondary uppercase">01 · El método</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">
+            Qué es Pilates personalizado
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Trabajamos sobre reformer en sesiones individuales, dúo o grupos reducidos para que cada movimiento se adapte a tu cuerpo, tu energía del día y tus objetivos reales.
+          </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Lejos de las rutinas automáticas, ponemos el foco en la alineación, la respiración y el control progresivo. Vos elegís el ritmo; nosotros te acompañamos de cerca en cada serie.
+          </p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md pt-space-md">
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm">
+<p class="font-headline-sm text-headline-sm text-primary">Individual</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">Atención 100% dedicada a tu proceso.</p>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm">
+<p class="font-headline-sm text-headline-sm text-primary">Dúo</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">Compartí la clase con alguien más.</p>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm">
+<p class="font-headline-sm text-headline-sm text-primary">Grupo reducido</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">Cupos acotados y seguimiento cercano.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. BENEFICIOS (#beneficios) -->
+<section class="w-full py-space-xl md:py-24" id="beneficios">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col gap-space-sm max-w-2xl">
+<span class="font-label-sm text-label-sm text-secondary uppercase">02 · Beneficios</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">
+            Movimiento consciente para tu día a día
+          </h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm">
+          Cada sesión combina precisión, fluidez y respiración para que te sientas más liviano/a fuera del estudio.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-surface-container-low rounded-xl p-space-lg flex flex-col gap-space-sm hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-secondary">accessibility_new</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Postura y alineación</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Liberá tensiones acumuladas en cuello, hombros y zona lumbar con ajustes suaves y progresivos.
+          </p>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-lg flex flex-col gap-space-sm hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-secondary">fitness_center</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Fuerza de centro</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Fortalecé la musculatura profunda que sostiene tu columna sin impacto innecesario.
+          </p>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-lg flex flex-col gap-space-sm hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-secondary">self_improvement</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Movilidad y fluidez</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Recuperá rango de movimiento en articulaciones rígidas mediante resistencias regulables.
+          </p>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-lg flex flex-col gap-space-sm hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-secondary">air</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Respiración y calma</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Coordiná cada inhalación y exhalación con el movimiento para bajar el ritmo mental.
+          </p>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-lg flex flex-col gap-space-sm hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-secondary">person_check</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Atención personalizada</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Adaptamos resortes, apoyos y ejercicios a tu nivel actual, sin apuros ni comparaciones.
+          </p>
+</div>
+<div class="rounded-xl overflow-hidden shadow-md bg-surface-container-lowest">
+<img alt="Práctica fluida en reformer con luz natural de mañana" class="w-full h-full min-h-[200px] object-cover" src="img/4e0172c370cfadab.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. SIGNATURE FEATURE: ENCONTRÁ TU PLAN (#encontra-tu-plan) -->
+<section class="w-full bg-surface-container-low py-space-xl md:py-24" id="encontra-tu-plan">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="flex flex-col gap-space-sm mb-space-xl max-w-2xl">
+<span class="font-label-sm text-label-sm text-secondary uppercase">03 · Configurador</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">
+          Encontrá tu plan
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Elegí tu objetivo, formato y frecuencia semanal. Te sugerimos una opción pensada para vos y podés reservar tu clase de prueba directo por WhatsApp.
+        </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- Left Controls -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-xl p-space-lg md:p-space-xl shadow-sm flex flex-col gap-space-lg">
+<!-- Goal chips -->
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-lg text-label-lg text-primary">1. ¿Qué buscás priorizar?</span>
+<div class="flex flex-wrap gap-space-sm" id="goal-chips">
+<button class="goal-chip rounded-full px-space-md py-space-xs font-label-lg text-label-lg bg-secondary text-on-secondary transition-colors" data-goal="Dolor de espalda" type="button">Dolor de espalda</button>
+<button class="goal-chip rounded-full px-space-md py-space-xs font-label-lg text-label-lg bg-tertiary-fixed text-on-tertiary-fixed transition-colors" data-goal="Postura" type="button">Postura</button>
+<button class="goal-chip rounded-full px-space-md py-space-xs font-label-lg text-label-lg bg-tertiary-fixed text-on-tertiary-fixed transition-colors" data-goal="Fuerza y tono" type="button">Fuerza y tono</button>
+<button class="goal-chip rounded-full px-space-md py-space-xs font-label-lg text-label-lg bg-tertiary-fixed text-on-tertiary-fixed transition-colors" data-goal="Post-lesión — con alta médica" type="button">Post-lesión — con alta médica</button>
+<button class="goal-chip rounded-full px-space-md py-space-xs font-label-lg text-label-lg bg-tertiary-fixed text-on-tertiary-fixed transition-colors" data-goal="Embarazo — consultá" type="button">Embarazo — consultá</button>
+<button class="goal-chip rounded-full px-space-md py-space-xs font-label-lg text-label-lg bg-tertiary-fixed text-on-tertiary-fixed transition-colors" data-goal="Bienestar general" type="button">Bienestar general</button>
+</div>
+</div>
+<!-- Format selector -->
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-lg text-label-lg text-primary">2. Formato de clase</span>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm" id="format-chips">
+<button class="format-chip rounded-full px-space-md py-space-sm font-label-lg text-label-lg bg-tertiary-fixed text-on-tertiary-fixed transition-colors" data-format="Individual" type="button">Individual</button>
+<button class="format-chip rounded-full px-space-md py-space-sm font-label-lg text-label-lg bg-tertiary-fixed text-on-tertiary-fixed transition-colors" data-format="Dúo" type="button">Dúo</button>
+<button class="format-chip rounded-full px-space-md py-space-sm font-label-lg text-label-lg bg-secondary text-on-secondary transition-colors" data-format="Grupo reducido" type="button">Grupo reducido</button>
+</div>
+</div>
+<!-- Days per week -->
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-lg text-label-lg text-primary">3. Veces por semana</span>
+<div class="grid grid-cols-3 gap-space-sm" id="days-chips">
+<button class="days-chip rounded-full px-space-md py-space-sm font-label-lg text-label-lg bg-tertiary-fixed text-on-tertiary-fixed transition-colors" data-days="1" type="button">1 vez</button>
+<button class="days-chip rounded-full px-space-md py-space-sm font-label-lg text-label-lg bg-secondary text-on-secondary transition-colors" data-days="2" type="button">2 veces</button>
+<button class="days-chip rounded-full px-space-md py-space-sm font-label-lg text-label-lg bg-tertiary-fixed text-on-tertiary-fixed transition-colors" data-days="3" type="button">3 veces</button>
+</div>
+</div>
+<!-- Preferred time -->
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-lg text-label-lg text-primary">4. Franja horaria preferida</span>
+<div class="grid grid-cols-3 gap-space-sm" id="time-chips">
+<button class="time-chip rounded-full px-space-md py-space-sm font-label-lg text-label-lg bg-secondary text-on-secondary transition-colors" data-time="Mañana" type="button">Mañana</button>
+<button class="time-chip rounded-full px-space-md py-space-sm font-label-lg text-label-lg bg-tertiary-fixed text-on-tertiary-fixed transition-colors" data-time="Tarde" type="button">Tarde</button>
+<button class="time-chip rounded-full px-space-md py-space-sm font-label-lg text-label-lg bg-tertiary-fixed text-on-tertiary-fixed transition-colors" data-time="Noche" type="button">Noche</button>
+</div>
+</div>
+<!-- Name input -->
+<div class="flex flex-col gap-space-sm">
+<label class="font-label-lg text-label-lg text-primary" for="user-name">5. Tu nombre</label>
+<input class="w-full rounded-lg bg-surface-container-low px-space-md py-3 font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none" id="user-name" placeholder="Ej. Camila" type="text"/>
+</div>
+</div>
+<!-- Right Live Recommendation Card -->
+<div class="lg:col-span-5 bg-primary text-on-primary rounded-xl p-space-lg md:p-space-xl shadow-xl flex flex-col gap-space-lg">
+<div class="flex items-center justify-between gap-space-sm">
+<span class="font-label-sm text-label-sm text-primary-fixed uppercase">Plan sugerido</span>
+<svg aria-hidden="true" class="w-6 h-6 text-primary-fixed" fill="none" viewbox="0 0 24 24">
+<path d="M12 12C12 10.8954 12.8954 10 14 10C15.6569 10 17 11.3431 17 13C17 15.7614 14.7614 18 12 18C8.13401 18 5 14.866 5 11C5 6.02944 9.02944 2 14 2" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"></path>
+</svg>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-md text-headline-md text-on-primary" id="rec-title">Grupo reducido · 2 veces por semana</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed" id="rec-desc">
+              Ideal para construir constancia semanal en grupos acotados con seguimiento cercano.
+            </p>
+</div>
+<div class="bg-primary-container rounded-lg p-space-md flex items-baseline justify-between">
+<span class="font-label-lg text-label-lg text-primary-fixed">Arancel mensual</span>
+<span class="font-headline-lg text-headline-lg text-on-primary" id="rec-price">$68.000</span>
+</div>
+<div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-primary-fixed">
+<p>Objetivo: <span class="text-on-primary font-medium" id="rec-goal">Dolor de espalda</span></p>
+<p>Franja: <span class="text-on-primary font-medium" id="rec-time">Mañana</span></p>
+</div>
+<button class="w-full rounded-full bg-surface text-primary px-space-lg py-3 font-label-lg text-label-lg hover:bg-primary-fixed transition-colors shadow-sm" id="whatsapp-plan-btn" type="button">
+            Reservar clase de prueba por WhatsApp
+          </button>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. ARANCELES (#aranceles) -->
+<section class="w-full py-space-xl md:py-24" id="aranceles">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="flex flex-col gap-space-sm mb-space-xl max-w-2xl">
+<span class="font-label-sm text-label-sm text-secondary uppercase">04 · Aranceles</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">
+          Planes mensuales transparentes
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Valores expresados en pesos argentinos (ARS). Elegí la modalidad que mejor se adapte a tu semana.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Individual -->
+<div class="bg-surface-container-low rounded-xl p-space-lg flex flex-col justify-between gap-space-lg shadow-sm">
+<div class="flex flex-col gap-space-md">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary">Individual</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">Sesión uno a uno adaptada a tus objetivos.</p>
+</div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between bg-surface-container-lowest rounded-lg px-space-md py-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface-variant">1 vez por semana</span>
+<span class="font-label-lg text-label-lg text-primary">$76.000</span>
+</div>
+<div class="flex items-center justify-between bg-surface-container-lowest rounded-lg px-space-md py-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface-variant">2 veces por semana</span>
+<span class="font-label-lg text-label-lg text-primary">$136.000</span>
+</div>
+<div class="flex items-center justify-between bg-surface-container-lowest rounded-lg px-space-md py-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface-variant">3 veces por semana</span>
+<span class="font-label-lg text-label-lg text-primary">$188.000</span>
+</div>
+</div>
+</div>
+<a class="w-full text-center rounded-full bg-primary text-on-primary px-space-lg py-3 font-label-lg text-label-lg hover:bg-primary-container transition-colors" href="https://wa.me/5491167419477" rel="noopener noreferrer" target="_blank">
+            Consultar por WhatsApp
+          </a>
+</div>
+<!-- Dúo -->
+<div class="bg-surface-container-low rounded-xl p-space-lg flex flex-col justify-between gap-space-lg shadow-sm">
+<div class="flex flex-col gap-space-md">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary">Dúo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">Para compartir la práctica de a dos personas.</p>
+</div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between bg-surface-container-lowest rounded-lg px-space-md py-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface-variant">1 vez por semana</span>
+<span class="font-label-lg text-label-lg text-primary">$54.000</span>
+</div>
+<div class="flex items-center justify-between bg-surface-container-lowest rounded-lg px-space-md py-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface-variant">2 veces por semana</span>
+<span class="font-label-lg text-label-lg text-primary">$96.000</span>
+</div>
+<div class="flex items-center justify-between bg-surface-container-lowest rounded-lg px-space-md py-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface-variant">3 veces por semana</span>
+<span class="font-label-lg text-label-lg text-primary">$132.000</span>
+</div>
+</div>
+</div>
+<a class="w-full text-center rounded-full bg-primary text-on-primary px-space-lg py-3 font-label-lg text-label-lg hover:bg-primary-container transition-colors" href="https://wa.me/5491167419477" rel="noopener noreferrer" target="_blank">
+            Consultar por WhatsApp
+          </a>
+</div>
+<!-- Grupo reducido -->
+<div class="bg-primary text-on-primary rounded-xl p-space-lg flex flex-col justify-between gap-space-lg shadow-md">
+<div class="flex flex-col gap-space-md">
+<div>
+<span class="font-label-sm text-label-sm text-primary-fixed uppercase">Más elegido</span>
+<h3 class="font-headline-md text-headline-md text-on-primary mt-space-xs">Grupo reducido</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed mt-space-xs">Cupos acotados con seguimiento personalizado.</p>
+</div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between bg-primary-container rounded-lg px-space-md py-space-sm">
+<span class="font-body-sm text-body-sm text-primary-fixed">1 vez por semana</span>
+<span class="font-label-lg text-label-lg text-on-primary">$38.000</span>
+</div>
+<div class="flex items-center justify-between bg-primary-container rounded-lg px-space-md py-space-sm">
+<span class="font-body-sm text-body-sm text-primary-fixed">2 veces por semana</span>
+<span class="font-label-lg text-label-lg text-on-primary">$68.000</span>
+</div>
+<div class="flex items-center justify-between bg-primary-container rounded-lg px-space-md py-space-sm">
+<span class="font-body-sm text-body-sm text-primary-fixed">3 veces por semana</span>
+<span class="font-label-lg text-label-lg text-on-primary">$94.000</span>
+</div>
+</div>
+</div>
+<a class="w-full text-center rounded-full bg-surface text-primary px-space-lg py-3 font-label-lg text-label-lg hover:bg-primary-fixed transition-colors" href="https://wa.me/5491167419477" rel="noopener noreferrer" target="_blank">
+            Consultar por WhatsApp
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. HORARIOS (#horarios) -->
+<section class="w-full bg-surface-container-low py-space-xl md:py-24" id="horarios">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-sm text-label-sm text-secondary uppercase">05 · Horarios</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">
+            Grilla semanal de referencia
+          </h2>
+</div>
+<p class="font-label-lg text-label-lg text-secondary">
+          Lun a Vie 08:00-21:00 · Sáb 08:00-13:00
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-sm">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Mañana</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">08:00 a 13:00</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Lunes a Sábados. Turnos cada hora para empezar el día con movilidad y energía.
+          </p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-sm">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Tarde</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">14:00 a 18:00</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Lunes a Viernes. Un corte tranquilo en medio de la jornada laboral.
+          </p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-sm">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Noche</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">18:00 a 21:00</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Lunes a Viernes. Ideal para descargar tensiones y cerrar el día en calma.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. PREGUNTAS FRECUENTES (#faq) -->
+<section class="w-full py-space-xl md:py-24" id="faq">
+<div class="max-w-4xl mx-auto px-margin">
+<div class="flex flex-col gap-space-sm mb-space-xl">
+<span class="font-label-sm text-label-sm text-secondary uppercase">06 · Preguntas frecuentes</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">
+          Dudas habituales antes de empezar
+        </h2>
+</div>
+<div class="flex flex-col gap-space-md" id="faq-list">
+<div class="faq-item bg-surface-container-low rounded-xl p-space-lg">
+<button class="faq-toggle w-full flex items-center justify-between gap-space-md text-left" type="button">
+<span class="font-headline-sm text-headline-sm text-primary">¿Necesito experiencia previa?</span>
+<span class="material-symbols-outlined text-secondary transition-transform">expand_more</span>
+</button>
+<div class="faq-content hidden pt-space-md font-body-md text-body-md text-on-surface-variant">
+            No hace falta experiencia previa. Empezamos desde tu punto actual, explicándote cómo funciona el reformer y ajustando cada ejercicio a tu ritmo.
+          </div>
+</div>
+<div class="faq-item bg-surface-container-low rounded-xl p-space-lg">
+<button class="faq-toggle w-full flex items-center justify-between gap-space-md text-left" type="button">
+<span class="font-headline-sm text-headline-sm text-primary">¿Qué ropa traigo?</span>
+<span class="material-symbols-outlined text-secondary transition-transform">expand_more</span>
+</button>
+<div class="faq-content hidden pt-space-md font-body-md text-body-md text-on-surface-variant">
+            Traé ropa cómoda que te permita moverte con libertad, medias (si tenés antideslizantes, mejor) y una botella de agua.
+          </div>
+</div>
+<div class="faq-item bg-surface-container-low rounded-xl p-space-lg">
+<button class="faq-toggle w-full flex items-center justify-between gap-space-md text-left" type="button">
+<span class="font-headline-sm text-headline-sm text-primary">¿Cómo reservo mi clase de prueba?</span>
+<span class="material-symbols-outlined text-secondary transition-transform">expand_more</span>
+</button>
+<div class="faq-content hidden pt-space-md font-body-md text-body-md text-on-surface-variant">
+            Podés escribirnos directo por WhatsApp o usar el configurador “Encontrá tu plan” más arriba para enviarnos tu disponibilidad y coordinar tu primera sesión.
+          </div>
+</div>
+<div class="faq-item bg-surface-container-low rounded-xl p-space-lg">
+<button class="faq-toggle w-full flex items-center justify-between gap-space-md text-left" type="button">
+<span class="font-headline-sm text-headline-sm text-primary">¿Puedo ir si tengo una molestia o lesión?</span>
+<span class="material-symbols-outlined text-secondary transition-transform">expand_more</span>
+</button>
+<div class="faq-content hidden pt-space-md font-body-md text-body-md text-on-surface-variant">
+            Sí, siempre que cuentes con alta médica si estás saliendo de una lesión. Contanos qué sentís antes de empezar para adaptar los movimientos a tu cuerpo.
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. RESEÑAS (#resenas) -->
+<section class="w-full bg-surface-container-low py-space-xl md:py-24" id="resenas">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-sm text-label-sm text-secondary uppercase">07 · Reseñas</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">
+            Lo que dicen quienes vienen al estudio
+          </h2>
+</div>
+<div class="inline-flex items-center gap-space-sm bg-surface-container-lowest rounded-full px-space-lg py-space-sm shadow-sm">
+<span class="font-label-lg text-label-lg text-primary">4,8 ★ en Google · +90 reseñas</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<p class="font-body-md text-body-md text-on-surface-variant">
+            “Un lugar súper luminoso y tranquilo en Villa Crespo. Se nota la atención personalizada en cada clase, salgo renovada.”
+          </p>
+<span class="font-label-lg text-label-lg text-primary">Vecina de Villa Crespo</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<p class="font-body-md text-body-md text-on-surface-variant">
+            “Empecé por dolor de espalda de trabajar sentado todo el día y la diferencia en mi postura fue enorme desde las primeras semanas.”
+          </p>
+<span class="font-label-lg text-label-lg text-primary">Alumno turno noche</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<p class="font-body-md text-body-md text-on-surface-variant">
+            “Los grupos son reducidos de verdad y el clima es muy cálido. Ideal si buscás moverte sin presiones.”
+          </p>
+<span class="font-label-lg text-label-lg text-primary">Alumna turno mañana</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 9. VISITANOS (#visitanos) -->
+<section class="w-full py-space-xl md:py-24" id="visitanos">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<div class="lg:col-span-5 flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-sm text-label-sm text-secondary uppercase">08 · Visitanos</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">
+              Te esperamos en Villa Crespo
+            </h2>
+</div>
+<div class="flex flex-col gap-space-md">
+<div class="flex items-start gap-space-md">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+<div>
+<p class="font-label-lg text-label-lg text-primary">Dirección</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Aráoz 26, Villa Crespo</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<span class="material-symbols-outlined text-secondary">schedule</span>
+<div>
+<p class="font-label-lg text-label-lg text-primary">Horarios</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Lun a Vie 08:00-21:00 · Sáb 08:00-13:00</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<span class="material-symbols-outlined text-secondary">call</span>
+<div>
+<p class="font-label-lg text-label-lg text-primary">Teléfono / WhatsApp</p>
+<p class="font-body-md text-body-md text-on-surface-variant">011 15-6741-9477</p>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-md pt-space-sm">
+<a class="rounded-full bg-surface-container text-primary px-space-lg py-3 font-label-lg text-label-lg hover:bg-secondary-container hover:text-on-secondary-container transition-colors" href="https://www.google.com/maps/search/?api=1&query=Ar%C3%A1oz%2026%20Villa%20Crespo" rel="noopener noreferrer" target="_blank">
+              Cómo llegar
+            </a>
+<a class="rounded-full bg-primary text-on-primary px-space-lg py-3 font-label-lg text-label-lg hover:bg-primary-container transition-colors" href="https://wa.me/5491167419477" rel="noopener noreferrer" target="_blank">
+              Escribir por WhatsApp
+            </a>
+</div>
+</div>
+<div class="lg:col-span-7">
+<div class="w-full h-72 md:h-96 bg-cover bg-center rounded-xl shadow-md" data-location="Aráoz 26, Villa Crespo, Buenos Aires" style="background-image: url('img/e7cf93af8e02a769.png')"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- 10. FLOATING WHATSAPP BUTTON -->
+<a aria-label="Contactar por WhatsApp" class="fixed bottom-6 right-6 z-50 rounded-full bg-primary text-on-primary px-space-lg py-3 shadow-xl hover:bg-primary-container hover:scale-105 transition-all flex items-center gap-space-sm" href="https://wa.me/5491167419477" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined">chat</span>
+<span class="font-label-lg text-label-lg">WhatsApp</span>
+</a>
+</div>
+<script>
+  (function () {
+    const prices = {
+      'Individual': { '1': '$76.000', '2': '$136.000', '3': '$188.000' },
+      'Dúo': { '1': '$54.000', '2': '$96.000', '3': '$132.000' },
+      'Grupo reducido': { '1': '$38.000', '2': '$68.000', '3': '$94.000' }
+    };
+
+    const descriptions = {
+      'Individual': 'Atención 100% dedicada para avanzar a tu ritmo y adaptar cada serie a tu cuerpo.',
+      'Dúo': 'Compartí la sesión con otra persona manteniendo seguimiento cercano.',
+      'Grupo reducido': 'Ideal para construir constancia semanal en grupos acotados con seguimiento cercano.'
+    };
+
+    const state = {
+      goal: 'Dolor de espalda',
+      format: 'Grupo reducido',
+      days: '2',
+      time: 'Mañana'
+    };
+
+    const recTitle = document.getElementById('rec-title');
+    const recDesc = document.getElementById('rec-desc');
+    const recPrice = document.getElementById('rec-price');
+    const recGoal = document.getElementById('rec-goal');
+    const recTime = document.getElementById('rec-time');
+
+    function updateRecommendation() {
+      const daysLabel = state.days === '1' ? '1 vez por semana' : state.days + ' veces por semana';
+      recTitle.textContent = state.format + ' · ' + daysLabel;
+      recDesc.textContent = descriptions[state.format];
+      recPrice.textContent = prices[state.format][state.days];
+      recGoal.textContent = state.goal;
+      recTime.textContent = state.time;
+    }
+
+    function setActiveChip(selector, activeBtn) {
+      document.querySelectorAll(selector).forEach(function (btn) {
+        btn.classList.remove('bg-secondary', 'text-on-secondary');
+        btn.classList.add('bg-tertiary-fixed', 'text-on-tertiary-fixed');
+      });
+      activeBtn.classList.remove('bg-tertiary-fixed', 'text-on-tertiary-fixed');
+      activeBtn.classList.add('bg-secondary', 'text-on-secondary');
+    }
+
+    document.querySelectorAll('.goal-chip').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        state.goal = btn.getAttribute('data-goal');
+        setActiveChip('.goal-chip', btn);
+        updateRecommendation();
+      });
+    });
+
+    document.querySelectorAll('.format-chip').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        state.format = btn.getAttribute('data-format');
+        setActiveChip('.format-chip', btn);
+        updateRecommendation();
+      });
+    });
+
+    document.querySelectorAll('.days-chip').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        state.days = btn.getAttribute('data-days');
+        setActiveChip('.days-chip', btn);
+        updateRecommendation();
+      });
+    });
+
+    document.querySelectorAll('.time-chip').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        state.time = btn.getAttribute('data-time');
+        setActiveChip('.time-chip', btn);
+        updateRecommendation();
+      });
+    });
+
+    document.getElementById('whatsapp-plan-btn').addEventListener('click', function () {
+      const nameInput = document.getElementById('user-name').value.trim();
+      const greeting = nameInput ? 'Hola! Soy ' + nameInput + '.' : 'Hola!';
+      const daysLabel = state.days === '1' ? '1 vez por semana' : state.days + ' veces por semana';
+      const msg = greeting + ' Quiero reservar una clase de prueba en CuerpoEspiral.\n' +
+        '• Objetivo: ' + state.goal + '\n' +
+        '• Formato: ' + state.format + '\n' +
+        '• Frecuencia: ' + daysLabel + '\n' +
+        '• Franja horaria: ' + state.time;
+      const url = 'https://wa.me/5491167419477?text=' + encodeURIComponent(msg);
+      window.open(url, '_blank', 'noopener,noreferrer');
+    });
+
+    document.querySelectorAll('.faq-toggle').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        const item = btn.closest('.faq-item');
+        const content = item.querySelector('.faq-content');
+        const icon = btn.querySelector('.material-symbols-outlined');
+        const isHidden = content.classList.contains('hidden');
+        if (isHidden) {
+          content.classList.remove('hidden');
+          icon.style.transform = 'rotate(180deg)';
+        } else {
+          content.classList.add('hidden');
+          icon.style.transform = 'rotate(0deg)';
+        }
+      });
+    });
+
+    updateRecommendation();
+  })();
+</script></main><footer class="w-full bg-surface-container-low py-space-xl"><div class="max-w-7xl mx-auto px-margin flex flex-col md:flex-row items-center justify-between gap-space-lg text-center md:text-left"><div class="flex flex-col gap-space-xs"><p class="font-label-lg text-label-lg text-primary">CuerpoEspiral © 2026</p><p class="font-body-sm text-body-sm text-on-surface-variant">Aráoz 26, Villa Crespo · Lun a Vie 08:00-21:00 · Sáb 08:00-13:00 · Tel: 011 15-6741-9477</p></div><div class="flex items-center gap-space-lg"><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" href="https://wa.me/5491167419477" rel="noopener noreferrer" target="_blank">WhatsApp</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" href="https://www.google.com/maps/search/?api=1&query=Ar%C3%A1oz%2026%20Villa%20Crespo" rel="noopener noreferrer" target="_blank">Cómo llegar</a></div></div></footer></body></html>

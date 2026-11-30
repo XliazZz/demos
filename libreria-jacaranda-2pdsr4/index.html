@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "tertiary-container": "#8a6700", "on-background": "#1c1a24", "on-tertiary-fixed": "#251a00", "tertiary": "#6c5000", "primary-fixed-dim": "#d6baff", "on-tertiary-fixed-variant": "#5b4300", "on-primary": "#ffffff", "surface-container-high": "#ebe6f4", "secondary-fixed": "#bfefb5", "surface-dim": "#ddd8e6", "surface-tint": "#6d5098", "outline": "#7b7581", "on-surface-variant": "#4a454f", "surface-container": "#f1ebfa", "surface-container-low": "#f7f1ff", "primary-container": "#7b5ea7", "on-secondary-container": "#426c3e", "on-primary-fixed": "#270550", "on-secondary-fixed": "#002203", "inverse-primary": "#d6baff", "on-secondary-fixed-variant": "#265024", "on-surface": "#1c1a24", "surface-container-lowest": "#ffffff", "primary": "#62468d", "on-primary-container": "#f6ebff", "outline-variant": "#ccc4d1", "secondary": "#3e683a", "secondary-fixed-dim": "#a3d39b", "surface-bright": "#fdf8ff", "on-error-container": "#93000a", "on-secondary": "#ffffff", "error": "#ba1a1a", "surface-container-highest": "#e6e0ee", "tertiary-fixed": "#ffdf9d", "background": "#fdf8ff", "primary-fixed": "#ecdcff", "on-primary-fixed-variant": "#54387e", "on-error": "#ffffff", "surface-variant": "#e6e0ee", "error-container": "#ffdad6", "tertiary-fixed-dim": "#f0c04d", "on-tertiary": "#ffffff", "on-tertiary-container": "#ffedce", "surface": "#fdf8ff", "inverse-on-surface": "#f4eefd", "inverse-surface": "#312f39", "secondary-container": "#bcecb2" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter-mobile": "0.75rem", "margin-mobile": "1rem", "space-md": "1rem", "space-xl": "2.5rem", "margin": "2.5rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "gutter": "1.25rem", "space-lg": "1.5rem" }, "fontFamily": { "display-hero": [ "Newsreader" ], "label-md": [ "Plus Jakarta Sans" ], "label-sm": [ "Plus Jakarta Sans" ], "headline-lg-mobile": [ "Newsreader" ], "headline-lg": [ "Newsreader" ], "headline-md": [ "Newsreader" ], "body-lg": [ "Plus Jakarta Sans" ], "body-sm": [ "Plus Jakarta Sans" ], "headline-sm": [ "Newsreader" ], "label-lg": [ "Plus Jakarta Sans" ], "display-hero-mobile": [ "Newsreader" ], "body-md": [ "Plus Jakarta Sans" ] }, "fontSize": { "display-hero": [ "48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "400" } ], "label-md": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" } ], "label-sm": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" } ], "headline-lg-mobile": [ "26px", { "lineHeight": "34px", "letterSpacing": "0em", "fontWeight": "500" } ], "headline-lg": [ "36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "500" } ], "headline-md": [ "26px", { "lineHeight": "34px", "fontWeight": "500" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "body-sm": [ "13px", { "lineHeight": "20px", "fontWeight": "400" } ], "headline-sm": [ "20px", { "lineHeight": "28px", "fontWeight": "600" } ], "label-lg": [ "14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" } ], "display-hero-mobile": [ "32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "body-md": [ "15px", { "lineHeight": "24px", "fontWeight": "400" } ] } } } }</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Librería Jacarandá. No es el sitio oficial.</div><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(35,33,43,0.06)]"><div class="h-20 max-w-7xl mx-auto px-margin-mobile lg:px-margin flex items-center justify-between gap-space-md"><a class="flex items-center gap-space-sm group text-left" data-path="categorias" href="#"><span class="material-symbols-outlined text-primary-container text-[28px] transition-transform duration-300 group-hover:scale-110">local_florist</span><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface font-semibold leading-tight tracking-tight">Librería Jacarandá</span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Caballito · Libros &amp; Útiles</span></div></a><nav class="hidden lg:flex items-center gap-space-xs" data-active-classes="bg-surface-container-high text-primary font-semibold rounded-full"><a class="px-space-md py-space-xs rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" data-path="categorias" href="#">Categorías</a><a class="px-space-md py-space-xs rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" data-path="lista-escolar" href="#">Lista Escolar</a><a class="px-space-md py-space-xs rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" data-path="encarga-un-libro" href="#">Encargá un libro</a><a class="px-space-md py-space-xs rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" data-path="temporada" href="#">Temporada</a><a class="px-space-md py-space-xs rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" data-path="opiniones" href="#">Opiniones</a><a class="px-space-md py-space-xs rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" data-path="visitanos" href="#">Visitanos</a></nav><div class="flex items-center gap-space-sm"><a class="inline-flex items-center gap-space-xs bg-secondary px-space-md py-space-sm rounded-full text-on-secondary hover:bg-secondary/90 transition-all shadow-[0_2px_6px_rgba(0,0,0,0.06)]" href="https://wa.me/5491161039562" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span><span class="font-label-lg text-label-lg font-semibold">Pedir por WhatsApp</span></a></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- 1. HERO SECTION -->
+<section class="relative overflow-hidden px-margin-mobile lg:px-margin py-space-xl lg:py-24 bg-surface">
+<!-- Ambient jacaranda watercolor radial blur -->
+<div class="absolute top-[-10%] right-[-5%] w-[550px] h-[550px] rounded-full bg-primary-fixed/35 blur-3xl pointer-events-none"></div>
+<div class="absolute bottom-[-10%] left-[-5%] w-[450px] h-[450px] rounded-full bg-secondary-fixed/40 blur-3xl pointer-events-none"></div>
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center relative z-10">
+<!-- Text & Value Prop -->
+<div class="lg:col-span-6 flex flex-col gap-space-md">
+<!-- Eyebrow Pill -->
+<div class="inline-flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-surface-container-high w-fit shadow-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">local_florist</span>
+<span class="font-label-md text-label-md text-primary font-semibold tracking-wide">Librería de barrio · Caballito · Honorio Pueyrredón 875</span>
+</div>
+<h1 class="font-display-hero text-display-hero text-on-surface tracking-tight leading-tight">
+          Libros y útiles <br class="hidden sm:inline"/><span class="italic text-primary-container font-serif">bajo el jacarandá</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+          El rincón de Caballito donde encontrás lecturas para toda la vida, los útiles de los chicos listos para clase y la calidez de siempre. Pasá a hojear o encargá directo desde casa.
+        </p>
+<!-- CTAs -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-sm pt-space-xs">
+<a class="inline-flex justify-center items-center gap-space-xs bg-primary-container text-on-primary px-space-lg py-3 rounded-full font-label-lg text-label-lg shadow-md hover:bg-primary transition-all duration-200 hover:shadow-lg" href="#lista-escolar">
+<span class="material-symbols-outlined text-[20px]">assignment_add</span>
+<span>Armá tu lista escolar</span>
+</a>
+<a class="inline-flex justify-center items-center gap-space-xs bg-surface-container-lowest text-secondary px-space-lg py-3 rounded-full font-label-lg text-label-lg shadow-sm hover:bg-surface-container transition-all duration-200" href="https://wa.me/5491161039562" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Escribinos por WhatsApp</span>
+</a>
+</div>
+<!-- Trust Badges -->
+<div class="pt-space-md flex flex-wrap items-center gap-y-space-xs gap-x-space-md text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-1.5 bg-surface-container-low px-3 py-1.5 rounded-full">
+<span class="text-tertiary font-bold tracking-tight">4,7 ★</span>
+<span class="text-on-surface">en Google (60+ reseñas)</span>
+</div>
+<div class="flex items-center gap-1.5 bg-surface-container-low px-3 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-[16px] text-secondary">storefront</span>
+<span class="text-on-surface">Atención de barrio</span>
+</div>
+<div class="flex items-center gap-1.5 bg-surface-container-low px-3 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-[16px] text-primary">schedule</span>
+<span class="text-on-surface">Retiro rápido en mostrador</span>
+</div>
+</div>
+</div>
+<!-- Hero Visuals (Layered Photo Collage) -->
+<div class="lg:col-span-6 relative flex justify-center items-center">
+<div class="relative w-full max-w-lg aspect-[4/3] sm:aspect-[16/11]">
+<!-- Corner Street photo (Under blooming Jacaranda) -->
+<div class="absolute top-0 right-0 w-[80%] h-[82%] rounded-2xl overflow-hidden shadow-xl transform rotate-1 hover:rotate-0 transition-transform duration-500">
+<img alt="Esquina porteña con jacarandá en flor" class="w-full h-full object-cover" src="img/424462b8c2b42f8c.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/40 via-transparent to-transparent"></div>
+<div class="absolute bottom-3 right-3 bg-surface/90 backdrop-blur-md px-3 py-1 rounded-full font-label-sm text-label-sm text-primary font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">nature</span> Honorio Pueyrredón
+            </div>
+</div>
+<!-- Inside Bookstore photo (Warm shelves & books) -->
+<div class="absolute bottom-0 left-0 w-[58%] h-[68%] rounded-2xl overflow-hidden shadow-2xl transform -rotate-2 hover:rotate-0 transition-transform duration-500">
+<img alt="Interior cálido de librería en Caballito" class="w-full h-full object-cover" src="img/a37372d252c3f91b.jpg"/>
+<div class="absolute inset-0 bg-primary/10"></div>
+</div>
+<!-- Vintage stationery bookmark note -->
+<div class="absolute -bottom-3 right-8 bg-tertiary-fixed text-on-tertiary-fixed px-space-md py-space-xs rounded-xl shadow-md font-label-md text-label-md flex items-center gap-2 rotate-[-2deg]">
+<span class="material-symbols-outlined text-[18px]">bookmark_heart</span>
+<span>Desde Caballito con amor por el papel</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. CATEGORÍAS -->
+<section class="w-full px-margin-mobile lg:px-margin py-space-xl bg-surface-container-low" id="categorias">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-2xl">
+<span class="font-label-lg text-label-lg text-secondary font-semibold uppercase tracking-wider">Catálogo del local</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Todo para leer, crear y aprender en el barrio</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Selección cuidada para todas las edades, desde las primeras lecturas hasta el material técnico.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- 1: Libros -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between group">
+<div class="flex items-start justify-between gap-space-sm mb-space-md">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">menu_book</span>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-semibold">Narrativa &amp; Ensayo</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Libros</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Novedades editoriales, ficción contemporánea, poesía argentina, clásicos universales y pensamiento crítico.</p>
+</div>
+<div class="pt-space-md flex items-center gap-1 font-label-md text-label-md text-primary font-semibold group-hover:translate-x-1 transition-transform">
+<span>Consultar títulos</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</div>
+</div>
+<!-- 2: Infantiles (Featured Image) -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between group relative overflow-hidden">
+<div class="flex items-start justify-between gap-space-sm mb-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">child_care</span>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-semibold">Espacio Rincón</span>
+</div>
+<div class="h-28 w-full rounded-lg overflow-hidden mb-space-sm">
+<img alt="Libros infantiles y pinceles en mesa de madera" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="img/8554fbb69e980b3b.jpg"/>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Infantiles</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Álbumes ilustrados, cuentos de cuna, primeras lecturas de sol a sol y juegos didácticos en madera y papel.</p>
+</div>
+<div class="pt-space-sm flex items-center gap-1 font-label-md text-label-md text-primary font-semibold group-hover:translate-x-1 transition-transform">
+<span>Ver colecciones</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</div>
+</div>
+<!-- 3: Escolar (Featured Image) -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between group relative overflow-hidden">
+<div class="flex items-start justify-between gap-space-sm mb-space-sm">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed flex items-center justify-center text-secondary group-hover:bg-secondary group-hover:text-on-secondary transition-colors">
+<span class="material-symbols-outlined text-[26px]">backpack</span>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-semibold">Temporada Activa</span>
+</div>
+<div class="h-28 w-full rounded-lg overflow-hidden mb-space-sm">
+<img alt="Cuadernos y lápices de librería artesanal" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="img/41387bdfb360e14b.jpg"/>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Escolar</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Cuadernos, repuestos, mochilas, cartucheras y kits completos para primaria, secundaria y jardín.</p>
+</div>
+<div class="pt-space-sm flex items-center gap-1 font-label-md text-label-md text-secondary font-semibold group-hover:translate-x-1 transition-transform">
+<span>Pedir canasta escolar</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</div>
+</div>
+<!-- 4: Artística -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between group">
+<div class="flex items-start justify-between gap-space-sm mb-space-md">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">palette</span>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-semibold">Taller &amp; Dibujo</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Artística</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Acuarelas, acrílicos, pinceles sintéticos y de pelo natural, blocks de dibujo canson, témperas y papeles texturados.</p>
+</div>
+<div class="pt-space-md flex items-center gap-1 font-label-md text-label-md text-primary font-semibold group-hover:translate-x-1 transition-transform">
+<span>Explorar insumos</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</div>
+</div>
+<!-- 5: Regalería -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between group">
+<div class="flex items-start justify-between gap-space-sm mb-space-md">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">card_giftcard</span>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-semibold">Detalles Únicos</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Regalería</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Cuadernos encuadernados a mano, agendas anuales, señaladores botánicos, plumas estilográficas y tarjetas.</p>
+</div>
+<div class="pt-space-md flex items-center gap-1 font-label-md text-label-md text-primary font-semibold group-hover:translate-x-1 transition-transform">
+<span>Elegir un regalo</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</div>
+</div>
+<!-- 6: Fotocopias & Impresiones -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between group">
+<div class="flex items-start justify-between gap-space-sm mb-space-md">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">print</span>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-semibold">Servicio Inmediato</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Fotocopias &amp; Impresiones</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Fotocopias B/N y color de alta nitidez, impresiones rápidas de apuntes escolares y universitarios, y anillados en el acto.</p>
+</div>
+<div class="pt-space-md flex items-center gap-1 font-label-md text-label-md text-primary font-semibold group-hover:translate-x-1 transition-transform">
+<span>Enviar archivos por WA</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. SIGNATURE INTERACTIVE FEATURE: 'Lista de útiles al toque' -->
+<section class="w-full px-margin-mobile lg:px-margin py-space-xl bg-surface" id="lista-escolar">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-3xl">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">checklist</span>
+<span class="font-label-lg text-label-lg text-secondary font-semibold uppercase tracking-wider">Herramienta para familias</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Lista de útiles al toque</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Olvidate de dar vueltas por la librería con la lista arrugada. Pegala acá o elegí los elementos básicos y te la preparamos en una canasta para que pases a retirar sin demoras.
+        </p>
+</div>
+<!-- Main Two Column Tool Container -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Left Side: Interactive Input Tabs & Rubros (7 cols) -->
+<div class="lg:col-span-7 bg-surface-container-lowest p-space-md sm:p-space-lg rounded-2xl shadow-sm flex flex-col gap-space-md">
+<!-- Mode Tabs -->
+<div class="flex items-center p-1 rounded-xl bg-surface-container gap-1">
+<button class="flex-1 py-2 rounded-lg font-label-md text-label-md font-semibold text-on-primary bg-primary-container shadow-sm transition-all text-center" id="tab-paste-btn" type="button">
+              Pegar o escribir mi lista
+            </button>
+<button class="flex-1 py-2 rounded-lg font-label-md text-label-md font-semibold text-on-surface-variant hover:text-on-surface transition-all text-center" id="tab-browse-btn" type="button">
+              Elegir por rubros
+            </button>
+</div>
+<!-- TAB CONTENT A: Paste Area -->
+<div class="flex flex-col gap-space-sm" id="tab-paste-content">
+<label class="font-label-md text-label-md text-on-surface-variant flex items-center justify-between">
+<span>Copiá y pegá lo que te mandó el colegio:</span>
+<span class="text-outline text-[12px]">Texto libre</span>
+</label>
+<textarea class="w-full p-space-md rounded-xl bg-surface-container-low text-on-surface font-body-sm text-body-sm placeholder:text-outline focus:outline-none focus:bg-surface focus:shadow-inner resize-y transition-colors" id="free-text-input" placeholder="Ejemplo:
+- 2 cuadernos tapa dura rayados 48h
+- 1 repuesto hojas Rivadavia rayadas
+- 1 caja lápices de colores x12
+- 1 adhesivo sintético
+- 1 tijera punta roma..." rows="7"></textarea>
+</div>
+<!-- TAB CONTENT B: Browse Items Checklist -->
+<div class="hidden flex-col gap-space-md" id="tab-browse-content">
+<!-- Category 1: Cuadernos -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-primary font-bold">Cuadernos &amp; Repuestos</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface">Cuaderno rayado 48h tapa dura</span>
+<div class="flex items-center gap-1">
+<button class="w-6 h-6 rounded bg-surface-container text-on-surface flex items-center justify-center font-bold text-xs" onclick="adjustCount('cuaderno-rayado', -1)" type="button">-</button>
+<span class="w-5 text-center font-label-sm text-label-sm font-semibold" id="cuaderno-rayado-count">0</span>
+<button class="w-6 h-6 rounded bg-primary-container text-on-primary flex items-center justify-center font-bold text-xs" onclick="adjustCount('cuaderno-rayado', 1)" type="button">+</button>
+</div>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface">Repuesto hojas rayadas x480</span>
+<div class="flex items-center gap-1">
+<button class="w-6 h-6 rounded bg-surface-container text-on-surface flex items-center justify-center font-bold text-xs" onclick="adjustCount('repuesto-480', -1)" type="button">-</button>
+<span class="w-5 text-center font-label-sm text-label-sm font-semibold" id="repuesto-480-count">0</span>
+<button class="w-6 h-6 rounded bg-primary-container text-on-primary flex items-center justify-center font-bold text-xs" onclick="adjustCount('repuesto-480', 1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Category 2: Escritura -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-primary font-bold">Escritura &amp; Cartuchera</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface">Lápices de colores x12</span>
+<div class="flex items-center gap-1">
+<button class="w-6 h-6 rounded bg-surface-container text-on-surface flex items-center justify-center font-bold text-xs" onclick="adjustCount('lapices-12', -1)" type="button">-</button>
+<span class="w-5 text-center font-label-sm text-label-sm font-semibold" id="lapices-12-count">0</span>
+<button class="w-6 h-6 rounded bg-primary-container text-on-primary flex items-center justify-center font-bold text-xs" onclick="adjustCount('lapices-12', 1)" type="button">+</button>
+</div>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface">Lapicera azul trazo fino</span>
+<div class="flex items-center gap-1">
+<button class="w-6 h-6 rounded bg-surface-container text-on-surface flex items-center justify-center font-bold text-xs" onclick="adjustCount('lapicera-azul', -1)" type="button">-</button>
+<span class="w-5 text-center font-label-sm text-label-sm font-semibold" id="lapicera-azul-count">0</span>
+<button class="w-6 h-6 rounded bg-primary-container text-on-primary flex items-center justify-center font-bold text-xs" onclick="adjustCount('lapicera-azul', 1)" type="button">+</button>
+</div>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface">Lápiz negro grafito HB</span>
+<div class="flex items-center gap-1">
+<button class="w-6 h-6 rounded bg-surface-container text-on-surface flex items-center justify-center font-bold text-xs" onclick="adjustCount('lapiz-negro', -1)" type="button">-</button>
+<span class="w-5 text-center font-label-sm text-label-sm font-semibold" id="lapiz-negro-count">0</span>
+<button class="w-6 h-6 rounded bg-primary-container text-on-primary flex items-center justify-center font-bold text-xs" onclick="adjustCount('lapiz-negro', 1)" type="button">+</button>
+</div>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface">Goma de borrar lápiz/tinta</span>
+<div class="flex items-center gap-1">
+<button class="w-6 h-6 rounded bg-surface-container text-on-surface flex items-center justify-center font-bold text-xs" onclick="adjustCount('goma-borrar', -1)" type="button">-</button>
+<span class="w-5 text-center font-label-sm text-label-sm font-semibold" id="goma-borrar-count">0</span>
+<button class="w-6 h-6 rounded bg-primary-container text-on-primary flex items-center justify-center font-bold text-xs" onclick="adjustCount('goma-borrar', 1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Category 3: Carpetas & Arte -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-primary font-bold">Carpetas, Arte &amp; Geometría</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface">Carpeta escolar Nº 3</span>
+<div class="flex items-center gap-1">
+<button class="w-6 h-6 rounded bg-surface-container text-on-surface flex items-center justify-center font-bold text-xs" onclick="adjustCount('carpeta-n3', -1)" type="button">-</button>
+<span class="w-5 text-center font-label-sm text-label-sm font-semibold" id="carpeta-n3-count">0</span>
+<button class="w-6 h-6 rounded bg-primary-container text-on-primary flex items-center justify-center font-bold text-xs" onclick="adjustCount('carpeta-n3', 1)" type="button">+</button>
+</div>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface">Set geometría completo</span>
+<div class="flex items-center gap-1">
+<button class="w-6 h-6 rounded bg-surface-container text-on-surface flex items-center justify-center font-bold text-xs" onclick="adjustCount('set-geometria', -1)" type="button">-</button>
+<span class="w-5 text-center font-label-sm text-label-sm font-semibold" id="set-geometria-count">0</span>
+<button class="w-6 h-6 rounded bg-primary-container text-on-primary flex items-center justify-center font-bold text-xs" onclick="adjustCount('set-geometria', 1)" type="button">+</button>
+</div>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface">Tijera escolar punta roma</span>
+<div class="flex items-center gap-1">
+<button class="w-6 h-6 rounded bg-surface-container text-on-surface flex items-center justify-center font-bold text-xs" onclick="adjustCount('tijera', -1)" type="button">-</button>
+<span class="w-5 text-center font-label-sm text-label-sm font-semibold" id="tijera-count">0</span>
+<button class="w-6 h-6 rounded bg-primary-container text-on-primary flex items-center justify-center font-bold text-xs" onclick="adjustCount('tijera', 1)" type="button">+</button>
+</div>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface">Adhesivo sintético 50ml</span>
+<div class="flex items-center gap-1">
+<button class="w-6 h-6 rounded bg-surface-container text-on-surface flex items-center justify-center font-bold text-xs" onclick="adjustCount('adhesivo', -1)" type="button">-</button>
+<span class="w-5 text-center font-label-sm text-label-sm font-semibold" id="adhesivo-count">0</span>
+<button class="w-6 h-6 rounded bg-primary-container text-on-primary flex items-center justify-center font-bold text-xs" onclick="adjustCount('adhesivo', 1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Contact details & Retiro info -->
+<div class="pt-space-sm flex flex-col gap-space-sm">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="parent-name">Nombre y apellido *</label>
+<input class="w-full mt-1 p-2.5 rounded-xl bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface" id="parent-name" placeholder="Tu nombre..." type="text"/>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="parent-phone">Teléfono / WhatsApp *</label>
+<input class="w-full mt-1 p-2.5 rounded-xl bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface" id="parent-phone" placeholder="Ej: 11 2345-6789" type="tel"/>
+</div>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="pickup-slot">Día / Franja preferida para retirar:</label>
+<select class="w-full mt-1 p-2.5 rounded-xl bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface" id="pickup-slot">
+<option value="Lun a Vie Mañana (09:00 - 13:00)">Lunes a Viernes Mañana (09:00 a 13:00)</option>
+<option selected="" value="Lun a Vie Tarde (15:00 - 19:00)">Lunes a Viernes Tarde (15:00 a 19:00)</option>
+<option value="Sábado (10:30 - 13:30)">Sábado Mañana (10:30 a 13:30)</option>
+</select>
+</div>
+<div class="flex items-center gap-2 pt-1">
+<input checked="" class="w-4 h-4 rounded text-primary-container accent-primary-container" id="store-pickup-check" type="checkbox"/>
+<label class="font-body-sm text-body-sm text-on-surface-variant" for="store-pickup-check">
+                Retiro en mostrador: Av. Honorio Pueyrredón 875, Caballito.
+              </label>
+</div>
+</div>
+</div>
+<!-- Right Side: Live Compiled Preview & WhatsApp Action (5 cols) -->
+<div class="lg:col-span-5 bg-surface-container p-space-md sm:p-space-lg rounded-2xl shadow-sm flex flex-col justify-between gap-space-md sticky top-28">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">mark_chat_unread</span>
+                Vista previa del mensaje
+              </span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed">WhatsApp Listo</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Esto es exactamente lo que recibirán en el mostrador para prepararte todo:</p>
+<!-- Live notebook preview box -->
+<div class="mt-space-xs p-space-md rounded-xl bg-surface-container-lowest font-body-sm text-body-sm text-on-surface/90 shadow-inner whitespace-pre-line min-h-[170px] max-h-[260px] overflow-y-auto" id="preview-box">
+Hola Librería Jacarandá, quiero encargar una lista escolar:
+
+[Completá tus datos a la izquierda o escribí tu lista para ver la magia acá]
+            </div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<button class="w-full inline-flex justify-center items-center gap-2 bg-secondary text-on-secondary py-3.5 px-space-md rounded-full font-label-lg text-label-lg font-semibold shadow-md hover:bg-secondary/90 transition-all hover:scale-[1.01] active:scale-[0.99]" id="send-whatsapp-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">send</span>
+<span>Enviar lista por WhatsApp</span>
+</button>
+<div class="flex items-center gap-2 justify-center text-center font-label-sm text-label-sm text-on-surface-variant pt-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary">verified</span>
+<span>Te confirmamos disponibilidad y presupuesto en minutos.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. SEGUNDA HERRAMIENTA: 'Encargá un libro' -->
+<section class="w-full px-margin-mobile lg:px-margin py-space-xl bg-surface-container-low" id="encarga-un-libro">
+<div class="max-w-7xl mx-auto">
+<div class="bg-surface-container-lowest rounded-3xl p-space-lg lg:p-12 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Left: Explanatory & Atmosphere -->
+<div class="lg:col-span-6 flex flex-col gap-space-sm">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold w-fit">
+<span class="material-symbols-outlined text-[16px]">search</span>
+<span>Búsqueda a pedido</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface leading-tight">
+            ¿Buscás un título puntual? <br class="hidden sm:inline"/><span class="italic text-primary font-serif">Te lo conseguimos</span>
+</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Si no lo tenemos en el estante de Honorio Pueyrredón, lo pedimos directamente a la editorial o distribuidora. Te avisamos en cuanto llega para que lo retires cuando quieras, sin seña previa.
+          </p>
+<div class="pt-space-xs flex flex-col gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span>
+<span>Trabajamos con más de 120 editoriales independientes y comerciales.</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span>
+<span>Demora habitual de 24 a 72 hs hábiles.</span>
+</div>
+</div>
+</div>
+<!-- Right: Fast Form Card -->
+<div class="lg:col-span-6 bg-surface-container-low p-space-md sm:p-space-lg rounded-2xl flex flex-col gap-space-sm">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Completá los datos del ejemplar</span>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="book-title">Título del libro *</label>
+<input class="w-full mt-1 p-3 rounded-xl bg-surface-container-lowest text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/20" id="book-title" placeholder="Ej: Rayuela, El Principito, Ficciones..." type="text"/>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="book-author">Autor o Editorial (si lo sabés)</label>
+<input class="w-full mt-1 p-3 rounded-xl bg-surface-container-lowest text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/20" id="book-author" placeholder="Ej: Jorge Luis Borges / Alfaguara" type="text"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="book-customer">Tu Nombre *</label>
+<input class="w-full mt-1 p-3 rounded-xl bg-surface-container-lowest text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/20" id="book-customer" placeholder="¿Cómo te llamás?" type="text"/>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="book-contact">Tu WhatsApp *</label>
+<input class="w-full mt-1 p-3 rounded-xl bg-surface-container-lowest text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/20" id="book-contact" placeholder="Para avisarte" type="tel"/>
+</div>
+</div>
+<button class="mt-space-xs inline-flex justify-center items-center gap-2 bg-primary-container text-on-primary py-3 rounded-xl font-label-lg text-label-lg font-semibold shadow-md hover:bg-primary transition-all" id="book-order-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">auto_stories</span>
+<span>Encargar libro por WhatsApp</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. BANNER 'TEMPORADA ESCOLAR' -->
+<section class="w-full px-margin-mobile lg:px-margin py-space-lg bg-surface" id="temporada">
+<div class="max-w-7xl mx-auto">
+<div class="relative overflow-hidden rounded-3xl bg-gradient-to-r from-primary-container via-primary to-primary-container text-on-primary p-space-lg lg:p-12 shadow-lg">
+<!-- Decorative subtle pattern overlay -->
+<div class="absolute -right-16 -top-16 w-80 h-80 rounded-full bg-tertiary-fixed/20 blur-2xl pointer-events-none"></div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<div class="lg:col-span-8 flex flex-col gap-space-sm">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold w-fit">
+<span class="material-symbols-outlined text-[16px]">school</span>
+<span>Vuelta a Clases en Caballito</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg font-serif">
+              Temporada Escolar: Traé la lista del colegio con tiempo y ahorrá tiempo
+            </h2>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm pt-space-xs">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-tertiary-fixed text-[20px]">check</span>
+<span class="font-body-sm text-body-sm leading-tight">Atención personalizada para armar tu canasta completa.</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-tertiary-fixed text-[20px]">family_restroom</span>
+<span class="font-body-sm text-body-sm leading-tight">Descuento especial por lista cerrada para hermanos.</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-tertiary-fixed text-[20px]">print</span>
+<span class="font-body-sm text-body-sm leading-tight">Hacemos impresiones y anillados de cuadernillos escolares.</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-4 flex justify-start lg:justify-end">
+<a class="inline-flex items-center gap-2 bg-tertiary-fixed text-on-tertiary-fixed px-space-lg py-3.5 rounded-full font-label-lg text-label-lg font-bold shadow-md hover:bg-tertiary-fixed-dim transition-all hover:scale-105" href="https://wa.me/5491161039562?text=Hola%20Librer%C3%ADa%20Jacarand%C3%A1,%20quiero%20consultar%20por%20la%20lista%20escolar" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Consultar por lista escolar</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. OPINIONES DE VECINOS (Google Reviews) -->
+<section class="w-full px-margin-mobile lg:px-margin py-space-xl bg-surface-container-low" id="opiniones">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-sm">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-2 text-tertiary font-bold font-label-lg text-label-lg">
+<span>★★★★★</span>
+<span class="text-on-surface">4,7 en Google</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Más de 60 reseñas de familias y vecinos</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Lo que dicen quienes nos eligen en Caballito día a día.</p>
+</div>
+<div class="inline-flex items-center gap-1.5 font-label-md text-label-md text-primary font-semibold">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>Reseñas reales verificadas</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Review 1 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex text-tertiary text-sm">★★★★★</div>
+<p class="font-body-md text-body-md text-on-surface italic leading-relaxed">
+              “La salvación de todos los marzos. Les mandé la lista del colegio por WhatsApp y a la tarde ya la tenían separada impecable. La atención de las chicas es un amor.”
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-space-xs border-t border-outline-variant/30">
+<div class="w-9 h-9 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center font-bold text-sm">LV</div>
+<div>
+<span class="font-label-md text-label-md text-on-surface font-semibold block">Lucía V.</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Vecina de Caballito</span>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex text-tertiary text-sm">★★★★★</div>
+<p class="font-body-md text-body-md text-on-surface italic leading-relaxed">
+              “Hermosa librería para perderse mirando libros infantiles. Compré varios regalos para mis sobrinos y el asesoramiento fue de diez. Cero apuro, puro cariño.”
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-space-xs border-t border-outline-variant/30">
+<div class="w-9 h-9 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-bold text-sm">MG</div>
+<div>
+<span class="font-label-md text-label-md text-on-surface font-semibold block">Mariano G.</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Cliente habitual</span>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex text-tertiary text-sm">★★★★★</div>
+<p class="font-body-md text-body-md text-on-surface italic leading-relaxed">
+              “Imprimen y anillan rapidísimo los apuntes. Es la librería tradicional que todo barrio necesita cerca.”
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-space-xs border-t border-outline-variant/30">
+<div class="w-9 h-9 rounded-full bg-surface-container-highest text-on-surface flex items-center justify-center font-bold text-sm">CF</div>
+<div>
+<span class="font-label-md text-label-md text-on-surface font-semibold block">Camila F.</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Estudiante vecinal</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. VISITANOS EN CABALLITO (Ubicación y mapa) -->
+<section class="w-full px-margin-mobile lg:px-margin py-space-xl bg-surface" id="visitanos">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- Left Column: Details & Practical Info -->
+<div class="lg:col-span-6 flex flex-col gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-lg text-label-lg text-secondary font-semibold uppercase tracking-wider">Punto de encuentro</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Visitanos en Caballito</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Un espacio con luz natural, olor a café y libros nuevos donde podés tomarte tu tiempo para elegir tranquilo.
+          </p>
+</div>
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col gap-space-md">
+<!-- Address -->
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[24px]">location_on</span>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface font-bold">Dirección</span>
+<p class="font-body-md text-body-md text-on-surface">Av. Honorio Pueyrredón 875, Caballito, CABA</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Entre Felipe Vallese y Méndez de Andés, a pocas cuadras de Plaza Irlanda y Parque Centenario.</p>
+</div>
+</div>
+<!-- Hours -->
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[24px]">schedule</span>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface font-bold">Horarios de atención</span>
+<ul class="font-body-sm text-body-sm text-on-surface mt-1 space-y-1">
+<li class="flex items-center justify-between gap-4">
+<span class="font-medium">Lunes a Viernes:</span>
+<span class="text-on-surface-variant">09:00 a 13:00 hs y 15:00 a 19:00 hs</span>
+</li>
+<li class="flex items-center justify-between gap-4">
+<span class="font-medium">Sábados:</span>
+<span class="text-on-surface-variant">10:30 a 13:30 hs</span>
+</li>
+<li class="flex items-center justify-between gap-4 text-outline">
+<span>Domingos:</span>
+<span>Cerrado</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Phone / WA -->
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[24px]">phone_iphone</span>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface font-bold">Teléfono / WhatsApp</span>
+<p class="font-body-md text-body-md text-on-surface">011 15-6103-9562</p>
+</div>
+</div>
+<!-- Direct action buttons -->
+<div class="pt-space-xs flex flex-col sm:flex-row gap-space-sm">
+<a class="flex-1 inline-flex justify-center items-center gap-2 bg-primary-container text-on-primary py-2.5 px-4 rounded-xl font-label-md text-label-md font-semibold hover:bg-primary transition-colors" href="https://www.google.com/maps/search/?api=1&amp;query=Librer%C3%ADa%20Jacarand%C3%A1%20Honorio%20Pueyrredon%20875" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">directions</span>
+<span>Cómo llegar (Google Maps)</span>
+</a>
+<a class="flex-1 inline-flex justify-center items-center gap-2 bg-secondary text-on-secondary py-2.5 px-4 rounded-xl font-label-md text-label-md font-semibold hover:bg-secondary/90 transition-colors" href="https://wa.me/5491161039562" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>Escribinos por WhatsApp</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Right Column: Visual Styled Map Card of Caballito -->
+<div class="lg:col-span-6 flex flex-col gap-space-xs">
+<div class="relative w-full rounded-2xl overflow-hidden shadow-md bg-surface-container h-[420px] flex flex-col justify-between p-space-md">
+<!-- Neighborhood Map Integration using data-location -->
+<div class="absolute inset-0 w-full h-full bg-cover bg-center" data-location="Av. Honorio Pueyrredón 875, Caballito, Buenos Aires" style="background-image: url('img/c5abd8e5abaae761.png')"></div>
+<!-- Stylized overlay badge -->
+<div class="relative z-10 bg-surface/90 backdrop-blur-md p-space-sm rounded-xl max-w-xs shadow-md">
+<div class="flex items-center gap-1.5 text-primary font-bold font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]">pin_drop</span>
+<span>Librería Jacarandá</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Honorio Pueyrredón 875, Caballito</p>
+</div>
+<!-- Landmarks indicator badge -->
+<div class="relative z-10 self-end bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1.5 rounded-full font-label-sm text-label-sm text-on-surface flex items-center gap-2 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>A 4 cuadras de Plaza Irlanda</span>
+</div>
+</div>
+<div class="flex items-center justify-between px-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span>Colectivos: 76, 84, 99, 106, 124, 181</span>
+<span>Subte A (Primera Junta) a 12 min</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Inline vanilla interactive scripts for lists and WhatsApp link compiling -->
+<script>
+  (function initJacarandaInteractive() {
+    // Rubros counter state
+    var counts = {
+      'cuaderno-rayado': 0,
+      'repuesto-480': 0,
+      'lapices-12': 0,
+      'lapicera-azul': 0,
+      'lapiz-negro': 0,
+      'goma-borrar': 0,
+      'carpeta-n3': 0,
+      'set-geometria': 0,
+      'tijera': 0,
+      'adhesivo': 0
+    };
+
+    var itemLabels = {
+      'cuaderno-rayado': 'Cuaderno rayado 48h tapa dura',
+      'repuesto-480': 'Repuesto hojas rayadas x480',
+      'lapices-12': 'Caja lápices de colores x12',
+      'lapicera-azul': 'Lapicera azul trazo fino',
+      'lapiz-negro': 'Lápiz negro grafito HB',
+      'goma-borrar': 'Goma de borrar lápiz/tinta',
+      'carpeta-n3': 'Carpeta escolar Nº 3 con aros',
+      'set-geometria': 'Set geometría (regla/escuadra/transportador)',
+      'tijera': 'Tijera escolar punta roma',
+      'adhesivo': 'Adhesivo sintético 50ml'
+    };
+
+    window.adjustCount = function(id, delta) {
+      if (counts[id] !== undefined) {
+        counts[id] = Math.max(0, counts[id] + delta);
+        var el = document.getElementById(id + '-count');
+        if (el) el.innerText = counts[id];
+        updateCompiledMessage();
+      }
+    };
+
+    // Mode tabs toggling
+    var tabPasteBtn = document.getElementById('tab-paste-btn');
+    var tabBrowseBtn = document.getElementById('tab-browse-btn');
+    var tabPasteContent = document.getElementById('tab-paste-content');
+    var tabBrowseContent = document.getElementById('tab-browse-content');
+    var activeMode = 'paste'; // or 'browse'
+
+    if (tabPasteBtn && tabBrowseBtn) {
+      tabPasteBtn.addEventListener('click', function() {
+        activeMode = 'paste';
+        tabPasteContent.classList.remove('hidden');
+        tabBrowseContent.classList.add('hidden');
+        tabPasteBtn.className = "flex-1 py-2 rounded-lg font-label-md text-label-md font-semibold text-on-primary bg-primary-container shadow-sm transition-all text-center";
+        tabBrowseBtn.className = "flex-1 py-2 rounded-lg font-label-md text-label-md font-semibold text-on-surface-variant hover:text-on-surface transition-all text-center";
+        updateCompiledMessage();
+      });
+
+      tabBrowseBtn.addEventListener('click', function() {
+        activeMode = 'browse';
+        tabBrowseContent.classList.remove('hidden');
+        tabPasteContent.classList.add('hidden');
+        tabBrowseBtn.className = "flex-1 py-2 rounded-lg font-label-md text-label-md font-semibold text-on-primary bg-primary-container shadow-sm transition-all text-center";
+        tabPasteBtn.className = "flex-1 py-2 rounded-lg font-label-md text-label-md font-semibold text-on-surface-variant hover:text-on-surface transition-all text-center";
+        updateCompiledMessage();
+      });
+    }
+
+    var freeTextInput = document.getElementById('free-text-input');
+    var parentNameInput = document.getElementById('parent-name');
+    var parentPhoneInput = document.getElementById('parent-phone');
+    var pickupSlotInput = document.getElementById('pickup-slot');
+    var previewBox = document.getElementById('preview-box');
+    var sendWhatsAppBtn = document.getElementById('send-whatsapp-btn');
+
+    function buildMessage() {
+      var name = (parentNameInput && parentNameInput.value.trim()) || 'Cliente';
+      var phone = (parentPhoneInput && parentPhoneInput.value.trim()) || 'Sin especificar';
+      var slot = (pickupSlotInput && pickupSlotInput.value) || 'Tarde';
+
+      var msg = "Hola Librería Jacarandá!\n";
+      msg += "Quisiera pedir presupuesto y armado de lista escolar:\n\n";
+
+      if (activeMode === 'paste') {
+        var textContent = freeTextInput ? freeTextInput.value.trim() : '';
+        if (textContent) {
+          msg += "📋 Mi lista:\n" + textContent + "\n\n";
+        } else {
+          msg += "📋 [Lista pendiente de agregar]\n\n";
+        }
+      } else {
+        var chosenItems = [];
+        for (var key in counts) {
+          if (counts[key] > 0) {
+            chosenItems.push("• " + counts[key] + "x " + itemLabels[key]);
+          }
+        }
+        if (chosenItems.length > 0) {
+          msg += "📋 Artículos seleccionados:\n" + chosenItems.join("\n") + "\n\n";
+        } else {
+          msg += "📋 [No seleccionaste artículos todavía]\n\n";
+        }
+      }
+
+      msg += "👤 Nombre: " + name + "\n";
+      msg += "📱 Contacto: " + phone + "\n";
+      msg += "⏰ Horario preferido de retiro: " + slot + "\n";
+      msg += "📍 Retiro en local: Av. Honorio Pueyrredón 875";
+
+      return msg;
+    }
+
+    function updateCompiledMessage() {
+      if (previewBox) {
+        previewBox.innerText = buildMessage();
+      }
+    }
+
+    // Attach input listeners
+    if (freeTextInput) freeTextInput.addEventListener('input', updateCompiledMessage);
+    if (parentNameInput) parentNameInput.addEventListener('input', updateCompiledMessage);
+    if (parentPhoneInput) parentPhoneInput.addEventListener('input', updateCompiledMessage);
+    if (pickupSlotInput) pickupSlotInput.addEventListener('change', updateCompiledMessage);
+
+    // Initial compile
+    updateCompiledMessage();
+
+    // Trigger WhatsApp send on school list
+    if (sendWhatsAppBtn) {
+      sendWhatsAppBtn.addEventListener('click', function() {
+        var finalMsg = buildMessage();
+        var waUrl = "https://wa.me/5491161039562?text=" + encodeURIComponent(finalMsg);
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+      });
+    }
+
+    // Book Order Handler
+    var bookOrderBtn = document.getElementById('book-order-btn');
+    if (bookOrderBtn) {
+      bookOrderBtn.addEventListener('click', function() {
+        var title = (document.getElementById('book-title') && document.getElementById('book-title').value.trim()) || '';
+        var author = (document.getElementById('book-author') && document.getElementById('book-author').value.trim()) || '';
+        var customer = (document.getElementById('book-customer') && document.getElementById('book-customer').value.trim()) || 'Vecino/a';
+        var contact = (document.getElementById('book-contact') && document.getElementById('book-contact').value.trim()) || '';
+
+        if (!title) {
+          alert('Por favor ingresá al menos el título del libro que buscás.');
+          return;
+        }
+
+        var bookMsg = "Hola Librería Jacarandá!\n";
+        bookMsg += "Quiero encargar un libro:\n\n";
+        bookMsg += "📖 Título: " + title + "\n";
+        if (author) bookMsg += "✍️ Autor/Editorial: " + author + "\n";
+        bookMsg += "👤 Mi Nombre: " + customer + "\n";
+        if (contact) bookMsg += "📱 Mi WhatsApp: " + contact + "\n";
+        bookMsg += "\n¿Me avisan si lo consiguen y su valor? ¡Muchas gracias!";
+
+        var waUrl = "https://wa.me/5491161039562?text=" + encodeURIComponent(bookMsg);
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+      });
+    }
+
+  })();
+</script></main><footer class="w-full bg-surface-container-low mt-space-xl shadow-[0_-1px_6px_rgba(35,33,43,0.03)]"><div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin py-space-xl"><div class="grid grid-cols-1 md:grid-cols-12 gap-space-lg mb-space-lg"><div class="md:col-span-5 flex flex-col gap-space-xs"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary-container text-[24px]">local_florist</span><span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Librería Jacarandá</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Librería y papelería de barrio en Caballito. Encuentro de lecturas, cuadernos, útiles escolares y recomendación cuidada.</p></div><div class="md:col-span-4 flex flex-col gap-space-xs"><span class="font-label-lg text-label-lg text-on-surface font-semibold">Ubicación y Horarios</span><p class="font-body-sm text-body-sm text-on-surface-variant">Av. Honorio Pueyrredón 875, Caballito</p><p class="font-body-sm text-body-sm text-on-surface-variant">Lun a Vie 09:00-13:00 y 15:00-19:00 · Sáb 10:30-13:30</p><p class="font-body-sm text-body-sm text-on-surface-variant">Teléfono: 011 15-6103-9562</p></div><div class="md:col-span-3 flex flex-col gap-space-xs"><span class="font-label-lg text-label-lg text-on-surface font-semibold">Contacto y Guía</span><a class="inline-flex items-center gap-space-xs font-body-sm text-body-sm text-secondary hover:text-on-surface transition-colors" href="https://wa.me/5491161039562" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[16px]">chat</span>WhatsApp directo</a><a class="inline-flex items-center gap-space-xs font-body-sm text-body-sm text-primary hover:text-on-surface transition-colors" href="https://www.google.com/maps/search/?api=1&amp;query=Librer%C3%ADa%20Jacarand%C3%A1%20Honorio%20Pueyrredon%20875" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[16px]">location_on</span>Cómo llegar</a></div></div><div class="pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-sm font-label-sm text-label-sm text-on-surface-variant"><p>Librería Jacarandá © 2026 · Buenos Aires, Argentina</p><p class="text-outline">Lecturas &amp; Papelería viva</p></div></div></footer><a aria-label="Pedir por WhatsApp" class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-secondary text-on-secondary flex items-center justify-center shadow-[0_8px_24px_-4px_rgba(35,33,43,0.18)] hover:scale-105 active:scale-95 transition-all duration-200" href="https://wa.me/5491161039562" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[28px]">chat</span></a></body></html>

@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;1,400&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-surface":"#1c1c1a","tertiary-fixed-dim":"#d8c3ad","inverse-primary":"#c8c6c5","surface-container-low":"#f6f3ef","on-tertiary":"#ffffff","on-primary-fixed":"#1c1b1b","secondary-fixed-dim":"#ffb68f","outline":"#747878","inverse-surface":"#31302e","error-container":"#ffdad6","primary-fixed":"#e5e2e1","on-primary-container":"#858383","tertiary-fixed":"#f5dfc8","on-background":"#1c1c1a","surface-tint":"#5f5e5e","tertiary-container":"#25190b","on-error":"#ffffff","primary-container":"#1c1b1b","on-secondary-fixed":"#331100","surface-dim":"#dcdad6","secondary-container":"#fea370","on-tertiary-container":"#93816d","surface-container-lowest":"#ffffff","on-secondary":"#ffffff","background":"#fcf9f5","on-surface-variant":"#444748","surface-container":"#f0ede9","primary":"#000000","on-tertiary-fixed-variant":"#534433","secondary":"#924b21","on-secondary-container":"#77370d","surface-container-highest":"#e5e2de","on-error-container":"#93000a","on-primary-fixed-variant":"#474746","primary-fixed-dim":"#c8c6c5","on-primary":"#ffffff","error":"#ba1a1a","surface":"#fcf9f5","inverse-on-surface":"#f3f0ec","surface-bright":"#fcf9f5","on-tertiary-fixed":"#25190b","outline-variant":"#c4c7c7","on-secondary-fixed-variant":"#74340a","surface-container-high":"#ebe8e4","secondary-fixed":"#ffdbca","surface-variant":"#e5e2de","tertiary":"#000000"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"gutter":"1.5rem","gutter-mobile":"1rem","margin-mobile":"1.25rem","space-md":"1rem","space-xs":"0.25rem","space-lg":"1.75rem","space-sm":"0.5rem","margin":"3rem","space-xl":"3rem"},fontFamily:{"title-md":["Hanken Grotesk"],"label-md":["Hanken Grotesk"],"body-lg":["Hanken Grotesk"],"headline-sm":["Playfair Display"],"headline-md":["Playfair Display"],"body-md":["Hanken Grotesk"],"label-lg":["Hanken Grotesk"],"headline-lg-mobile":["Playfair Display"],"body-sm":["Hanken Grotesk"],"display-lg":["Playfair Display"],"display-lg-mobile":["Playfair Display"],"label-sm":["Hanken Grotesk"],"headline-lg":["Playfair Display"]},fontSize:{"title-md":["18px",{"lineHeight":"26px","letterSpacing":"0.01em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.1em","fontWeight":"500"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-sm":["22px",{"lineHeight":"30px","fontWeight":"600"}],"headline-md":["28px",{"lineHeight":"36px","fontWeight":"500"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"18px","letterSpacing":"0.08em","fontWeight":"600"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"0em","fontWeight":"400"}],"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"display-lg":["56px",{"lineHeight":"64px","letterSpacing":"-0.02em","fontWeight":"400"}],"display-lg-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.12em","fontWeight":"500"}],"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.01em","fontWeight":"400"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Guzman Studio. No es el sitio oficial.</div><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)]"><div class="h-20 w-full px-gutter md:px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm"><a class="font-headline-sm text-headline-sm tracking-wider uppercase text-on-surface hover:text-secondary transition-colors" data-path="servicios" href="#">GUZMAN STUDIO <span class="font-body-sm text-body-sm tracking-widest text-outline">· PALERMO</span></a></div><nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="text-secondary border-b-2 border-secondary pb-0.5"><a aria-current="page" class="font-label-md uppercase tracking-widest transition-colors text-secondary border-b-2 border-secondary pb-0.5" data-path="servicios" href="#">Servicios</a><a class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors" data-path="cambio-de-look" href="#">Cambio de Look</a><a class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors" data-path="galeria" href="#">Galería</a><a class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors" data-path="cuidados" href="#">Cuidados</a><a class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors" data-path="reseñas" href="#">Reseñas</a><a class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors" data-path="contacto" href="#">Contacto</a></nav><div class="flex items-center gap-space-md"><a class="hidden sm:inline-flex items-center gap-space-xs px-space-md py-space-sm bg-primary text-on-primary hover:bg-secondary hover:text-on-secondary rounded-lg font-label-md text-label-md uppercase transition-colors shadow-[0_2px_12px_rgba(26,26,26,0.06)]" href="https://wa.me/5491134404425" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[16px]">calendar_today</span><span>Reservar Cita</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full text-on-surface">
+<!-- ==========================================
+       1. HERO SECTION
+       ========================================== -->
+<section class="relative w-full px-gutter md:px-margin max-w-7xl mx-auto py-space-lg md:py-space-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg lg:gap-space-xl items-center">
+<!-- Text Column (7 Cols on Desktop) -->
+<div class="lg:col-span-7 flex flex-col items-start">
+<div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container text-secondary font-label-sm uppercase tracking-widest mb-space-md">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span>Estudio de Pelo · Palermo</span>
+</div>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface leading-tight tracking-tight mb-space-md">
+          Tu pelo, a tu <span class="italic font-normal text-secondary">estilo</span>.
+        </h1>
+<p class="font-body-lg text-body-md md:text-body-lg text-on-surface-variant max-w-xl mb-space-lg leading-relaxed">
+          Asesoramiento personalizado, técnicas precisas de corte y colorimetría de autor en el corazón de Palermo. Un espacio pensado para que te relajes y encuentres la versión que mejor te queda.
+        </p>
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-md w-full sm:w-auto">
+<a class="inline-flex items-center justify-center gap-space-xs px-space-lg py-space-md bg-primary text-on-primary hover:bg-secondary hover:text-on-secondary rounded-lg font-label-md uppercase tracking-wider transition-colors shadow-sm" href="#cambio-de-look">
+<span>Reservar turno</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center justify-center gap-space-xs px-space-lg py-space-md bg-surface-container text-on-surface hover:bg-surface-container-high rounded-lg font-label-md uppercase tracking-wider transition-colors" href="#servicios">
+<span>Ver servicios y carta</span>
+</a>
+</div>
+<!-- Quick Meta Details -->
+<div class="grid grid-cols-3 gap-space-md pt-space-xl mt-space-lg w-full max-w-lg bg-surface-container-low/60 rounded-xl p-space-md">
+<div>
+<div class="font-headline-sm text-headline-sm text-on-surface">Armenia</div>
+<div class="font-label-sm text-label-sm text-outline uppercase tracking-wider">2105, Soho</div>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-on-surface">4.7 ★</div>
+<div class="font-label-sm text-label-sm text-outline uppercase tracking-wider">+300 Google</div>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-on-surface">Mar–Sáb</div>
+<div class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Atelier abierto</div>
+</div>
+</div>
+</div>
+<!-- Visual Editorial Grid (5 Cols on Desktop) -->
+<div class="lg:col-span-5 relative">
+<div class="relative grid grid-cols-12 gap-space-sm">
+<!-- Main Hero Image (Honey blonde balayage loose soft waves) -->
+<div class="col-span-10 relative overflow-hidden rounded-xl bg-surface-container-high shadow-md aspect-[4/5]">
+<img alt="Guzman Studio Balayage Miel Palermo" class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" src="img/f1d80bd0286c7211.jpg"/>
+<div class="absolute bottom-space-md left-space-md bg-surface/90 backdrop-blur-md px-space-sm py-space-xs rounded font-label-sm text-label-sm uppercase tracking-widest text-on-surface">
+              Técnica a mano alzada
+            </div>
+</div>
+<!-- Secondary Overlapping Tile (Palermo modern salon space) -->
+<div class="col-span-6 -mt-space-xl ml-auto col-start-7 relative z-10 overflow-hidden rounded-xl bg-surface-container-high shadow-xl aspect-square">
+<img alt="Interior Guzman Studio Armenia 2105" class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" src="img/738518e9ae41e3ba.jpg"/>
+<div class="absolute top-space-xs right-space-xs bg-primary text-on-primary px-space-xs py-0.5 rounded font-label-sm text-[10px] uppercase tracking-wider">
+              Atención personalizada
+            </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ==========================================
+       2. SERVICIOS & CARTA CON PRECIOS ORIENTATIVOS
+       ========================================== -->
+<section class="w-full bg-surface-container-low py-space-xl my-space-lg" id="servicios">
+<div class="w-full px-gutter md:px-margin max-w-7xl mx-auto">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl gap-space-md">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary mb-space-xs block">Carta de Servicios</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">
+            Diseño capilar con criterio editorial
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Valores base orientativos según técnica y diagnóstico inicial. Todo servicio incluye diagnóstico presencial y productos de alta gama.
+        </p>
+</div>
+<!-- Services Grid (3 columns on desktop, 2 on tablet, 1 on mobile) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- Card 1 -->
+<div class="p-space-lg bg-surface-container-lowest rounded-xl flex flex-col justify-between hover:bg-surface transition-all duration-300 shadow-sm group">
+<div>
+<div class="flex items-center justify-between gap-space-sm mb-space-md">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">01 / Corte</span>
+<span class="font-headline-sm text-headline-sm text-secondary">Desde $22.000</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs group-hover:text-secondary transition-colors">
+              Corte de Autor
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-space-md">
+              Lavado sensorial, diagnóstico de visagismo, corte técnico en seco o húmedo según caída natural y peinado final.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span> 1h
+            </span>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface hover:text-secondary transition-colors inline-flex items-center gap-1" href="#cambio-de-look">
+              Consultar <span class="material-symbols-outlined text-[16px]">arrow_right_alt</span>
+</a>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="p-space-lg bg-surface-container-lowest rounded-xl flex flex-col justify-between hover:bg-surface transition-all duration-300 shadow-sm group">
+<div>
+<div class="flex items-center justify-between gap-space-sm mb-space-md">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">02 / Especialidad</span>
+<span class="font-headline-sm text-headline-sm text-secondary">Desde $58.000</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs group-hover:text-secondary transition-colors">
+              Balayage &amp; Iluminación
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-space-md">
+              Diseño a mano alzada, baby highlights o contorno difuminado. Incluye matiz personalizado y baño de brillo nutritivo.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span> 3h 30m
+            </span>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface hover:text-secondary transition-colors inline-flex items-center gap-1" href="#cambio-de-look">
+              Consultar <span class="material-symbols-outlined text-[16px]">arrow_right_alt</span>
+</a>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="p-space-lg bg-surface-container-lowest rounded-xl flex flex-col justify-between hover:bg-surface transition-all duration-300 shadow-sm group">
+<div>
+<div class="flex items-center justify-between gap-space-sm mb-space-md">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">03 / Color</span>
+<span class="font-headline-sm text-headline-sm text-secondary">Desde $32.000</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs group-hover:text-secondary transition-colors">
+              Color Global &amp; Raíces
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-space-md">
+              Cobertura suave, pigmentos de alta fidelidad con acabado espejo, sellado cuticular y mascarilla post-coloración.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span> 2h
+            </span>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface hover:text-secondary transition-colors inline-flex items-center gap-1" href="#cambio-de-look">
+              Consultar <span class="material-symbols-outlined text-[16px]">arrow_right_alt</span>
+</a>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="p-space-lg bg-surface-container-lowest rounded-xl flex flex-col justify-between hover:bg-surface transition-all duration-300 shadow-sm group">
+<div>
+<div class="flex items-center justify-between gap-space-sm mb-space-md">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">04 / Textura</span>
+<span class="font-headline-sm text-headline-sm text-secondary">Desde $46.000</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs group-hover:text-secondary transition-colors">
+              Alisado &amp; Shock de Keratina
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-space-md">
+              Control inteligente de frizz, sellado de cutículas y movimiento natural sin efecto rígido. Brillo duradero y suavidad.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span> 2h 30m
+            </span>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface hover:text-secondary transition-colors inline-flex items-center gap-1" href="#cambio-de-look">
+              Consultar <span class="material-symbols-outlined text-[16px]">arrow_right_alt</span>
+</a>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="p-space-lg bg-surface-container-lowest rounded-xl flex flex-col justify-between hover:bg-surface transition-all duration-300 shadow-sm group">
+<div>
+<div class="flex items-center justify-between gap-space-sm mb-space-md">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">05 / Eventos</span>
+<span class="font-headline-sm text-headline-sm text-secondary">Desde $26.000</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs group-hover:text-secondary transition-colors">
+              Peinados &amp; Styling Editorial
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-space-md">
+              Ondas rotas, brushing descontracturado y recogidos etéreos para ocasiones especiales, producciones o eventos sociales.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span> 1h 15m
+            </span>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface hover:text-secondary transition-colors inline-flex items-center gap-1" href="#cambio-de-look">
+              Consultar <span class="material-symbols-outlined text-[16px]">arrow_right_alt</span>
+</a>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="p-space-lg bg-surface-container-lowest rounded-xl flex flex-col justify-between hover:bg-surface transition-all duration-300 shadow-sm group">
+<div>
+<div class="flex items-center justify-between gap-space-sm mb-space-md">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">06 / Cuidado</span>
+<span class="font-headline-sm text-headline-sm text-secondary">Desde $24.000</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs group-hover:text-secondary transition-colors">
+              Tratamiento Nutrición Profunda
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-space-md">
+              Reparación lipídica y molecular para fibras sensibilizadas. Restaura elasticidad, cuerpo y suavidad desde la raíz.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span> 1h 15m
+            </span>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface hover:text-secondary transition-colors inline-flex items-center gap-1" href="#cambio-de-look">
+              Consultar <span class="material-symbols-outlined text-[16px]">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Footnote in Argentine Spanish -->
+<div class="mt-space-lg text-center font-body-sm text-body-sm text-outline">
+        * Si tenés un trabajo previo complejo o decoloración previa, te recomendamos coordinar un diagnóstico previo por WhatsApp.
+      </div>
+</div>
+</section>
+<!-- ==========================================
+       3. SIGNATURE INTERACTIVE FEATURE: 'TU CAMBIO DE LOOK'
+       ========================================== -->
+<section class="w-full px-gutter md:px-margin max-w-7xl mx-auto py-space-xl" id="cambio-de-look">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- Interactive Form Area (7 Cols) -->
+<div class="lg:col-span-7 bg-surface-container-lowest p-space-md md:p-space-lg rounded-2xl shadow-sm">
+<div class="mb-space-lg">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary block mb-space-xs">Paso a paso personalizado</span>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-space-xs">Tu cambio de look</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Elegí tus preferencias para calcular una estimación y agilizar tu reserva con nosotros.</p>
+</div>
+<form class="space-y-space-lg" id="lookForm" onsubmit="return false;">
+<!-- Paso 1: Servicio -->
+<div>
+<label class="block font-label-md text-label-md uppercase tracking-wider text-on-surface mb-space-xs">
+              1. Elegí tu servicio
+            </label>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-space-xs" id="serviceOptions">
+<button class="service-btn active px-space-sm py-space-sm rounded-lg font-label-md text-label-md text-left transition-colors bg-primary text-on-primary" data-base="22000" data-time="1h 00m" data-val="Corte" type="button">
+                Corte de Autor
+              </button>
+<button class="service-btn px-space-sm py-space-sm rounded-lg font-label-md text-label-md text-left transition-colors bg-surface-container-low text-on-surface hover:bg-surface-container" data-base="58000" data-time="3h 30m" data-val="Balayage / Mechas" type="button">
+                Balayage / Mechas
+              </button>
+<button class="service-btn px-space-sm py-space-sm rounded-lg font-label-md text-label-md text-left transition-colors bg-surface-container-low text-on-surface hover:bg-surface-container" data-base="32000" data-time="2h 00m" data-val="Color Global" type="button">
+                Color Global
+              </button>
+<button class="service-btn px-space-sm py-space-sm rounded-lg font-label-md text-label-md text-left transition-colors bg-surface-container-low text-on-surface hover:bg-surface-container" data-base="46000" data-time="2h 30m" data-val="Alisado / Keratina" type="button">
+                Alisado Progresivo
+              </button>
+<button class="service-btn px-space-sm py-space-sm rounded-lg font-label-md text-label-md text-left transition-colors bg-surface-container-low text-on-surface hover:bg-surface-container" data-base="26000" data-time="1h 15m" data-val="Peinado / Styling" type="button">
+                Peinado &amp; Styling
+              </button>
+<button class="service-btn px-space-sm py-space-sm rounded-lg font-label-md text-label-md text-left transition-colors bg-surface-container-low text-on-surface hover:bg-surface-container" data-base="24000" data-time="1h 15m" data-val="Nutrición Profunda" type="button">
+                Nutrición Capilar
+              </button>
+</div>
+</div>
+<!-- Paso 2: Largo de Pelo -->
+<div>
+<label class="block font-label-md text-label-md uppercase tracking-wider text-on-surface mb-space-xs">
+              2. Largo de tu pelo
+            </label>
+<div class="grid grid-cols-3 gap-space-xs" id="lengthOptions">
+<button class="length-btn active px-space-sm py-space-sm rounded-lg font-label-md text-label-md text-center transition-colors bg-primary text-on-primary" data-mult="1.0" data-val="Corto (sobre hombros)" type="button">
+                Corto
+              </button>
+<button class="length-btn px-space-sm py-space-sm rounded-lg font-label-md text-label-md text-center transition-colors bg-surface-container-low text-on-surface hover:bg-surface-container" data-mult="1.15" data-val="Medio (clavículas)" type="button">
+                Medio
+              </button>
+<button class="length-btn px-space-sm py-space-sm rounded-lg font-label-md text-label-md text-center transition-colors bg-surface-container-low text-on-surface hover:bg-surface-container" data-mult="1.3" data-val="Largo (bajo omóplatos)" type="button">
+                Largo
+              </button>
+</div>
+</div>
+<!-- Paso 3: ¿Tenés color previo? -->
+<div>
+<label class="block font-label-md text-label-md uppercase tracking-wider text-on-surface mb-space-xs">
+              3. ¿Tenés color previo o decoloración?
+            </label>
+<div class="grid grid-cols-2 gap-space-xs" id="prevColorOptions">
+<button class="prev-color-btn active px-space-sm py-space-sm rounded-lg font-label-md text-label-md text-center transition-colors bg-primary text-on-primary" data-val="No (pelo natural)" type="button">
+                No, pelo natural
+              </button>
+<button class="prev-color-btn px-space-sm py-space-sm rounded-lg font-label-md text-label-md text-center transition-colors bg-surface-container-low text-on-surface hover:bg-surface-container" data-val="Sí (tengo tintura/decoloración previa)" type="button">
+                Sí, con proceso previo
+              </button>
+</div>
+</div>
+<!-- Paso 4: Qué querés lograr -->
+<div>
+<label class="block font-label-md text-label-md uppercase tracking-wider text-on-surface mb-space-xs" for="clientNotes">
+              4. Contanos qué querés lograr
+            </label>
+<textarea class="w-full bg-surface-container-low text-on-surface rounded-lg p-space-sm font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none transition-colors resize-none" id="clientNotes" placeholder="Ej: Quiero iluminar las puntas de manera sutil sin tocar la raíz y mantener un tono miel cálido..." rows="3"></textarea>
+</div>
+<!-- Paso 5: Día y Franja Horaria -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-md text-label-md uppercase tracking-wider text-on-surface mb-space-xs">
+                5a. Día preferido (Mar a Sáb)
+              </label>
+<div class="grid grid-cols-5 gap-space-xs" id="dayOptions">
+<button class="day-btn active py-2 rounded-lg font-label-md text-label-md text-center transition-colors bg-primary text-on-primary" data-val="Martes" type="button">Mar</button>
+<button class="day-btn py-2 rounded-lg font-label-md text-label-md text-center transition-colors bg-surface-container-low text-on-surface hover:bg-surface-container" data-val="Miércoles" type="button">Mié</button>
+<button class="day-btn py-2 rounded-lg font-label-md text-label-md text-center transition-colors bg-surface-container-low text-on-surface hover:bg-surface-container" data-val="Jueves" type="button">Jue</button>
+<button class="day-btn py-2 rounded-lg font-label-md text-label-md text-center transition-colors bg-surface-container-low text-on-surface hover:bg-surface-container" data-val="Viernes" type="button">Vie</button>
+<button class="day-btn py-2 rounded-lg font-label-md text-label-md text-center transition-colors bg-surface-container-low text-on-surface hover:bg-surface-container" data-val="Sábado" type="button">Sáb</button>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md uppercase tracking-wider text-on-surface mb-space-xs">
+                5b. Franja horaria
+              </label>
+<div class="grid grid-cols-3 gap-space-xs" id="timeOptions">
+<button class="time-btn active py-2 rounded-lg font-label-sm text-label-sm text-center transition-colors bg-primary text-on-primary" data-val="Mañana (11:00 a 14:00)" type="button">Mañana</button>
+<button class="time-btn py-2 rounded-lg font-label-sm text-label-sm text-center transition-colors bg-surface-container-low text-on-surface hover:bg-surface-container" data-val="Tarde (14:00 a 17:00)" type="button">Tarde</button>
+<button class="time-btn py-2 rounded-lg font-label-sm text-label-sm text-center transition-colors bg-surface-container-low text-on-surface hover:bg-surface-container" data-val="Noche (17:00 a 20:00)" type="button">Noche</button>
+</div>
+</div>
+</div>
+</form>
+</div>
+<!-- Live Summary Panel (5 Cols) -->
+<div class="lg:col-span-5 sticky top-28">
+<div class="bg-primary text-on-primary p-space-lg rounded-2xl shadow-xl flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-space-xs mb-space-md">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary-fixed">Resumen de tu turno</span>
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-space-sm" id="summaryServiceTitle">Corte de Autor</h3>
+<!-- Details List -->
+<div class="space-y-space-xs font-body-sm text-body-sm text-primary-fixed mb-space-lg">
+<div class="flex justify-between">
+<span>Largo:</span>
+<span class="font-medium text-on-primary" id="summaryLength">Corto</span>
+</div>
+<div class="flex justify-between">
+<span>Color previo:</span>
+<span class="font-medium text-on-primary" id="summaryPrevColor">No</span>
+</div>
+<div class="flex justify-between">
+<span>Día y franja:</span>
+<span class="font-medium text-on-primary" id="summarySchedule">Martes · Mañana</span>
+</div>
+<div class="flex justify-between pt-space-xs">
+<span>Duración estimada:</span>
+<span class="font-medium text-secondary-fixed" id="summaryDuration">1h 00m</span>
+</div>
+</div>
+<!-- Price Range Display -->
+<div class="bg-surface-container-lowest/10 p-space-md rounded-xl mb-space-lg">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-fixed block mb-1">Rango estimado orientativo</span>
+<div class="font-headline-md text-headline-md text-on-primary" id="summaryPriceRange">
+                $22.000 — $26.000 ARS
+              </div>
+<span class="font-label-sm text-[11px] text-outline-variant block mt-1">Sujeto a confirmación tras el diagnóstico presencial.</span>
+</div>
+</div>
+<!-- Reservation WhatsApp Button -->
+<a class="w-full inline-flex items-center justify-center gap-space-xs py-space-md px-space-md bg-secondary text-on-secondary hover:bg-secondary-container hover:text-on-secondary-container rounded-lg font-label-md uppercase tracking-wider transition-colors shadow-md text-center" href="https://wa.me/5491134404425" id="btnSendWhatsApp" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Reservar por WhatsApp</span>
+</a>
+<p class="font-body-sm text-[12px] text-center text-primary-fixed mt-space-sm">
+            Te responderemos a la brevedad con la disponibilidad exacta en Armenia 2105.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- ==========================================
+       4. GALERÍA DE ESTILOS & LOOKBOOK
+       ========================================== -->
+<section class="w-full bg-surface-container-low py-space-xl" id="galeria">
+<div class="w-full px-gutter md:px-margin max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl gap-space-md">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary mb-space-xs block">Lookbook Palermo</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">
+            Galería de estilos &amp; atelier
+          </h2>
+</div>
+<div class="flex items-center gap-space-xs">
+<a class="font-label-md text-label-md uppercase tracking-wider text-secondary hover:text-primary transition-colors inline-flex items-center gap-1" href="https://instagram.com/guzmanstudiobuenosaires" rel="noopener noreferrer" target="_blank">
+<span>Ver más en @guzmanstudiobuenosaires</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Gallery Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Tile 1: Balayage Caramelo Miel -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container shadow-sm flex flex-col">
+<div class="aspect-[4/5] overflow-hidden">
+<img alt="Balayage Caramelo Miel Guzman Studio" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="img/f1d80bd0286c7211.jpg"/>
+</div>
+<div class="p-space-md bg-surface-container-lowest">
+<span class="font-label-sm text-[10px] uppercase tracking-wider text-secondary">Técnica</span>
+<h4 class="font-headline-sm text-[18px] text-on-surface">Balayage Caramelo Miel</h4>
+<p class="font-body-sm text-body-sm text-outline mt-1">Transición gradual sin marcas, luminosidad natural y textura suelta.</p>
+</div>
+</div>
+<!-- Tile 2: Foilayage & Precisión -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container shadow-sm flex flex-col">
+<div class="aspect-[4/5] overflow-hidden">
+<img alt="Foilayage y colorimetría precisa en Palermo" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="img/142d144516c9cae0.jpg"/>
+</div>
+<div class="p-space-md bg-surface-container-lowest">
+<span class="font-label-sm text-[10px] uppercase tracking-wider text-secondary">Proceso</span>
+<h4 class="font-headline-sm text-[18px] text-on-surface">Foilayage &amp; Precisión</h4>
+<p class="font-body-sm text-body-sm text-outline mt-1">Apertura de tonos con protección de fibra capilar y neutralización.</p>
+</div>
+</div>
+<!-- Tile 3: Corte Texturado & Fade -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container shadow-sm flex flex-col">
+<div class="aspect-[4/5] overflow-hidden">
+<img alt="Corte Texturado hombre en Guzman Studio" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="img/6cb724710d76de15.jpg"/>
+</div>
+<div class="p-space-md bg-surface-container-lowest">
+<span class="font-label-sm text-[10px] uppercase tracking-wider text-secondary">Diseño</span>
+<h4 class="font-headline-sm text-[18px] text-on-surface">Corte Texturado &amp; Estilo</h4>
+<p class="font-body-sm text-body-sm text-outline mt-1">Tijera precisa sobre pelo seco, volumen controlado y acabado natural.</p>
+</div>
+</div>
+<!-- Tile 4: El Espacio Armenia 2105 -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container shadow-sm flex flex-col">
+<div class="aspect-[4/5] overflow-hidden">
+<img alt="Espacio Guzman Studio Armenia 2105 Palermo" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="img/738518e9ae41e3ba.jpg"/>
+</div>
+<div class="p-space-md bg-surface-container-lowest">
+<span class="font-label-sm text-[10px] uppercase tracking-wider text-secondary">Atelier</span>
+<h4 class="font-headline-sm text-[18px] text-on-surface">Armenia 2105, Soho</h4>
+<p class="font-body-sm text-body-sm text-outline mt-1">Ambiente cálido, luz natural de diseño y acústica serena para tu pausa.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ==========================================
+       5. GUÍA 'CUIDADOS EN CASA'
+       ========================================== -->
+<section class="w-full px-gutter md:px-margin max-w-7xl mx-auto py-space-xl" id="cuidados">
+<div class="max-w-3xl mb-space-lg">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary mb-space-xs block">Consejos del Atelier</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-space-xs">
+        Cómo cuidar tu pelo en casa
+      </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Para que el color conserve su brillo de peluquería y las puntas permanezcan selladas entre visita y visita.
+      </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Tip 1 -->
+<div class="p-space-lg bg-surface-container-low rounded-xl">
+<div class="w-10 h-10 rounded-full bg-secondary/10 text-secondary flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-[20px]">water_drop</span>
+</div>
+<h4 class="font-headline-sm text-[18px] text-on-surface mb-space-xs">Agua templada al lavar</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Evitá el agua muy caliente en el enjuague; dilata la cutícula y barre los matices fríos o dorados con mayor rapidez.
+        </p>
+</div>
+<!-- Tip 2 -->
+<div class="p-space-lg bg-surface-container-low rounded-xl">
+<div class="w-10 h-10 rounded-full bg-secondary/10 text-secondary flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-[20px]">air</span>
+</div>
+<h4 class="font-headline-sm text-[18px] text-on-surface mb-space-xs">Termoprotector siempre</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Aplicá protector térmico antes de pasar el secador o la plancha. Protege los lípidos naturales de la fibra capilar.
+        </p>
+</div>
+<!-- Tip 3 -->
+<div class="p-space-lg bg-surface-container-low rounded-xl">
+<div class="w-10 h-10 rounded-full bg-secondary/10 text-secondary flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-[20px]">spa</span>
+</div>
+<h4 class="font-headline-sm text-[18px] text-on-surface mb-space-xs">Nutrición semanal</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Dejá actuar una máscara de hidratación profunda durante 15 minutos una vez por semana con el pelo bien escurrido.
+        </p>
+</div>
+<!-- Tip 4 -->
+<div class="p-space-lg bg-surface-container-low rounded-xl">
+<div class="w-10 h-10 rounded-full bg-secondary/10 text-secondary flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-[20px]">content_cut</span>
+</div>
+<h4 class="font-headline-sm text-[18px] text-on-surface mb-space-xs">Mantenimiento de puntas</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Una limpieza de puntas cada 2 a 3 meses previene la orzuela y mantiene la forma y caída del corte sin perder el largo.
+        </p>
+</div>
+</div>
+</section>
+<!-- ==========================================
+       6. RESEÑAS DE LA COMUNIDAD
+       ========================================== -->
+<section class="w-full bg-surface-container-low py-space-xl my-space-lg" id="reseñas">
+<div class="w-full px-gutter md:px-margin max-w-7xl mx-auto">
+<div class="flex flex-col items-center text-center max-w-2xl mx-auto mb-space-xl">
+<div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-highest text-on-surface font-label-sm uppercase tracking-wider mb-space-sm">
+<span class="material-symbols-outlined text-secondary text-[16px]">star</span>
+<span>4,7 ★ en Google · Más de 300 reseñas de clientes</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-space-xs">
+          Experiencias reales en Palermo
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Quienes pasan por el estudio destacan la calidez, la escucha activa y la naturalidad de cada trabajo.
+        </p>
+</div>
+<!-- Testimonial Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Card 1 -->
+<div class="p-space-lg bg-surface-container-lowest rounded-xl flex flex-col justify-between shadow-sm">
+<div>
+<div class="flex items-center gap-1 text-secondary mb-space-md">
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic leading-relaxed mb-space-md">
+              "Llegué buscando un cambio sutil y entendieron al instante lo que quería. El balayage quedó súper natural, sin cortes ni líneas duras, y el pelo no perdió nada de brillo. El ambiente en Armenia es súper relajado."
+            </p>
+</div>
+<div>
+<span class="font-headline-sm text-[16px] text-on-surface block">Camila R.</span>
+<span class="font-label-sm text-label-sm text-outline">Balayage &amp; Corte de Puntas</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="p-space-lg bg-surface-container-lowest rounded-xl flex flex-col justify-between shadow-sm">
+<div>
+<div class="flex items-center gap-1 text-secondary mb-space-md">
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic leading-relaxed mb-space-md">
+              "Excelente atención y diagnóstico sincero. Te explican de verdad qué le hace bien a tu fibra capilar antes de tocar una mecha. El café de bienvenida y la música hacen que el tiempo pase volando."
+            </p>
+</div>
+<div>
+<span class="font-headline-sm text-[16px] text-on-surface block">Martín F.</span>
+<span class="font-label-sm text-label-sm text-outline">Corte Texturado &amp; Lavado Sensorial</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="p-space-lg bg-surface-container-lowest rounded-xl flex flex-col justify-between shadow-sm">
+<div>
+<div class="flex items-center gap-1 text-secondary mb-space-md">
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic leading-relaxed mb-space-md">
+              "Tenía el pelo muy sensibilizado por decoloraciones anteriores. Me hicieron una nutrición profunda y corrección de color impecable. Te vas sintiéndote renovada y con consejos prácticos para el día a día."
+            </p>
+</div>
+<div>
+<span class="font-headline-sm text-[16px] text-on-surface block">Lucía G.</span>
+<span class="font-label-sm text-label-sm text-outline">Nutrición &amp; Color Global</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ==========================================
+       7. VISITANOS EN PALERMO
+       ========================================== -->
+<section class="w-full px-gutter md:px-margin max-w-7xl mx-auto py-space-xl" id="contacto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Info Left (6 Cols) -->
+<div class="lg:col-span-6 flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary mb-space-xs block">Encuentro &amp; Espacio</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-space-md">
+          Visitanos en Palermo Soho
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-lg leading-relaxed">
+          Ubicado en una de las esquinas más tranquilas de Palermo, nuestro atelier está diseñado para recibirte con tiempo, calma y café de especialidad.
+        </p>
+<div class="space-y-space-md mb-space-lg">
+<!-- Ubicacion -->
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[22px] mt-0.5">location_on</span>
+<div>
+<div class="font-label-md text-label-md uppercase tracking-wider text-on-surface">Dirección</div>
+<div class="font-body-md text-body-md text-on-surface-variant">Armenia 2105, Palermo, CABA, Argentina</div>
+</div>
+</div>
+<!-- Horarios -->
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[22px] mt-0.5">schedule</span>
+<div>
+<div class="font-label-md text-label-md uppercase tracking-wider text-on-surface">Horarios de Atención</div>
+<div class="font-body-md text-body-md text-on-surface-variant">
+                Martes a Viernes: 11:00 — 20:00 hs<br/>
+                Sábados: 10:00 — 19:00 hs<br/>
+<span class="text-outline">Domingos y Lunes: Cerrado</span>
+</div>
+</div>
+</div>
+<!-- Tel / Wsp -->
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[22px] mt-0.5">phone_iphone</span>
+<div>
+<div class="font-label-md text-label-md uppercase tracking-wider text-on-surface">Contacto Directo</div>
+<div class="font-body-md text-body-md text-on-surface-variant">
+                Tel: 011 15-3440-4425 · WhatsApp Concierge
+              </div>
+</div>
+</div>
+<!-- IG -->
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[22px] mt-0.5">camera_alt</span>
+<div>
+<div class="font-label-md text-label-md uppercase tracking-wider text-on-surface">Instagram</div>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors underline-offset-4 hover:underline" href="https://instagram.com/guzmanstudiobuenosaires" rel="noopener noreferrer" target="_blank">
+                @guzmanstudiobuenosaires
+              </a>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap gap-space-sm">
+<a class="inline-flex items-center gap-space-xs px-space-md py-space-sm bg-primary text-on-primary hover:bg-secondary hover:text-on-secondary rounded-lg font-label-md uppercase tracking-wider transition-colors shadow-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Guzman%20Studio%20Armenia%202105" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">directions</span>
+<span>Cómo llegar (Maps)</span>
+</a>
+<a class="inline-flex items-center gap-space-xs px-space-md py-space-sm bg-surface-container text-on-surface hover:bg-surface-container-high rounded-lg font-label-md uppercase tracking-wider transition-colors" href="https://wa.me/5491134404425" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>Hablar por WhatsApp</span>
+</a>
+</div>
+</div>
+<!-- Map & Location Visual (6 Cols) -->
+<div class="lg:col-span-6">
+<div class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm flex flex-col gap-space-md">
+<div class="w-full h-80 rounded-xl bg-cover bg-center overflow-hidden relative shadow-inner" data-alt="A modern stylish street map view centered on Armenia 2105 Palermo Soho Buenos Aires, featuring elegant architectural markers, warm neutral tones, cobblestone streets, and minimalist urban cartography." data-location="Armenia 2105, Palermo, Buenos Aires" style="background-image: url('img/b041934380f6727d.png')">
+<!-- Map Pin Overlay Badge -->
+<div class="absolute inset-0 bg-primary/10 flex items-center justify-center pointer-events-none">
+<div class="bg-surface/95 backdrop-blur-md px-space-md py-space-sm rounded-lg shadow-xl flex items-center gap-space-xs">
+<span class="w-3 h-3 rounded-full bg-secondary animate-ping"></span>
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface">Guzman Studio · Armenia 2105</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between text-outline font-label-sm text-[12px] px-space-xs">
+<span>Zona Palermo Soho · Palermo, Buenos Aires</span>
+<a class="text-secondary hover:underline inline-flex items-center gap-0.5" href="https://www.google.com/maps/search/?api=1&amp;query=Guzman%20Studio%20Armenia%202105" rel="noopener noreferrer" target="_blank">
+              Abrir en Google Maps <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ==========================================
+       VANILLA JS: CONFIGURATOR INTERACTIVITY
+       ========================================== -->
+<script>
+    (function initLookConfigurator() {
+      // State
+      let selectedService = "Corte";
+      let basePrice = 22000;
+      let estTime = "1h 00m";
+      let selectedLength = "Corto (sobre hombros)";
+      let lengthMultiplier = 1.0;
+      let hasPrevColor = "No (pelo natural)";
+      let selectedDay = "Martes";
+      let selectedTime = "Mañana (11:00 a 14:00)";
+
+      // Dom references
+      const serviceBtns = document.querySelectorAll(".service-btn");
+      const lengthBtns = document.querySelectorAll(".length-btn");
+      const prevColorBtns = document.querySelectorAll(".prev-color-btn");
+      const dayBtns = document.querySelectorAll(".day-btn");
+      const timeBtns = document.querySelectorAll(".time-btn");
+      const clientNotes = document.getElementById("clientNotes");
+
+      const summaryServiceTitle = document.getElementById("summaryServiceTitle");
+      const summaryLength = document.getElementById("summaryLength");
+      const summaryPrevColor = document.getElementById("summaryPrevColor");
+      const summarySchedule = document.getElementById("summarySchedule");
+      const summaryDuration = document.getElementById("summaryDuration");
+      const summaryPriceRange = document.getElementById("summaryPriceRange");
+      const btnSendWhatsApp = document.getElementById("btnSendWhatsApp");
+
+      function updateUI() {
+        // Calculate prices
+        const minVal = Math.round(basePrice * lengthMultiplier);
+        const maxVal = Math.round(minVal * 1.25);
+
+        // Format ARS Currency
+        const fmtMin = "$" + minVal.toLocaleString("es-AR");
+        const fmtMax = "$" + maxVal.toLocaleString("es-AR");
+
+        // Update texts
+        if (summaryServiceTitle) summaryServiceTitle.textContent = selectedService;
+        if (summaryLength) summaryLength.textContent = selectedLength.split(" ")[0];
+        if (summaryPrevColor) summaryPrevColor.textContent = hasPrevColor.startsWith("Sí") ? "Sí" : "No";
+        if (summarySchedule) summarySchedule.textContent = selectedDay + " · " + selectedTime.split(" ")[0];
+        if (summaryDuration) summaryDuration.textContent = estTime;
+        if (summaryPriceRange) summaryPriceRange.textContent = fmtMin + " — " + fmtMax + " ARS";
+
+        // Build WhatsApp Message
+        const notes = clientNotes && clientNotes.value ? clientNotes.value.trim() : "Sin notas adicionales";
+        const message = 
+          "¡Hola Guzman Studio! Quisiera reservar una cita en Palermo:\n\n" +
+          "• Servicio: " + selectedService + "\n" +
+          "• Largo: " + selectedLength + "\n" +
+          "• Proceso previo: " + hasPrevColor + "\n" +
+          "• Día preferido: " + selectedDay + " (" + selectedTime + ")\n" +
+          "• Qué busco: " + notes + "\n" +
+          "• Rango orientativo calculado: " + fmtMin + " - " + fmtMax + " ARS\n\n" +
+          "¿Tendrán disponibilidad en Armenia 2105?";
+
+        if (btnSendWhatsApp) {
+          btnSendWhatsApp.href = "https://wa.me/5491134404425?text=" + encodeURIComponent(message);
+        }
+      }
+
+      function setupButtonGroup(buttons, onSelect) {
+        buttons.forEach(btn => {
+          btn.addEventListener("click", () => {
+            buttons.forEach(b => {
+              b.classList.remove("bg-primary", "text-on-primary");
+              b.classList.add("bg-surface-container-low", "text-on-surface");
+            });
+            btn.classList.remove("bg-surface-container-low", "text-on-surface");
+            btn.classList.add("bg-primary", "text-on-primary");
+            onSelect(btn);
+            updateUI();
+          });
+        });
+      }
+
+      // 1. Service Selection
+      setupButtonGroup(serviceBtns, (btn) => {
+        selectedService = btn.getAttribute("data-val") || "Corte";
+        basePrice = parseInt(btn.getAttribute("data-base") || "22000", 10);
+        estTime = btn.getAttribute("data-time") || "1h";
+      });
+
+      // 2. Length Selection
+      setupButtonGroup(lengthBtns, (btn) => {
+        selectedLength = btn.getAttribute("data-val") || "Corto";
+        lengthMultiplier = parseFloat(btn.getAttribute("data-mult") || "1.0");
+      });
+
+      // 3. Previous Color
+      setupButtonGroup(prevColorBtns, (btn) => {
+        hasPrevColor = btn.getAttribute("data-val") || "No";
+      });
+
+      // 5a. Day
+      setupButtonGroup(dayBtns, (btn) => {
+        selectedDay = btn.getAttribute("data-val") || "Martes";
+      });
+
+      // 5b. Time
+      setupButtonGroup(timeBtns, (btn) => {
+        selectedTime = btn.getAttribute("data-val") || "Mañana";
+      });
+
+      // Textarea input
+      if (clientNotes) {
+        clientNotes.addEventListener("input", updateUI);
+      }
+
+      // Initial call
+      updateUI();
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-low mt-space-xl pt-space-xl pb-space-lg"><div class="w-full px-gutter md:px-margin max-w-7xl mx-auto"><div class="grid grid-cols-1 md:grid-cols-4 gap-space-xl pb-space-xl"><div class="md:col-span-1"><h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs uppercase">Guzman Studio</h3><p class="font-body-sm text-body-sm text-on-surface-variant tracking-wide uppercase">Palermo Soho · Buenos Aires</p><p class="font-body-sm text-body-sm text-outline mt-space-md leading-relaxed">Atelier de alta peluquería, colorimetría editorial y experiencias capilares sensoriales a medida.</p></div><div class="md:col-span-1"><h4 class="font-label-lg text-label-lg uppercase text-on-surface mb-space-sm">Ubicación</h4><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Armenia 2105, Palermo<br/>Ciudad Autónoma de Buenos Aires<br/>Argentina</p><p class="font-body-sm text-body-sm text-on-surface-variant mt-space-sm">Tel: +54 9 11 3440-4425</p></div><div class="md:col-span-1"><h4 class="font-label-lg text-label-lg uppercase text-on-surface mb-space-sm">Horarios</h4><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Martes a Sábado<br/>10:00 — 20:00 hs<br/><span class="text-outline">Domingos y Lunes cerrado</span></p></div><div class="md:col-span-1"><h4 class="font-label-lg text-label-lg uppercase text-on-surface mb-space-sm">Conectar</h4><ul class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-secondary transition-colors underline-offset-4 hover:underline" href="https://instagram.com/guzmanstudiobuenosaires" rel="noopener noreferrer" target="_blank">@guzmanstudiobuenosaires</a></li><li><a class="hover:text-secondary transition-colors underline-offset-4 hover:underline" href="https://wa.me/5491134404425" rel="noopener noreferrer" target="_blank">WhatsApp Concierge</a></li><li><a class="hover:text-secondary transition-colors underline-offset-4 hover:underline" href="mailto:atelier@guzmanstudio.com">atelier@guzmanstudio.com</a></li></ul></div></div><div class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-sm text-outline font-label-sm text-label-sm uppercase tracking-widest"><span>Guzman Studio © 2026. Todos los derechos reservados.</span><span>Alta Estética &amp; Diseño Capilar</span></div></div></footer><aside class="fixed bottom-space-lg right-space-lg z-50"><a aria-label="Escribir por WhatsApp" class="flex items-center gap-space-xs px-space-md py-space-sm bg-secondary text-on-secondary hover:bg-primary hover:text-on-primary rounded-full shadow-[0_16px_36px_-8px_rgba(26,26,26,0.18)] transition-all transform hover:-translate-y-0.5" href="https://wa.me/5491134404425" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">chat</span><span class="font-label-md text-label-md uppercase tracking-wider hidden sm:inline">WhatsApp</span></a></aside></body></html>

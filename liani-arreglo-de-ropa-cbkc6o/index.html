@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"primary":"#a02226","secondary-container":"#adcaff","inverse-primary":"#ffb3ae","tertiary":"#745b00","surface-container":"#f0eded","tertiary-container":"#cfa61b","on-secondary":"#ffffff","primary-fixed-dim":"#ffb3ae","on-error":"#ffffff","surface-tint":"#af2d2f","on-secondary-fixed-variant":"#294774","on-primary-container":"#ffe9e7","secondary":"#425f8d","on-secondary-fixed":"#001b3c","on-tertiary-fixed-variant":"#584400","outline-variant":"#e0bfbc","inverse-surface":"#303030","on-primary-fixed-variant":"#8e121b","tertiary-fixed":"#ffe08d","secondary-fixed":"#d6e3ff","primary-fixed":"#ffdad7","on-surface-variant":"#59413f","surface":"#fcf9f8","background":"#fcf9f8","tertiary-fixed-dim":"#edc13a","surface-dim":"#dcd9d9","outline":"#8d706e","surface-container-lowest":"#ffffff","primary-container":"#c23b3b","on-secondary-container":"#375582","surface-bright":"#fcf9f8","on-primary":"#ffffff","surface-container-high":"#eae7e7","secondary-fixed-dim":"#aac8fc","on-tertiary":"#ffffff","error":"#ba1a1a","on-background":"#1b1c1c","on-tertiary-fixed":"#241a00","on-error-container":"#93000a","inverse-on-surface":"#f3f0ef","error-container":"#ffdad6","surface-container-highest":"#e5e2e1","surface-container-low":"#f6f3f2","surface-variant":"#e5e2e1","on-surface":"#1b1c1c","on-tertiary-container":"#4f3d00","on-primary-fixed":"#410004"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"2.5rem","margin-mobile":"1rem","space-lg":"1.5rem","space-md":"1rem","gutter":"1.5rem","space-2xl":"4rem","space-xs":"0.25rem","gutter-mobile":"1rem","space-sm":"0.5rem","space-xl":"2.5rem"},"fontFamily":{"body-md":["Plus Jakarta Sans"],"headline-sm":["Newsreader"],"headline-md":["Newsreader"],"headline-lg-mobile":["Newsreader"],"headline-lg":["Newsreader"],"label-lg":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"display":["Newsreader"],"body-lg":["Plus Jakarta Sans"],"display-mobile":["Newsreader"],"label-md":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"]},"fontSize":{"body-md":["1rem",{"lineHeight":"1.55","fontWeight":"400"}],"headline-sm":["1.25rem",{"lineHeight":"1.35","fontWeight":"600"}],"headline-md":["1.5rem",{"lineHeight":"1.3","fontWeight":"600"}],"headline-lg-mobile":["1.75rem",{"lineHeight":"1.25","fontWeight":"500"}],"headline-lg":["2.25rem",{"lineHeight":"1.2","fontWeight":"500"}],"label-lg":["0.875rem",{"lineHeight":"1.2","letterSpacing":"0.02em","fontWeight":"600"}],"body-sm":["0.875rem",{"lineHeight":"1.5","fontWeight":"400"}],"display":["3.5rem",{"lineHeight":"1.1","fontWeight":"500"}],"body-lg":["1.125rem",{"lineHeight":"1.6","fontWeight":"400"}],"display-mobile":["2.25rem",{"lineHeight":"1.2","fontWeight":"500"}],"label-md":["0.75rem",{"lineHeight":"1.2","letterSpacing":"0.04em","fontWeight":"600"}],"label-sm":["0.6875rem",{"lineHeight":"1.15","letterSpacing":"0.06em","fontWeight":"700"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed"><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Liani · Arreglo de ropa. No es el sitio oficial.</div><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 w-full px-margin-mobile lg:px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm"><div class="flex flex-col"><span class="font-headline-md text-headline-md text-primary tracking-tight">Liani</span><span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary">Taller de Costura · Villa Crespo</span></div></div><nav class="hidden xl:flex items-center gap-space-lg" data-active-classes="bg-primary-container text-on-primary-container rounded-lg"><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs px-space-sm" data-path="servicios" href="#servicios">Servicios</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs px-space-sm" data-path="presupuestador" href="#presupuestador">Presupuestador</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs px-space-sm" data-path="como-funciona" href="#como-funciona">Cómo Funciona</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs px-space-sm" data-path="consejos" href="#consejos">Consejos</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs px-space-sm" data-path="resenas" href="#resenas">Reseñas</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs px-space-sm" data-path="ubicacion" href="#ubicacion">Ubicación</a></nav><div class="flex items-center gap-space-md"><a class="inline-flex items-center gap-space-xs bg-primary text-on-primary font-label-lg text-label-lg px-space-lg py-space-sm rounded-lg hover:bg-primary-container hover:text-on-primary-container transition-all shadow-sm" href="https://wa.me/5491168267777" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">chat</span><span class="hidden sm:inline">WhatsApp Atelier</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full">
+<!-- Top Artisan Status Banner -->
+<section class="w-full bg-surface-container-high text-on-surface-variant py-space-xs px-margin-mobile lg:px-margin">
+<div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-space-xs text-label-sm font-label-sm tracking-wider uppercase">
+<div class="flex items-center gap-space-sm">
+<span class="inline-flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+          Darwin 628 · Villa Crespo
+        </span>
+<span class="text-outline-variant">|</span>
+<span class="hidden sm:inline">Taller de costura artesanal &amp; compostura</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="text-tertiary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+          4,8 ★ Google (80+ opiniones)
+        </span>
+<span class="text-outline-variant hidden md:inline">|</span>
+<span class="hidden md:inline text-secondary">Atención por orden de llegada</span>
+</div>
+</div>
+</section>
+<!-- Hero Section -->
+<section class="w-full px-margin-mobile lg:px-margin py-space-xl lg:py-space-2xl bg-surface relative overflow-hidden">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<!-- Text Narrative -->
+<div class="lg:col-span-7 flex flex-col gap-space-md z-10">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm px-space-sm py-1 rounded-full uppercase tracking-wider">
+            Taller a la vista
+          </span>
+<span class="bg-surface-container text-secondary font-label-sm text-label-sm px-space-sm py-1 rounded-full uppercase tracking-wider">
+            Atención sin turno
+          </span>
+<span class="bg-surface-container text-tertiary font-label-sm text-label-sm px-space-sm py-1 rounded-full uppercase tracking-wider">
+            Villa Crespo · CABA
+          </span>
+</div>
+<h1 class="font-display text-display text-on-surface tracking-tight leading-[1.08]">
+          Tu ropa, como nueva y <span class="italic font-normal text-primary">a tu medida</span>.
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+          Taller artesanal de arreglos y transformaciones textiles en Villa Crespo. Ruedos prolijos, cambio de cierres, entalles de precisión y reparaciones para que tus prendas favoritas duren mucho más tiempo.
+        </p>
+<!-- Highlights Row -->
+<div class="grid grid-cols-3 gap-space-sm pt-space-xs pb-space-xs max-w-xl">
+<div class="bg-surface-container-low rounded-xl p-space-sm flex flex-col justify-center">
+<span class="font-headline-sm text-headline-sm text-primary">48-72 hs</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Ruedos estándar</span>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-sm flex flex-col justify-center">
+<span class="font-headline-sm text-headline-sm text-secondary">Original</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Terminación denim</span>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-sm flex flex-col justify-center">
+<span class="font-headline-sm text-headline-sm text-tertiary">Probador</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Ajuste con alfileres</span>
+</div>
+</div>
+<!-- Hero CTAs -->
+<div class="flex flex-wrap items-center gap-space-sm pt-space-sm">
+<a class="inline-flex items-center justify-center gap-space-xs bg-primary text-on-primary font-label-lg text-label-lg px-space-xl py-space-sm rounded-xl hover:bg-primary-container hover:text-on-primary-container transition-all shadow-md" href="#presupuesto">
+<span class="material-symbols-outlined text-[20px]">calculate</span>
+            Calculá tu presupuesto
+          </a>
+<a class="inline-flex items-center justify-center gap-space-xs bg-secondary text-on-secondary font-label-lg text-label-lg px-space-lg py-space-sm rounded-xl hover:bg-on-secondary-fixed-variant transition-all shadow-sm" href="https://wa.me/5491168267777" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+            Consultanos por WhatsApp
+          </a>
+</div>
+<!-- Neighborhood Trust line -->
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm pt-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span>Darwin 628, entre Castillo y Loyola · Lun a Vie 09 a 13 y 14 a 20 · Sáb 09 a 16</span>
+</div>
+</div>
+<!-- Hero Visual Composition -->
+<div class="lg:col-span-5 relative mt-space-md lg:mt-0">
+<div class="relative rounded-2xl overflow-hidden shadow-xl bg-surface-container-high aspect-[4/3] lg:aspect-auto lg:h-[480px]">
+<img alt="Costurera trabajando en máquina de coser industrial con tela de jean en Villa Crespo" class="w-full h-full object-cover" src="img/2489beb9ebd57536.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+<!-- Tactile Badge floating inside photo -->
+<div class="absolute bottom-4 left-4 right-4 bg-surface/95 backdrop-blur-sm rounded-xl p-space-sm shadow-md flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">architecture</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Puntada firme y prolija</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Hilos reforzados y costura industrial</span>
+</div>
+</div>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm px-space-xs py-0.5 rounded uppercase">Artesanal</span>
+</div>
+</div>
+<!-- Decorative Measuring Tape Ribbon Element -->
+<div class="absolute -top-3 -right-3 bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm px-space-sm py-1 rounded-md shadow-md uppercase tracking-wider hidden sm:flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">straighten</span>
+          Centímetro en mano
+        </div>
+</div>
+</div>
+</section>
+<!-- Section 2: Services Grid -->
+<section class="w-full px-margin-mobile lg:px-margin py-space-2xl bg-surface-container-low" id="servicios">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs max-w-2xl">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Catálogo de Composturas</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Nuestros Arreglos Más Frecuentes</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Precios orientativos desde el taller. Traé tu prenda a Darwin 628 para darte la cotización exacta según la tela, estado y confección específica.
+          </p>
+</div>
+<a class="inline-flex items-center gap-space-xs text-primary font-label-lg text-label-lg hover:underline underline-offset-4 self-start md:self-auto" href="#presupuesto">
+          Armar cotización a medida
+          <span class="material-symbols-outlined text-[18px]">arrow_downward</span>
+</a>
+</div>
+<!-- Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Service 1 -->
+<div class="bg-surface rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[26px]">cut</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Ruedo de pantalón clásico</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Para pantalones de vestir, lino, gabardina y calzas. Costura invisible o pespunte prolijo a máquina.</p>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-lowest rounded-xl p-space-sm flex flex-col gap-1">
+<div class="flex items-baseline justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Desde</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">$4.500</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>48 a 72 hs</span>
+</div>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="bg-surface rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between relative overflow-hidden">
+<div class="absolute top-3 right-3 bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm px-2 py-0.5 rounded-full uppercase">
+            Especialidad
+          </div>
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[26px]">checkroom</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Ruedo original de jean</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Conserva la terminación gastada de fábrica original y el tono exacto de la costura de tu pantalón.</p>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-lowest rounded-xl p-space-sm flex flex-col gap-1">
+<div class="flex items-baseline justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Desde</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">$5.800</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>48 a 72 hs</span>
+</div>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="bg-surface rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[26px]">lock_reset</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Cambio de cierre simple</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Reemplazo de cierre en jeans, polleras, shorts o buzos. Se retira el dañado y se cose uno reforzado a tono.</p>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-lowest rounded-xl p-space-sm flex flex-col gap-1">
+<div class="flex items-baseline justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Desde</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">$6.500</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>48 a 72 hs</span>
+</div>
+</div>
+</div>
+<!-- Service 4 -->
+<div class="bg-surface rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[26px]">dry_cleaning</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Cierre de campera</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Camperas inflables, de abrigo, cuero sintético o cuero vacuno. Cremalleras de metal o diente de perro.</p>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-lowest rounded-xl p-space-sm flex flex-col gap-1">
+<div class="flex items-baseline justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Desde</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">$12.000</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>3 a 5 días</span>
+</div>
+</div>
+</div>
+<!-- Service 5 -->
+<div class="bg-surface rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[26px]">compress</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Achicar o entallar</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ajuste de cintura, pinzas de entalle, reducción de tiro o afinado de piernas y mangas con calce a prueba.</p>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-lowest rounded-xl p-space-sm flex flex-col gap-1">
+<div class="flex items-baseline justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Desde</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">$7.000</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>3 a 5 días</span>
+</div>
+</div>
+</div>
+<!-- Service 6 -->
+<div class="bg-surface rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[26px]">expand</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Agrandar prendas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Soltado de costuras internas o agregado de vistas laterales y bandas a contratono o símil tela original.</p>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-lowest rounded-xl p-space-sm flex flex-col gap-1">
+<div class="flex items-baseline justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Desde</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">$8.500</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>4 a 6 días</span>
+</div>
+</div>
+</div>
+<!-- Service 7 -->
+<div class="bg-surface rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[26px]">auto_fix_high</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Arreglo de vestidos</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Vestidos de fiesta o urbanos: ajuste de tirantes, bajo con vuelo, entalle de torso y cambio de forrería.</p>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-lowest rounded-xl p-space-sm flex flex-col gap-1">
+<div class="flex items-baseline justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Desde</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">$9.500</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>4 a 6 días</span>
+</div>
+</div>
+</div>
+<!-- Service 8 -->
+<div class="bg-surface rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[26px]">healing</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Zurcidos &amp; parches denim</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Refuerzo en entrepierna desgastada, tapado de roturas accidentales y costuras tupidas casi imperceptibles.</p>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-lowest rounded-xl p-space-sm flex flex-col gap-1">
+<div class="flex items-baseline justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Desde</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">$5.000</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>48 a 72 hs</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Interactive Quotation Builder -->
+<section class="w-full px-margin-mobile lg:px-margin py-space-2xl bg-surface relative" id="presupuesto">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<div class="flex flex-col gap-space-xs text-center max-w-2xl mx-auto">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Herramienta del Atelier</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Calculá el Presupuesto de tus Prendas</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Elegí los arreglos que necesitás, sumá las cantidades y mandanos el detalle directo por WhatsApp para coordinar la entrega en Darwin 628.
+        </p>
+</div>
+<!-- Presupuestador Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Left: Item selectors list -->
+<div class="lg:col-span-7 flex flex-col gap-space-sm">
+<div class="bg-surface-container-low p-space-sm rounded-xl flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Prenda y Arreglo</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Cant.</span>
+</div>
+<!-- Items list container -->
+<div class="flex flex-col gap-space-xs" id="items-list">
+<!-- Row 1 -->
+<div class="item-row bg-surface-container-lowest p-space-md rounded-xl flex items-center justify-between gap-space-sm shadow-sm" data-days="2 a 3 días" data-id="ruedo_clasico" data-name="Ruedo clásico" data-price="4500">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">cut</span>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Ruedo pantalón clásico</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">$4.500 c/u · 48 a 72 hs</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="btn-qty-minus w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors font-bold" type="button">−</button>
+<span class="qty-counter w-8 text-center font-label-lg text-label-lg text-on-surface font-semibold">0</span>
+<button class="btn-qty-plus w-8 h-8 rounded-lg bg-primary-fixed text-primary flex items-center justify-center hover:bg-primary hover:text-on-primary transition-colors font-bold" type="button">+</button>
+</div>
+</div>
+<!-- Row 2 -->
+<div class="item-row bg-surface-container-lowest p-space-md rounded-xl flex items-center justify-between gap-space-sm shadow-sm" data-days="2 a 3 días" data-id="ruedo_jean" data-name="Ruedo original jean" data-price="5800">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[22px]">checkroom</span>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Ruedo original de jean</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">$5.800 c/u · Conserva desgaste original</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="btn-qty-minus w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors font-bold" type="button">−</button>
+<span class="qty-counter w-8 text-center font-label-lg text-label-lg text-on-surface font-semibold">0</span>
+<button class="btn-qty-plus w-8 h-8 rounded-lg bg-primary-fixed text-primary flex items-center justify-center hover:bg-primary hover:text-on-primary transition-colors font-bold" type="button">+</button>
+</div>
+</div>
+<!-- Row 3 -->
+<div class="item-row bg-surface-container-lowest p-space-md rounded-xl flex items-center justify-between gap-space-sm shadow-sm" data-days="2 a 3 días" data-id="cierre_pantalon" data-name="Cambio cierre pantalón" data-price="6500">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">lock_reset</span>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Cambio de cierre pantalón / buzo</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">$6.500 c/u · Cierre incluido</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="btn-qty-minus w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors font-bold" type="button">−</button>
+<span class="qty-counter w-8 text-center font-label-lg text-label-lg text-on-surface font-semibold">0</span>
+<button class="btn-qty-plus w-8 h-8 rounded-lg bg-primary-fixed text-primary flex items-center justify-center hover:bg-primary hover:text-on-primary transition-colors font-bold" type="button">+</button>
+</div>
+</div>
+<!-- Row 4 -->
+<div class="item-row bg-surface-container-lowest p-space-md rounded-xl flex items-center justify-between gap-space-sm shadow-sm" data-days="3 a 5 días" data-id="cierre_campera" data-name="Cambio cierre campera" data-price="12000">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">dry_cleaning</span>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Cambio cierre de campera</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">$12.000 c/u · Diente perro / metal</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="btn-qty-minus w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors font-bold" type="button">−</button>
+<span class="qty-counter w-8 text-center font-label-lg text-label-lg text-on-surface font-semibold">0</span>
+<button class="btn-qty-plus w-8 h-8 rounded-lg bg-primary-fixed text-primary flex items-center justify-center hover:bg-primary hover:text-on-primary transition-colors font-bold" type="button">+</button>
+</div>
+</div>
+<!-- Row 5 -->
+<div class="item-row bg-surface-container-lowest p-space-md rounded-xl flex items-center justify-between gap-space-sm shadow-sm" data-days="3 a 5 días" data-id="entallar" data-name="Achicar / Entallar" data-price="7000">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">compress</span>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Achicar o entallar (cintura/tiro)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">$7.000 c/u · Prueba con alfileres</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="btn-qty-minus w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors font-bold" type="button">−</button>
+<span class="qty-counter w-8 text-center font-label-lg text-label-lg text-on-surface font-semibold">0</span>
+<button class="btn-qty-plus w-8 h-8 rounded-lg bg-primary-fixed text-primary flex items-center justify-center hover:bg-primary hover:text-on-primary transition-colors font-bold" type="button">+</button>
+</div>
+</div>
+<!-- Row 6 -->
+<div class="item-row bg-surface-container-lowest p-space-md rounded-xl flex items-center justify-between gap-space-sm shadow-sm" data-days="4 a 6 días" data-id="agrandar" data-name="Agrandar prenda" data-price="8500">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">expand</span>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Agrandar prendas (con vistas)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">$8.500 c/u · Bandas a contratono</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="btn-qty-minus w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors font-bold" type="button">−</button>
+<span class="qty-counter w-8 text-center font-label-lg text-label-lg text-on-surface font-semibold">0</span>
+<button class="btn-qty-plus w-8 h-8 rounded-lg bg-primary-fixed text-primary flex items-center justify-center hover:bg-primary hover:text-on-primary transition-colors font-bold" type="button">+</button>
+</div>
+</div>
+<!-- Row 7 -->
+<div class="item-row bg-surface-container-lowest p-space-md rounded-xl flex items-center justify-between gap-space-sm shadow-sm" data-days="4 a 6 días" data-id="vestido" data-name="Arreglo de vestido" data-price="9500">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">auto_fix_high</span>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Arreglo de vestido / fiesta</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">$9.500 c/u · Ruedo o entalle</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="btn-qty-minus w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors font-bold" type="button">−</button>
+<span class="qty-counter w-8 text-center font-label-lg text-label-lg text-on-surface font-semibold">0</span>
+<button class="btn-qty-plus w-8 h-8 rounded-lg bg-primary-fixed text-primary flex items-center justify-center hover:bg-primary hover:text-on-primary transition-colors font-bold" type="button">+</button>
+</div>
+</div>
+<!-- Row 8 -->
+<div class="item-row bg-surface-container-lowest p-space-md rounded-xl flex items-center justify-between gap-space-sm shadow-sm" data-days="2 a 3 días" data-id="zurcido" data-name="Zurcido entrepierna jean" data-price="5000">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">healing</span>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Zurcido / parche entrepierna</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">$5.000 c/u · Refuerzo tupido</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="btn-qty-minus w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors font-bold" type="button">−</button>
+<span class="qty-counter w-8 text-center font-label-lg text-label-lg text-on-surface font-semibold">0</span>
+<button class="btn-qty-plus w-8 h-8 rounded-lg bg-primary-fixed text-primary flex items-center justify-center hover:bg-primary hover:text-on-primary transition-colors font-bold" type="button">+</button>
+</div>
+</div>
+</div>
+<!-- Free text note -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl flex flex-col gap-space-xs shadow-sm mt-space-xs">
+<label class="font-label-lg text-label-lg text-on-surface" for="order-custom">¿Tenés otro arreglo o querés detallar la prenda?</label>
+<input class="w-full bg-surface-container-low px-space-md py-space-sm rounded-lg text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:bg-surface transition-all" id="order-custom" placeholder="Ej: campera Uniqlo azul que se trabó el deslizador, o pantalón lino con tiro roto" type="text"/>
+</div>
+</div>
+<!-- Right: Atelier Ticket Summary Card -->
+<div class="lg:col-span-5 flex flex-col gap-space-md sticky top-28">
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-md flex flex-col gap-space-md relative">
+<div class="flex items-center justify-between pb-space-sm border-b border-surface-container-high">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[24px]">receipt_long</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Comanda de Taller</span>
+</div>
+<span class="font-label-sm text-label-sm bg-tertiary-fixed text-on-tertiary-fixed px-2 py-0.5 rounded">Villa Crespo</span>
+</div>
+<!-- Client input details -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider" for="client-name">Tu Nombre</label>
+<input class="w-full bg-surface-container-low px-space-md py-space-xs rounded-lg text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none" id="client-name" placeholder="Ej: Mariana o Lucas" type="text"/>
+</div>
+<!-- Items selected summary list -->
+<div class="flex flex-col gap-space-xs min-h-[90px] justify-center" id="summary-items-box">
+<div class="text-center py-space-md text-on-surface-variant font-body-sm text-body-sm flex flex-col items-center gap-1" id="empty-state">
+<span class="material-symbols-outlined text-[28px] text-outline-variant">straighten</span>
+                Sumá prendas a la izquierda para armar tu presupuesto
+              </div>
+<ul class="hidden flex flex-col gap-1 text-body-sm text-body-sm text-on-surface" id="selected-list"></ul>
+</div>
+<!-- Totals & Times -->
+<div class="pt-space-sm border-t border-surface-container-high flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-body-sm text-body-sm text-on-surface-variant">
+<span>Tiempo de retiro:</span>
+<span class="font-semibold text-secondary" id="estimated-time">A coordinar</span>
+</div>
+<div class="flex items-baseline justify-between pt-space-xs">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Total orientativo</span>
+<span class="text-label-sm text-label-sm text-on-surface-variant">Sujeto a prueba en taller</span>
+</div>
+<span class="font-headline-lg text-headline-lg font-bold text-primary" id="total-price">$0</span>
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full inline-flex items-center justify-center gap-space-xs bg-primary text-on-primary font-label-lg text-label-lg py-space-md rounded-xl hover:bg-primary-container hover:text-on-primary-container transition-all shadow-md mt-space-xs" id="btn-send-whatsapp" type="button">
+<span class="material-symbols-outlined text-[20px]">send</span>
+              Enviar presupuesto por WhatsApp
+            </button>
+<p class="font-body-sm text-body-sm text-center text-on-surface-variant">
+              Te respondemos desde el taller en Darwin 628 de Lun a Sáb.
+            </p>
+</div>
+<!-- Micro helper note -->
+<div class="bg-surface-container p-space-md rounded-xl flex items-start gap-space-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0">info</span>
+<p class="font-body-sm text-body-sm leading-relaxed">
+<strong>¿No estás seguro de la medida?</strong> Vení directamente con la prenda. La probamos en el probador con alfileres y te damos el costo exacto antes de cortar.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Cómo Funciona -->
+<section class="w-full px-margin-mobile lg:px-margin py-space-2xl bg-surface-container-low" id="como-funciona">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<div class="flex flex-col gap-space-xs text-center max-w-2xl mx-auto">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Paso a paso</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Tres Pasos Simples para Dejar tu Ropa Impecable</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Sin intermediarios, atención cálida de barrio y la tranquilidad de un trabajo bien terminado.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Step 1 -->
+<div class="bg-surface rounded-2xl p-space-lg shadow-sm flex flex-col gap-space-md relative">
+<div class="flex items-center justify-between">
+<div class="w-12 h-12 rounded-full bg-primary-fixed text-primary flex items-center justify-center font-headline-md text-headline-md font-bold">
+              1
+            </div>
+<span class="material-symbols-outlined text-secondary text-[24px]">storefront</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Traés tu prenda al taller</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Acercate a Darwin 628 en nuestros amplios horarios de lunes a viernes (09:00 a 13:00 y 14:00 a 20:00) o sábados de corrido (09:00 a 16:00). No hace falta turno previo.
+            </p>
+</div>
+<div class="mt-auto pt-space-sm text-label-sm font-label-sm text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">pin_drop</span>
+            Villa Crespo, CABA
+          </div>
+</div>
+<!-- Step 2 -->
+<div class="bg-surface rounded-2xl p-space-lg shadow-sm flex flex-col gap-space-md relative">
+<div class="flex items-center justify-between">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed text-secondary flex items-center justify-center font-headline-md text-headline-md font-bold">
+              2
+            </div>
+<span class="material-symbols-outlined text-primary text-[24px]">straighten</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Prueba en el probador</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Te ponés la prenda y medimos con alfileres y cinta métrica la altura, soltura y entalle exacto que vos querés. Evaluamos la caída real de la tela sobre tu cuerpo.
+            </p>
+</div>
+<div class="mt-auto pt-space-sm text-label-sm font-label-sm text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">check</span>
+            Calce 100% personalizado
+          </div>
+</div>
+<!-- Step 3 -->
+<div class="bg-surface rounded-2xl p-space-lg shadow-sm flex flex-col gap-space-md relative">
+<div class="flex items-center justify-between">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed text-tertiary flex items-center justify-center font-headline-md text-headline-md font-bold">
+              3
+            </div>
+<span class="material-symbols-outlined text-tertiary text-[24px]">chat</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Retirás lista y planchada</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Te enviamos un mensaje por WhatsApp en cuanto la prenda esté lista en el mostrador, prolija y planchada, para que pases a buscarla en el horario que te quede cómodo.
+            </p>
+</div>
+<div class="mt-auto pt-space-sm text-label-sm font-label-sm text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">notifications_active</span>
+            Aviso directo a tu celular
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Consejos útiles & Photo Showcase -->
+<section class="w-full px-margin-mobile lg:px-margin py-space-2xl bg-surface" id="consejos">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs max-w-2xl">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Oficio &amp; Experiencia</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Consejos Útiles para tu Ruedo y Entalle</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Pequeños detalles previos que hacen una gran diferencia en la duración y terminación de tus prendas.
+          </p>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<!-- Left photo 1: Pinned Hem -->
+<div class="lg:col-span-4 rounded-2xl overflow-hidden shadow-md bg-surface-container-high aspect-square">
+<img alt="Cinta métrica amarilla midiendo dobladillo de jean con alfileres y tiza de sastre" class="w-full h-full object-cover" src="img/f6714d76774f342e.jpg"/>
+</div>
+<!-- Middle: Tips Cards -->
+<div class="lg:col-span-4 flex flex-col gap-space-md">
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-primary">
+<span class="material-symbols-outlined text-[22px]">hiking</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Traé los zapatos que vas a usar</h4>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              La altura de la suela o el taco define la caída exacta del pantalón sobre el empeine. Medir con zapatillas chatas o taco cambia por completo los centímetros del ruedo.
+            </p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="material-symbols-outlined text-[22px]">local_laundry_service</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Prendas siempre lavadas</h4>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Fibras como denim 100% algodón, viscosa y lino encogen entre 1 y 3 cm en el primer o segundo lavado. Traé siempre la prenda ya lavada antes de acortarla.
+            </p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-tertiary">
+<span class="material-symbols-outlined text-[22px]">build</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Cierres trabados o rotos</h4>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              En muchas camperas no hace falta desarmar todo el cierre: a veces alcanza con cambiar solo el deslizador (carrito) gastado. Te lo diagnosticamos en el momento en el mostrador.
+            </p>
+</div>
+</div>
+<!-- Right photo 2: Zipper craftsmanship -->
+<div class="lg:col-span-4 rounded-2xl overflow-hidden shadow-md bg-surface-container-high aspect-square">
+<img alt="Detalle de cierre de metal cosido en campera gruesa junto a tijeras e hilos" class="w-full h-full object-cover" src="img/b0a4b39133d04089.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 6: Opiniones de Vecinos -->
+<section class="w-full px-margin-mobile lg:px-margin py-space-2xl bg-surface-container-low" id="opiniones">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs max-w-2xl">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Comunidad &amp; Confianza</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Opiniones de Vecinos</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Puntuación 4,8 ★ en Google con más de 80 opiniones de vecinos de Villa Crespo, Chacarita y Palermo que confían en nuestro taller.
+          </p>
+</div>
+<div class="flex items-center gap-space-xs bg-surface p-space-sm rounded-xl shadow-sm">
+<div class="flex text-tertiary-container">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold ml-1">4.8</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/ 5.0</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Review 1 -->
+<div class="bg-surface rounded-2xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<div class="flex text-tertiary-container">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic">
+              "Llevé dos jeans Levis carísimos para hacer ruedo original y quedaron impecables, no se nota la costura y mantuvieron el desgaste exacto. En Villa Crespo no cambio este taller por nada."
+            </p>
+</div>
+<div class="flex items-center gap-space-sm pt-space-xs border-t border-surface-container-high">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed text-secondary flex items-center justify-center font-bold text-label-lg">
+              FL
+            </div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Federico Lavalle</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Vecino de Villa Crespo · Google Review</span>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-surface rounded-2xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<div class="flex text-tertiary-container">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic">
+              "Me arreglaron el cierre de una campera inflable que daba por perdida. Honestidad absoluta: me explicaron qué convenía hacer y el precio fue súper accesible. Muy prolijo todo."
+            </p>
+</div>
+<div class="flex items-center gap-space-sm pt-space-xs border-t border-surface-container-high">
+<div class="w-10 h-10 rounded-full bg-primary-fixed text-primary flex items-center justify-center font-bold text-label-lg">
+              CP
+            </div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Carolina Pereyra</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Chacarita · Google Review</span>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="bg-surface rounded-2xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<div class="flex text-tertiary-container">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic">
+              "Fui a entallar un vestido de fiesta con muy poco margen de tiempo. Me lo probaron en el probador con total paciencia y quedó pintado al cuerpo. Muy recomendables."
+            </p>
+</div>
+<div class="flex items-center gap-space-sm pt-space-xs border-t border-surface-container-high">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed text-tertiary flex items-center justify-center font-bold text-label-lg">
+              SM
+            </div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Silvina Mansilla</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Palermo Soho · Google Review</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 7: Visitanos en el Taller -->
+<section class="w-full px-margin-mobile lg:px-margin py-space-2xl bg-surface" id="ubicacion">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<!-- Workshop Details -->
+<div class="lg:col-span-6 flex flex-col gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Punto de Encuentro</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Visitanos en el Taller de Darwin</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Estamos ubicados en una de las cuadras más tranquilas de Villa Crespo, con fácil acceso desde las avenidas Corrientes, Juan B. Justo y Córdoba.
+          </p>
+</div>
+<!-- Practical Specs Card -->
+<div class="bg-surface-container-low rounded-2xl p-space-lg flex flex-col gap-space-md shadow-sm">
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-primary text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">location_on</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Dirección</span>
+<span class="font-body-md text-body-md text-on-surface">Darwin 628</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Villa Crespo, C1414 Cdad. Autónoma de Buenos Aires</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-secondary text-on-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">schedule</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Horarios de Atención</span>
+<span class="font-body-sm text-body-sm text-on-surface"><strong>Lunes a Viernes:</strong> 09:00 a 13:00 y 14:00 a 20:00 hs</span>
+<span class="font-body-sm text-body-sm text-on-surface"><strong>Sábados:</strong> 09:00 a 16:00 hs (horario corrido)</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-tertiary-container text-on-tertiary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">phone</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Contacto &amp; Redes</span>
+<span class="font-body-sm text-body-sm text-on-surface">Teléfono: <strong>011 15-6826-7777</strong></span>
+<span class="font-body-sm text-body-sm text-on-surface">Instagram: <a class="text-primary hover:underline font-semibold" href="https://instagram.com/lianiadr" rel="noopener noreferrer" target="_blank">@lianiadr</a></span>
+</div>
+</div>
+</div>
+<!-- Action Links -->
+<div class="flex flex-wrap items-center gap-space-sm pt-space-xs">
+<a class="inline-flex items-center justify-center gap-space-xs bg-primary text-on-primary font-label-lg text-label-lg px-space-lg py-space-sm rounded-xl hover:bg-primary-container hover:text-on-primary-container transition-all shadow-md" href="https://www.google.com/maps/search/?api=1&amp;query=Liani%20arreglo%20de%20ropa%20Darwin%20628" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">map</span>
+            Cómo llegar (Google Maps)
+          </a>
+<a class="inline-flex items-center justify-center gap-space-xs bg-surface-container-high text-on-surface font-label-lg text-label-lg px-space-lg py-space-sm rounded-xl hover:bg-surface-container-highest transition-all" href="https://wa.me/5491168267777" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px] text-primary">chat</span>
+            Escribinos antes de venir
+          </a>
+</div>
+</div>
+<!-- Workshop Photo -->
+<div class="lg:col-span-6 relative">
+<div class="rounded-2xl overflow-hidden shadow-xl bg-surface-container-high aspect-[4/3] lg:aspect-auto lg:h-[460px]">
+<img alt="Interior acogedor del taller Liani en Villa Crespo con percheros de ropa y carreteles" class="w-full h-full object-cover" src="img/3ce6b06183a9f112.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 bg-surface/90 backdrop-blur-md p-space-sm rounded-xl">
+<p class="font-body-sm text-body-sm text-on-surface">
+<strong>El Taller Liani:</strong> espacio equipado con máquinas industriales de puntada recta, overlock, collareta y probador privado.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sticky Bottom WhatsApp Floating Button -->
+<aside class="fixed bottom-6 right-6 z-40">
+<a class="flex items-center gap-space-xs bg-primary text-on-primary font-label-lg text-label-lg px-space-lg py-space-sm rounded-full shadow-2xl hover:bg-primary-container hover:text-on-primary-container transition-all transform hover:scale-105 active:scale-95 group" href="https://wa.me/5491168267777" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[24px]">chat</span>
+<span class="font-semibold">WhatsApp Taller</span>
+</a>
+</aside>
+<!-- Inline Script for Presupuestador Interactions -->
+<script>
+    (function initQuotationBuilder() {
+      const rows = document.querySelectorAll('.item-row');
+      const emptyState = document.getElementById('empty-state');
+      const selectedList = document.getElementById('selected-list');
+      const totalPriceEl = document.getElementById('total-price');
+      const estimatedTimeEl = document.getElementById('estimated-time');
+      const clientNameInput = document.getElementById('client-name');
+      const orderCustomInput = document.getElementById('order-custom');
+      const btnSendWhatsApp = document.getElementById('btn-send-whatsapp');
+
+      const itemsState = {};
+
+      rows.forEach(row => {
+        const id = row.getAttribute('data-id');
+        const name = row.getAttribute('data-name');
+        const price = parseInt(row.getAttribute('data-price'), 10);
+        const days = row.getAttribute('data-days');
+
+        itemsState[id] = {
+          name: name,
+          price: price,
+          days: days,
+          qty: 0
+        };
+
+        const minusBtn = row.querySelector('.btn-qty-minus');
+        const plusBtn = row.querySelector('.btn-qty-plus');
+        const counterEl = row.querySelector('.qty-counter');
+
+        minusBtn.addEventListener('click', () => {
+          if (itemsState[id].qty > 0) {
+            itemsState[id].qty--;
+            counterEl.textContent = itemsState[id].qty;
+            updateQuotation();
+          }
+        });
+
+        plusBtn.addEventListener('click', () => {
+          itemsState[id].qty++;
+          counterEl.textContent = itemsState[id].qty;
+          updateQuotation();
+        });
+      });
+
+      function updateQuotation() {
+        let total = 0;
+        let totalCount = 0;
+        let maxDays = '48 a 72 hs';
+        selectedList.innerHTML = '';
+
+        for (const [id, item] of Object.entries(itemsState)) {
+          if (item.qty > 0) {
+            total += item.price * item.qty;
+            totalCount += item.qty;
+
+            if (item.days.includes('5') || item.days.includes('6')) {
+              maxDays = '3 a 5 días hábiles';
+            }
+
+            const li = document.createElement('li');
+            li.className = 'flex items-center justify-between py-1 border-b border-surface-container-high/60';
+            li.innerHTML = `
+              <span>${item.qty}x ${item.name}</span>
+              <strong class="font-semibold text-primary">$${(item.price * item.qty).toLocaleString('es-AR')}</strong>
+            `;
+            selectedList.appendChild(li);
+          }
+        }
+
+        if (totalCount > 0) {
+          emptyState.classList.add('hidden');
+          selectedList.classList.remove('hidden');
+          totalPriceEl.textContent = `$${total.toLocaleString('es-AR')}`;
+          estimatedTimeEl.textContent = maxDays;
+        } else {
+          emptyState.classList.remove('hidden');
+          selectedList.classList.add('hidden');
+          totalPriceEl.textContent = '$0';
+          estimatedTimeEl.textContent = 'A coordinar';
+        }
+      }
+
+      btnSendWhatsApp.addEventListener('click', () => {
+        const client = clientNameInput.value.trim() || 'un cliente';
+        const customNote = orderCustomInput.value.trim();
+
+        let message = `Hola Liani! Te consulto por un presupuesto desde la web para ${client}:\n\n`;
+
+        let hasItems = false;
+        let total = 0;
+        for (const [id, item] of Object.entries(itemsState)) {
+          if (item.qty > 0) {
+            hasItems = true;
+            const subtotal = item.price * item.qty;
+            total += subtotal;
+            message += `• ${item.qty}x ${item.name} ($${subtotal.toLocaleString('es-AR')})\n`;
+          }
+        }
+
+        if (customNote) {
+          message += `\nNota o prenda: ${customNote}\n`;
+        }
+
+        if (hasItems) {
+          message += `\nTotal orientativo: $${total.toLocaleString('es-AR')}`;
+          message += `\nTiempo estimado sugerido: ${estimatedTimeEl.textContent}`;
+        } else if (!customNote) {
+          message = `Hola Liani! Quería hacerles una consulta sobre un arreglo de ropa en el taller de Darwin 628.`;
+        }
+
+        message += `\n\n¿Cuándo puedo acercarme a Darwin 628 para probármelo? ¡Gracias!`;
+
+        const waUrl = `https://wa.me/5491168267777?text=${encodeURIComponent(message)}`;
+        window.open(waUrl, '_blank');
+      });
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-low mt-space-2xl"><div class="w-full px-margin-mobile lg:px-margin py-space-2xl"><div class="grid grid-cols-1 md:grid-cols-4 gap-gutter mb-space-xl"><div class="md:col-span-2 flex flex-col gap-space-sm"><span class="font-headline-md text-headline-md text-primary">Liani · Arreglo de ropa</span><p class="font-body-md text-body-md text-on-surface-variant max-w-md">Sastrería artesanal y compostura fina de prendas en el corazón de Villa Crespo. Dedicación punto por punto, dobladillos originales, entalles y restauración textil.</p><div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm mt-space-xs"><span class="material-symbols-outlined text-secondary text-[20px]">location_on</span><span>Darwin 628, C1414 Cdad. Autónoma de Buenos Aires</span></div></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">Navegación</span><div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><a class="hover:text-primary transition-colors" href="#servicios">Servicios de Costura</a><a class="hover:text-primary transition-colors" href="#presupuestador">Presupuestador Online</a><a class="hover:text-primary transition-colors" href="#como-funciona">Proceso de Ajuste</a><a class="hover:text-primary transition-colors" href="#consejos">Guía y Cuidados</a><a class="hover:text-primary transition-colors" href="#resenas">Opiniones de Vecinos</a><a class="hover:text-primary transition-colors" href="#ubicacion">Cómo Llegar</a></div></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">Horarios y Turnos</span><div class="font-body-sm text-body-sm text-on-surface-variant flex flex-col gap-space-xs"><p><strong class="text-on-surface font-semibold">Lunes a Viernes:</strong> 09:00 a 13:00 y 14:00 a 20:00 hs</p><p><strong class="text-on-surface font-semibold">Sábados:</strong> 09:00 a 16:00 hs</p><p class="text-secondary font-medium">Pruebas de calce con turno previo.</p><a class="mt-space-sm inline-flex items-center gap-space-xs font-label-md text-label-md text-primary hover:text-primary-container font-semibold transition-colors" href="https://wa.me/5491168267777" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">send</span>+54 9 11 6826-7777</a></div></div></div><div class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-sm text-on-surface-variant font-label-md text-label-md"><p>© 2025 Liani Taller Textil. Hecho a mano con calidez en Villa Crespo.</p><div class="flex items-center gap-space-md"><span class="hover:text-on-surface cursor-pointer">Privacidad</span><span class="hover:text-on-surface cursor-pointer">Términos del Servicio</span><span class="text-tertiary font-semibold">Puntada Artesanal</span></div></div></div></footer></body></html>

@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"secondary":"#7e5700","outline":"#78767e","surface-container-highest":"#e7e2d9","tertiary-fixed-dim":"#ffb59d","outline-variant":"#c8c5ce","primary":"#03011d","surface-dim":"#dfd9d1","error":"#ba1a1a","on-error-container":"#93000a","on-secondary-fixed":"#281900","secondary-fixed-dim":"#ffba36","inverse-primary":"#c6c2e9","on-surface-variant":"#47464d","on-surface":"#1d1b16","surface-container-lowest":"#ffffff","on-primary-container":"#8582a6","inverse-surface":"#32302a","surface-bright":"#fff9ef","tertiary":"#0e0100","surface":"#fff9ef","surface-variant":"#e7e2d9","inverse-on-surface":"#f6f0e7","on-background":"#1d1b16","on-tertiary-fixed":"#390c00","on-secondary-fixed-variant":"#5f4100","surface-container":"#f3ede4","surface-container-low":"#f9f3ea","on-secondary":"#ffffff","secondary-container":"#ffba36","on-primary":"#ffffff","surface-tint":"#5d5b7d","on-primary-fixed":"#1a1836","on-tertiary-fixed-variant":"#802a07","on-secondary-container":"#6f4c00","primary-fixed-dim":"#c6c2e9","on-primary-fixed-variant":"#454364","on-tertiary":"#ffffff","secondary-fixed":"#ffdeac","on-tertiary-container":"#d26640","error-container":"#ffdad6","surface-container-high":"#ede7de","primary-fixed":"#e3dfff","primary-container":"#1c1a38","on-error":"#ffffff","tertiary-fixed":"#ffdbd0","tertiary-container":"#3d0d00","background":"#fff9ef"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"space-md":"1rem","gutter-mobile":"1rem","gutter":"1.5rem","margin-mobile":"1.25rem","space-xs":"0.25rem","space-sm":"0.5rem","space-lg":"1.5rem","margin":"2.5rem","space-xl":"2.5rem"},fontFamily:{"headline-sm":["Playfair Display"],"display-lg":["Playfair Display"],"title-md":["Plus Jakarta Sans"],"headline-lg":["Playfair Display"],"label-md":["Plus Jakarta Sans"],"headline-md":["Playfair Display"],"display-lg-mobile":["Playfair Display"],"body-lg":["Plus Jakarta Sans"],"headline-lg-mobile":["Playfair Display"],"body-md":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"]},fontSize:{"headline-sm":["22px",{"lineHeight":"28px","fontWeight":"500"}],"display-lg":["56px",{"lineHeight":"64px","letterSpacing":"-0.02em","fontWeight":"600"}],"title-md":["18px",{"lineHeight":"24px","fontWeight":"600"}],"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.06em","fontWeight":"600"}],"headline-md":["28px",{"lineHeight":"36px","fontWeight":"500"}],"display-lg-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"26px","fontWeight":"400"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"22px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"500"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed"><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Karma Café Bistró. No es el sitio oficial.</div><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_12px_rgba(28,26,56,0.05)] transition-all duration-300"><div class="h-20 w-full px-margin-mobile md:px-margin max-w-7xl mx-auto flex items-center justify-between gap-4"><a class="flex items-center gap-2.5 group text-primary" data-path="inicio" href="#"><span class="material-symbols-outlined text-secondary transition-transform duration-500 group-hover:rotate-180 text-[22px]">routine</span><span class="font-headline-sm text-headline-sm tracking-wide text-primary">Karma <span class="font-body-md text-body-md italic font-normal text-on-surface-variant">Café Bistró</span></span></a><nav class="hidden xl:flex items-center gap-space-lg" data-active-classes="text-primary font-semibold border-b-2 border-secondary"><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors py-1" data-path="carta-dia-noche" href="#carta">Carta Día/Noche</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors py-1" data-path="reservas" href="#reservas">Reservas</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors py-1" data-path="grupos-eventos" href="#eventos">Grupos &amp; Eventos</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors py-1" data-path="galeria" href="#galeria">Galería</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors py-1" data-path="resenas" href="#resenas">Reseñas</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors py-1" data-path="donde-estamos" href="#donde-estamos">Dónde Estamos</a></nav><div class="flex items-center gap-3"><a class="inline-flex items-center gap-2 bg-primary text-on-primary hover:bg-primary-container hover:text-on-primary font-label-md text-label-md uppercase tracking-wider px-4 py-2.5 rounded-lg shadow-sm transition-all duration-200 active:scale-[0.98]" href="https://wa.me/5491138866105" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px] text-secondary-fixed-dim">chat</span><span class="hidden sm:inline">WhatsApp</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-inner"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- DUAL HERO SECTION -->
+<section class="relative w-full overflow-hidden transition-colors duration-700 bg-surface" id="hero">
+<!-- Ambient subtle background glow -->
+<div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[680px] h-[680px] rounded-full blur-3xl opacity-20 pointer-events-none transition-all duration-700 bg-secondary-container" id="hero-glow"></div>
+<div class="relative w-full max-w-7xl mx-auto px-margin-mobile md:px-margin pt-8 md:pt-14 pb-16 md:pb-24">
+<!-- Top Meta Bar & Dual Live Switcher -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-8 mb-8">
+<div class="flex items-center gap-3">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high text-secondary font-label-md text-label-md uppercase tracking-wider">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+            Villa Crespo · Abierto Hoy
+          </span>
+<span class="text-on-surface-variant font-label-sm text-label-sm hidden sm:inline">12:00 a 00:00 hs</span>
+</div>
+<!-- Mode Interactive Toggle -->
+<div class="inline-flex p-1 rounded-full bg-surface-container-high shadow-inner items-center self-start md:self-auto">
+<button class="flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-300 bg-primary text-on-primary shadow-sm" id="btn-hero-day" onclick="setDualAtmosphere('day')">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed-dim">wb_sunny</span>
+<span>Modo Día</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-300 text-on-surface-variant hover:text-primary" id="btn-hero-night" onclick="setDualAtmosphere('night')">
+<span class="material-symbols-outlined text-[16px]">dark_mode</span>
+<span>Modo Noche</span>
+</button>
+</div>
+</div>
+<!-- Main Dual Headline -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+<div class="lg:col-span-7 flex flex-col gap-6">
+<div class="flex flex-col gap-3">
+<span class="font-label-md text-label-md uppercase tracking-[0.2em] text-secondary font-bold" id="hero-kicker">
+              Sol de mediodía · Luz dorada
+            </span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary tracking-tight" id="hero-title">
+              De día café, <br/><span class="italic font-normal font-headline-lg text-secondary">de noche bistró.</span>
+</h1>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed" id="hero-desc">
+            Un espacio de encuentro en la esquina de Julián Álvarez donde el ritual del café de especialidad convive con la calidez del bistró de estación y la coctelería al caer la tarde.
+          </p>
+<!-- Badges & CTA row -->
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<a class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-lg bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md uppercase tracking-wider shadow-md hover:shadow-lg transition-all duration-200 active:scale-[0.98]" href="#reservas">
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed-dim">event_seat</span>
+<span>Reservá tu mesa</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-surface-container-high text-primary hover:bg-surface-container-highest font-label-md text-label-md uppercase tracking-wider transition-all duration-200" href="https://wa.me/5491138866105" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px] text-secondary">chat</span>
+<span>Escribinos por WhatsApp</span>
+</a>
+</div>
+<!-- Highlight Micro-stats -->
+<div class="pt-6 grid grid-cols-3 gap-4 max-w-lg">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">4,9 ★</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">160+ opiniones</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">12 a 00</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sin pausas</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">Villa Crespo</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Julián Álvarez 299</span>
+</div>
+</div>
+</div>
+<!-- Asymmetric Visual Composition -->
+<div class="lg:col-span-5 relative">
+<div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden shadow-2xl bg-surface-container-high">
+<!-- Day Image -->
+<img alt="Café de especialidad y tostón de palta en Karma Bistró" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-700 opacity-100 scale-100" id="hero-img-day" src="img/af717c64729a2a08.jpg"/>
+<!-- Night Image -->
+<img alt="Vermut y cócteles de noche en la barra de Karma" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-700 opacity-0 scale-105" id="hero-img-night" src="img/2a596e1338fd6b31.jpg"/>
+<!-- Card Floating Overlay -->
+<div class="absolute bottom-4 left-4 right-4 p-4 rounded-lg bg-surface/90 backdrop-blur-md shadow-lg flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[20px]" id="hero-card-icon">coffee</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-primary leading-tight" id="hero-card-title">Brunch &amp; Café</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant" id="hero-card-subtitle">Tostón de masa madre + Flat White</p>
+</div>
+</div>
+<span class="font-label-md text-label-md px-2.5 py-1 rounded bg-surface-container text-secondary font-semibold" id="hero-card-tag">12:00 - 19:00</span>
+</div>
+</div>
+<!-- Secondary Overlapping Pill Card -->
+<div class="absolute -top-4 -right-2 md:-right-6 p-3.5 rounded-lg bg-surface-container-lowest shadow-xl flex items-center gap-2.5 max-w-[200px]">
+<span class="material-symbols-outlined text-secondary text-[22px]">auto_awesome</span>
+<p class="font-label-sm text-label-sm text-primary leading-tight font-medium">Luz tamizada, plantas y mesas de roble</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SIGNATURE FEATURE: CARTA DÍA / NOCHE INTERACTIVA -->
+<section class="w-full py-16 md:py-24 bg-surface-container-low transition-colors duration-500" id="carta">
+<div class="w-full max-w-7xl mx-auto px-margin-mobile md:px-margin">
+<!-- Section Header with Segmented Control -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-12">
+<div class="flex flex-col gap-2 max-w-xl">
+<span class="font-label-md text-label-md uppercase tracking-[0.2em] text-secondary font-bold">Propuesta Gastronómica</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Nuestra Carta de Estación</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Ingredientes nobles, panadería de fermentación lenta y platitos curados para cada momento del día.</p>
+</div>
+<!-- Menu Mode Switcher -->
+<div class="inline-flex p-1.5 rounded-xl bg-surface-container shadow-inner">
+<button class="flex items-center gap-2 px-5 py-2.5 rounded-lg font-label-md text-label-md uppercase tracking-wider transition-all duration-300 bg-primary text-on-primary shadow-sm" id="menu-btn-day" onclick="switchMenuMode('day')">
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed-dim">sunny</span>
+<span>Día (12:00 - 19:00)</span>
+</button>
+<button class="flex items-center gap-2 px-5 py-2.5 rounded-lg font-label-md text-label-md uppercase tracking-wider transition-all duration-300 text-on-surface-variant hover:text-primary" id="menu-btn-night" onclick="switchMenuMode('night')">
+<span class="material-symbols-outlined text-[18px]">routine</span>
+<span>Noche (19:00 - 00:00)</span>
+</button>
+</div>
+</div>
+<!-- DAY MENU CONTAINER -->
+<div class="transition-opacity duration-300" id="menu-panel-day">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Category 1: Café de Especialidad -->
+<div class="flex flex-col p-6 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center justify-between pb-4 mb-4">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[24px]">local_cafe</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Café de Especialidad</h3>
+</div>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary-fixed/50 px-2 py-0.5 rounded">Granos Seleccionados</span>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Flat White</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Doble shot espresso con microespuma sedosa de leche texturizada.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">$3.800</span>
+</div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Filtrado V60</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Extracción manual por goteo con notas florales y cítricas.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">$4.200</span>
+</div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Cold Brew Macerado</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Infusión en frío durante 18 horas, refrescante y con baja acidez.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">$4.100</span>
+</div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Espresso Doble</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Cuerpo denso, crema avellanada, blend de altura.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">$2.900</span>
+</div>
+</div>
+<div class="mt-6 pt-4 rounded-lg bg-surface-container p-3 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px]">eco</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Opción de leche vegetal de almendras o avena .</p>
+</div>
+</div>
+<!-- Category 2: Sándwiches & Tostones -->
+<div class="flex flex-col p-6 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center justify-between pb-4 mb-4">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[24px]">bakery_dining</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Sándwiches &amp; Tostones</h3>
+</div>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary-fixed/50 px-2 py-0.5 rounded">Masa Madre</span>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Tostón con Palta &amp; Burrata</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Palta fresca laminada, burrata cremosa, brotes y aceite de oliva virgen extra en pan de masa madre.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">$8.800</span>
+</div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Sándwich Tibio de Pastrón</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Pastrón casero especiado, pepinillos encurtidos, mostaza de dijon en pan brioche artesanal.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">$10.500</span>
+</div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Tostado Mixto en Focaccia</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Jamón cocido natural artesanal, queso fontina fundido y romero fresco en focaccia casera.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">$7.200</span>
+</div>
+</div>
+<div class="mt-6 pt-4 rounded-lg bg-surface-container p-3 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px]">grain</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Panificación horneada a diario por la mañana en nuestro horno.</p>
+</div>
+</div>
+<!-- Category 3: Platos del Día & Pastelería -->
+<div class="flex flex-col p-6 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center justify-between pb-4 mb-4">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[24px]">restaurant_menu</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Platos &amp; Pastelería</h3>
+</div>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary-fixed/50 px-2 py-0.5 rounded">Mediodía Dulce</span>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Ravioles de Ricota &amp; Nuez</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Pasta fresca casera, manteca avellanada con salvia y nueces tostadas.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">$12.400</span>
+</div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Tarta Rústica de Tomates Asados</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Tomates reliquia asados lentamente, queso brie y tomillo silvestre.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">$8.900</span>
+</div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Medialuna Rellena</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Medialuna de manteca clásica rellena con generoso dulce de leche artesanal.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">$1.400</span>
+</div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Torta Húmeda de Chocolate</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Chocolate amargo 70%, perfume de naranja y escamas de sal marina.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">$4.600</span>
+</div>
+</div>
+<div class="mt-6 pt-4 rounded-lg bg-surface-container p-3 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px]">schedule</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Servicio de pastelería y café disponible durante toda la tarde.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- NIGHT MENU CONTAINER -->
+<div class="hidden transition-opacity duration-300" id="menu-panel-night">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Category 1: Tapeo & Compartir -->
+<div class="flex flex-col p-6 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center justify-between pb-4 mb-4">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[24px]">tapas</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Tapeo para Compartir</h3>
+</div>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary-fixed/50 px-2 py-0.5 rounded">Para Empezar</span>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Tabla de Quesos de Autor</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Selección de productores locales, frutos secos glaseados y focaccia caliente.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">$14.500</span>
+</div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Burrata con Higos Quemados</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Burrata cremosa entera, higos al fuego y reducción de aceto balsámico envejecido.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">$11.800</span>
+</div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Croquetas de Hongos &amp; Bechamel</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Bocados crocantes por fuera y untuosos por dentro, con alioli fresco de limón.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">$7.900</span>
+</div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Tartar de Pesca del Día</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Corte fresco con emulsión tibia de ají amarillo, alcaparras y chips de mandioca.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">$12.900</span>
+</div>
+</div>
+<div class="mt-6 pt-4 rounded-lg bg-surface-container p-3 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px]">wine_bar</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Maridaje ideal: Vermut rosso de la casa con hielo cristalino y aceituna.</p>
+</div>
+</div>
+<!-- Category 2: Platos Principales Bistró -->
+<div class="flex flex-col p-6 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center justify-between pb-4 mb-4">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[24px]">dinner_dining</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Platos de Bistró</h3>
+</div>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary-fixed/50 px-2 py-0.5 rounded">Cocina Cálida</span>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Ojo de Bife Sellado a Punto</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Corte seleccionado a la plancha de hierro con manteca de hierbas y papas rústicas al romero.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">$18.500</span>
+</div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Risotto de Hongos de Pino &amp; Salvia</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Arroz carnaroli al dente, hongos del bosque hidratados en vino blanco y queso reggianito.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">$14.200</span>
+</div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Raviolones de Calabaza Asada</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Masa casera rellena de calabaza caramelizada, toque de amaretti y manteca tostada.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">$13.600</span>
+</div>
+</div>
+<div class="mt-6 pt-4 rounded-lg bg-surface-container p-3 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px]">local_fire_department</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Cocción a fuego bajo y materias primas de pequeños productores del país.</p>
+</div>
+</div>
+<!-- Category 3: Tragos de Autor & Vinos -->
+<div class="flex flex-col p-6 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center justify-between pb-4 mb-4">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[24px]">liquor</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Tragos de Autor &amp; Vinos</h3>
+</div>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary-fixed/50 px-2 py-0.5 rounded">Barra Nocturna</span>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Karma Spritz</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Cordial de pomelo artesanal, licor de flor de saúco, espumante brut nature y soda.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">$5.800</span>
+</div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Vermut Rosso de la Casa</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Botánicos nativos, piel fresca de naranja y aceituna verde marinada.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">$4.200</span>
+</div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Negroni Macerado en Café</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Gin infusionado con nuestro blend de café de especialidad, Campari y vermut dulce.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">$6.200</span>
+</div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<h4 class="font-title-md text-title-md text-primary">Vinos Naturales por Copa</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Pizarrón rotativo de bodegas independientes y cepas de baja intervención.</p>
+</div>
+<span class="font-title-md text-title-md text-secondary font-bold whitespace-nowrap">Desde $4.500</span>
+</div>
+</div>
+<div class="mt-6 pt-4 rounded-lg bg-surface-container p-3 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px]">nightlife</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Barra abierta hasta las 00:00 hs de martes a domingos.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- INTERACTIVE RESERVATION SYSTEM -->
+<section class="w-full py-16 md:py-24 bg-surface relative overflow-hidden" id="reservas">
+<div class="w-full max-w-7xl mx-auto px-margin-mobile md:px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+<!-- Left Column: Narrative & Reassurance -->
+<div class="lg:col-span-5 flex flex-col gap-6">
+<div class="flex flex-col gap-2">
+<span class="font-label-md text-label-md uppercase tracking-[0.2em] text-secondary font-bold">Asegurá tu rincón</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Reservá tu mesa</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+              Armá tu reserva en pocos pasos y envianos el mensaje directo por WhatsApp para confirmarla al instante con nuestro equipo.
+            </p>
+</div>
+<div class="flex flex-col gap-4 p-5 rounded-xl bg-surface-container">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px]">calendar_month</span>
+<div>
+<h4 class="font-title-md text-title-md text-primary">Días &amp; Horarios</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Martes a Domingo: 12:00 a 00:00 hs · <strong>Lunes cerrado</strong></p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px]">schedule</span>
+<div>
+<h4 class="font-title-md text-title-md text-primary">Tolerancia</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Guardamos la mesa por 15 minutos de cortesía.</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px]">group</span>
+<div>
+<h4 class="font-title-md text-title-md text-primary">¿Son más de 6 personas?</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Podés consultar también nuestra propuesta para grupos grandes.</p>
+</div>
+</div>
+</div>
+<div class="p-4 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px]">format_image_left</span>
+<span>Confirmación humana y rápida a través de nuestro WhatsApp oficial: 011 15-3886-6105.</span>
+</div>
+</div>
+<!-- Right Column: Interactive Booking Card with WhatsApp Dynamic Preview -->
+<div class="lg:col-span-7 p-6 sm:p-8 rounded-xl bg-surface-container-low shadow-xl">
+<form class="flex flex-col gap-6" id="reservation-form" onsubmit="event.preventDefault(); submitWhatsAppBooking();">
+<!-- Row 1: Name and People Counter -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-primary font-semibold" for="res-name">Tu Nombre y Apellido</label>
+<input class="w-full px-4 py-3 rounded-lg bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant/50 focus:outline-none focus:ring-2 focus:ring-secondary shadow-sm font-body-md text-body-md" id="res-name" oninput="updateWhatsAppPreview()" placeholder="Ej: Lucía Ferrari" required="" type="text"/>
+</div>
+<!-- People Counter -->
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-primary font-semibold">Cantidad de personas</label>
+<div class="flex items-center justify-between px-3 py-1.5 rounded-lg bg-surface-container-lowest shadow-sm">
+<button class="w-9 h-9 rounded-md bg-surface-container flex items-center justify-center text-primary hover:bg-surface-container-high transition-colors" onclick="adjustPeople(-1)" type="button">
+<span class="material-symbols-outlined text-[18px]">remove</span>
+</button>
+<span class="font-title-md text-title-md font-bold text-primary" id="people-count">2 personas</span>
+<button class="w-9 h-9 rounded-md bg-surface-container flex items-center justify-center text-primary hover:bg-surface-container-high transition-colors" onclick="adjustPeople(1)" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Row 2: Day and Time Selection -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-primary font-semibold" for="res-day">Día de la semana</label>
+<select class="w-full px-4 py-3 rounded-lg bg-surface-container-lowest text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary shadow-sm font-body-md text-body-md" id="res-day" onchange="updateWhatsAppPreview()">
+<option value="Martes">Martes</option>
+<option value="Miércoles">Miércoles</option>
+<option value="Jueves">Jueves</option>
+<option selected="" value="Viernes">Viernes</option>
+<option value="Sábado">Sábado</option>
+<option value="Domingo">Domingo</option>
+</select>
+<span class="font-label-sm text-label-sm text-secondary">Recordatorio: Lunes cerrado</span>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-primary font-semibold" for="res-time">Horario sugerido</label>
+<select class="w-full px-4 py-3 rounded-lg bg-surface-container-lowest text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary shadow-sm font-body-md text-body-md" id="res-time" onchange="updateWhatsAppPreview()">
+<optgroup label="Almuerzo &amp; Siesta">
+<option value="12:30">12:30 hs</option>
+<option value="13:30">13:30 hs</option>
+<option value="14:30">14:30 hs</option>
+</optgroup>
+<optgroup label="Noche &amp; Bistró">
+<option value="20:00">20:00 hs</option>
+<option selected="" value="21:00">21:00 hs</option>
+<option value="22:30">22:30 hs</option>
+</optgroup>
+</select>
+</div>
+</div>
+<!-- Row 3: Occasion Chips -->
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-primary font-semibold">Motivo del encuentro</label>
+<div class="flex flex-wrap gap-2" id="occasion-container">
+<button class="occasion-chip active px-3.5 py-1.5 rounded-full text-xs font-medium uppercase tracking-wider transition-all bg-primary text-on-primary shadow-sm" onclick="selectOccasion('Cita / Pareja', this)" type="button">
+                  Cita / Pareja
+                </button>
+<button class="occasion-chip px-3.5 py-1.5 rounded-full text-xs font-medium uppercase tracking-wider transition-all bg-surface-container text-on-surface-variant hover:text-primary" onclick="selectOccasion('After office / Amigos', this)" type="button">
+                  After office / Amigos
+                </button>
+<button class="occasion-chip px-3.5 py-1.5 rounded-full text-xs font-medium uppercase tracking-wider transition-all bg-surface-container text-on-surface-variant hover:text-primary" onclick="selectOccasion('Cumpleaños', this)" type="button">
+                  Cumpleaños
+                </button>
+<button class="occasion-chip px-3.5 py-1.5 rounded-full text-xs font-medium uppercase tracking-wider transition-all bg-surface-container text-on-surface-variant hover:text-primary" onclick="selectOccasion('Almuerzo de trabajo', this)" type="button">
+                  Almuerzo de trabajo
+                </button>
+<button class="occasion-chip px-3.5 py-1.5 rounded-full text-xs font-medium uppercase tracking-wider transition-all bg-surface-container text-on-surface-variant hover:text-primary" onclick="selectOccasion('Tranquilo / Lectura', this)" type="button">
+                  Tranquilo / Lectura
+                </button>
+</div>
+</div>
+<!-- Real-time WhatsApp Message Preview -->
+<div class="p-4 rounded-xl bg-surface-container-high flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">visibility</span> Vista previa del mensaje
+                </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">WhatsApp</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface bg-surface-container-lowest p-3 rounded-lg font-mono text-xs text-on-surface-variant whitespace-pre-wrap leading-relaxed shadow-inner" id="whatsapp-preview-text">
+Hola Karma Café Bistró! Quisiera reservar una mesa:
+• Nombre: [Tu nombre]
+• Personas: 2 personas
+• Día: Viernes a las 21:00 hs
+• Ocasión: Cita / Pareja
+¿Tienen disponibilidad? ¡Muchas gracias!
+              </p>
+</div>
+<!-- Submit WhatsApp Button -->
+<button class="w-full flex items-center justify-center gap-3 py-4 rounded-xl bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md uppercase tracking-wider shadow-lg transition-all duration-200 active:scale-[0.98]" type="submit">
+<span class="material-symbols-outlined text-[22px] text-secondary-fixed-dim">chat</span>
+<span>Reservar por WhatsApp</span>
+</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- GRUPOS Y EVENTOS -->
+<section class="w-full py-16 md:py-20 bg-surface-container-high" id="eventos">
+<div class="w-full max-w-7xl mx-auto px-margin-mobile md:px-margin">
+<div class="p-8 md:p-12 rounded-xl bg-primary text-on-primary shadow-2xl relative overflow-hidden">
+<!-- Visual constellation background decoration -->
+<div class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-secondary-container/10 blur-2xl pointer-events-none"></div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+<div class="lg:col-span-8 flex flex-col gap-4">
+<span class="font-label-md text-label-md uppercase tracking-[0.2em] text-secondary-fixed-dim font-bold">Mesas Largas &amp; Brindis</span>
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-primary">
+              Grupos &amp; Celebraciones en Villa Crespo
+            </h3>
+<p class="font-body-lg text-body-lg text-inverse-on-surface/85 max-w-2xl">
+              Diseñamos propuestas a medida para reuniones de amigos, cumpleaños y encuentros de hasta 20 comensales. Menús concertados con copa de bienvenida, tapeo al centro y opciones de coctelería o vinos orgánicos.
+            </p>
+<div class="flex flex-wrap gap-4 pt-2">
+<div class="flex items-center gap-2 text-inverse-on-surface/90 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px]">wine_bar</span>
+<span>Copas de bienvenida</span>
+</div>
+<div class="flex items-center gap-2 text-inverse-on-surface/90 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px]">table_restaurant</span>
+<span>Mesas de hasta 20 personas</span>
+</div>
+<div class="flex items-center gap-2 text-inverse-on-surface/90 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px]">tapas</span>
+<span>Tapeo libre al centro</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-4 flex flex-col gap-3">
+<a class="w-full inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-lg bg-secondary-fixed text-on-secondary-fixed hover:bg-secondary-fixed-dim font-label-md text-label-md uppercase tracking-wider font-semibold shadow-md transition-all" href="https://wa.me/5491138866105?text=Hola%20Karma!%20Quisiera%20consultar%20por%20una%20reserva%20para%20un%20grupo%20o%20evento" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">groups</span>
+<span>Consultar para grupos</span>
+</a>
+<p class="text-center font-label-sm text-label-sm text-inverse-on-surface/60">Respondemos en el día con propuestas y precios cerrados.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ATMOSPHERE & DISHES GALLERY -->
+<section class="w-full py-16 md:py-24 bg-surface" id="galeria">
+<div class="w-full max-w-7xl mx-auto px-margin-mobile md:px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-12">
+<div class="flex flex-col gap-2 max-w-xl">
+<span class="font-label-md text-label-md uppercase tracking-[0.2em] text-secondary font-bold">Atmósfera &amp; Cocina</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">El Ritmo de Nuestra Esquina</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Desde la siesta luminosa entre plantas y madera noble hasta la penumbra íntima con copas y velas.</p>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant italic">Villa Crespo, Buenos Aires</span>
+</div>
+<!-- Bento-style Mosaic Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4 auto-rows-[240px]">
+<!-- Large Item: Salon daytime atmosphere -->
+<div class="md:col-span-2 lg:col-span-2 md:row-span-2 relative rounded-xl overflow-hidden group shadow-md bg-surface-container-high">
+<img alt="Salón interior cálido y bohemio de Karma Café Bistró con arcos de ladrillo a la vista" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="img/7c4baeab48ac7da7.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent flex flex-col justify-end p-6 text-on-primary">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary-fixed">Salón Principal</span>
+<h4 class="font-headline-sm text-headline-sm">Ladrillo a la vista, luz natural y encuentro</h4>
+</div>
+</div>
+<!-- Item 2: Night Vermouth and Cocktails -->
+<div class="relative rounded-xl overflow-hidden group shadow-md bg-surface-container-high">
+<img alt="Vermut artesanal con rodaja de naranja en barra de madera rústica" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="img/2a596e1338fd6b31.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent flex flex-col justify-end p-4 text-on-primary">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary-fixed">Barra &amp; Tragos</span>
+<h5 class="font-title-md text-title-md">Vermut Rosso &amp; Olivas</h5>
+</div>
+</div>
+<!-- Item 3: Coffee and Toast -->
+<div class="relative rounded-xl overflow-hidden group shadow-md bg-surface-container-high">
+<img alt="Tostón de palta y café de especialidad servido al sol" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="img/af717c64729a2a08.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent flex flex-col justify-end p-4 text-on-primary">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary-fixed">Mediodías</span>
+<h5 class="font-title-md text-title-md">Palta, Masa Madre &amp; Latte</h5>
+</div>
+</div>
+<!-- Item 4: Nocturnal cocktail ambience -->
+<div class="md:col-span-2 lg:col-span-1 relative rounded-xl overflow-hidden group shadow-md bg-surface-container-high">
+<img alt="Atmósfera de tragos nocturnos con tenue luz cálida y copas" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="img/0e1114442bf8e366.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent flex flex-col justify-end p-4 text-on-primary">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary-fixed">Noche Bistró</span>
+<h5 class="font-title-md text-title-md">Clima de Charlas &amp; Vinos</h5>
+</div>
+</div>
+<!-- Item 5: Gourmet Sourdough Sandwich -->
+<div class="relative rounded-xl overflow-hidden group shadow-md bg-surface-container-high">
+<img alt="Sándwich gourmet de autor con burrata y jamón crudo en masa madre" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="img/f4e24ca3c5628eb9.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent flex flex-col justify-end p-4 text-on-primary">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary-fixed">Cocina de Estación</span>
+<h5 class="font-title-md text-title-md">Pastelería &amp; Sándwiches</h5>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- REVIEWS & COMMUNITY SECTION -->
+<section class="w-full py-16 md:py-24 bg-surface-container-low" id="resenas">
+<div class="w-full max-w-7xl mx-auto px-margin-mobile md:px-margin">
+<!-- Reviews Header & Google Score Badge -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-12">
+<div class="flex flex-col gap-2">
+<span class="font-label-md text-label-md uppercase tracking-[0.2em] text-secondary font-bold">Comunidad &amp; Vecindad</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Opiniones de Nuestros Comensales</h2>
+</div>
+<!-- Verified Google Badge -->
+<div class="flex items-center gap-4 px-5 py-3 rounded-xl bg-surface-container-lowest shadow-sm self-start md:self-auto">
+<div class="flex items-center text-secondary font-bold font-headline-sm text-headline-sm">
+            4,9 <span class="material-symbols-outlined text-[22px] ml-1 text-secondary-fixed-dim" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-primary">En Google Reviews</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">+160 opiniones de clientes reales</span>
+</div>
+</div>
+</div>
+<!-- Testimonial Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Review 1 -->
+<div class="flex flex-col justify-between p-6 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex flex-col gap-3">
+<div class="flex items-center text-secondary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic">
+              "Es mi lugar de cabecera en Villa Crespo. De día vengo con mi cuaderno a tomar un flat white con tostón de palta y la paz es absoluta. De noche cambia la música, bajan las luces y el Negroni macerado en café es de otro planeta."
+            </p>
+</div>
+<div class="pt-6 mt-4 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center font-bold text-primary">
+              MC
+            </div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-primary leading-tight">Mariano C.</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Vecino habitué de la zona</span>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="flex flex-col justify-between p-6 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex flex-col gap-3">
+<div class="flex items-center text-secondary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic">
+              "Fui a festejar mi cumpleaños íntimo con 8 amigos un viernes a la noche. La atención es impecable, pedimos la tabla de quesos, las croquetas y varios tragos. El ambiente bohemio te hace sentir como en casa. Volvemos siempre."
+            </p>
+</div>
+<div class="pt-6 mt-4 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center font-bold text-primary">
+              SF
+            </div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-primary leading-tight">Sofía F.</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Reserva para festejo</span>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="flex flex-col justify-between p-6 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center text-secondary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div class="flex flex-col gap-3">
+<p class="font-body-md text-body-md text-on-surface-variant italic">
+              "Gran acierto los platos caseros del mediodía: los ravioles con manteca de salvia tienen un sabor increíble. Es difícil encontrar cafés que a la noche tengan tan buena coctelería y comida de verdad. 10 de 10."
+            </p>
+</div>
+<div class="pt-6 mt-4 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center font-bold text-primary">
+              GL
+            </div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-primary leading-tight">Gastón L.</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Almuerzo y vermut</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- VISIT US / LOCATION SECTION -->
+<section class="w-full py-16 md:py-24 bg-surface" id="donde-estamos">
+<div class="w-full max-w-7xl mx-auto px-margin-mobile md:px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+<!-- Info Panel -->
+<div class="lg:col-span-5 flex flex-col justify-between p-8 rounded-xl bg-surface-container-high shadow-sm">
+<div class="flex flex-col gap-6">
+<div class="flex flex-col gap-2">
+<span class="font-label-md text-label-md uppercase tracking-[0.2em] text-secondary font-bold">Ubicación &amp; Contacto</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Vení a Conocernos</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                En la esquina arbolada de Julián Álvarez y el corazón de Villa Crespo, a pasos de las principales avenidas pero con la calma de barrio.
+              </p>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px] mt-0.5">location_on</span>
+<div>
+<h4 class="font-title-md text-title-md text-primary">Dirección</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Julián Álvarez 299, Villa Crespo, CABA</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px] mt-0.5">schedule</span>
+<div>
+<h4 class="font-title-md text-title-md text-primary">Horarios de Apertura</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Martes a Domingo: 12:00 a 00:00 hs</p>
+<p class="font-label-sm text-label-sm text-secondary font-semibold">Lunes cerrado</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px] mt-0.5">call</span>
+<div>
+<h4 class="font-title-md text-title-md text-primary">Teléfono &amp; WhatsApp</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">011 15-3886-6105</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px] mt-0.5">photo_camera</span>
+<div>
+<h4 class="font-title-md text-title-md text-primary">Instagram Oficial</h4>
+<a class="font-body-md text-body-md text-secondary hover:underline" href="https://instagram.com/karma.bistro" rel="noopener noreferrer" target="_blank">@karma.bistro</a>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-8 flex flex-col sm:flex-row gap-3">
+<a class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md uppercase tracking-wider shadow-sm transition-all" href="https://www.google.com/maps/search/?api=1&amp;query=Karma%20Caf%C3%A9%20Bistr%C3%B3%20Juli%C3%A1n%20%C3%81lvarez%20299" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed-dim">near_me</span>
+<span>Cómo Llegar</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-surface-container text-primary hover:bg-surface-container-highest font-label-md text-label-md uppercase tracking-wider transition-all" href="https://wa.me/5491138866105" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px] text-secondary">forum</span>
+<span>WhatsApp</span>
+</a>
+</div>
+</div>
+<!-- Google Map Container trigger -->
+<div class="lg:col-span-7 rounded-xl overflow-hidden shadow-md flex flex-col bg-surface-container-low min-h-[380px]">
+<div class="w-full h-full min-h-[380px] bg-cover bg-center relative" data-location="Julián Álvarez 299, Villa Crespo, Buenos Aires, Argentina" style="background-image: url('img/5b67bfa622ebcb8f.png')">
+<!-- Pin Card Overlay -->
+<div class="absolute top-4 left-4 p-4 rounded-xl bg-surface/90 backdrop-blur-md shadow-lg max-w-xs flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[26px]">routine</span>
+<div>
+<h4 class="font-title-md text-title-md text-primary leading-tight">Karma Café Bistró</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Julián Álvarez 299 · Villa Crespo</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FLOATING WHATSAPP CTA -->
+<a aria-label="Escribinos por WhatsApp" class="fixed bottom-6 right-6 z-40 flex items-center gap-2.5 px-4 py-3 rounded-full bg-primary text-on-primary shadow-2xl hover:scale-105 active:scale-95 transition-all duration-300 group" href="https://wa.me/5491138866105" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[24px] text-secondary-fixed-dim">chat</span>
+<span class="font-label-md text-label-md uppercase tracking-wider hidden sm:inline pr-1">WhatsApp Directo</span>
+</a>
+<!-- Inline Client Interaction Script -->
+<script>
+    let currentPeople = 2;
+    let selectedOccasion = 'Cita / Pareja';
+
+    function setDualAtmosphere(mode) {
+      const hero = document.getElementById('hero');
+      const glow = document.getElementById('hero-glow');
+      const kicker = document.getElementById('hero-kicker');
+      const title = document.getElementById('hero-title');
+      const desc = document.getElementById('hero-desc');
+      const imgDay = document.getElementById('hero-img-day');
+      const imgNight = document.getElementById('hero-img-night');
+      const btnDay = document.getElementById('btn-hero-day');
+      const btnNight = document.getElementById('btn-hero-night');
+      const cardIcon = document.getElementById('hero-card-icon');
+      const cardTitle = document.getElementById('hero-card-title');
+      const cardSubtitle = document.getElementById('hero-card-subtitle');
+      const cardTag = document.getElementById('hero-card-tag');
+
+      if (mode === 'night') {
+        imgDay.classList.replace('opacity-100', 'opacity-0');
+        imgNight.classList.replace('opacity-0', 'opacity-100');
+        
+        btnNight.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+        btnNight.classList.remove('text-on-surface-variant');
+        btnDay.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+        btnDay.classList.add('text-on-surface-variant');
+
+        kicker.textContent = "Luz de velas · Vinos y Vermut";
+        title.innerHTML = 'De noche bistró, <br><span class="italic font-normal font-headline-lg text-secondary">de día café.</span>';
+        desc.textContent = "Al caer el sol, las copas tintinean en la barra. Vinos de baja intervención, cocina de estación con fuego bajo y tapeo para extender la charla.";
+        
+        cardIcon.textContent = "wine_bar";
+        cardTitle.textContent = "Tapeo & Tragos";
+        cardSubtitle.textContent = "Vermut rosso casero + Croquetas de hongos";
+        cardTag.textContent = "19:00 - 00:00";
+      } else {
+        imgNight.classList.replace('opacity-100', 'opacity-0');
+        imgDay.classList.replace('opacity-0', 'opacity-100');
+
+        btnDay.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+        btnDay.classList.remove('text-on-surface-variant');
+        btnNight.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+        btnNight.classList.add('text-on-surface-variant');
+
+        kicker.textContent = "Sol de mediodía · Luz dorada";
+        title.innerHTML = 'De día café, <br><span class="italic font-normal font-headline-lg text-secondary">de noche bistró.</span>';
+        desc.textContent = "Un espacio de encuentro en la esquina de Julián Álvarez donde el ritual del café de especialidad convive con la calidez del bistró de estación y la coctelería al caer la tarde.";
+        
+        cardIcon.textContent = "coffee";
+        cardTitle.textContent = "Brunch & Café";
+        cardSubtitle.textContent = "Tostón de masa madre + Flat White";
+        cardTag.textContent = "12:00 - 19:00";
+      }
+    }
+
+    function switchMenuMode(mode) {
+      const panelDay = document.getElementById('menu-panel-day');
+      const panelNight = document.getElementById('menu-panel-night');
+      const btnDay = document.getElementById('menu-btn-day');
+      const btnNight = document.getElementById('menu-btn-night');
+
+      if (mode === 'night') {
+        panelDay.classList.add('hidden');
+        panelNight.classList.remove('hidden');
+
+        btnNight.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+        btnNight.classList.remove('text-on-surface-variant');
+        btnDay.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+        btnDay.classList.add('text-on-surface-variant');
+      } else {
+        panelNight.classList.add('hidden');
+        panelDay.classList.remove('hidden');
+
+        btnDay.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+        btnDay.classList.remove('text-on-surface-variant');
+        btnNight.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+        btnNight.classList.add('text-on-surface-variant');
+      }
+    }
+
+    function adjustPeople(delta) {
+      currentPeople = Math.max(1, Math.min(20, currentPeople + delta));
+      document.getElementById('people-count').textContent = currentPeople + (currentPeople === 1 ? ' persona' : ' personas');
+      updateWhatsAppPreview();
+    }
+
+    function selectOccasion(name, element) {
+      selectedOccasion = name;
+      const chips = document.querySelectorAll('.occasion-chip');
+      chips.forEach(c => {
+        c.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+        c.classList.add('bg-surface-container', 'text-on-surface-variant');
+      });
+      element.classList.remove('bg-surface-container', 'text-on-surface-variant');
+      element.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+      updateWhatsAppPreview();
+    }
+
+    function buildMessage() {
+      const nameInput = document.getElementById('res-name').value.trim() || '[Tu nombre]';
+      const day = document.getElementById('res-day').value;
+      const time = document.getElementById('res-time').value;
+      const peopleStr = currentPeople + (currentPeople === 1 ? ' persona' : ' personas');
+
+      return `Hola Karma Café Bistró! Quisiera reservar una mesa:\n• Nombre: ${nameInput}\n• Personas: ${peopleStr}\n• Día: ${day} a las ${time} hs\n• Ocasión: ${selectedOccasion}\n¿Tienen disponibilidad? ¡Muchas gracias!`;
+    }
+
+    function updateWhatsAppPreview() {
+      const msg = buildMessage();
+      document.getElementById('whatsapp-preview-text').textContent = msg;
+    }
+
+    function submitWhatsAppBooking() {
+      const name = document.getElementById('res-name').value.trim();
+      if (!name) {
+        document.getElementById('res-name').focus();
+        return;
+      }
+      const msg = buildMessage();
+      const url = 'https://wa.me/5491138866105?text=' + encodeURIComponent(msg);
+      window.open(url, '_blank');
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-low text-on-surface py-16"><div class="w-full px-margin-mobile md:px-margin max-w-7xl mx-auto"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12"><div class="flex flex-col gap-3"><div class="flex items-center gap-2 text-primary"><span class="material-symbols-outlined text-secondary text-[22px]">routine</span><span class="font-headline-sm text-headline-sm tracking-wide">Karma</span></div><p class="font-body-md text-body-md text-on-surface-variant">Especialidad de café por el día, refugio de vinos orgánicos y cocina de autor por la noche en el corazón de Villa Crespo.</p><p class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold mt-1">Julián Álvarez 299, CABA</p></div><div class="flex flex-col gap-2.5"><h4 class="font-title-md text-title-md text-primary">Horarios de Atención</h4><div class="font-body-md text-body-md text-on-surface-variant flex flex-col gap-1"><p><span class="font-medium text-on-surface">Martes a Domingo:</span> 12:00 a 00:00 hs</p><p><span class="font-medium text-on-surface">Lunes:</span> Cerrado</p><p class="font-label-sm text-label-sm text-secondary-fixed-variant mt-1">Servicio continuado de brunch a cena</p></div></div><div class="flex flex-col gap-2.5"><h4 class="font-title-md text-title-md text-primary">Contacto &amp; Social</h4><div class="font-body-md text-body-md text-on-surface-variant flex flex-col gap-2"><p class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-secondary">call</span> 011 15-3886-6105</p><a class="flex items-center gap-2 hover:text-secondary transition-colors" href="https://instagram.com/karma.bistro" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px] text-secondary">photo_camera</span> @karma.bistro</a><a class="flex items-center gap-2 text-secondary hover:underline font-medium" href="https://wa.me/5491138866105" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">forum</span> WhatsApp Directo</a></div></div><div class="flex flex-col gap-3"><h4 class="font-title-md text-title-md text-primary">Experiencia Nocturna</h4><p class="font-body-md text-body-md text-on-surface-variant">Reservá mesa para degustaciones de cepas nativas y cócteles esotéricos a partir de las 19:30 hs.</p><a class="inline-flex items-center justify-center gap-2 bg-secondary text-on-secondary hover:bg-secondary-container hover:text-on-secondary-container font-label-md text-label-md uppercase tracking-wider py-2.5 px-4 rounded-lg transition-colors" href="https://wa.me/5491138866105?text=Hola,%20quisiera%20reservar%20una%20mesa" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[16px]">event_available</span> Reservar por WhatsApp</a></div></div><div class="pt-8 mt-4 flex flex-col sm:flex-row items-center justify-between gap-4 font-label-sm text-label-sm text-on-surface-variant"><p>Karma Café Bistró © 2026. Todos los derechos reservados.</p><p class="text-center sm:text-right">Villa Crespo · Buenos Aires · Argentina</p></div></div></footer></body></html>
