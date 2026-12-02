@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carnicería El Castillo · Villa Crespo</title>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf3e6;--ink:#2a1610;--muted:#7a5d50;--red:#b3261e;--red2:#8e1c16;--cream:#fffaf0;--line:#ead8bf;--green:#3f6b3a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.6 Barlow,system-ui,sans-serif}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+.sl{font-family:'Alfa Slab One',serif;font-weight:400}
+.cuadri{height:22px;background:repeating-conic-gradient(var(--red) 0 25%,var(--cream) 0 50%) 0 0/22px 22px}
+header .w{display:flex;justify-content:space-between;align-items:center;height:76px;gap:14px}
+.logo{font-family:'Alfa Slab One',serif;font-size:22px;color:var(--red);text-decoration:none;line-height:1}.logo small{display:block;font:700 12px 'Barlow Condensed',sans-serif;letter-spacing:.2em;color:var(--ink)}
+nav{display:flex;gap:26px;font-weight:700;text-transform:uppercase;font-size:14px;letter-spacing:.06em}nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;background:var(--red);color:#fff;text-decoration:none;font:700 17px 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.08em;border:0;cursor:pointer;border-radius:4px;box-shadow:0 4px 0 var(--red2)}
+.btn:hover{transform:translateY(2px);box-shadow:0 2px 0 var(--red2)}.btn.c{background:var(--cream);color:var(--ink);box-shadow:0 4px 0 var(--line)}
+.hero{padding:50px 0 80px}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.sello{display:inline-block;border:3px solid var(--red);color:var(--red);font:700 15px 'Barlow Condensed',sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:6px 14px;transform:rotate(-2deg)}
+h1{font-family:'Alfa Slab One',serif;font-weight:400;font-size:clamp(46px,6.6vw,90px);line-height:.98;margin:20px 0;color:var(--ink)}
+h1 span{color:var(--red)}
+.hero p{font-size:19px;color:var(--muted);margin:0 0 30px;max-width:500px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.pizarra{background:#2b2b28;color:#f4efe3;border:12px solid #8a5a35;border-radius:6px;padding:28px 30px;box-shadow:0 20px 40px -20px rgba(0,0,0,.45);font-family:'Barlow Condensed',sans-serif}
+.pizarra h3{font-size:30px;margin:0 0 12px;letter-spacing:.04em;text-transform:uppercase;border-bottom:2px dashed #6b6b64;padding-bottom:10px}
+.pizarra div{display:flex;justify-content:space-between;font-size:22px;padding:6px 0}
+.pizarra div b{color:#ffd166}
+.pizarra small{display:block;color:#a9a59a;font-size:14px;margin-top:8px}
+section{padding:84px 0}
+h2{font-family:'Alfa Slab One',serif;font-weight:400;font-size:clamp(36px,4.6vw,58px);line-height:1.05;margin:10px 0 14px}
+.k{font:700 15px 'Barlow Condensed',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.lead{color:var(--muted);max-width:560px;margin:0 0 40px}
+.calc{background:var(--cream);border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.q{margin-bottom:26px}.q h3{font:700 18px 'Barlow Condensed',sans-serif;letter-spacing:.1em;text-transform:uppercase;margin:0 0 12px}
+.cont{display:flex;gap:14px;flex-wrap:wrap}
+.cont div{display:flex;align-items:center;gap:10px;background:var(--bg);border:2px solid var(--line);border-radius:8px;padding:8px 12px}
+.cont button{width:36px;height:36px;border-radius:50%;border:2px solid var(--ink);background:var(--cream);font:700 20px Barlow,sans-serif;cursor:pointer;color:var(--ink)}
+.cont b{font-size:24px;min-width:28px;text-align:center}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:2px solid var(--ink);background:transparent;padding:9px 14px;font:700 15px Barlow,sans-serif;color:var(--ink);cursor:pointer;border-radius:4px}
+.op[aria-pressed=true]{background:var(--ink);color:var(--cream)}
+.boleta{background:#fff;border:2px solid var(--ink);padding:26px;position:sticky;top:20px;box-shadow:8px 8px 0 var(--red)}
+.boleta h3{font-family:'Alfa Slab One',serif;font-weight:400;font-size:28px;margin:0 0 4px}
+.boleta .sub{color:var(--muted);margin:0 0 14px}
+.boleta table{width:100%;border-collapse:collapse;font-size:16px}
+.boleta td{padding:8px 0;border-bottom:1px dashed var(--line)}.boleta td:last-child{text-align:right;font-weight:700}
+.boleta .tot{display:flex;justify-content:space-between;align-items:baseline;margin:16px 0}
+.boleta .tot b{font-family:'Alfa Slab One',serif;font-size:34px;font-weight:400;color:var(--red)}
+.boleta .btn{width:100%}
+.chica{font-size:13px;color:var(--muted);margin:10px 0 0}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.info div{background:var(--cream);border:2px solid var(--ink);padding:24px;border-radius:6px}
+.info h3{margin:0 0 8px;font:700 16px 'Barlow Condensed',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.info p{margin:0;font-size:18px;font-weight:600}.info a{color:var(--red);font-weight:700}
+footer{padding:26px 0 96px;color:var(--muted);font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+@media (max-width:920px){nav{display:none}.hero .w,.cg{grid-template-columns:1fr}.info{grid-template-columns:1fr}.boleta{position:static}section{padding:60px 0}}
+@media (max-width:480px){.w{padding:0 16px}header .btn{padding:10px 14px;font-size:15px}.pizarra{padding:20px;border-width:9px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Carnicería El Castillo. No es el sitio oficial.</div>
+<div class="cuadri" aria-hidden="true"></div>
+<header><div class="w">
+  <a class="logo" href="#">El Castillo<small>Carnicería · Villa Crespo</small></a>
+  <nav><a href="#asado">Calculadora de asado</a><a href="#visitanos">Dónde estamos</a></nav>
+  <a class="btn" href="#asado">Encargar</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="sello">4,8 ★ · 250 reseñas en Google</span>
+    <h1>Carne de primera, <span>como en el barrio.</span></h1>
+    <p>Cortes frescos, atención de carnicero de confianza y buenos precios en Castillo 15. ¿Hacés asado? Calculá cuánto llevar y te lo dejamos listo para retirar.</p>
+    <div class="cta"><a class="btn" href="#asado">Calcular mi asado</a><a class="btn c" href="https://wa.me/5491150585154" target="_blank" rel="noopener">Hacer un pedido</a></div>
+  </div>
+  <div class="pizarra">
+    <h3>Hoy en el mostrador</h3>
+    <div><span>Vacío</span><b>$14.900 /kg</b></div>
+    <div><span>Asado de tira</span><b>$12.500 /kg</b></div>
+    <div><span>Entraña</span><b>$17.900 /kg</b></div>
+    <div><span>Chorizo</span><b>$7.900 /kg</b></div>
+    <div><span>Bife de chorizo</span><b>$16.500 /kg</b></div>
+    <small>Precios de ejemplo para la demo.</small>
+  </div>
+</div></section>
+
+<div class="cuadri" aria-hidden="true"></div>
+<section class="calc" id="asado"><div class="w">
+  <span class="k">Calculadora</span>
+  <h2>¿Cuánto llevo para el asado?</h2>
+  <p class="lead">Decinos cuántos son y qué cortes quieren. Te calculamos los kilos y nos llega el pedido para tenerlo listo.</p>
+  <div class="cg">
+    <div>
+      <div class="q"><h3>¿Cuántos son?</h3>
+        <div class="cont"><div><span>Adultos</span><button type="button" data-c="ad" data-d="-1" aria-label="Menos adultos">−</button><b id="n-ad">6</b><button type="button" data-c="ad" data-d="1" aria-label="Más adultos">+</button></div>
+          <div><span>Chicos</span><button type="button" data-c="ch" data-d="-1" aria-label="Menos chicos">−</button><b id="n-ch">2</b><button type="button" data-c="ch" data-d="1" aria-label="Más chicos">+</button></div></div></div>
+      <div class="q"><h3>¿Qué tan comilones?</h3><div class="ops" data-g="hambre"></div></div>
+      <div class="q"><h3>Cortes</h3><div class="ops" data-g="cortes"></div></div>
+      <div class="q"><h3>¿Cuándo pasás?</h3><div class="ops" data-g="cuando"></div></div>
+    </div>
+    <aside class="boleta" aria-live="polite">
+      <h3>Tu pedido</h3><p class="sub" id="b-sub"></p>
+      <table id="b-tabla"></table>
+      <div class="tot"><span>Total aprox.</span><b id="b-total"></b></div>
+      <a class="btn" id="wa-pedido" href="https://wa.me/5491150585154" target="_blank" rel="noopener">Encargar para retirar</a>
+      <p class="chica">Cálculo orientativo y precios de ejemplo para la demo.</p>
+    </aside>
+  </div>
+</div></section>
+<div class="cuadri" aria-hidden="true"></div>
+
+<section id="visitanos"><div class="w">
+  <span class="k">Visitanos</span>
+  <h2>Castillo 15, Villa Crespo</h2>
+  <div class="info">
+    <div><h3>Dirección</h3><p>Castillo 15, Villa Crespo</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Carnicer%C3%ADa%20El%20Castillo%20Castillo%2015%2C%20Villa%20Crespo" target="_blank" rel="noopener">Cómo llegar →</a></div>
+    <div><h3>Horario</h3><p>Lun a Vie 8 a 13:30 y 16:30 a 20 h<br>Sábados 8 a 13 h</p></div>
+    <div><h3>Pedidos</h3><p>011 5058-5154</p></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Carnicería El Castillo © 2026</span><span>Castillo 15 · Villa Crespo</span></div></footer>
+<a class="flota" href="https://wa.me/5491150585154" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  // [corte, $/kg, peso relativo en el reparto]
+  const CORTES = [["Vacío",14900,3],["Asado de tira",12500,3],["Entraña",17900,1.5],["Matambre",13900,1.5],["Chorizo",7900,1.5],["Morcilla",6900,1],["Mollejas",19900,1]];
+  const HAMBRE = [["Normal",.4],["Comilones",.5],["Muy comilones",.6]];  // kg por adulto
+  const CUANDO = ["Hoy a la tarde","Mañana a la mañana","Sábado a la mañana"];
+  const st = {ad:6, ch:2, hambre:1, cortes:new Set([0,1,4,5]), cuando:2};
+  const txt = {hambre:HAMBRE.map(h => h[0]), cortes:CORTES.map(c => c[0]), cuando:CUANDO};
+  document.querySelectorAll("[data-g]").forEach(g => {
+    const k = g.dataset.g;
+    g.innerHTML = txt[k].map((t, i) => `<button type="button" class="op" data-i="${i}">${t}</button>`).join("");
+    g.onclick = e => { const b = e.target.closest(".op"); if (!b) return; const i = +b.dataset.i;
+      if (k === "cortes") { st.cortes.has(i) && st.cortes.size > 1 ? st.cortes.delete(i) : st.cortes.add(i); } else st[k] = i; pintar(); };
+  });
+  document.querySelectorAll("[data-c]").forEach(b => b.onclick = () => { const k = b.dataset.c; st[k] = Math.max(k === "ad" ? 1 : 0, Math.min(60, st[k] + +b.dataset.d)); pintar(); });
+  const ars = n => "$" + (Math.round(n / 100) * 100).toLocaleString("es-AR");
+  const kg = n => (Math.round(n * 4) / 4).toLocaleString("es-AR") + " kg";  // redondeo a 250 g
+  function pintar(){
+    document.getElementById("n-ad").textContent = st.ad; document.getElementById("n-ch").textContent = st.ch;
+    document.querySelectorAll("[data-g]").forEach(g => g.querySelectorAll(".op").forEach(b => {
+      const k = g.dataset.g, i = +b.dataset.i; b.setAttribute("aria-pressed", k === "cortes" ? st.cortes.has(i) : st[k] === i); }));
+    const total = (st.ad + st.ch * .5) * HAMBRE[st.hambre][1];
+    const sel = [...st.cortes].sort((a, b) => a - b).map(i => CORTES[i]), peso = sel.reduce((s, c) => s + c[2], 0);
+    const filas = sel.map(([n, p, w]) => { const k = Math.max(.25, total * w / peso); return [n, k, k * p]; });
+    const plata = filas.reduce((s, f) => s + f[2], 0);
+    document.getElementById("b-sub").textContent = `${st.ad} adultos${st.ch ? " y " + st.ch + " chicos" : ""} · ${kg(total)} en total`;
+    document.getElementById("b-tabla").innerHTML = filas.map(f => `<tr><td>${f[0]}</td><td>${kg(f[1])}</td></tr>`).join("");
+    document.getElementById("b-total").textContent = ars(plata);
+    const msg = `Hola El Castillo! Quiero encargar para un asado de ${st.ad} adultos${st.ch ? " y " + st.ch + " chicos" : ""}:\n` + filas.map(f => `• ${f[0]}: ${kg(f[1])}`).join("\n") + `\nPaso a retirar: ${CUANDO[st.cuando].toLowerCase()}`;
+    document.getElementById("wa-pedido").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

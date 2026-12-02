@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nequi Floreale · Florería en Palermo</title>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fdf1f1;--ink:#1f3a2c;--muted:#6b7a70;--pink:#e9768c;--pink2:#f8d7dd;--green:#1f3a2c;--white:#fffafa;--line:#f0d6da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 'DM Sans',system-ui,sans-serif}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+.gl{font-family:Gloock,Georgia,serif;font-weight:400}
+header .w{display:flex;justify-content:space-between;align-items:center;height:78px;gap:14px}
+.logo{font-family:Gloock,serif;font-size:26px;color:var(--ink);text-decoration:none}.logo span{color:var(--pink)}
+nav{display:flex;gap:26px;font-weight:500}nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--pink)}
+.h24{font-weight:700;font-size:14px;background:var(--green);color:var(--white);border-radius:999px;padding:6px 14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;background:var(--pink);color:#fff;text-decoration:none;font:700 16px 'DM Sans',sans-serif;border:0;cursor:pointer}
+.btn:hover{background:var(--green)}.btn.v{background:var(--green)}.btn.v:hover{background:var(--pink)}.btn.b{background:var(--white);color:var(--ink);border:1px solid var(--line)}
+.hero{padding:30px 0 80px}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.tag{color:var(--pink);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+h1{font-family:Gloock,serif;font-weight:400;font-size:clamp(48px,6.6vw,92px);line-height:1;margin:16px 0 22px}
+h1 i{color:var(--pink);font-style:normal}
+.hero p{font-size:19px;color:var(--muted);margin:0 0 30px;max-width:480px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.arco{background:var(--pink2);border-radius:999px 999px 30px 30px;aspect-ratio:4/5;max-width:420px;width:100%;justify-self:center;display:grid;place-items:end center;overflow:hidden;position:relative}
+.arco svg{width:90%}
+.arco .r{position:absolute;top:28px;left:50%;transform:translateX(-50%);background:var(--white);border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px;white-space:nowrap}
+section{padding:90px 0}
+h2{font-family:Gloock,serif;font-weight:400;font-size:clamp(38px,5vw,64px);line-height:1.05;margin:10px 0 14px}
+.lead{color:var(--muted);max-width:560px;margin:0 0 40px}
+.ocasiones{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ocasiones div{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:24px;text-align:center}
+.ocasiones span{font-size:36px}.ocasiones h3{font-family:Gloock,serif;font-weight:400;font-size:22px;margin:8px 0 4px}.ocasiones p{margin:0;color:var(--muted);font-size:15px}
+.ramo{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rg{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
+.vista{position:sticky;top:20px;background:var(--bg);border-radius:30px;padding:24px;text-align:center}
+.vista svg{width:100%;max-width:340px}
+.vista b{font-family:Gloock,serif;font-weight:400;font-size:40px;display:block;color:var(--pink)}
+.vista p{margin:0;color:var(--muted)}
+.q{margin-bottom:24px}.q h3{margin:0 0 10px;font-size:17px;font-weight:700}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:9px 16px;font:500 15px 'DM Sans',sans-serif;color:var(--ink);cursor:pointer}
+.op[aria-pressed=true]{background:var(--green);color:#fff;border-color:var(--green)}
+.col{width:40px;height:40px;border-radius:50%;border:3px solid var(--white);box-shadow:0 0 0 1px var(--line);cursor:pointer;padding:0}
+.col[aria-pressed=true]{box-shadow:0 0 0 3px var(--green)}
+textarea,input[type=text]{width:100%;border:1px solid var(--line);border-radius:16px;padding:12px 14px;font:400 16px 'DM Sans',sans-serif;color:var(--ink);background:var(--bg)}
+textarea{min-height:80px;resize:vertical}
+.btn.full{width:100%;margin-top:8px}
+.chica{font-size:13px;color:var(--muted);margin:10px 0 0}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.info div{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:26px}
+.info h3{margin:0 0 6px;color:var(--pink);font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+.info p{margin:0;font-family:Gloock,serif;font-size:21px}.info a{color:var(--green);font-weight:700}
+footer{padding:26px 0 96px;color:var(--muted);font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:920px){nav{display:none}.hero .w,.rg{grid-template-columns:1fr}.ocasiones{grid-template-columns:1fr 1fr}.info{grid-template-columns:1fr}.vista{position:static}.arco{max-width:320px}section{padding:64px 0}}
+@media (max-width:480px){.w{padding:0 16px}.h24{display:none}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para NequiflorealeSalguero. No es el sitio oficial.</div>
+<header><div class="w">
+  <a class="logo" href="#">Nequi <span>Floreale</span></a>
+  <nav><a href="#ocasiones">Ocasiones</a><a href="#ramo">Armá tu ramo</a><a href="#local">Local</a></nav>
+  <span class="h24">Abierto 24 h</span>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="tag">Florería · Palermo · todos los días, las 24 h</span>
+    <h1>Flores para decir <i>lo que sentís.</i></h1>
+    <p>Ramos, arreglos y flores sueltas en Jerónimo Salguero 3087. Armá tu ramo online, escribí la tarjeta y lo tenemos listo para retirar o te lo mandamos.</p>
+    <div class="cta"><a class="btn" href="#ramo">Armar mi ramo</a><a class="btn b" href="https://wa.me/5491156066509" target="_blank" rel="noopener">Consultar</a></div>
+  </div>
+  <div class="arco" aria-hidden="true"><span class="r">4,6 ★ · más de 100 reseñas</span>
+    <svg viewBox="0 0 300 300"><path d="M150 300 120 170M150 300l5-140M150 300l30-130" stroke="#3f6b4a" stroke-width="5"/>
+      <g fill="#e9768c"><circle cx="110" cy="150" r="30"/><circle cx="190" cy="150" r="30"/><circle cx="150" cy="120" r="34"/></g>
+      <g fill="#f7b5c1"><circle cx="110" cy="150" r="16"/><circle cx="190" cy="150" r="16"/><circle cx="150" cy="120" r="18"/></g>
+      <path d="M100 210h100l-20 90h-60Z" fill="#1f3a2c"/></svg></div>
+</div></section>
+
+<section id="ocasiones" style="padding-top:10px"><div class="w">
+  <span class="tag">Para cada momento</span>
+  <h2>¿Qué querés decir?</h2>
+  <div class="ocasiones">
+    <div><span>💐</span><h3>Cumpleaños</h3><p>Colores alegres para festejar.</p></div>
+    <div><span>🌹</span><h3>Amor</h3><p>Rosas rojas, siempre.</p></div>
+    <div><span>🤍</span><h3>Condolencias</h3><p>Arreglos blancos y sobrios.</p></div>
+    <div><span>🌻</span><h3>Porque sí</h3><p>Girasoles para alegrar el día.</p></div>
+  </div>
+</div></section>
+
+<section class="ramo" id="ramo"><div class="w">
+  <span class="tag">Armá tu ramo</span>
+  <h2>Elegilo como lo imaginás</h2>
+  <div class="rg">
+    <div class="vista" aria-live="polite">
+      <svg viewBox="0 0 300 320" id="dibujo"></svg>
+      <b id="v-precio"></b><p id="v-det"></p>
+    </div>
+    <div>
+      <div class="q"><h3>Flor</h3><div class="ops" data-g="flor"></div></div>
+      <div class="q"><h3>Color</h3><div class="ops" id="colores"></div></div>
+      <div class="q"><h3>Tamaño</h3><div class="ops" data-g="tam"></div></div>
+      <div class="q"><h3>Entrega</h3><div class="ops" data-g="entrega"></div></div>
+      <div class="q" id="q-dir"><h3>Dirección de entrega</h3><input type="text" id="dir" placeholder="Calle, número y barrio" maxlength="80"></div>
+      <div class="q"><h3>Tarjeta (opcional)</h3><textarea id="tarjeta" maxlength="200" placeholder="Ej: ¡Feliz cumple, ma! Te quiero mucho."></textarea></div>
+      <a class="btn v full" id="wa-pedido" href="https://wa.me/5491156066509" target="_blank" rel="noopener">Pedir mi ramo</a>
+      <p class="chica">Flores y precios de ejemplo para la demo.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="local"><div class="w">
+  <span class="tag">El local</span>
+  <h2>Siempre abiertos</h2>
+  <div class="info">
+    <div><h3>Dirección</h3><p>Jerónimo Salguero 3087, Palermo</p><a href="https://www.google.com/maps/search/?api=1&amp;query=NequiflorealeSalguero%20Jer%C3%B3nimo%20Salguero%203087%2C%20C1425%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></div>
+    <div><h3>Horario</h3><p>Todos los días, las 24 horas</p></div>
+    <div><h3>Pedidos</h3><p>011 5606-6509</p></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Nequi Floreale © 2026</span><span>Jerónimo Salguero 3087 · Palermo</span></div></footer>
+<a class="flota" href="https://wa.me/5491156066509" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  // [flor, $ por tallo, colores posibles]
+  const FLOR = [["Rosas",3500,[0,1,2,3]],["Girasoles",4000,[3]],["Tulipanes",5500,[0,1,2,3,4]],["Lisianthus",3000,[1,2,4]],["Mix silvestre",2500,[1,2,3,4]]];
+  const COL = [["Rojo","#c9283e","#e35b6e"],["Rosa","#e9768c","#f7b5c1"],["Blanco","#f4f1ea","#fffdf8"],["Amarillo","#f4c430","#ffe27a"],["Lila","#a585c9","#d2bfe8"]];
+  const TAM = [["Chico · 6",6],["Mediano · 12",12],["Grande · 24",24]];
+  const ENT = [["Retiro en el local",0],["Envío en CABA",6000]];
+  const st = {flor:0, col:0, tam:1, entrega:0};
+  const src = {flor:FLOR.map(f => f[0]), tam:TAM.map(t => t[0]), entrega:ENT.map(e => e[0] + (e[1] ? " (+$" + e[1].toLocaleString("es-AR") + ")" : ""))};
+  document.querySelectorAll("[data-g]").forEach(g => { const k = g.dataset.g;
+    g.innerHTML = src[k].map((t, i) => `<button type="button" class="op" data-i="${i}">${t}</button>`).join("");
+    g.onclick = e => { const b = e.target.closest(".op"); if (b) { st[k] = +b.dataset.i; if (k === "flor" && !FLOR[st.flor][2].includes(st.col)) st.col = FLOR[st.flor][2][0]; pintar(); } }; });
+  const colores = document.getElementById("colores");
+  colores.onclick = e => { const b = e.target.closest(".col"); if (b) { st.col = +b.dataset.i; pintar(); } };
+  ["dir","tarjeta"].forEach(id => document.getElementById(id).addEventListener("input", pintar));
+  const ars = n => "$" + n.toLocaleString("es-AR");
+  function ramo(n, c, girasol){
+    // flores en abanico; más tallos = más flores dibujadas
+    const k = Math.min(n, 13), out = [];
+    for (let i = 0; i < k; i++) { const a = -Math.PI * (.15 + .7 * (i / Math.max(1, k - 1))), r = 70 + (i % 3) * 22;
+      const x = 150 + Math.cos(a) * r, y = 175 + Math.sin(a) * r;
+      out.push(`<path d="M150 300 ${x.toFixed(0)} ${y.toFixed(0)}" stroke="#3f6b4a" stroke-width="3"/>`);
+      out.push(girasol ? `<circle cx="${x}" cy="${y}" r="20" fill="${c[1]}"/><circle cx="${x}" cy="${y}" r="9" fill="#6b4423"/>`
+        : `<circle cx="${x}" cy="${y}" r="19" fill="${c[1]}" stroke="#00000014"/><circle cx="${x}" cy="${y}" r="9" fill="${c[2]}"/>`); }
+    return out.join("") + `<path d="M105 230h90l-18 80h-54Z" fill="#1f3a2c"/><path d="M118 236h64" stroke="#e9768c" stroke-width="6"/>`;
+  }
+  function pintar(){
+    document.querySelectorAll("[data-g]").forEach(g => g.querySelectorAll(".op").forEach(b => b.setAttribute("aria-pressed", st[g.dataset.g] === +b.dataset.i)));
+    const [fN, pt, cs] = FLOR[st.flor];
+    colores.innerHTML = cs.map(i => `<button type="button" class="col" data-i="${i}" style="background:${COL[i][1]}" aria-label="${COL[i][0]}" aria-pressed="${i === st.col}"></button>`).join("");
+    const [tN, n] = TAM[st.tam], envio = ENT[st.entrega][1], total = pt * n + envio;
+    document.getElementById("dibujo").innerHTML = ramo(n, COL[st.col], st.flor === 1);
+    document.getElementById("v-precio").textContent = ars(total);
+    document.getElementById("v-det").textContent = `${n} ${fN.toLowerCase()} ${COL[st.col][0].toLowerCase()}${envio ? " · con envío" : ""}`;
+    document.getElementById("q-dir").hidden = !envio;
+    const dir = document.getElementById("dir").value.trim(), tarjeta = document.getElementById("tarjeta").value.trim();
+    const msg = `Hola Nequi! Quiero un ramo:\n• ${n} ${fN.toLowerCase()} color ${COL[st.col][0].toLowerCase()}\n• ${ENT[st.entrega][0]}${envio ? ": " + (dir || "(te paso la dirección)") : ""}` + (tarjeta ? `\n• Tarjeta: "${tarjeta}"` : "") + `\n• Estimado en la web: ${ars(total)}`;
+    document.getElementById("wa-pedido").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

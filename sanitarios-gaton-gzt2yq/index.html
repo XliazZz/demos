@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanitarios Gatón · La Paternal</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f8fa;--ink:#0f1e3d;--muted:#5b6782;--cob:#1d4ed8;--cob2:#dbe5ff;--sand:#efe7da;--line:#e1e6ef;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Outfit,system-ui,sans-serif}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+header .w{display:flex;justify-content:space-between;align-items:center;height:72px;gap:14px}
+.logo{font-weight:800;font-size:22px;color:var(--ink);text-decoration:none;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
+.logo i{width:34px;height:34px;display:grid;grid-template-columns:1fr 1fr;gap:3px}.logo i span{background:var(--cob);border-radius:3px}.logo i span:nth-child(2),.logo i span:nth-child(3){background:var(--cob2)}
+nav{display:flex;gap:26px;font-weight:500;font-size:15px}nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--cob)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:10px;background:var(--cob);color:#fff;text-decoration:none;font:600 16px Outfit,sans-serif;border:0;cursor:pointer}
+.btn:hover{background:var(--ink)}.btn.s{background:var(--white);color:var(--ink);border:1px solid var(--line)}
+.hero{background-color:var(--white);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;padding:80px 0}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.tag{display:inline-block;background:var(--cob2);color:var(--cob);font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px}
+h1{font-size:clamp(44px,6vw,80px);line-height:1.02;font-weight:800;letter-spacing:-.04em;margin:18px 0 20px}
+h1 span{color:var(--cob)}
+.hero p{font-size:19px;color:var(--muted);margin:0 0 30px;max-width:520px;background:rgba(255,255,255,.85)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.azulejos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:420px;width:100%;justify-self:center}
+.azulejos div{aspect-ratio:1;border-radius:14px;background:var(--white);border:1px solid var(--line);display:grid;place-items:center;box-shadow:0 10px 30px -20px rgba(15,30,61,.4)}
+.azulejos div:nth-child(odd){background:var(--cob2)}.azulejos div:nth-child(5){background:var(--cob);color:#fff}
+.azulejos b{font-size:30px;font-weight:800;line-height:1;text-align:center}.azulejos small{display:block;font-size:12px;font-weight:500;margin-top:4px}
+section{padding:84px 0}
+h2{font-size:clamp(34px,4.4vw,54px);line-height:1.06;font-weight:800;letter-spacing:-.03em;margin:12px 0 14px}
+.lead{color:var(--muted);max-width:580px;margin:0 0 40px}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cats div{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:22px}
+.cats h3{margin:10px 0 4px;font-size:19px}.cats p{margin:0;color:var(--muted);font-size:15px}
+.bano{background:var(--sand)}
+.bg{display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:start}
+.item{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:12px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;align-items:center}
+.item .chk{grid-row:span 2;display:flex;align-items:center}
+.item input{width:22px;height:22px;accent-color:var(--cob)}
+.item h3{margin:0;font-size:18px}
+.item .ops{display:flex;flex-wrap:wrap;gap:6px}
+.op{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:6px 12px;font:500 14px Outfit,sans-serif;color:var(--ink);cursor:pointer}
+.op[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.item.off{opacity:.5}.item.off .ops{pointer-events:none}
+.presu{position:sticky;top:20px;background:var(--ink);color:#fff;border-radius:20px;padding:26px}
+.presu h3{margin:0 0 12px;font-size:24px}
+.presu ul{list-style:none;padding:0;margin:0 0 14px;display:grid;gap:8px;font-size:15px}
+.presu li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid rgba(255,255,255,.12);padding-bottom:8px}
+.presu li span:first-child{color:#aab6d3}
+.presu .tot{display:flex;justify-content:space-between;align-items:baseline;margin:6px 0 18px}
+.presu .tot b{font-size:34px;font-weight:800;letter-spacing:-.02em}
+.presu .btn{width:100%}
+.chica{font-size:12px;color:#aab6d3;margin:10px 0 0}
+.lista{margin-top:20px}
+.lista label{display:block;font-weight:600;margin-bottom:8px}
+.lista textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:12px;padding:12px;font:400 15px Outfit,sans-serif;color:var(--ink);background:var(--white)}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.info div{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:24px}
+.info h3{margin:0 0 6px;font-size:14px;color:var(--cob);text-transform:uppercase;letter-spacing:.08em}
+.info p{margin:0;font-size:19px;font-weight:600}.info a{color:var(--cob);font-weight:600}
+footer{padding:26px 0 96px;color:var(--muted);font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:920px){nav{display:none}.hero .w,.bg{grid-template-columns:1fr}.cats{grid-template-columns:1fr 1fr}.info{grid-template-columns:1fr}.presu{position:static}.azulejos{max-width:300px}section{padding:60px 0}}
+@media (max-width:480px){.w{padding:0 16px}.cats{grid-template-columns:1fr}header .btn{padding:10px 14px;font-size:14px}.azulejos b{font-size:22px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Sanitarios Gatón. No es el sitio oficial.</div>
+<header><div class="w">
+  <a class="logo" href="#"><i><span></span><span></span><span></span><span></span></i>Sanitarios Gatón</a>
+  <nav><a href="#productos">Productos</a><a href="#bano">Armá tu baño</a><a href="#local">Local</a></nav>
+  <a class="btn" href="#bano">Presupuesto</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="tag">La Paternal · Av. Manuel R. Trelles 2559</span>
+    <h1>Todo para tu baño <span>en un solo lugar.</span></h1>
+    <p>Sanitarios, griferías, vanitories, caños y accesorios. Armá tu baño acá, elegí la gama de cada cosa y llevate el presupuesto al toque.</p>
+    <div class="cta"><a class="btn" href="#bano">Armar mi baño</a><a class="btn s" href="https://wa.me/5491168455048" target="_blank" rel="noopener">Mandar una lista</a></div>
+  </div>
+  <div class="azulejos" aria-hidden="true">
+    <div><b>🚽</b></div><div><b>🚿</b></div><div><b>🛁</b></div>
+    <div><b>🔧</b></div><div><b>4,6★<small>+430 reseñas</small></b></div><div><b>🚰</b></div>
+    <div><b>🧱</b></div><div><b>🪞</b></div><div><b>🪠</b></div>
+  </div>
+</div></section>
+
+<section id="productos"><div class="w">
+  <span class="tag">Productos</span>
+  <h2>Lo que vas a encontrar</h2>
+  <div class="cats">
+    <div><span style="font-size:28px">🚽</span><h3>Sanitarios</h3><p>Inodoros, bidets y depósitos de todas las líneas.</p></div>
+    <div><span style="font-size:28px">🚰</span><h3>Griferías</h3><p>Monocomando, juegos de lavatorio, cocina y ducha.</p></div>
+    <div><span style="font-size:28px">🪞</span><h3>Vanitories</h3><p>Muebles de baño, espejos y botiquines.</p></div>
+    <div><span style="font-size:28px">🔧</span><h3>Plomería</h3><p>Caños, conexiones, termotanques y repuestos.</p></div>
+  </div>
+</div></section>
+
+<section class="bano" id="bano"><div class="w">
+  <span class="tag">Presupuesto online</span>
+  <h2>Armá tu baño</h2>
+  <p class="lead">Marcá lo que necesitás y elegí la gama de cada cosa. Te pasamos marcas y precio exacto por WhatsApp.</p>
+  <div class="bg">
+    <div>
+      <div id="items"></div>
+      <div class="lista"><label for="extra">¿Algo más? Escribilo acá</label><textarea id="extra" placeholder="Ej: 3 m de caño de 1/2, 2 llaves de paso, flexibles…"></textarea></div>
+    </div>
+    <aside class="presu" aria-live="polite">
+      <h3>Tu presupuesto</h3>
+      <ul id="p-lista"></ul>
+      <div class="tot"><span>Total estimado</span><b id="p-total"></b></div>
+      <a class="btn" id="wa-pedido" href="https://wa.me/5491168455048" target="_blank" rel="noopener">Pedir presupuesto exacto</a>
+      <p class="chica">Precios de ejemplo para la demo.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="local"><div class="w">
+  <span class="tag">El local</span>
+  <h2>Pasá a vernos</h2>
+  <div class="info">
+    <div><h3>Dirección</h3><p>Av. Manuel R. Trelles 2559, La Paternal</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Sanitarios%20Gat%C3%B3n%20Av.%20Manuel%20R.%20Trelles%202559%2C%20C1416%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></div>
+    <div><h3>Horario</h3><p>Lun a Vie 8 a 17 h<br>Sábados 9 a 13 h</p></div>
+    <div><h3>WhatsApp</h3><p>011 6845-5048</p></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Sanitarios Gatón © 2026</span><span>Av. Manuel R. Trelles 2559 · La Paternal</span></div></footer>
+<a class="flota" href="https://wa.me/5491168455048" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const GAMAS = ["Económica","Estándar","Premium"];
+  // [pieza, precios por gama]
+  const ITEMS = [["Inodoro con depósito",[180000,290000,520000]],["Bidet",[95000,150000,280000]],["Vanitory con bacha",[160000,260000,480000]],["Grifería de lavatorio",[45000,85000,190000]],["Grifería de ducha",[70000,130000,260000]],["Mampara",[150000,240000,420000]],["Kit de accesorios",[25000,45000,90000]]];
+  const st = ITEMS.map((_, i) => ({on: i < 5, g: 1}));
+  const cont = document.getElementById("items");
+  cont.innerHTML = ITEMS.map(([n], i) => `<div class="item" data-i="${i}"><label class="chk"><input type="checkbox" data-on="${i}" aria-label="Incluir ${n}"></label><h3>${n}</h3>
+    <div class="ops">${GAMAS.map((g, j) => `<button type="button" class="op" data-i="${i}" data-g="${j}">${g}</button>`).join("")}</div></div>`).join("");
+  cont.onclick = e => { const b = e.target.closest("[data-g]"); if (b) { st[+b.dataset.i].g = +b.dataset.g; pintar(); } };
+  cont.onchange = e => { if (e.target.dataset.on != null) { st[+e.target.dataset.on].on = e.target.checked; pintar(); } };
+  document.getElementById("extra").oninput = pintar;
+  const ars = n => "$" + Math.round(n).toLocaleString("es-AR");
+  function pintar(){
+    cont.querySelectorAll(".item").forEach(el => { const s = st[+el.dataset.i]; el.classList.toggle("off", !s.on); el.querySelector("input").checked = s.on;
+      el.querySelectorAll(".op").forEach(b => b.setAttribute("aria-pressed", +b.dataset.g === s.g)); });
+    const sel = ITEMS.map((it, i) => [it, st[i]]).filter(x => x[1].on);
+    const total = sel.reduce((s, [it, x]) => s + it[1][x.g], 0);
+    document.getElementById("p-lista").innerHTML = sel.length ? sel.map(([it, x]) => `<li><span>${it[0]} · ${GAMAS[x.g].toLowerCase()}</span><span>${ars(it[1][x.g])}</span></li>`).join("") : "<li><span>Marcá al menos una pieza</span></li>";
+    document.getElementById("p-total").textContent = ars(total);
+    const extra = document.getElementById("extra").value.trim();
+    const msg = `Hola Sanitarios Gatón! Quiero presupuesto para un baño:\n` + sel.map(([it, x]) => `• ${it[0]} (gama ${GAMAS[x.g].toLowerCase()})`).join("\n") + (extra ? `\nTambién: ${extra}` : "") + `\nEstimado en la web: ${ars(total)}`;
+    document.getElementById("wa-pedido").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

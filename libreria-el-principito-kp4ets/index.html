@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Librería El Principito · Palermo</title>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#14213d;--night2:#1d2e55;--gold:#f2c14e;--cream:#fdf6e3;--ink:#14213d;--muted:#5d6886;--rose:#e76f51;--line:#eadfc4;--white:#fffdf7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:500 17px/1.65 Quicksand,system-ui,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+.ys{font-family:'Young Serif',Georgia,serif;font-weight:400}
+header{background:var(--night);color:var(--cream)}
+header .w{display:flex;justify-content:space-between;align-items:center;height:72px;gap:14px}
+.logo{font-family:'Young Serif',serif;font-size:21px;color:var(--cream);text-decoration:none;display:flex;align-items:center;gap:10px}
+nav{display:flex;gap:26px;font-weight:600;font-size:15px}nav a{color:#b9c3dc;text-decoration:none}nav a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:14px;background:var(--gold);color:var(--night);text-decoration:none;font:700 16px Quicksand,sans-serif;border:0;cursor:pointer}
+.btn:hover{background:var(--cream)}.btn.n{background:var(--night);color:var(--cream)}.btn.n:hover{background:var(--rose)}
+.hero{background:radial-gradient(1200px 500px at 70% 110%,var(--night2),var(--night));color:var(--cream);position:relative;overflow:hidden}
+.estrellas{position:absolute;inset:0;background-image:radial-gradient(2px 2px at 10% 20%,#fff,transparent),radial-gradient(1.5px 1.5px at 30% 70%,#fff,transparent),radial-gradient(2px 2px at 55% 15%,#fff,transparent),radial-gradient(1.5px 1.5px at 80% 40%,#fff,transparent),radial-gradient(1px 1px at 90% 80%,#fff,transparent),radial-gradient(1.5px 1.5px at 45% 50%,#fff,transparent),radial-gradient(1px 1px at 20% 90%,#fff,transparent),radial-gradient(2px 2px at 70% 85%,#fff,transparent);opacity:.7}
+.hero .w{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:70px;padding-bottom:0}
+.hero .sub{color:var(--gold);font-weight:700;letter-spacing:.06em}
+h1{font-family:'Young Serif',serif;font-weight:400;font-size:clamp(42px,5.8vw,76px);line-height:1.08;margin:14px 0 20px}
+h1 em{color:var(--gold);font-style:normal}
+.hero p{color:#c8d0e4;font-size:19px;margin:0 0 30px;max-width:500px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:70px}
+.planeta{align-self:end;justify-self:center;width:100%;max-width:440px}
+.planeta svg{display:block;width:100%}
+section{padding:90px 0}
+h2{font-family:'Young Serif',serif;font-weight:400;font-size:clamp(34px,4.4vw,52px);line-height:1.12;margin:8px 0 14px}
+.sub2{color:var(--rose);font-weight:700;letter-spacing:.06em;font-size:15px}
+.lead{color:var(--muted);max-width:580px;margin:0 0 42px}
+.secciones{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.secciones div{background:var(--white);border:2px solid var(--line);border-radius:22px;padding:26px}
+.secciones .ic{font-size:30px}
+.secciones h3{font-family:'Young Serif',serif;font-weight:400;font-size:22px;margin:10px 0 6px}
+.secciones p{margin:0;color:var(--muted);font-size:15px}
+.encargo{background:var(--white);border-top:2px solid var(--line);border-bottom:2px solid var(--line)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.tab{border:2px solid var(--night);background:transparent;color:var(--night);border-radius:999px;padding:10px 18px;font:700 15px Quicksand,sans-serif;cursor:pointer}
+.tab[aria-selected=true]{background:var(--night);color:var(--cream)}
+.eg{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:start}
+.campo{margin-bottom:20px}
+.campo label{display:block;font-weight:700;margin-bottom:8px}
+.campo input,.campo textarea{width:100%;border:2px solid var(--line);background:var(--cream);border-radius:14px;padding:12px 14px;font:500 16px Quicksand,sans-serif;color:var(--ink)}
+.campo textarea{min-height:130px;resize:vertical}
+.campo input:focus,.campo textarea:focus{outline:none;border-color:var(--gold)}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:2px solid var(--line);background:var(--cream);border-radius:14px;padding:9px 15px;font:700 15px Quicksand,sans-serif;color:var(--ink);cursor:pointer}
+.op[aria-pressed=true]{border-color:var(--gold);background:var(--gold)}
+.ideas{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.ideas li{background:var(--cream);border-radius:14px;padding:12px 14px;border-left:4px solid var(--gold)}
+.ticket{position:sticky;top:20px;background:var(--night);color:var(--cream);border-radius:24px;padding:28px}
+.ticket h3{font-family:'Young Serif',serif;font-weight:400;font-size:26px;margin:0 0 10px}
+.ticket pre{white-space:pre-wrap;font:500 14px/1.6 Quicksand,sans-serif;background:var(--night2);border-radius:14px;padding:14px;margin:0 0 18px;color:#dfe5f3;min-height:90px}
+.ticket .btn{width:100%}
+.ticket small{display:block;color:#9aa6c4;margin-top:10px;font-size:13px}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.info div{background:var(--white);border:2px solid var(--line);border-radius:22px;padding:26px}
+.info h3{margin:0 0 6px;color:var(--rose);font-size:15px;letter-spacing:.06em}
+.info p{margin:0;font-family:'Young Serif',serif;font-size:20px}.info a{color:var(--night);font-weight:700}
+footer{background:var(--night);color:#9aa6c4;padding:28px 0 96px;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+@media (max-width:920px){nav{display:none}.hero .w,.eg{grid-template-columns:1fr}.secciones{grid-template-columns:1fr 1fr}.info{grid-template-columns:1fr}.ticket{position:static}section{padding:64px 0}.planeta{max-width:300px}}
+@media (max-width:480px){.w{padding:0 16px}.secciones{grid-template-columns:1fr}header .btn{padding:10px 14px;font-size:14px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Librería El Principito. No es el sitio oficial.</div>
+<header><div class="w">
+  <a class="logo" href="#"><svg width="26" height="26" viewBox="0 0 24 24" fill="#f2c14e"><path d="m12 2 2.6 6.3 6.8.5-5.2 4.4 1.6 6.6L12 16.3 6.2 19.8l1.6-6.6L2.6 8.8l6.8-.5Z"/></svg>El Principito</a>
+  <nav><a href="#secciones">La librería</a><a href="#encargos">Encargos</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn" href="#encargos">Encargar</a>
+</div></header>
+
+<section class="hero" style="padding:0"><div class="estrellas" aria-hidden="true"></div><div class="w">
+  <div>
+    <span class="sub">Librería de barrio · Palermo · 4,9 ★ en Google</span>
+    <h1>Lo esencial es <em>invisible</em> a los ojos. Los libros, no.</h1>
+    <p>Libros, útiles escolares y regalos en Armenia 2442. Encargá lo que buscás desde acá y te avisamos cuando está listo para retirar.</p>
+    <div class="cta"><a class="btn" href="#encargos">Encargar un libro</a><a class="btn n" style="border:2px solid #3a4c7a" href="https://www.instagram.com/elprincipito_libreria" target="_blank" rel="noopener">Instagram</a></div>
+  </div>
+  <div class="planeta" aria-hidden="true">
+    <svg viewBox="0 0 400 300">
+      <circle cx="200" cy="330" r="170" fill="#f2c14e"/><circle cx="140" cy="210" r="14" fill="#e0a92f"/><circle cx="260" cy="240" r="20" fill="#e0a92f"/><circle cx="210" cy="190" r="8" fill="#e0a92f"/>
+      <path d="M300 178c6-30 20-44 34-50-4 18 0 34 10 46Z" fill="#e76f51"/><path d="M318 176v-30" stroke="#2a9d8f" stroke-width="4"/>
+      <rect x="182" y="108" width="36" height="58" rx="10" fill="#2a9d8f"/><circle cx="200" cy="92" r="18" fill="#fde2c4"/><path d="M182 86c4-20 32-20 36 0-8-6-14 4-18-4-4 8-12-2-18 4Z" fill="#f2c14e"/>
+      <path d="M218 120c20 4 34 0 50-10" stroke="#f2c14e" stroke-width="6" stroke-linecap="round"/><path d="M190 166v14M210 166v14" stroke="#14213d" stroke-width="6" stroke-linecap="round"/>
+      <path d="m80 60 4 10 10 1-8 6 3 10-9-6-9 6 3-10-8-6 10-1Z" fill="#f2c14e"/>
+    </svg>
+  </div>
+</div></section>
+
+<section id="secciones"><div class="w">
+  <span class="sub2">La librería</span>
+  <h2>Un poco de todo, elegido con cariño</h2>
+  <p class="lead">Desde el primer cuento hasta la novela que te recomendó una amiga, y todo lo que necesitás para el colegio.</p>
+  <div class="secciones">
+    <div><span class="ic">📚</span><h3>Libros</h3><p>Novedades, clásicos y literatura infantil y juvenil.</p></div>
+    <div><span class="ic">✏️</span><h3>Escolar</h3><p>Útiles y listas completas para el colegio.</p></div>
+    <div><span class="ic">🎁</span><h3>Regalos</h3><p>Te ayudamos a elegir y lo envolvemos.</p></div>
+    <div><span class="ic">📦</span><h3>Encargos</h3><p>Si no lo tenemos, lo pedimos para vos.</p></div>
+  </div>
+</div></section>
+
+<section class="encargo" id="encargos"><div class="w">
+  <span class="sub2">Encargos online</span>
+  <h2>¿Qué estás buscando?</h2>
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" data-t="libro">📖 Un libro</button>
+    <button class="tab" role="tab" data-t="lista">✏️ Lista escolar</button>
+    <button class="tab" role="tab" data-t="regalo">🎁 Un regalo</button>
+  </div>
+  <div class="eg">
+    <div>
+      <div data-p="libro">
+        <div class="campo"><label for="titulo">Título</label><input id="titulo" placeholder="Ej: El Principito" maxlength="80"></div>
+        <div class="campo"><label for="autor">Autor (si lo sabés)</label><input id="autor" placeholder="Ej: Antoine de Saint-Exupéry" maxlength="60"></div>
+      </div>
+      <div data-p="lista">
+        <div class="campo"><label for="lista">Pegá la lista del colegio</label><textarea id="lista" placeholder="Ej: 2 cuadernos rayados tapa dura, 1 caja de lápices de colores, goma, regla 20 cm…"></textarea></div>
+      </div>
+      <div data-p="regalo">
+        <div class="campo"><label>¿Para quién es?</label><div class="ops" id="edades"></div></div>
+        <ul class="ideas" id="ideas"></ul>
+      </div>
+      <div class="campo" style="margin-top:20px"><label for="nombre">Tu nombre</label><input id="nombre" placeholder="Para el encargo" maxlength="40"></div>
+    </div>
+    <aside class="ticket" aria-live="polite">
+      <h3>Tu encargo</h3>
+      <pre id="preview"></pre>
+      <a class="btn" id="wa-pedido" href="https://wa.me/5491166086986" target="_blank" rel="noopener">Enviar encargo</a>
+      <small>Te respondemos por WhatsApp con el precio y cuándo podés retirarlo.</small>
+    </aside>
+  </div>
+</div></section>
+
+<section id="visitanos"><div class="w">
+  <span class="sub2">Visitanos</span>
+  <h2>Armenia 2442, Palermo</h2>
+  <div class="info">
+    <div><h3>Dirección</h3><p>Armenia 2442, Palermo</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Librer%C3%ADa%20El%20Principito%20Armenia%202442%2C%20Palermo" target="_blank" rel="noopener">Cómo llegar →</a></div>
+    <div><h3>Horario</h3><p>Lun a Vie 8 a 19 h<br>Sábados 9:30 a 13 h</p></div>
+    <div><h3>Contacto</h3><p>011 6608-6986</p><a href="https://www.instagram.com/elprincipito_libreria" target="_blank" rel="noopener">@elprincipito_libreria</a></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Librería El Principito © 2026</span><span>Armenia 2442 · Palermo</span></div></footer>
+<a class="flota" href="https://wa.me/5491166086986" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const EDADES = [["Bebés (0–3)",["Libros de tela y cartoné","Cuentos para tocar y escuchar","Primeras palabras ilustradas"]],
+    ["Chicos (4–7)",["Álbumes ilustrados","Cuentos para leer juntos","Libros para pintar y jugar"]],
+    ["Lectores (8–12)",["Sagas de aventura y misterio","Libros de ciencia para curiosos","Historietas"]],
+    ["Adolescentes",["Novelas juveniles","Fantasía y distopías","Clásicos en ediciones lindas"]],
+    ["Adultos",["Novedades del mes","Clásicos que nunca fallan","Cocina, viajes y diseño"]]];
+  let tab = "libro", edad = 1;
+  document.getElementById("edades").innerHTML = EDADES.map((e, i) => `<button type="button" class="op" data-i="${i}">${e[0]}</button>`).join("");
+  document.getElementById("edades").onclick = e => { const b = e.target.closest(".op"); if (b) { edad = +b.dataset.i; pintar(); } };
+  document.querySelectorAll(".tab").forEach(t => t.onclick = () => { tab = t.dataset.t; pintar(); });
+  ["titulo","autor","lista","nombre"].forEach(id => document.getElementById(id).addEventListener("input", pintar));
+  const v = id => document.getElementById(id).value.trim();
+  function pintar(){
+    document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-selected", t.dataset.t === tab));
+    document.querySelectorAll("[data-p]").forEach(p => p.hidden = p.dataset.p !== tab);
+    document.querySelectorAll("#edades .op").forEach(b => b.setAttribute("aria-pressed", +b.dataset.i === edad));
+    document.getElementById("ideas").innerHTML = EDADES[edad][1].map(i => `<li>${i}</li>`).join("");
+    const quien = v("nombre") ? ` (a nombre de ${v("nombre")})` : "";
+    let msg;
+    if (tab === "libro") msg = `Hola El Principito! Quiero encargar un libro${quien}:\n• ${v("titulo") || "(título)"}${v("autor") ? " — " + v("autor") : ""}\n¿Lo tienen o lo pueden pedir?`;
+    else if (tab === "lista") msg = `Hola El Principito! Quiero que me armen esta lista escolar${quien}:\n${v("lista") || "(pego la lista acá)"}\n¿Me pasan el presupuesto?`;
+    else msg = `Hola El Principito! Busco un regalo para ${EDADES[edad][0].toLowerCase()}${quien}.\nMe interesan: ${EDADES[edad][1].join(", ").toLowerCase()}.\n¿Qué me recomiendan?`;
+    document.getElementById("preview").textContent = msg;
+    document.getElementById("wa-pedido").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>
