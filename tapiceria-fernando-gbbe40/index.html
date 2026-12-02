@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tapicería Fernando · Retapizados a medida</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4efe4;--ink:#1f3a2e;--muted:#5f6f66;--green:#1f3a2e;--must:#d9a43a;--linen:#e9e1d0;--white:#fbf8f1;--line:#d8cfbd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:400 17px/1.65 'Work Sans',system-ui,sans-serif;
+  background:var(--bg) repeating-linear-gradient(0deg,rgba(31,58,46,.025) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(31,58,46,.025) 0 1px,transparent 1px 3px)}
+.w{max-width:1200px;margin:0 auto;padding:0 26px}
+.ba{font-family:'Libre Baskerville',Georgia,serif}
+header{background:var(--green);color:var(--white)}
+header .w{display:flex;justify-content:space-between;align-items:center;height:76px;gap:14px}
+.logo{font-family:'Libre Baskerville',serif;font-size:21px;color:var(--white);text-decoration:none}.logo i{color:var(--must)}
+nav{display:flex;gap:28px;font-size:15px}nav a{color:#c9d6cd;text-decoration:none}nav a:hover{color:var(--must)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:6px;background:var(--must);color:var(--green);text-decoration:none;font:600 16px 'Work Sans',sans-serif;border:0;cursor:pointer}
+.btn:hover{background:var(--white)}.btn.v{background:var(--green);color:var(--white)}.btn.v:hover{background:var(--must);color:var(--green)}
+.hero{background:var(--green);color:var(--white);padding:50px 0 0;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
+.hero .sub{font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--must)}
+h1{font-family:'Libre Baskerville',serif;font-weight:400;font-size:clamp(42px,5.6vw,74px);line-height:1.08;margin:16px 0 22px}
+h1 i{color:var(--must)}
+.hero p{color:#c9d6cd;font-size:18px;margin:0 0 30px;max-width:500px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;padding-bottom:60px}
+.antes{position:relative;padding-bottom:0}
+.antes svg{width:100%;display:block}
+.antes .et{position:absolute;font:600 13px 'Work Sans',sans-serif;background:var(--white);color:var(--green);padding:5px 12px;border-radius:999px}
+.costura{height:14px;background:repeating-linear-gradient(90deg,var(--must) 0 18px,transparent 18px 30px);background-size:30px 2px;background-repeat:repeat-x;background-position:center;background-color:var(--bg)}
+section{padding:90px 0}
+.sub2{font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:#9a7420;font-weight:600}
+h2{font-family:'Libre Baskerville',serif;font-weight:400;font-size:clamp(34px,4.4vw,54px);line-height:1.12;margin:12px 0 18px}
+.lead{color:var(--muted);max-width:580px;margin:0 0 46px}
+.trabajos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.trabajos article{background:var(--white);border:1px solid var(--line);padding:30px;border-radius:4px;position:relative}
+.trabajos article::before{content:"";position:absolute;inset:8px;border:1px dashed var(--line);pointer-events:none}
+.trabajos h3{font-family:'Libre Baskerville',serif;font-weight:400;font-size:23px;margin:14px 0 8px}
+.trabajos p{margin:0;color:var(--muted);font-size:15px}
+.presu{background:var(--linen)}
+.pg{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.q{margin-bottom:26px}.q h3{font-size:15px;font-weight:600;margin:0 0 10px;text-transform:uppercase;letter-spacing:.08em}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:1.5px solid var(--ink);background:transparent;color:var(--ink);padding:10px 15px;border-radius:6px;font:500 15px 'Work Sans',sans-serif;cursor:pointer}
+.op[aria-pressed=true]{background:var(--ink);color:var(--white)}
+.telas{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.tela{border:2px solid transparent;border-radius:8px;padding:0;background:none;cursor:pointer;text-align:left;font:500 13px 'Work Sans',sans-serif;color:var(--ink)}
+.tela i{display:block;height:54px;border-radius:6px;margin-bottom:4px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.tela[aria-pressed=true]{border-color:var(--ink);padding:3px}
+.qty{display:flex;align-items:center;gap:10px;margin-top:10px}
+.qty button{width:36px;height:36px;border:1.5px solid var(--ink);background:none;border-radius:6px;font:600 18px 'Work Sans';cursor:pointer;color:var(--ink)}
+.qty span{min-width:24px;text-align:center;font-weight:600}
+.chk{display:flex;gap:10px;align-items:center;margin:8px 0;font-size:16px;cursor:pointer}.chk input{width:18px;height:18px;accent-color:var(--ink)}
+.res{position:sticky;top:20px;background:var(--white);border:1px solid var(--line);border-radius:6px;padding:28px}
+.res svg{width:100%;display:block;margin-bottom:10px}
+.res h3{font-family:'Libre Baskerville',serif;font-weight:400;font-size:24px;margin:0 0 4px}
+.res .r{font-family:'Libre Baskerville',serif;font-size:36px;margin:8px 0}
+.res p{color:var(--muted);font-size:15px;margin:0 0 18px}
+.res .btn{width:100%}
+.chica{font-size:12px;color:var(--muted);margin:10px 0 0;text-align:center}
+.taller .w{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.cita{font-family:'Libre Baskerville',serif;font-style:italic;font-size:clamp(26px,3vw,36px);line-height:1.4;margin:0}
+.ficha{background:var(--green);color:var(--white);padding:32px;border-radius:6px}
+.ficha div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.15)}
+.ficha div:last-child{border:0}.ficha span{color:#a9bbb0}.ficha b{font-weight:500;text-align:right}.ficha a{color:var(--must)}
+footer{background:var(--green);color:#a9bbb0;padding:28px 0 96px;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+@media (max-width:920px){nav{display:none}.hero .w,.pg,.taller .w{grid-template-columns:1fr}.trabajos{grid-template-columns:1fr}.res{position:static}section{padding:64px 0}.cta{padding-bottom:10px}}
+@media (max-width:480px){.w{padding:0 16px}.telas{grid-template-columns:repeat(2,1fr)}header .btn{padding:11px 14px;font-size:14px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Tapicería Fernando. No es el sitio oficial.</div>
+<header><div class="w">
+  <a class="logo" href="#">Tapicería <i>Fernando</i></a>
+  <nav><a href="#trabajos">Trabajos</a><a href="#presupuesto">Presupuesto</a><a href="#taller">El taller</a></nav>
+  <a class="btn" href="#presupuesto">Cotizar</a>
+</div></header>
+
+<section class="hero" style="padding-bottom:0"><div class="w">
+  <div>
+    <span class="sub">Tapicería artesanal · 4,9 ★ en Google</span>
+    <h1>Tu sillón de siempre, <i>como nuevo.</i></h1>
+    <p>Retapizamos sillones, sillas, puffs y respaldos con telas a elección. Cambiamos espuma y resortes, y lo buscamos y te lo llevamos. Elegí tela y mueble, y mirá cuánto sale.</p>
+    <div class="cta"><a class="btn" href="#presupuesto">Calcular presupuesto</a><a class="btn v" style="border:1.5px solid #c9d6cd" href="https://wa.me/5491151086349" target="_blank" rel="noopener">Mandar fotos</a></div>
+  </div>
+  <div class="antes" aria-hidden="true">
+    <svg viewBox="0 0 520 300">
+      <rect x="40" y="70" width="440" height="120" rx="30" fill="#d9a43a"/><rect x="20" y="120" width="70" height="120" rx="26" fill="#c48f2c"/><rect x="430" y="120" width="70" height="120" rx="26" fill="#c48f2c"/>
+      <rect x="80" y="150" width="360" height="90" rx="18" fill="#e7b552"/><path d="M260 154v84" stroke="#c48f2c" stroke-width="4"/>
+      <path d="M90 240v40M430 240v40" stroke="#0f2219" stroke-width="12" stroke-linecap="round"/>
+      <rect x="0" y="284" width="520" height="16" fill="#f4efe4"/>
+    </svg>
+    <span class="et" style="right:8%;top:4%">Pana mostaza · 3 cuerpos</span>
+  </div>
+</div></section>
+<div class="costura" aria-hidden="true"></div>
+
+<section id="trabajos"><div class="w">
+  <span class="sub2">Lo que hacemos</span>
+  <h2>Oficio de tapicero, de los de antes</h2>
+  <p class="lead">Desarmamos, cambiamos lo que haga falta adentro y tapizamos a mano. Trabajamos con muebles de casa, oficinas y locales.</p>
+  <div class="trabajos">
+    <article><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#1f3a2e" stroke-width="1.5"><path d="M4 11V8a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v3M2 12a2 2 0 0 1 4 0v3h12v-3a2 2 0 0 1 4 0v6H2ZM5 18v2M19 18v2"/></svg><h3>Sillones y livings</h3><p>De 1, 2 o 3 cuerpos, esquineros y sofás cama.</p></article>
+    <article><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#1f3a2e" stroke-width="1.5"><path d="M7 3h10v8H7zM6 11h12v3H6zM7 14v7M17 14v7"/></svg><h3>Sillas y banquetas</h3><p>Asientos y respaldos, para casa o gastronomía.</p></article>
+    <article><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#1f3a2e" stroke-width="1.5"><path d="M3 20V9a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v11M3 14h18"/></svg><h3>Respaldos y puffs</h3><p>Respaldos de cama capitoné, puffs y almohadones.</p></article>
+  </div>
+</div></section>
+
+<section class="presu" id="presupuesto"><div class="w">
+  <span class="sub2">Presupuesto online</span>
+  <h2>¿Cuánto sale retapizar?</h2>
+  <div class="pg">
+    <div>
+      <div class="q"><h3>Mueble</h3><div class="ops" data-g="mueble"></div>
+        <div class="qty"><span style="min-width:0;font-weight:400">Cantidad:</span><button type="button" id="menos" aria-label="Menos">−</button><span id="n">1</span><button type="button" id="mas" aria-label="Más">+</button></div></div>
+      <div class="q"><h3>Tela</h3><div class="telas" id="telas"></div></div>
+      <div class="q"><h3>Extras</h3>
+        <label class="chk"><input type="checkbox" id="espuma">Cambiar espuma (queda firme otra vez)</label>
+        <label class="chk"><input type="checkbox" id="retiro" checked>Lo buscan y lo traen a casa</label></div>
+    </div>
+    <aside class="res" aria-live="polite">
+      <svg viewBox="0 0 520 260" id="sofa"><rect id="s1" x="40" y="40" width="440" height="120" rx="30"/><rect id="s2" x="20" y="90" width="70" height="120" rx="26"/><rect id="s3" x="430" y="90" width="70" height="120" rx="26"/><rect id="s4" x="80" y="120" width="360" height="90" rx="18"/><path d="M90 210v36M430 210v36" stroke="#1f3a2e" stroke-width="12" stroke-linecap="round"/></svg>
+      <h3 id="r-titulo"></h3>
+      <div class="r" id="r-precio"></div>
+      <p id="r-det"></p>
+      <a class="btn v" id="wa-pedido" href="https://wa.me/5491151086349" target="_blank" rel="noopener">Pedir presupuesto exacto</a>
+      <p class="chica">Valores de ejemplo para la demo. Para el precio exacto mandanos fotos del mueble.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section class="taller" id="taller"><div class="w">
+  <p class="cita">“Antes de tirar un sillón, consultanos. Casi siempre conviene retapizarlo: queda como nuevo y te dura otros veinte años.”</p>
+  <div class="ficha">
+    <div><span>Taller</span><b>Amenábar 3704, CABA<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Tapicer%C3%ADa%20Fernando%20Amen%C3%A1bar%203704%2C%20C1429%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></b></div>
+    <div><span>Horario</span><b>Lun a Vie 9 a 21 h<br>Sáb 9 a 17 h</b></div>
+    <div><span>Teléfono</span><b>011 5108-6349</b></div>
+    <div><span>Google</span><b>4,9 ★ · 300 reseñas</b></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Tapicería Fernando © 2026</span><span>Amenábar 3704 · Buenos Aires</span></div></footer>
+<a class="flota" href="https://wa.me/5491151086349" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  // [nombre, metros de tela, mano de obra]
+  const MUEBLE = [["Sillón 1 cuerpo",4,90000],["Sillón 2 cuerpos",7,150000],["Sillón 3 cuerpos",9,190000],["Silla",.6,22000],["Puff",1.5,35000],["Respaldo de cama",2.5,70000]];
+  // [nombre, color base, color sombra, precio por metro]
+  const TELA = [["Pana verde","#2f6b4f","#24563f",14000],["Lino natural","#d8cbb0","#c4b597",12000],["Chenille gris","#8d9096","#76797f",13000],["Pana mostaza","#d9a43a","#c48f2c",14000],["Ecocuero negro","#2b2b2b","#1d1d1d",16000],["Lino terracota","#b8613f","#a05132",12000],["Bouclé crudo","#efe8da","#ddd4c2",18000],["Pana bordó","#7a2638","#651e2e",14000]];
+  const st = {mueble:2, tela:0, n:1};
+  const mg = document.querySelector('[data-g="mueble"]');
+  mg.innerHTML = MUEBLE.map((m, i) => `<button type="button" class="op" data-i="${i}">${m[0]}</button>`).join("");
+  mg.onclick = e => { const b = e.target.closest(".op"); if (b) { st.mueble = +b.dataset.i; pintar(); } };
+  const tg = document.getElementById("telas");
+  tg.innerHTML = TELA.map((t, i) => `<button type="button" class="tela" data-i="${i}"><i style="background:linear-gradient(135deg,${t[1]},${t[2]})"></i>${t[0]}</button>`).join("");
+  tg.onclick = e => { const b = e.target.closest(".tela"); if (b) { st.tela = +b.dataset.i; pintar(); } };
+  document.getElementById("menos").onclick = () => { st.n = Math.max(1, st.n - 1); pintar(); };
+  document.getElementById("mas").onclick = () => { st.n = Math.min(12, st.n + 1); pintar(); };
+  ["espuma","retiro"].forEach(id => document.getElementById(id).onchange = pintar);
+  const ars = n => "$" + (Math.round(n / 1000) * 1000).toLocaleString("es-AR");
+  function pintar(){
+    mg.querySelectorAll(".op").forEach(b => b.setAttribute("aria-pressed", +b.dataset.i === st.mueble));
+    tg.querySelectorAll(".tela").forEach(b => b.setAttribute("aria-pressed", +b.dataset.i === st.tela));
+    document.getElementById("n").textContent = st.n;
+    const [mN, metros, mano] = MUEBLE[st.mueble], [tN, c1, c2, pm] = TELA[st.tela];
+    ["s1","s4"].forEach(id => document.getElementById(id).setAttribute("fill", c1)); ["s2","s3"].forEach(id => document.getElementById(id).setAttribute("fill", c2));
+    const espuma = document.getElementById("espuma").checked, retiro = document.getElementById("retiro").checked;
+    let unit = metros * pm + mano + (espuma ? mano * .35 : 0);
+    let total = unit * st.n + (retiro ? 15000 : 0);
+    document.getElementById("r-titulo").textContent = `${st.n > 1 ? st.n + " × " : ""}${mN} en ${tN.toLowerCase()}`;
+    document.getElementById("r-precio").textContent = ars(total) + " – " + ars(total * 1.15);
+    document.getElementById("r-det").textContent = `Incluye aprox. ${Math.ceil(metros * st.n * 10) / 10} m de tela y mano de obra${espuma ? ", espuma nueva" : ""}${retiro ? ", retiro y entrega" : ""}.`;
+    const msg = `Hola Tapicería Fernando! Quiero presupuesto para retapizar:\n• ${st.n}× ${mN}\n• Tela: ${tN}${espuma ? "\n• Con cambio de espuma" : ""}${retiro ? "\n• Con retiro y entrega a domicilio" : ""}\n• Estimado en la web: ${ars(total)} – ${ars(total * 1.15)}\nTe mando fotos del mueble 👇`;
+    document.getElementById("wa-pedido").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

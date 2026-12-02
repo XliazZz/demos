@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mr. Garage Gym · Palermo Hollywood</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e9e7e2;--ink:#111;--muted:#5c5a55;--red:#e02a1d;--steel:#2b2b2b;--line:#c9c6bf;--card:#f5f4f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Archivo,system-ui,sans-serif}
+.w{max-width:1260px;margin:0 auto;padding:0 24px}
+.b{font-family:'Archivo Black',Impact,sans-serif;text-transform:uppercase;letter-spacing:-.01em;line-height:.9}
+header{background:var(--ink);color:#fff;position:sticky;top:0;z-index:20}
+header .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
+.logo{font-family:'Archivo Black',sans-serif;font-size:20px;color:#fff;text-decoration:none}.logo span{color:var(--red)}
+nav{display:flex;gap:26px;font-weight:700;font-size:14px;text-transform:uppercase}nav a{color:#bbb;text-decoration:none}nav a:hover{color:#fff}
+.abierto{font:800 12px Archivo,sans-serif;text-transform:uppercase;letter-spacing:.08em;padding:6px 10px;border-radius:3px;background:#1d4d2b;color:#7dffa6}
+.abierto.no{background:#4a1a17;color:#ff9b93}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 26px;background:var(--red);color:#fff;font:800 15px Archivo,sans-serif;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;border:0;cursor:pointer;clip-path:polygon(0 0,100% 0,100% 70%,92% 100%,0 100%)}
+.btn:hover{background:var(--ink)}.btn.blanco{background:#fff;color:var(--ink)}.btn.blanco:hover{background:var(--red);color:#fff}
+.hero{position:relative;background:var(--steel);color:#fff;overflow:hidden}
+.persiana{position:absolute;inset:0;background:repeating-linear-gradient(180deg,#3a3a3a 0 26px,#2a2a2a 26px 30px,#444 30px 31px);opacity:.55}
+.hero .w{position:relative;padding:80px 24px 90px;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:end}
+.hero h1{font-size:clamp(60px,10vw,150px);margin:0}
+.hero h1 span{color:var(--red);-webkit-text-stroke:0}
+.hero h1 .hueco{color:transparent;-webkit-text-stroke:2px #fff}
+.hero p{font-size:19px;color:#d6d3cc;max-width:540px;margin:24px 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.placa{background:var(--bg);color:var(--ink);padding:24px;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--red)}
+.placa b{font-family:'Archivo Black',sans-serif;font-size:46px;display:block;line-height:1}
+.placa p{margin:4px 0 16px;font-size:15px;color:var(--muted)}
+.placa .wh{font-weight:800;font-size:14px;border-top:2px dashed var(--line);padding-top:14px}
+.cinta{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;font-family:'Archivo Black',sans-serif;font-size:22px;text-transform:uppercase}
+.cinta div{display:inline-block;animation:corre 26s linear infinite}@keyframes corre{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.cinta div{animation:none}}
+section{padding:90px 0}
+.k{font-weight:800;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+h2{font-size:clamp(44px,6vw,86px);margin:12px 0 40px}
+.zonas{display:grid;grid-template-columns:repeat(4,1fr);border:3px solid var(--ink)}
+.zonas div{padding:28px 22px;border-right:3px solid var(--ink);background:var(--card)}
+.zonas div:last-child{border-right:0}
+.zonas .num{font-family:'Archivo Black',sans-serif;font-size:56px;line-height:1;color:var(--red)}
+.zonas h3{margin:10px 0 6px;font-size:21px;font-weight:800;text-transform:uppercase}.zonas p{margin:0;color:var(--muted);font-size:15px}
+.plan{background:var(--ink);color:#fff}
+.plan h2{color:#fff}
+.pg{display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:start}
+.q{margin-bottom:30px}.q h3{font-size:15px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 12px;color:#bbb}
+.ops{display:flex;flex-wrap:wrap;gap:10px}
+.op{border:2px solid #444;background:transparent;color:#fff;padding:13px 18px;font:800 15px Archivo,sans-serif;text-transform:uppercase;cursor:pointer}
+.op:hover{border-color:#fff}.op[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+.tarjeta{background:var(--bg);color:var(--ink);padding:30px;position:sticky;top:84px;border:3px solid var(--red)}
+.tarjeta .k{display:block}
+.tarjeta h3{font-family:'Archivo Black',sans-serif;font-size:40px;text-transform:uppercase;margin:8px 0 10px;line-height:.95}
+.tarjeta ul{margin:0 0 18px;padding-left:18px;color:var(--muted);font-size:15px}
+.tarjeta .precio{display:flex;align-items:baseline;gap:8px;border-top:3px solid var(--ink);padding-top:16px}
+.tarjeta .precio b{font-family:'Archivo Black',sans-serif;font-size:44px}
+.tarjeta .btn{width:100%;margin-top:18px}
+.chica{font-size:12px;color:var(--muted);margin:10px 0 0}
+.horas{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+table{width:100%;border-collapse:collapse;font-size:18px}
+td{padding:14px 0;border-bottom:2px solid var(--line)}td:last-child{text-align:right;font-weight:800}
+tr.hoy td{color:var(--red)}
+.dir{background:var(--card);border:3px solid var(--ink);padding:30px}
+.dir h3{font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:30px;margin:0 0 10px}
+.dir p{margin:0 0 6px}.dir a{color:var(--red);font-weight:800}
+footer{background:var(--ink);color:#999;padding:30px 0 96px;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;background:#25d366;display:grid;place-items:center;box-shadow:4px 4px 0 var(--ink)}
+@media (max-width:960px){nav{display:none}.hero .w,.pg,.horas{grid-template-columns:1fr}.zonas{grid-template-columns:1fr 1fr}.zonas div:nth-child(2){border-right:0}.zonas div:nth-child(-n+2){border-bottom:3px solid var(--ink)}.tarjeta{position:static}section{padding:64px 0}}
+@media (max-width:520px){.w{padding:0 16px}.hero .w{padding:56px 16px 64px}.zonas{grid-template-columns:1fr}.zonas div{border-right:0;border-bottom:3px solid var(--ink)}.zonas div:last-child{border-bottom:0}.abierto{display:none}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Mr. GARAGE GYM. No es el sitio oficial.</div>
+<header><div class="w">
+  <a class="logo" href="#">MR. <span>GARAGE</span> GYM</a>
+  <nav><a href="#zonas">El gym</a><a href="#plan">Tu plan</a><a href="#horarios">Horarios</a></nav>
+  <span class="abierto" id="abierto">Abierto</span>
+</div></header>
+
+<section class="hero" style="padding:0"><div class="persiana" aria-hidden="true"></div><div class="w">
+  <div>
+    <span class="k" style="color:#ff8a80">Palermo Hollywood · Bonpland 2168</span>
+    <h1 class="b">Entrená<br><span class="hueco">sin</span> <span>vueltas.</span></h1>
+    <p>Pesas libres, máquinas y funcional en un gym con onda de garage. Abierto hasta la medianoche de lunes a viernes para que entrenes cuando puedas.</p>
+    <div class="cta"><a class="btn" href="#plan">Armá tu plan</a><a class="btn blanco" href="https://wa.me/5491176009179" target="_blank" rel="noopener">Clase de prueba</a></div>
+  </div>
+  <div class="placa">
+    <b>4,7 ★</b><p>700 reseñas en Google</p>
+    <b>7–24 h</b><p>de lunes a viernes</p>
+    <div class="wh">✔ Aceptamos Wellhub</div>
+  </div>
+</div></section>
+<div class="cinta" aria-hidden="true"><div>Fuerza · Funcional · Pesas libres · Cardio · Hasta las 24 h · Fuerza · Funcional · Pesas libres · Cardio · Hasta las 24 h · </div></div>
+
+<section id="zonas"><div class="w">
+  <span class="k">El garage</span>
+  <h2 class="b">Lo que hay adentro</h2>
+  <div class="zonas">
+    <div><span class="num">01</span><h3>Peso libre</h3><p>Racks, barras olímpicas, discos y mancuernas de sobra.</p></div>
+    <div><span class="num">02</span><h3>Máquinas</h3><p>Para trabajar cada grupo muscular con seguridad.</p></div>
+    <div><span class="num">03</span><h3>Funcional</h3><p>Clases grupales con kettlebells, cajones y cuerdas.</p></div>
+    <div><span class="num">04</span><h3>Cardio</h3><p>Cintas, bicis y remos para entrar en calor o quemar.</p></div>
+  </div>
+</div></section>
+
+<section class="plan" id="plan"><div class="w">
+  <span class="k">Elegí y arrancá</span>
+  <h2 class="b">Armá tu plan</h2>
+  <div class="pg">
+    <div>
+      <div class="q"><h3>Tu objetivo</h3><div class="ops" data-g="obj"></div></div>
+      <div class="q"><h3>Días por semana</h3><div class="ops" data-g="dias"></div></div>
+      <div class="q"><h3>¿Cuándo entrenás?</h3><div class="ops" data-g="hora"></div></div>
+    </div>
+    <aside class="tarjeta" aria-live="polite">
+      <span class="k">Tu plan</span>
+      <h3 id="p-nombre"></h3>
+      <ul id="p-items"></ul>
+      <div class="precio"><b id="p-precio"></b><span>/ mes</span></div>
+      <a class="btn" id="wa-pedido" href="https://wa.me/5491176009179" target="_blank" rel="noopener">Quiero mi clase de prueba</a>
+      <p class="chica">Precios de ejemplo para la demo.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="horarios"><div class="w">
+  <span class="k">Cuándo venir</span>
+  <h2 class="b">Horarios</h2>
+  <div class="horas">
+    <table id="tabla"></table>
+    <div class="dir">
+      <h3>Dónde estamos</h3>
+      <p>Bonpland 2168, Palermo Hollywood</p>
+      <p>Tel / WhatsApp: 011 7600-9179</p>
+      <p style="margin-top:14px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Mr.%20GARAGE%20GYM%20Bonpland%202168%2C%20C1425%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a> &nbsp; <a href="https://instagram.com/mr.garage_gym" target="_blank" rel="noopener">@mr.garage_gym</a></p>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Mr. Garage Gym © 2026</span><span>Bonpland 2168 · Palermo</span></div></footer>
+<a class="flota" href="https://wa.me/5491176009179" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const OBJ = [["Ganar fuerza","Rutina de fuerza con progresión semanal"],["Bajar de peso","Combinado de pesas + cardio"],["Funcional","Clases grupales de funcional"],["Empezar de cero","Rutina inicial con seguimiento del profe"]];
+  const DIAS = [["2 días",28000],["3 días",34000],["5 días",40000],["Libre",46000]];
+  const HORA = ["Mañana","Mediodía","Tarde","Noche (hasta las 24)"];
+  const st = {obj:0, dias:1, hora:3};
+  const txt = {obj:OBJ.map(o => o[0]), dias:DIAS.map(d => d[0]), hora:HORA};
+  document.querySelectorAll("[data-g]").forEach(g => {
+    const k = g.dataset.g;
+    g.innerHTML = txt[k].map((t, i) => `<button type="button" class="op" data-i="${i}">${t}</button>`).join("");
+    g.onclick = e => { const b = e.target.closest(".op"); if (b) { st[k] = +b.dataset.i; pintar(); } };
+  });
+  function pintar(){
+    document.querySelectorAll("[data-g]").forEach(g => g.querySelectorAll(".op").forEach(b => b.setAttribute("aria-pressed", st[g.dataset.g] === +b.dataset.i)));
+    const [o, desc] = OBJ[st.obj], [d, precio] = DIAS[st.dias];
+    document.getElementById("p-nombre").textContent = o + " · " + d;
+    document.getElementById("p-items").innerHTML = `<li>${desc}</li><li>Turno: ${HORA[st.hora].toLowerCase()}</li><li>Primera clase de prueba sin cargo</li>`;
+    document.getElementById("p-precio").textContent = "$" + precio.toLocaleString("es-AR");
+    const msg = `Hola Mr. Garage Gym! Quiero una clase de prueba.\n• Objetivo: ${o}\n• ${d} por semana\n• Horario: ${HORA[st.hora].toLowerCase()}\n¿Cuándo puedo ir?`;
+    document.getElementById("wa-pedido").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  // horario real de Google: [apertura, cierre] en horas, domingo cerrado
+  const H = [null,[7,24],[7,24],[7,24],[7,24],[7,24],[9,20]], NOM = ["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
+  const ahora = new Date(new Date().toLocaleString("en-US", {timeZone: "America/Argentina/Buenos_Aires"})), hoy = ahora.getDay();
+  document.getElementById("tabla").innerHTML = [1,2,3,4,5,6,0].map(i => `<tr class="${i === hoy ? "hoy" : ""}"><td>${NOM[i]}${i === hoy ? " (hoy)" : ""}</td><td>${H[i] ? H[i][0] + ":00 a " + H[i][1] + ":00" : "Cerrado"}</td></tr>`).join("");
+  const h = ahora.getHours() + ahora.getMinutes() / 60, abierto = H[hoy] && h >= H[hoy][0] && h < H[hoy][1];
+  const a = document.getElementById("abierto"); a.textContent = abierto ? "● Abierto ahora" : "● Cerrado ahora"; a.classList.toggle("no", !abierto);
+  pintar();
+})();
+</script>
+</body>
+</html>

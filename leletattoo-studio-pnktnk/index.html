@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LeleTattoo Studio · Palermo</title>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;1,6..96,400&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0b0b;--ink:#efe9df;--muted:#8f8a82;--red:#d7263d;--line:#262626;--card:#141414}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 'Inter Tight',system-ui,sans-serif}
+.w{max-width:1240px;margin:0 auto;padding:0 28px}
+.bo{font-family:'Bodoni Moda',Didot,serif}
+header .w{display:flex;justify-content:space-between;align-items:center;height:76px;gap:16px;border-bottom:1px solid var(--line)}
+.logo{font-family:'Bodoni Moda',serif;font-size:24px;font-style:italic;color:var(--ink);text-decoration:none}.logo b{font-style:normal;color:var(--red)}
+nav{display:flex;gap:30px;font-size:13px;text-transform:uppercase;letter-spacing:.14em}nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font:500 14px 'Inter Tight',sans-serif;text-transform:uppercase;letter-spacing:.12em;background:none;cursor:pointer}
+.btn:hover,.btn.r{background:var(--red);border-color:var(--red);color:#fff}.btn.r:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.hero{padding:60px 0 0}
+.hero .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.14em;flex-wrap:wrap;gap:10px}
+h1{font-family:'Bodoni Moda',serif;font-weight:400;font-size:clamp(62px,12vw,190px);line-height:.86;margin:30px 0 0;letter-spacing:-.03em}
+h1 i{color:var(--red)}
+.hero .bajo{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;padding:36px 0 60px;border-bottom:1px solid var(--line)}
+.hero p{font-size:18px;color:#c9c2b7;margin:0;max-width:520px}
+.hero .cta{display:flex;gap:12px;justify-content:flex-end;flex-wrap:wrap}
+.flash{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.flash figure{margin:0;aspect-ratio:1;border-right:1px solid var(--line);display:grid;place-items:center;position:relative}
+.flash figure:last-child{border-right:0}
+.flash svg{width:58%;height:58%}
+.flash figcaption{position:absolute;left:16px;bottom:12px;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.14em}
+section{padding:100px 0}
+.k{font-size:12px;text-transform:uppercase;letter-spacing:.22em;color:var(--red)}
+h2{font-family:'Bodoni Moda',serif;font-weight:400;font-size:clamp(42px,6vw,84px);line-height:.95;margin:14px 0 40px;letter-spacing:-.02em}
+.estilos{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.estilos div{background:var(--bg);padding:34px 28px}
+.estilos h3{font-family:'Bodoni Moda',serif;font-style:italic;font-weight:400;font-size:30px;margin:0 0 8px}
+.estilos p{margin:0;color:var(--muted);font-size:15px}
+.cot{background:var(--ink);color:var(--bg)}
+.cot .k{color:var(--red)}
+.cgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:start}
+.q{margin-bottom:30px}.q h3{font-size:13px;text-transform:uppercase;letter-spacing:.16em;margin:0 0 12px;color:#5d5952}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:1px solid #c9c2b7;background:transparent;color:var(--bg);padding:10px 16px;font:500 15px 'Inter Tight',sans-serif;cursor:pointer}
+.op:hover{border-color:var(--bg)}.op[aria-pressed=true]{background:var(--bg);color:var(--ink);border-color:var(--bg)}
+.tam{display:flex;align-items:center;gap:20px}
+.tam input{flex:1;accent-color:var(--red);height:28px}
+.tam output{font-family:'Bodoni Moda',serif;font-size:40px;min-width:110px;text-align:right}
+.regla{display:flex;justify-content:space-between;font-size:12px;color:#5d5952;margin-top:2px}
+.presu{background:var(--bg);color:var(--ink);padding:34px;position:sticky;top:24px}
+.presu .vista{height:150px;display:grid;place-items:center;border:1px dashed var(--line);margin-bottom:22px;position:relative}
+.presu .vista span{position:absolute;top:8px;left:10px;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.14em}
+#circ{border:2px solid var(--red);border-radius:50%;transition:width .2s,height .2s}
+.presu h3{font-family:'Bodoni Moda',serif;font-weight:400;font-size:24px;margin:0 0 4px}
+.presu .rango{font-family:'Bodoni Moda',serif;font-size:44px;margin:12px 0 4px}
+.presu ul{list-style:none;padding:0;margin:14px 0 22px;font-size:14px;color:#c9c2b7;display:grid;gap:6px}
+.presu ul li::before{content:"— ";color:var(--red)}
+.presu .btn{width:100%}
+.chica{font-size:12px;color:var(--muted);margin:12px 0 0}
+.info{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.info div{padding:30px 28px 30px 0}
+.info h3{font-size:12px;text-transform:uppercase;letter-spacing:.2em;color:var(--muted);margin:0 0 10px;font-weight:500}
+.info p{margin:0;font-family:'Bodoni Moda',serif;font-size:24px}.info a{color:var(--ink)}
+footer{padding:30px 0 96px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+@media (max-width:920px){nav{display:none}.hero .bajo,.cgrid{grid-template-columns:1fr}.hero .cta{justify-content:flex-start}.estilos,.info{grid-template-columns:1fr}.flash{grid-template-columns:repeat(2,1fr)}.flash figure:nth-child(2){border-right:0}.flash figure:nth-child(-n+2){border-bottom:1px solid var(--line)}.presu{position:static}section{padding:66px 0}}
+@media (max-width:480px){.w{padding:0 18px}header .btn{padding:11px 14px;font-size:12px}.tam output{font-size:30px;min-width:80px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para LeleTattoo Studio. No es el sitio oficial.</div>
+<header><div class="w">
+  <a class="logo" href="#">Lele<b>Tattoo</b> Studio</a>
+  <nav><a href="#estilos">Estilos</a><a href="#cotiza">Cotizá</a><a href="#estudio">Estudio</a></nav>
+  <a class="btn r" href="#cotiza">Cotizar</a>
+</div></header>
+
+<section class="hero" style="padding-bottom:0"><div class="w">
+  <div class="top"><span>Tattoo & cover-up</span><span>Av. Santa Fe 3535 · Palermo</span><span>4,9 ★ · +560 reseñas</span></div>
+  <h1>Tinta que <i>cuenta</i><br>tu historia.</h1>
+  <div class="bajo">
+    <p>Diseños propios y a medida, de una línea fina a una espalda completa. También tapamos tatuajes viejos con cover-up. Cotizá online y mandanos tu idea.</p>
+    <div class="cta"><a class="btn r" href="#cotiza">Cotizá tu tatuaje</a><a class="btn" href="https://instagram.com/leletattoostudio" target="_blank" rel="noopener">Ver trabajos</a></div>
+  </div>
+</div>
+<div class="flash" aria-hidden="true">
+  <figure><svg viewBox="0 0 100 100" fill="none" stroke="#efe9df" stroke-width="1.6"><path d="M50 88C30 70 14 56 14 38a18 18 0 0 1 36-6 18 18 0 0 1 36 6c0 18-16 32-36 50Z"/><path d="M50 30v40M38 50h24" stroke="#d7263d"/></svg><figcaption>Tradicional</figcaption></figure>
+  <figure><svg viewBox="0 0 100 100" fill="none" stroke="#efe9df" stroke-width="1"><path d="M50 90V40M50 60c-12-4-18-14-16-26 12 2 18 12 16 26ZM50 52c12-4 18-14 16-26-12 2-18 12-16 26ZM50 40c-6-8-6-18 0-26 6 8 6 18 0 26Z"/></svg><figcaption>Fine line</figcaption></figure>
+  <figure><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="34" fill="#efe9df"/><circle cx="62" cy="42" r="30" fill="#0b0b0b"/><g fill="#d7263d"><circle cx="24" cy="24" r="2"/><circle cx="80" cy="76" r="2"/><circle cx="84" cy="22" r="1.5"/></g></svg><figcaption>Blackwork</figcaption></figure>
+  <figure><svg viewBox="0 0 100 100" fill="none" stroke="#efe9df" stroke-width="1.6"><path d="M20 70 50 20l30 50Z"/><circle cx="50" cy="54" r="10"/><circle cx="50" cy="54" r="3" fill="#d7263d" stroke="none"/></svg><figcaption>Geométrico</figcaption></figure>
+</div></section>
+
+<section id="estilos"><div class="w">
+  <span class="k">Estilos</span>
+  <h2>Lo que hacemos</h2>
+  <div class="estilos">
+    <div><h3>Fine line</h3><p>Trazos finos y delicados, ideales para piezas chicas y detalles.</p></div>
+    <div><h3>Blackwork</h3><p>Negro sólido, contraste fuerte y diseños que envejecen bien.</p></div>
+    <div><h3>Realismo</h3><p>Retratos, animales y texturas con sombras suaves.</p></div>
+    <div><h3>Tradicional</h3><p>Línea gruesa y color plano, el clásico que nunca falla.</p></div>
+    <div><h3>Lettering</h3><p>Frases, nombres y fechas con tipografías a medida.</p></div>
+    <div><h3>Cover-up</h3><p>Evaluamos tu tatuaje viejo en una consulta y diseñamos cómo taparlo.</p></div>
+  </div>
+</div></section>
+
+<section class="cot" id="cotiza"><div class="w">
+  <span class="k">Cotizador</span>
+  <h2>¿Cuánto sale tu idea?</h2>
+  <div class="cgrid">
+    <div>
+      <div class="q"><h3>Tamaño aproximado</h3>
+        <div class="tam"><input type="range" id="cm" min="3" max="30" value="8" aria-label="Tamaño en centímetros"><output id="cm-out">8 cm</output></div>
+        <div class="regla"><span>Moneda</span><span>Palma</span><span>Antebrazo entero</span></div></div>
+      <div class="q"><h3>Zona del cuerpo</h3><div class="ops" data-g="zona"></div></div>
+      <div class="q"><h3>Estilo</h3><div class="ops" data-g="estilo"></div></div>
+      <div class="q"><h3>Color</h3><div class="ops" data-g="color"></div></div>
+    </div>
+    <aside class="presu" aria-live="polite">
+      <div class="vista"><span>Escala real aprox.</span><div id="circ"></div></div>
+      <h3 id="p-titulo"></h3>
+      <div class="rango" id="p-rango"></div>
+      <ul id="p-items"></ul>
+      <a class="btn r" id="wa-pedido" href="https://wa.me/5491155878115" target="_blank" rel="noopener">Mandar mi idea</a>
+      <p class="chica">Valores de ejemplo para la demo. El precio final se confirma al ver el diseño.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="estudio"><div class="w">
+  <span class="k">El estudio</span>
+  <h2>Vení a conocernos</h2>
+  <div class="info">
+    <div><h3>Dirección</h3><p>Av. Santa Fe 3535<br>Palermo</p><p style="font-family:'Inter Tight';font-size:14px;margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&amp;query=LeleTattoo%20Studio%20Av.%20Sta.%20Fe%203535%2C%20C1425BVG%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horario</h3><p>Lun a Vie 11–19:30<br>Sábados hasta las 20</p></div>
+    <div><h3>Contacto</h3><p>011 5587-8115</p><p style="font-family:'Inter Tight';font-size:14px;margin-top:10px"><a href="https://instagram.com/leletattoostudio" target="_blank" rel="noopener">@leletattoostudio</a></p></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>LeleTattoo Studio © 2026</span><span>Recomendamos reservar con anticipación.</span></div></footer>
+<a class="flota" href="https://wa.me/5491155878115" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  // multiplicadores sobre un precio base por cm² (valores de ejemplo)
+  const ZONA = [["Antebrazo",1],["Brazo",1],["Pierna",1],["Espalda",1.05],["Costillas",1.25],["Mano / dedos",1.3],["Cuello",1.25]];
+  const ESTILO = [["Fine line",.9],["Blackwork",1],["Realismo",1.5],["Tradicional",1.1],["Lettering",.85],["Cover-up",1.6]];
+  const COLOR = [["Solo negro",1],["Con color",1.3]];
+  const st = {zona:0, estilo:0, color:0};
+  const src = {zona:ZONA, estilo:ESTILO, color:COLOR};
+  document.querySelectorAll("[data-g]").forEach(g => {
+    const k = g.dataset.g;
+    g.innerHTML = src[k].map((t, i) => `<button type="button" class="op" data-i="${i}">${t[0]}</button>`).join("");
+    g.onclick = e => { const b = e.target.closest(".op"); if (b) { st[k] = +b.dataset.i; pintar(); } };
+  });
+  const cm = document.getElementById("cm"); cm.oninput = pintar;
+  const ars = n => "$" + (Math.round(n / 5000) * 5000).toLocaleString("es-AR");
+  function pintar(){
+    document.querySelectorAll("[data-g]").forEach(g => g.querySelectorAll(".op").forEach(b => b.setAttribute("aria-pressed", st[g.dataset.g] === +b.dataset.i)));
+    const t = +cm.value; document.getElementById("cm-out").textContent = t + " cm";
+    const c = document.getElementById("circ"), px = 20 + t * 4; c.style.width = c.style.height = px + "px";
+    const mult = ZONA[st.zona][1] * ESTILO[st.estilo][1] * COLOR[st.color][1];
+    const base = Math.max(45000, (25000 + t * t * 650) * mult);
+    const sesiones = t <= 12 ? 1 : t <= 20 ? 2 : 3;
+    document.getElementById("p-titulo").textContent = `${ESTILO[st.estilo][0]} · ${ZONA[st.zona][0].toLowerCase()} · ${t} cm`;
+    document.getElementById("p-rango").textContent = ars(base) + " – " + ars(base * 1.25);
+    document.getElementById("p-items").innerHTML = `<li>${sesiones} sesión${sesiones > 1 ? "es" : ""} aprox.</li><li>${COLOR[st.color][0]}</li><li>Seña para reservar el turno</li>${ESTILO[st.estilo][0] === "Cover-up" ? "<li>Primero hacemos una consulta para evaluar el tatuaje</li>" : ""}`;
+    const msg = `Hola LeleTattoo! Quiero cotizar un tatuaje:\n• Estilo: ${ESTILO[st.estilo][0]}\n• Zona: ${ZONA[st.zona][0]}\n• Tamaño: ${t} cm aprox.\n• ${COLOR[st.color][0]}\n• Estimado en la web: ${ars(base)} – ${ars(base * 1.25)}\nTe mando la referencia por acá 👇`;
+    document.getElementById("wa-pedido").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dra. Graciela González · Odontología</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--soft:#eef7f6;--ink:#0f2d3a;--muted:#5a7280;--mint:#2bb39a;--mint2:#d4f1eb;--blue:#2f6fde;--blue2:#e3ecfc;--line:#e1ebee;--warn:#e8553e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.65 'Plus Jakarta Sans',system-ui,sans-serif}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);z-index:20}
+header .w{display:flex;justify-content:space-between;align-items:center;height:74px;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;line-height:1.15;font-size:16px}
+.logo small{display:block;font-weight:500;color:var(--muted);font-size:13px}
+.logo i{width:40px;height:40px;border-radius:12px;background:var(--mint2);display:grid;place-items:center;flex:none}
+nav{display:flex;gap:28px;font-weight:600;font-size:15px}nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--mint)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:12px;background:var(--mint);color:#fff;text-decoration:none;font:700 16px 'Plus Jakarta Sans',sans-serif;border:0;cursor:pointer}
+.btn:hover{background:#229a84}.btn.l{background:var(--soft);color:var(--ink)}.btn.l:hover{background:var(--mint2)}
+.hero{background:linear-gradient(180deg,var(--soft),#fff);padding:70px 0 80px}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 6px;font-weight:600;font-size:14px}
+.badge b{background:var(--mint);color:#fff;border-radius:999px;padding:3px 10px}
+h1{font-size:clamp(40px,5.4vw,68px);line-height:1.06;font-weight:800;letter-spacing:-.03em;margin:20px 0}
+h1 span{color:var(--mint)}
+.hero p{font-size:19px;color:var(--muted);max-width:520px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.tarj{background:#fff;border:1px solid var(--line);border-radius:28px;padding:30px;box-shadow:0 30px 60px -30px rgba(15,45,58,.25)}
+.tarj h3{margin:0 0 4px;font-size:20px}
+.tarj p{margin:0 0 18px;color:var(--muted);font-size:15px}
+.tarj .row{display:flex;gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.tarj .row i{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;flex:none;font-style:normal;font-size:20px}
+.tarj .row b{display:block;font-size:15px}.tarj .row span{font-size:14px;color:var(--muted)}
+section{padding:90px 0}
+.k{font-weight:700;color:var(--mint);font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+h2{font-size:clamp(32px,4vw,48px);line-height:1.12;font-weight:800;letter-spacing:-.02em;margin:10px 0 14px}
+.lead{color:var(--muted);max-width:580px;margin:0 0 44px}
+.esp{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.esp>div{border:1px solid var(--line);border-radius:20px;padding:26px}
+.esp .ic{width:48px;height:48px;border-radius:14px;background:var(--blue2);display:grid;place-items:center;margin-bottom:14px;font-size:24px}
+.esp h3{margin:0 0 6px;font-size:19px}.esp p{margin:0;color:var(--muted);font-size:15px}
+.turno{background:var(--soft)}
+.tg{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:start}
+.panel{background:#fff;border-radius:24px;padding:30px;border:1px solid var(--line)}
+.q{margin-bottom:26px}.q:last-child{margin-bottom:0}.q h3{margin:0 0 12px;font-size:17px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 15px;font:600 15px 'Plus Jakarta Sans',sans-serif;color:var(--ink);cursor:pointer}
+.op:hover{border-color:var(--mint)}.op[aria-pressed=true]{border-color:var(--mint);background:var(--mint2)}
+.boca{max-width:420px}
+.boca svg{width:100%;display:block}
+.diente{cursor:pointer}.diente rect{fill:#fff;stroke:#9fb7c0;stroke-width:2;transition:fill .15s}
+.diente:hover rect{fill:var(--mint2)}.diente[aria-pressed=true] rect{fill:var(--warn);stroke:#b8321f}
+.diente:focus-visible{outline:none}.diente:focus-visible rect{stroke:var(--blue);stroke-width:3}
+.ayuda{font-size:14px;color:var(--muted);margin:6px 0 0}
+input[type=text]{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;font:500 16px 'Plus Jakarta Sans',sans-serif;color:var(--ink)}
+input[type=text]:focus{outline:none;border-color:var(--mint)}
+.res{position:sticky;top:96px;background:var(--ink);color:#fff;border-radius:24px;padding:30px}
+.res h3{margin:0 0 16px;font-size:22px}
+.res dl{margin:0;display:grid;gap:12px}
+.res dl div{display:flex;justify-content:space-between;gap:12px;font-size:15px;border-bottom:1px solid rgba(255,255,255,.12);padding-bottom:10px}
+.res dt{color:#9fb7c0}.res dd{margin:0;text-align:right;font-weight:600}
+.urg{background:var(--warn);border-radius:14px;padding:12px 14px;margin:16px 0 0;font-weight:600;font-size:15px}
+.res .btn{width:100%;margin-top:20px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.dato{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.dato i{font-style:normal;font-size:22px;width:44px;height:44px;border-radius:12px;background:var(--soft);display:grid;place-items:center;flex:none}
+.dato b{display:block}.dato span{color:var(--muted)}.dato a{color:var(--mint);font-weight:700}
+.mapa{border-radius:24px;background:var(--soft);min-height:280px;display:grid;place-items:center;text-align:center;padding:30px;border:1px solid var(--line)}
+.mapa b{font-size:22px;display:block;margin:10px 0}
+footer{border-top:1px solid var(--line);padding:28px 0 96px;color:var(--muted);font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:18px;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+@media (max-width:940px){nav{display:none}.hero .w,.tg,.info{grid-template-columns:1fr}.esp{grid-template-columns:1fr}.res{position:static}section{padding:64px 0}}
+@media (max-width:480px){.w{padding:0 16px}.logo small{display:none}header .btn{padding:11px 14px;font-size:14px}.panel{padding:22px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Consultorio odontologico Dra. Graciela González y equipo. No es el sitio oficial.</div>
+<header><div class="w">
+  <a class="logo" href="#"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2bb39a" stroke-width="2"><path d="M7 3c-3 0-4 3-3.5 6 .4 2.5 1.5 4 2 7 .4 2.5 1 5 2.5 5s1.5-4 2.5-5.5c.6-1 2.4-1 3 0C14.5 17 14.5 21 16 21s2.1-2.5 2.5-5c.5-3 1.6-4.5 2-7C21 6 20 3 17 3c-2 0-3 1-5 1S9 3 7 3Z"/></svg></i><span>Dra. Graciela González<small>Odontología · y equipo</small></span></a>
+  <nav><a href="#especialidades">Especialidades</a><a href="#turno">Turnos</a><a href="#contacto">Contacto</a></nav>
+  <a class="btn" href="#turno">Pedir turno</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="badge"><b>5,0 ★</b> 177 pacientes la recomiendan en Google</span>
+    <h1>Una sonrisa sana, <span>sin miedo</span> al dentista.</h1>
+    <p>Atención cálida y explicada paso a paso. Controles, tratamientos y urgencias en un consultorio de confianza. Pedí tu turno online y te confirmamos por WhatsApp.</p>
+    <div class="cta"><a class="btn" href="#turno">Pedir turno online</a><a class="btn l" href="#turno" data-dolor>Me duele una muela</a></div>
+  </div>
+  <div class="tarj">
+    <h3>Consultorio odontológico</h3><p>Dra. Graciela González y equipo</p>
+    <div class="row"><i style="background:var(--mint2)">🕘</i><div><b>Lunes a viernes</b><span>de 9 a 17 h</span></div></div>
+    <div class="row"><i style="background:var(--blue2)">📍</i><div><b>Bogotá 849</b><span>Ciudad de Buenos Aires</span></div></div>
+    <div class="row"><i style="background:#fde7e2">📞</i><div><b>2378-5080</b><span>también por WhatsApp</span></div></div>
+  </div>
+</div></section>
+
+<section id="especialidades"><div class="w">
+  <span class="k">Especialidades</span>
+  <h2>Todo lo que tu boca necesita</h2>
+  <p class="lead">Un equipo que trabaja en conjunto, para que no tengas que ir de un consultorio a otro.</p>
+  <div class="esp">
+    <div><div class="ic">🦷</div><h3>Odontología general</h3><p>Controles, limpiezas, arreglos y prevención.</p></div>
+    <div><div class="ic">🚨</div><h3>Urgencias</h3><p>Dolor, golpes o piezas rotas: te hacemos lugar en el día.</p></div>
+    <div><div class="ic">😁</div><h3>Ortodoncia</h3><p>Brackets y alineadores para chicos y adultos.</p></div>
+    <div><div class="ic">🔩</div><h3>Implantes</h3><p>Reemplazo de piezas con planificación y seguimiento.</p></div>
+    <div><div class="ic">✨</div><h3>Estética dental</h3><p>Blanqueamiento y carillas.</p></div>
+    <div><div class="ic">👶</div><h3>Odontopediatría</h3><p>Primeras consultas para que los chicos se sientan cómodos.</p></div>
+  </div>
+</div></section>
+
+<section class="turno" id="turno"><div class="w">
+  <span class="k">Turnos online</span>
+  <h2>Pedí tu turno en un minuto</h2>
+  <p class="lead">Contanos qué necesitás y cuándo podés venir. Te respondemos por WhatsApp con el turno.</p>
+  <div class="tg">
+    <div class="panel">
+      <div class="q"><h3>¿Por qué venís?</h3><div class="ops" data-g="mot"></div></div>
+      <div class="q" id="q-boca"><h3>Tocá el diente que te molesta</h3>
+        <div class="boca"><svg viewBox="0 0 400 230" id="boca" role="group" aria-label="Dientes"></svg></div>
+        <p class="ayuda">Como si te miraras al espejo. Podés marcar más de uno.</p></div>
+      <div class="q"><h3>¿Qué días podés?</h3><div class="ops" data-g="dias"></div></div>
+      <div class="q"><h3>¿En qué horario?</h3><div class="ops" data-g="franja"></div></div>
+      <div class="q"><h3>Obra social o prepaga</h3><input type="text" id="os" maxlength="40" placeholder="Ej: particular, o el nombre de tu prepaga"></div>
+    </div>
+    <aside class="res" aria-live="polite">
+      <h3>Tu pedido de turno</h3>
+      <dl><div><dt>Motivo</dt><dd id="r-mot"></dd></div><div><dt>Días</dt><dd id="r-dias"></dd></div><div><dt>Horario</dt><dd id="r-franja"></dd></div><div><dt>Cobertura</dt><dd id="r-os"></dd></div></dl>
+      <div class="urg" id="r-urg">🚨 Si te duele mucho o tenés la cara hinchada, avisanos: te hacemos lugar hoy.</div>
+      <a class="btn" id="wa-pedido" href="https://wa.me/5491123785080" target="_blank" rel="noopener">Pedir turno por WhatsApp</a>
+    </aside>
+  </div>
+</div></section>
+
+<section id="contacto"><div class="w">
+  <span class="k">Contacto</span>
+  <h2>Dónde atendemos</h2>
+  <div class="info">
+    <div>
+      <div class="dato"><i>📍</i><div><b>Bogotá 849</b><span>Ciudad de Buenos Aires</span><br><a href="https://www.google.com/maps/search/?api=1&amp;query=Consultorio%20odontologico%20Dra.%20Graciela%20Gonz%C3%A1lez%20y%20equipo%20Bogot%C3%A1%20849%2C%20C1405%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></div></div>
+      <div class="dato"><i>🕘</i><div><b>Lunes a viernes</b><span>de 9 a 17 h</span></div></div>
+      <div class="dato"><i>📞</i><div><b>2378-5080</b><span>Llamanos o escribinos por WhatsApp</span></div></div>
+    </div>
+    <div class="mapa"><div><span style="font-size:40px">🗺️</span><b>Bogotá 849</b><a class="btn l" href="https://www.google.com/maps/search/?api=1&amp;query=Consultorio%20odontologico%20Dra.%20Graciela%20Gonz%C3%A1lez%20y%20equipo%20Bogot%C3%A1%20849%2C%20C1405%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Abrir en Google Maps</a></div></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Consultorio odontológico Dra. Graciela González y equipo © 2026</span><span>Bogotá 849 · CABA</span></div></footer>
+<a class="flota" href="https://wa.me/5491123785080" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const MOT = ["Control y limpieza","Me duele","Arreglo / caries","Ortodoncia","Implantes","Blanqueamiento","Consulta para mi hijo/a"];
+  const DIAS = ["Lun","Mar","Mié","Jue","Vie"];
+  const FRANJA = ["9 a 13 h","13 a 17 h","Cualquiera"];
+  const st = {mot:0, dias:new Set([0,2,4]), franja:2, dientes:new Set()};
+  const txt = {mot:MOT, dias:DIAS, franja:FRANJA};
+  document.querySelectorAll("[data-g]").forEach(g => {
+    const k = g.dataset.g;
+    g.innerHTML = txt[k].map((t, i) => `<button type="button" class="op" data-i="${i}">${t}</button>`).join("");
+    g.onclick = e => { const b = e.target.closest(".op"); if (!b) return; const i = +b.dataset.i;
+      if (k === "dias") { st.dias.has(i) && st.dias.size > 1 ? st.dias.delete(i) : st.dias.add(i); } else st[k] = i; pintar(); };
+  });
+  // boca vista de frente: 8 dientes arriba y 8 abajo; a la izquierda de la imagen está el lado derecho del paciente
+  const TIPO = ["muela","muela","colmillo","diente de adelante","diente de adelante","colmillo","muela","muela"];
+  let svg = "";
+  [0, 1].forEach(fila => TIPO.forEach((t, i) => {
+    // reparto parejo a lo ancho (sin superposición) y curva solo en la altura, como una sonrisa
+    const cx = 32 + i * 48, curva = ((i - 3.5) / 3.5) ** 2 * 40;
+    const w = t === "muela" ? 40 : t === "colmillo" ? 34 : 32, h = t === "muela" ? 40 : 46;
+    const id = fila * 8 + i, x = cx - w / 2, y = fila ? 130 + curva : 100 - curva - h;
+    svg += `<g class="diente" data-d="${id}" tabindex="0" role="button" aria-pressed="false" aria-label="${t} ${fila ? "de abajo" : "de arriba"} ${i < 4 ? "derecha" : "izquierda"}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${fila ? 10 : 12}"/></g>`;
+  }));
+  svg += `<text x="200" y="120" text-anchor="middle" font-size="12" fill="#5a7280">derecha ← → izquierda</text>`;
+  const boca = document.getElementById("boca"); boca.innerHTML = svg;
+  const toggle = g => { const d = +g.dataset.d; st.dientes.has(d) ? st.dientes.delete(d) : st.dientes.add(d); pintar(); };
+  boca.onclick = e => { const g = e.target.closest(".diente"); if (g) toggle(g); };
+  boca.onkeydown = e => { const g = e.target.closest(".diente"); if (g && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); toggle(g); } };
+  document.getElementById("os").oninput = pintar;
+  document.querySelector("[data-dolor]").addEventListener("click", () => { st.mot = 1; pintar(); });
+  const nombre = d => { const i = d % 8; return `${TIPO[i]} ${d < 8 ? "de arriba" : "de abajo"} a la ${i < 4 ? "derecha" : "izquierda"}`; };
+  function pintar(){
+    document.querySelectorAll("[data-g]").forEach(g => g.querySelectorAll(".op").forEach(b => {
+      const k = g.dataset.g, i = +b.dataset.i; b.setAttribute("aria-pressed", k === "dias" ? st.dias.has(i) : st[k] === i); }));
+    const conDiente = st.mot === 1 || st.mot === 2;
+    document.getElementById("q-boca").hidden = !conDiente;
+    boca.querySelectorAll(".diente").forEach(g => g.setAttribute("aria-pressed", st.dientes.has(+g.dataset.d)));
+    const dientes = conDiente ? [...st.dientes].sort((a, b) => a - b).map(nombre) : [];
+    const dias = [...st.dias].sort().map(i => DIAS[i]).join(", "), os = document.getElementById("os").value.trim() || "A confirmar";
+    document.getElementById("r-mot").textContent = MOT[st.mot] + (dientes.length ? ` (${dientes.length} ${dientes.length > 1 ? "piezas" : "pieza"})` : "");
+    document.getElementById("r-dias").textContent = dias;
+    document.getElementById("r-franja").textContent = FRANJA[st.franja];
+    document.getElementById("r-os").textContent = os;
+    document.getElementById("r-urg").hidden = st.mot !== 1;
+    const msg = [`Hola! Quiero pedir un turno con la Dra. González${st.mot === 1 ? " (tengo dolor)" : ""}:`, `• Motivo: ${MOT[st.mot]}`,
+      dientes.length ? `• Me molesta: ${dientes.join("; ")}` : "", `• Días: ${dias}`, `• Horario: ${FRANJA[st.franja]}`, `• Cobertura: ${os}`].filter(Boolean).join("\n");
+    document.getElementById("wa-pedido").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

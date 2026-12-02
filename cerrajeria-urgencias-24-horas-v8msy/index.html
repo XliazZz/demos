@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cerrajería Urgencias 24 horas · Buenos Aires</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e1726;--bg2:#15213a;--ink:#eef2f8;--muted:#9aa8c0;--or:#ff6a13;--or2:#ffd0b3;--line:#24324f;--ok:#2fd27a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 'Space Grotesk',system-ui,sans-serif}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+.mono{font-family:'JetBrains Mono',monospace}
+.barra{background:var(--or);color:#160a02;font:700 14px 'JetBrains Mono',monospace;text-align:center;padding:9px 12px}
+.barra a{color:inherit}
+header .w{display:flex;align-items:center;justify-content:space-between;height:70px;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;text-decoration:none;color:var(--ink);line-height:1.1}
+.logo small{display:block;color:var(--or);font:700 11px 'JetBrains Mono',monospace;letter-spacing:.1em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;border-radius:10px;background:var(--or);color:#160a02;font:700 17px 'Space Grotesk',sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{filter:brightness(1.1)}.btn.g{background:#25d366;color:#04250f}.btn.o{background:none;border:2px solid var(--line);color:var(--ink)}
+.estado{display:inline-flex;align-items:center;gap:8px;font:700 13px 'JetBrains Mono',monospace;color:var(--ok);background:rgba(47,210,122,.1);border:1px solid rgba(47,210,122,.35);padding:6px 12px;border-radius:999px}
+.estado i{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(47,210,122,.6);animation:pulso 1.6s infinite}
+@keyframes pulso{to{box-shadow:0 0 0 10px rgba(47,210,122,0)}}@media (prefers-reduced-motion:reduce){.estado i{animation:none}}
+.hero{padding:50px 0 70px}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+h1{font-size:clamp(46px,6.6vw,86px);line-height:.98;margin:20px 0;letter-spacing:-.03em;font-weight:700}
+h1 em{font-style:normal;color:var(--or)}
+.hero p{color:var(--muted);font-size:19px;max-width:520px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.reloj{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:32px;position:relative;overflow:hidden}
+.reloj .hora{font:700 clamp(64px,9vw,108px)/1 'JetBrains Mono',monospace;letter-spacing:-.04em}
+.reloj .hora span{color:var(--or);animation:titila 1s steps(1) infinite}@keyframes titila{50%{opacity:0}}
+.reloj p{color:var(--muted);margin:10px 0 0;font-size:16px}
+.reloj svg{position:absolute;right:-30px;bottom:-40px;opacity:.12;width:220px}
+.reloj .stars{margin-top:22px;padding-top:18px;border-top:1px dashed var(--line);display:flex;gap:22px;flex-wrap:wrap}
+.reloj .stars b{font-size:28px;display:block;line-height:1}.reloj .stars span{font-size:13px;color:var(--muted)}
+section{padding:84px 0}
+.kick{font:700 13px 'JetBrains Mono',monospace;color:var(--or);letter-spacing:.14em;text-transform:uppercase}
+h2{font-size:clamp(34px,4.4vw,56px);line-height:1.05;letter-spacing:-.02em;margin:10px 0 36px}
+.serv{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.serv div{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:26px}
+.serv .n{font:700 13px 'JetBrains Mono',monospace;color:var(--or)}
+.serv h3{margin:8px 0 6px;font-size:21px}.serv p{margin:0;color:var(--muted);font-size:15px}
+.pedido{background:var(--ink);color:var(--bg)}
+.pedido .kick{color:#c94a00}
+.pgrid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:start}
+.q{margin-bottom:26px}.q h3{margin:0 0 12px;font-size:18px}
+.ops{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.op{display:flex;gap:12px;align-items:center;text-align:left;border:2px solid #d5dbe6;background:#fff;border-radius:12px;padding:14px;font:600 16px 'Space Grotesk',sans-serif;color:var(--bg);cursor:pointer}
+.op span{font-size:24px}.op:hover{border-color:var(--or)}.op[aria-pressed=true]{border-color:var(--or);background:#fff1e8;box-shadow:inset 0 0 0 1px var(--or)}
+.ops.lug{grid-template-columns:repeat(4,1fr)}.ops.lug .op{justify-content:center;flex-direction:column;gap:4px;padding:12px 6px;font-size:14px}
+.dir{display:flex;gap:10px;flex-wrap:wrap}
+.dir input{flex:1;min-width:200px;border:2px solid #d5dbe6;border-radius:12px;padding:14px;font:500 16px 'Space Grotesk',sans-serif;color:var(--bg)}
+.dir input:focus{outline:none;border-color:var(--or)}
+.dir button{border:2px solid var(--bg);background:#fff;border-radius:12px;padding:0 16px;font:600 15px 'Space Grotesk',sans-serif;cursor:pointer;color:var(--bg)}
+#geo-txt{font-size:14px;color:#4b5a74;margin:8px 0 0;min-height:1.4em}
+.res{position:sticky;top:20px;background:var(--bg);color:var(--ink);border-radius:20px;padding:28px}
+.res h3{margin:0 0 4px;font-size:22px}
+.res pre{white-space:pre-wrap;font:500 14px/1.6 'JetBrains Mono',monospace;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:16px;color:var(--or2);margin:16px 0}
+.res .btn{width:100%;margin-top:10px}
+.zonas{display:flex;flex-wrap:wrap;gap:10px}
+.zonas span{border:1px solid var(--line);border-radius:999px;padding:8px 16px;color:var(--muted);font-size:15px}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.info div{border-top:2px solid var(--or);padding-top:16px}
+.info h3{margin:0 0 6px;font:700 13px 'JetBrains Mono',monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.info p{margin:0;font-size:18px;font-weight:500}.info a{color:var(--or)}
+footer{padding:30px 0 100px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.flota{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:8px;padding:10px;background:rgba(14,23,38,.95);border-top:1px solid var(--line)}
+.flota .btn{flex:1;padding:13px 10px;font-size:16px}
+@media (max-width:900px){.hero .w,.pgrid{grid-template-columns:1fr}.serv,.info{grid-template-columns:1fr}.res{position:static}section{padding:60px 0}
+  .flota{display:flex}header .btn{display:none}}
+@media (max-width:520px){.w{padding:0 16px}.ops{grid-template-columns:1fr}.ops.lug{grid-template-columns:repeat(2,1fr)}.barra{font-size:12px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Cerrajeria Urgencias 24 horas. No es el sitio oficial.</div>
+<div class="barra">ABIERTO LAS 24 H · TODOS LOS DÍAS · <a href="tel:01123091937">LLAMÁ AL 011 2309-1937</a></div>
+<header><div class="w">
+  <a class="logo" href="#"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#ff6a13" stroke-width="2"><circle cx="8" cy="8" r="5"/><path d="m11.5 11.5 9 9M17 17l2.5-2.5M14.5 14.5l2-2"/></svg><span>Cerrajería Urgencias<small>24 HORAS</small></span></a>
+  <a class="btn" href="tel:01123091937">📞 Llamar ahora</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="estado" id="estado"><i></i>Atendiendo ahora</span>
+    <h1>¿Te quedaste <em>afuera?</em><br>Te abrimos.</h1>
+    <p>Aperturas de puertas y autos, cambio de cerraduras y combinaciones, a cualquier hora. Contanos qué pasó y dónde estás, y te respondemos al instante.</p>
+    <div class="cta"><a class="btn" href="#pedido">Pedir cerrajero</a><a class="btn o" href="tel:01123091937">011 2309-1937</a></div>
+  </div>
+  <div class="reloj">
+    <div class="hora mono" id="hora">00<span>:</span>00</div>
+    <p id="hora-txt">Ahora mismo estamos atendiendo.</p>
+    <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><circle cx="8" cy="8" r="5"/><path d="m11.5 11.5 9 9M17 17l2.5-2.5M14.5 14.5l2-2"/></svg>
+    <div class="stars"><div><b>4,9 ★</b><span>en Google</span></div><div><b>+320</b><span>reseñas</span></div><div><b>24/7</b><span>feriados incluidos</span></div></div>
+  </div>
+</div></section>
+
+<section style="padding-top:10px"><div class="w">
+  <span class="kick">// Servicios</span>
+  <h2>Lo resolvemos en el momento</h2>
+  <div class="serv">
+    <div><span class="n">01</span><h3>Apertura de puertas</h3><p>Casas, departamentos y locales, sin romper la cerradura cuando se puede.</p></div>
+    <div><span class="n">02</span><h3>Apertura de autos</h3><p>Llaves adentro o perdidas, en la calle o en la cochera.</p></div>
+    <div><span class="n">03</span><h3>Cambio de cerraduras</h3><p>Después de un robo, una mudanza o si perdiste las llaves.</p></div>
+    <div><span class="n">04</span><h3>Cambio de combinación</h3><p>Dejamos la cerradura que tenés con llaves nuevas.</p></div>
+    <div><span class="n">05</span><h3>Cerraduras de seguridad</h3><p>Doble paleta, multipunto y blindex.</p></div>
+    <div><span class="n">06</span><h3>Cajas fuertes</h3><p>Apertura y cambio de combinación.</p></div>
+  </div>
+</div></section>
+
+<section class="pedido" id="pedido"><div class="w">
+  <span class="kick">// Pedí un cerrajero</span>
+  <h2>3 toques y estamos en camino</h2>
+  <div class="pgrid">
+    <div>
+      <div class="q"><h3>1. ¿Qué pasó?</h3><div class="ops" data-g="prob"></div></div>
+      <div class="q"><h3>2. ¿Dónde?</h3><div class="ops lug" data-g="lug"></div></div>
+      <div class="q"><h3>3. Dirección</h3>
+        <div class="dir"><input id="dir" type="text" placeholder="Calle, número y barrio" aria-label="Dirección"><button type="button" id="geo">📍 Usar mi ubicación</button></div>
+        <p id="geo-txt"></p></div>
+    </div>
+    <aside class="res" aria-live="polite">
+      <h3>Tu pedido</h3>
+      <pre id="preview"></pre>
+      <a class="btn g" id="wa-pedido" href="https://wa.me/5491123091937" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+      <a class="btn o" href="tel:01123091937">o llamá: 011 2309-1937</a>
+    </aside>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <span class="kick">// Cobertura</span>
+  <h2>Vamos a donde estés en CABA</h2>
+  <div class="zonas"><span>Boedo</span><span>Almagro</span><span>Caballito</span><span>San Cristóbal</span><span>Parque Patricios</span><span>Balvanera</span><span>Palermo</span><span>Villa Crespo</span><span>y más</span></div>
+  <div class="info">
+    <div><h3>Base</h3><p>Av. San Juan 4377, Boedo</p><p style="font-size:15px;margin-top:6px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Cerrajeria%20Urgencias%2024%20horas%20Av.%20San%20Juan%204377%20PB%201%2C%20C1233%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Ver en el mapa →</a></p></div>
+    <div><h3>Horario</h3><p>Las 24 horas, todos los días</p></div>
+    <div><h3>Teléfono / WhatsApp</h3><p>011 2309-1937</p></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Cerrajería Urgencias 24 horas © 2026</span><span>Av. San Juan 4377 · Boedo</span></div></footer>
+<div class="flota"><a class="btn" href="tel:01123091937">📞 Llamar</a><a class="btn g" href="https://wa.me/5491123091937" target="_blank" rel="noopener">WhatsApp</a></div>
+<script>
+(function(){
+  const WA = document.querySelector('.flota .g').href;
+  const PROB = [["🚪","Me quedé afuera"],["🔑","Perdí las llaves"],["🔧","La cerradura no anda"],["🔁","Quiero cambiar la cerradura"],["🚗","Llaves adentro del auto"],["🔐","Caja fuerte"]];
+  const LUG = [["🏠","Casa"],["🏢","Depto"],["🏪","Local"],["🚗","Auto"]];
+  const st = {prob:0, lug:1, geo:""};
+  const src = {prob:PROB, lug:LUG};
+  document.querySelectorAll("[data-g]").forEach(g => {
+    const k = g.dataset.g;
+    g.innerHTML = src[k].map((t, i) => `<button type="button" class="op" data-i="${i}"><span>${t[0]}</span>${t[1]}</button>`).join("");
+    g.onclick = e => { const b = e.target.closest(".op"); if (b) { st[k] = +b.dataset.i; pintar(); } };
+  });
+  document.getElementById("dir").oninput = pintar;
+  document.getElementById("geo").onclick = () => {
+    const t = document.getElementById("geo-txt");
+    if (!navigator.geolocation) { t.textContent = "Tu navegador no comparte la ubicación: escribí la dirección."; return; }
+    t.textContent = "Buscando tu ubicación…";
+    navigator.geolocation.getCurrentPosition(p => {
+      st.geo = `https://maps.google.com/?q=${p.coords.latitude.toFixed(5)},${p.coords.longitude.toFixed(5)}`;
+      t.textContent = "✓ Ubicación agregada al mensaje."; pintar();
+    }, () => { t.textContent = "No pudimos obtener la ubicación: escribí la dirección."; }, {timeout: 10000});
+  };
+  function pintar(){
+    document.querySelectorAll("[data-g]").forEach(g => g.querySelectorAll(".op").forEach(b => b.setAttribute("aria-pressed", st[g.dataset.g] === +b.dataset.i)));
+    const dir = document.getElementById("dir").value.trim();
+    const msg = [`Hola! Necesito un cerrajero.`, `• ${PROB[st.prob][1]}`, `• Lugar: ${LUG[st.lug][1]}`,
+      `• Dirección: ${dir || "(te la paso)"}`, st.geo ? `• Ubicación: ${st.geo}` : ""].filter(Boolean).join("\n");
+    document.getElementById("preview").textContent = msg;
+    document.getElementById("wa-pedido").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  function reloj(){
+    const ahora = new Date(new Date().toLocaleString("en-US", {timeZone: "America/Argentina/Buenos_Aires"}));
+    const h = String(ahora.getHours()).padStart(2, "0"), m = String(ahora.getMinutes()).padStart(2, "0");
+    document.getElementById("hora").innerHTML = `${h}<span>:</span>${m}`;
+    const noche = ahora.getHours() < 7 || ahora.getHours() >= 22;
+    document.getElementById("hora-txt").textContent = noche ? "Sí, aunque sea de noche: estamos atendiendo." : "Ahora mismo estamos atendiendo.";
+  }
+  reloj(); setInterval(reloj, 20000); pintar();
+})();
+</script>
+</body>
+</html>

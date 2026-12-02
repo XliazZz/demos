@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imagen Veterinaria · Caballito</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2fbf9;--ink:#163a36;--muted:#557370;--teal:#0f9d8a;--teal2:#c9efe8;--coral:#ff7b5c;--coral2:#ffe3db;--sun:#ffc94d;--white:#fff;--line:#d6ece8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Nunito,system-ui,sans-serif}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:20;background:rgba(242,251,249,.92);backdrop-filter:blur(8px)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:72px;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:21px;text-decoration:none;color:var(--ink)}
+.logo i{width:38px;height:38px;border-radius:12px;background:var(--teal);display:grid;place-items:center}
+nav{display:flex;gap:28px;font-weight:700;font-size:15px}nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--teal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:16px;background:var(--teal);color:#fff;font:800 16px Nunito,sans-serif;text-decoration:none;border:0;cursor:pointer;box-shadow:0 6px 0 #0b7567}
+.btn:hover{transform:translateY(1px);box-shadow:0 5px 0 #0b7567}.btn.c{background:var(--coral);box-shadow:0 6px 0 #d95a3d}.btn.b{background:var(--white);color:var(--ink);box-shadow:0 6px 0 var(--line)}
+.hero{padding:40px 0 80px}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.pill{display:inline-flex;gap:8px;align-items:center;background:var(--white);border-radius:999px;padding:7px 14px;font-weight:800;font-size:14px;box-shadow:0 2px 0 var(--line)}
+.pill b{color:#e0a100}
+h1{font-size:clamp(44px,6vw,76px);line-height:1.02;font-weight:900;margin:18px 0;letter-spacing:-.02em}
+h1 span{color:var(--teal)}
+.hero p{font-size:19px;color:var(--muted);margin:0 0 30px;max-width:500px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.ilus{position:relative;aspect-ratio:1;max-width:520px;width:100%;justify-self:center}
+.ilus .blob{position:absolute;inset:4%;background:var(--teal2);border-radius:46% 54% 42% 58%/52% 40% 60% 48%}
+.ilus svg{position:absolute;inset:0;width:100%;height:100%}
+.flot{position:absolute;background:var(--white);border-radius:18px;padding:12px 16px;font-weight:800;font-size:14px;box-shadow:0 10px 30px -10px rgba(22,58,54,.3)}
+.flot small{display:block;font-weight:600;color:var(--muted)}
+section{padding:90px 0}
+h2{font-size:clamp(36px,4.5vw,54px);font-weight:900;line-height:1.08;margin:8px 0 14px;letter-spacing:-.02em}
+.kick{font-weight:900;color:var(--coral);text-transform:uppercase;letter-spacing:.12em;font-size:14px}
+.lead{color:var(--muted);max-width:600px;margin:0 0 44px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:var(--white);border-radius:24px;padding:28px 24px;box-shadow:0 4px 0 var(--line)}
+.card .ic{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-size:28px;margin-bottom:14px}
+.card h3{margin:0 0 6px;font-size:20px;font-weight:900}.card p{margin:0;color:var(--muted);font-size:15px}
+.triage{background:var(--white);border-radius:40px;margin:0 12px}
+.tg{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:start}
+.q{margin-bottom:28px}.q h3{font-size:19px;font-weight:900;margin:0 0 12px}
+.ops{display:flex;flex-wrap:wrap;gap:10px}
+.op{border:2px solid var(--line);background:var(--bg);border-radius:14px;padding:10px 16px;font:700 16px Nunito,sans-serif;color:var(--ink);cursor:pointer}
+.op:hover{border-color:var(--teal)}.op[aria-pressed=true]{border-color:var(--teal);background:var(--teal);color:#fff}
+.op.sint[aria-pressed=true]{background:var(--coral);border-color:var(--coral)}
+input[type=text]{width:100%;max-width:320px;border:2px solid var(--line);border-radius:14px;padding:12px 14px;font:700 16px Nunito,sans-serif;color:var(--ink);background:var(--bg)}
+input[type=text]:focus{outline:none;border-color:var(--teal)}
+.ficha{position:sticky;top:96px;background:var(--bg);border-radius:28px;padding:28px;border:2px dashed var(--teal)}
+.ficha h3{margin:0;font-size:26px;font-weight:900}
+.ficha ul{list-style:none;padding:0;margin:16px 0;display:grid;gap:8px}
+.ficha li{display:flex;justify-content:space-between;gap:12px;font-size:15px}.ficha li span{color:var(--muted)}.ficha li b{text-align:right}
+.alerta{border-radius:18px;padding:14px 16px;font-weight:800;font-size:15px;margin:14px 0}
+.alerta.ok{background:var(--teal2)}.alerta.med{background:#fff1c9}.alerta.urg{background:var(--coral);color:#fff}
+.alerta a{color:inherit}
+.ficha .btn{width:100%;margin-top:6px}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.info div{background:var(--white);border-radius:24px;padding:26px;box-shadow:0 4px 0 var(--line)}
+.info h3{margin:0 0 6px;font-size:14px;text-transform:uppercase;letter-spacing:.1em;color:var(--teal);font-weight:900}
+.info p{margin:0;font-weight:700}.info a{color:var(--teal)}
+footer{padding:30px 0 96px;color:var(--muted);font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:20px;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.tg{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.info{grid-template-columns:1fr}.ficha{position:static}section{padding:64px 0}.triage{margin:0;border-radius:28px}}
+@media (max-width:520px){.w{padding:0 16px}.cards{grid-template-columns:1fr}header .btn{padding:10px 14px;font-size:14px}.flot{font-size:12px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Imagen Veterinaria. No es el sitio oficial.</div>
+<header><div class="w">
+  <a class="logo" href="#"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><circle cx="5" cy="9" r="2.3"/><circle cx="9.5" cy="5" r="2.3"/><circle cx="14.5" cy="5" r="2.3"/><circle cx="19" cy="9" r="2.3"/><path d="M12 10c-3.5 0-7 5-7 8 0 2 1.5 3 3.5 3 1.5 0 2.3-.8 3.5-.8s2 .8 3.5.8c2 0 3.5-1 3.5-3 0-3-3.5-8-7-8Z"/></svg></i>Imagen Veterinaria</a>
+  <nav><a href="#servicios">Servicios</a><a href="#consulta">Pedir turno</a><a href="#visitanos">Dónde estamos</a></nav>
+  <a class="btn" href="#consulta">Pedir turno</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="pill"><b>★ 4,6</b> · casi 700 reseñas en Google</span>
+    <h1>Cuidamos a tu mascota <span>como a la nuestra.</span></h1>
+    <p>Clínica, vacunas, cirugía y diagnóstico por imagen en Caballito. Contanos qué le pasa y te respondemos por WhatsApp con el turno.</p>
+    <div class="cta"><a class="btn c" href="#consulta">¿Qué le pasa a tu mascota?</a><a class="btn b" href="https://wa.me/5491157000363" target="_blank" rel="noopener">WhatsApp</a></div>
+  </div>
+  <div class="ilus" aria-hidden="true">
+    <div class="blob"></div>
+    <svg viewBox="0 0 400 400">
+      <ellipse cx="205" cy="345" rx="130" ry="14" fill="#0f9d8a" opacity=".15"/>
+      <path d="M120 330c-10-60 10-120 60-140 30-12 70-10 95 10 35 28 40 90 25 130Z" fill="#f2b36b"/>
+      <path d="M180 200c-40-6-70-40-62-82 6-34 40-56 80-52 46 4 72 40 64 80-6 34-40 60-82 54Z" fill="#f6c587"/>
+      <path d="M132 110c-24-14-34-48-20-60 12-10 40 10 48 34Z" fill="#c8833f"/><path d="M262 104c22-16 30-50 16-61-12-9-40 12-46 36Z" fill="#c8833f"/>
+      <circle cx="170" cy="130" r="9" fill="#163a36"/><circle cx="228" cy="130" r="9" fill="#163a36"/><circle cx="173" cy="127" r="3" fill="#fff"/><circle cx="231" cy="127" r="3" fill="#fff"/>
+      <ellipse cx="199" cy="160" rx="16" ry="11" fill="#163a36"/><path d="M199 171v12m-14 4c8 8 20 8 28 0" stroke="#163a36" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M150 214c30 16 70 16 100 0" stroke="#ff7b5c" stroke-width="14" fill="none" stroke-linecap="round"/><circle cx="200" cy="236" r="13" fill="#ffc94d"/>
+      <path d="M298 300c30-6 44-40 30-56" stroke="#f2b36b" stroke-width="22" fill="none" stroke-linecap="round"/>
+    </svg>
+    <div class="flot" style="left:0;top:16%">💉 Vacunas al día<small>Te avisamos cuándo toca</small></div>
+    <div class="flot" style="right:0;bottom:18%">🩻 Eco y rayos<small>En la misma clínica</small></div>
+  </div>
+</div></section>
+
+<section id="servicios" style="padding-top:20px"><div class="w">
+  <span class="kick">Servicios</span>
+  <h2>Todo en un mismo lugar</h2>
+  <p class="lead">Desde el primer control del cachorro hasta los estudios que necesita un abuelo.</p>
+  <div class="cards">
+    <div class="card"><div class="ic" style="background:var(--teal2)">🩺</div><h3>Clínica general</h3><p>Controles, chequeos y seguimiento de tratamientos.</p></div>
+    <div class="card"><div class="ic" style="background:#fff1c9">💉</div><h3>Vacunación</h3><p>Plan de vacunas para perros y gatos, con libreta.</p></div>
+    <div class="card"><div class="ic" style="background:var(--coral2)">🩻</div><h3>Diagnóstico por imagen</h3><p>Ecografías y radiografías sin derivarte a otro lado.</p></div>
+    <div class="card"><div class="ic" style="background:#e5e3ff">✂️</div><h3>Cirugía y castración</h3><p>Quirófano propio y control posoperatorio.</p></div>
+  </div>
+</div></section>
+
+<section class="triage" id="consulta"><div class="w">
+  <span class="kick">Consulta online</span>
+  <h2>¿Qué le pasa a tu mascota?</h2>
+  <p class="lead">Respondé estas preguntas y nos llega todo por WhatsApp. Si es algo urgente, te lo decimos al toque.</p>
+  <div class="tg">
+    <div>
+      <div class="q"><h3>¿Cómo se llama?</h3><input type="text" id="nombre" placeholder="Ej: Lola" maxlength="30" aria-label="Nombre de tu mascota"></div>
+      <div class="q"><h3>Es un…</h3><div class="ops" data-g="esp"></div></div>
+      <div class="q"><h3>¿Para qué es la consulta?</h3><div class="ops" data-g="mot"></div></div>
+      <div class="q" id="q-sint"><h3>¿Qué notás? <small style="font-weight:600;color:var(--muted)">(podés marcar varios)</small></h3><div class="ops" data-g="sint"></div></div>
+      <div class="q"><h3>¿Cuándo podés venir?</h3><div class="ops" data-g="cuando"></div></div>
+    </div>
+    <aside class="ficha" aria-live="polite">
+      <h3 id="f-titulo">Ficha de consulta</h3>
+      <ul><li><span>Especie</span><b id="f-esp"></b></li><li><span>Motivo</span><b id="f-mot"></b></li><li><span>Cuándo</span><b id="f-cuando"></b></li></ul>
+      <div class="alerta ok" id="f-alerta"></div>
+      <a class="btn" id="wa-pedido" href="https://wa.me/5491157000363" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+    </aside>
+  </div>
+</div></section>
+
+<section id="visitanos"><div class="w">
+  <span class="kick">Visitanos</span>
+  <h2>Estamos en Caballito</h2>
+  <div class="info">
+    <div><h3>Dirección</h3><p>Pujol 515, Caballito</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Imagen%20Veterinaria%20515-B%2C%20Pujol%2C%20C1405%20ALA%2C%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horario</h3><p>Lunes a viernes 9 a 19 h<br>Sábados 9 a 16 h</p></div>
+    <div><h3>Teléfono</h3><p>011 5700-0363</p></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Imagen Veterinaria © 2026</span><span>Pujol 515 · Caballito</span></div></footer>
+<a class="flota" href="https://wa.me/5491157000363" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const ESP = ["🐶 Perro","🐱 Gato","🐰 Otro"];
+  const MOT = ["Control / chequeo","Vacunas","Castración","Ecografía o rayos","Está enfermo"];
+  // nivel: 2 = urgente (llamar ya), 1 = pronto
+  const SINT = [["No come",1],["Vómitos o diarrea",1],["Cojea",1],["Se rasca mucho",0],["Está decaído",1],["Le cuesta respirar",2],["Se intoxicó",2],["Tuvo un accidente",2]];
+  const CUANDO = ["Hoy","Mañana","Esta semana","Sábado"];
+  const st = {esp:0, mot:0, sint:new Set(), cuando:2};
+  const txt = {esp:ESP, mot:MOT, sint:SINT.map(s => s[0]), cuando:CUANDO};
+  document.querySelectorAll("[data-g]").forEach(g => {
+    const k = g.dataset.g;
+    g.innerHTML = txt[k].map((t, i) => `<button type="button" class="op${k === "sint" ? " sint" : ""}" data-i="${i}">${t}</button>`).join("");
+    g.onclick = e => { const b = e.target.closest(".op"); if (!b) return; const i = +b.dataset.i;
+      if (k === "sint") st.sint.has(i) ? st.sint.delete(i) : st.sint.add(i); else st[k] = i; pintar(); };
+  });
+  document.getElementById("nombre").oninput = pintar;
+  const sinIcono = s => s.replace(/^\S+\s/, "");
+  function pintar(){
+    const enfermo = st.mot === 4;
+    document.getElementById("q-sint").hidden = !enfermo;
+    document.querySelectorAll("[data-g]").forEach(g => g.querySelectorAll(".op").forEach(b => {
+      const k = g.dataset.g, i = +b.dataset.i; b.setAttribute("aria-pressed", k === "sint" ? st.sint.has(i) : st[k] === i); }));
+    const nombre = document.getElementById("nombre").value.trim();
+    const sints = enfermo ? [...st.sint].sort().map(i => SINT[i]) : [];
+    const nivel = Math.max(-1, ...sints.map(s => s[1]));
+    document.getElementById("f-titulo").textContent = nombre ? "Ficha de " + nombre : "Ficha de consulta";
+    document.getElementById("f-esp").textContent = sinIcono(ESP[st.esp]);
+    document.getElementById("f-mot").textContent = enfermo && sints.length ? sints.map(s => s[0]).join(", ") : MOT[st.mot];
+    document.getElementById("f-cuando").textContent = nivel === 2 ? "¡Ahora!" : CUANDO[st.cuando];
+    const al = document.getElementById("f-alerta");
+    al.className = "alerta " + (nivel === 2 ? "urg" : nivel === 1 ? "med" : "ok");
+    al.innerHTML = nivel === 2 ? '🚨 Esto puede ser una urgencia. <a href="tel:01157000363">Llamanos ya al 011 5700-0363</a> y vení a la clínica.'
+      : nivel === 1 ? "⏱️ Conviene que lo veamos pronto. Te damos el primer turno disponible."
+      : "✅ Te respondemos por WhatsApp con el turno.";
+    const msg = [`Hola Imagen Veterinaria! Quiero un turno${nivel === 2 ? " URGENTE" : ""}:`,
+      `• ${nombre ? nombre + ", " : ""}${sinIcono(ESP[st.esp]).toLowerCase()}`,
+      `• Motivo: ${MOT[st.mot]}${sints.length ? " (" + sints.map(s => s[0].toLowerCase()).join(", ") + ")" : ""}`,
+      `• Cuándo: ${nivel === 2 ? "lo antes posible" : CUANDO[st.cuando]}`].join("\n");
+    document.getElementById("wa-pedido").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>
