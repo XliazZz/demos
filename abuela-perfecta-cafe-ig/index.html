@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abuela Perfecta · Café de especialidad · Almagro</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,500;1,700&family=Pinyon+Script&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--vino:#6d1524;--vino2:#4a0d18;--vino3:#8a2333;--crema:#f6ecdd;--crema2:#fbf6ee;--oro:#e2b33f;--rosa:#e9b7b9;--muted:#7b5d58;--line:#e8d8c3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--crema2);color:var(--vino2);font:400 17px/1.6 'Work Sans',system-ui,sans-serif}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+.ps{font-family:'Pinyon Script',cursive;font-weight:400}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;margin:0}
+.top{background:var(--vino);color:var(--crema)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:84px;gap:16px}
+.marca{display:flex;align-items:center;gap:12px;color:var(--crema);text-decoration:none}
+.marca img{width:58px;height:58px;border-radius:50%;box-shadow:0 0 0 3px var(--crema)}
+.marca b{font-family:'Playfair Display',serif;font-size:22px;line-height:1;letter-spacing:.06em;text-transform:uppercase}.marca small{display:block;font-size:12px;letter-spacing:.3em;text-transform:uppercase;opacity:.8}
+nav{display:flex;gap:26px;font-weight:500}nav a{color:var(--crema);opacity:.8;text-decoration:none}nav a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;background:var(--oro);color:var(--vino2);text-decoration:none;font:700 16px 'Work Sans',sans-serif;border:0;cursor:pointer}
+.btn:hover{background:#f0c75a}.btn.c{background:transparent;color:var(--crema);box-shadow:inset 0 0 0 2px rgba(246,236,221,.5)}.btn.c:hover{box-shadow:inset 0 0 0 2px var(--crema)}
+.btn.v{background:var(--vino);color:var(--crema)}.btn.v:hover{background:var(--vino3)}
+.hero{padding:40px 0 100px}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.hero .ps{font-size:40px;color:var(--rosa);display:block;line-height:1}
+h1{font-size:clamp(46px,6.4vw,86px);line-height:1;margin:10px 0 22px;font-style:italic;font-weight:500}h1 b{font-style:normal;font-weight:700}
+.hero p{font-size:19px;opacity:.85;margin:0 0 30px;max-width:480px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.vitrina{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.vitrina img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:200px 200px 20px 20px;border:6px solid var(--vino3)}
+.vitrina img:nth-child(2){margin-top:60px}
+.vitrina .logo{position:absolute;left:50%;top:50%;transform:translate(-50%,-30%);width:130px;height:130px;border-radius:50%;box-shadow:0 0 0 6px var(--vino),0 10px 30px rgba(0,0,0,.35)}
+section{padding:90px 0}
+h2{font-size:clamp(38px,4.8vw,60px);line-height:1.05;margin:2px 0 14px}
+.lead{color:var(--muted);max-width:600px;margin:0 0 42px;font-size:18px}
+.abuela{background:var(--crema)}
+.ag{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.preg{margin-bottom:26px}
+.preg h3{font-family:'Work Sans',sans-serif;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--vino3);margin-bottom:10px}
+.ops{display:flex;gap:10px;flex-wrap:wrap}
+.op{border:2px solid var(--line);background:var(--crema2);border-radius:999px;padding:12px 22px;font:500 16px 'Work Sans',sans-serif;color:var(--vino2);cursor:pointer}
+.op[aria-pressed=true]{background:var(--vino);border-color:var(--vino);color:var(--crema)}
+.reco{background:var(--vino);color:var(--crema);border-radius:28px;overflow:hidden;display:grid;grid-template-columns:.9fr 1.1fr}
+.reco img{width:100%;height:100%;object-fit:cover;min-height:320px}
+.reco div{padding:30px}
+.reco .ps{font-size:34px;color:var(--rosa);line-height:1}
+.reco h3{font-size:30px;margin:8px 0 6px}
+.reco p{margin:0 0 6px;opacity:.85}
+.reco .perro{background:rgba(255,255,255,.1);border-radius:14px;padding:10px 14px;font-size:14px;margin-top:12px}
+.reco .btn{margin-top:18px;width:100%}
+.chica{font-size:12px;opacity:.7;margin:10px 0 0;text-align:center}
+.vit{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.dulce{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.dulce img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.dulce div{padding:16px 18px}.dulce h3{font-size:20px}.dulce p{margin:2px 0 0;color:var(--muted);font-size:14px}
+.pet{background:var(--vino2);color:var(--crema);border-radius:32px;padding:44px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.pet h2{font-size:clamp(30px,3.4vw,46px)}.pet p{margin:6px 0 0;opacity:.8;max-width:540px}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px}
+.info .ps{font-size:30px;color:var(--vino3);line-height:1}
+.info p{margin:6px 0 0}.info a{color:var(--vino);font-weight:700}
+footer{background:var(--vino);color:var(--crema);padding:30px 0 100px;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;opacity:.85}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--vino2);color:var(--crema);padding:14px 20px;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .2s;z-index:40;max-width:calc(100% - 32px)}
+.toast.ver{opacity:1}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:radial-gradient(circle at 30% 110%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285aeb 90%);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.ag{grid-template-columns:1fr}.vit{grid-template-columns:1fr 1fr}.info{grid-template-columns:1fr}section{padding:64px 0}}
+@media (max-width:560px){.w{padding:0 16px}.reco{grid-template-columns:1fr}.reco img{min-height:220px;max-height:260px}.vitrina .logo{width:96px;height:96px}.pet{padding:28px}.marca b{font-size:17px}header .btn{padding:10px 16px;font-size:14px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Abuela Perfecta Café. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<div class="top">
+<header><div class="w">
+  <a class="marca" href="#"><img src="img/logo.png" alt="Logo de Abuela Perfecta" width="58" height="58"><span><b>Abuela Perfecta</b><small>café</small></span></a>
+  <nav><a href="#abuela">La abuela recomienda</a><a href="#dulces">Dulces</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn" href="https://menu.fu.do/abuelaperfecta/qr-menu" target="_blank" rel="noopener">Ver el menú</a>
+</div></header>
+<section class="hero"><div class="w">
+  <div>
+    <span class="ps">café de especialidad en Almagro</span>
+    <h1>Un café para vos, <b>directo del cielo.</b></h1>
+    <p>Cafés de especialidad, croissants rellenos y tortas como las de la abuela. En Gascón 1075, de lunes a sábado. Y si venís con tu perro, también hay premio para él.</p>
+    <div class="cta"><a class="btn" href="#abuela">¿Qué me recomienda la abuela?</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Abuela%20Perfecta%20Caf%C3%A9%20Gasc%C3%B3n%201075%2C%20CABA" target="_blank" rel="noopener">Cómo llegar</a></div>
+  </div>
+  <div class="vitrina" aria-hidden="true">
+    <img src="img/abuela-2.webp" alt=""><img src="img/abuela-1.webp" alt="">
+    <img class="logo" src="img/logo.png" alt="">
+  </div>
+</div></section>
+</div>
+
+<section class="abuela" id="abuela"><div class="w">
+  <span class="ps" style="font-size:38px;color:var(--vino3)">la abuela sabe</span>
+  <h2>¿Qué te recomienda la abuela?</h2>
+  <p class="lead">Contale cómo venís hoy y te dice qué pedir. Después lo reservás para retirar o le avisás que vas.</p>
+  <div class="ag">
+    <div>
+      <div class="preg"><h3>¿Dulce o salado?</h3><div class="ops" data-k="sabor"><button type="button" class="op" data-v="dulce" aria-pressed="true">Dulce</button><button type="button" class="op" data-v="salado" aria-pressed="false">Salado</button></div></div>
+      <div class="preg"><h3>¿Frío o caliente?</h3><div class="ops" data-k="temp"><button type="button" class="op" data-v="caliente" aria-pressed="true">Caliente</button><button type="button" class="op" data-v="frio" aria-pressed="false">Frío</button></div></div>
+      <div class="preg"><h3>¿Con antojo de algo...?</h3><div class="ops" data-k="antojo"><button type="button" class="op" data-v="fruta" aria-pressed="true">Frutal</button><button type="button" class="op" data-v="clasico" aria-pressed="false">Clásico</button></div></div>
+      <div class="preg"><h3>¿Venís con tu perro?</h3><div class="ops" data-k="perro"><button type="button" class="op" data-v="si" aria-pressed="false">Sí 🐶</button><button type="button" class="op" data-v="no" aria-pressed="true">No</button></div></div>
+    </div>
+    <div class="reco" aria-live="polite">
+      <img id="r-img" src="img/abuela-2.webp" alt="">
+      <div>
+        <span class="ps">la abuela dice...</span>
+        <h3 id="r-plato"></h3>
+        <p id="r-desc"></p>
+        <p><b>Con:</b> <span id="r-cafe"></span></p>
+        <p class="perro" id="r-perro" hidden>🦴 Y para tu perro, un premio porque se portó de 10.</p>
+        <button type="button" class="btn" id="enviar">Reservarlo para retirar</button>
+        <p class="chica">Recomendaciones y precios de ejemplo para la demo.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="dulces"><div class="w">
+  <span class="ps" style="font-size:38px;color:var(--vino3)">en la vitrina</span>
+  <h2>Los que ya son famosos</h2>
+  <p class="lead">Lo que más se pide en Gascón 1075. El menú completo, <a href="https://menu.fu.do/abuelaperfecta/qr-menu" target="_blank" rel="noopener" style="color:var(--vino);font-weight:700">acá</a>.</p>
+  <div class="vit">
+    <div class="dulce"><img src="img/abuela-2.webp" alt="Strawberry croissant" loading="lazy"><div><h3>Strawberry croissant</h3><p>Crema y frutillas frescas</p></div></div>
+    <div class="dulce"><img src="img/abuela-1.webp" alt="Key lime pie" loading="lazy"><div><h3>Key lime pie</h3><p>Ácida, dulce y crunch</p></div></div>
+    <div class="dulce"><img src="img/abuela-3.webp" alt="Carrot cake" loading="lazy"><div><h3>Carrot cake</h3><p>La que tenés que probar</p></div></div>
+    <div class="dulce"><img src="img/abuela-4.webp" alt="Berry jam grilled cheese" loading="lazy"><div><h3>Berry jam grilled cheese</h3><p>El sándwich viral</p></div></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="w">
+  <div class="pet"><div><h2>Pet friendly, de verdad</h2><p>Tu perro entra con vos y se lleva su premio. Acá todos se portan de 10.</p></div><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Abuela%20Perfecta%20Caf%C3%A9%20Gasc%C3%B3n%201075%2C%20CABA" target="_blank" rel="noopener">Vení a conocernos</a></div>
+</div></section>
+
+<section id="visitanos" style="padding-top:0"><div class="w">
+  <h2>Visitanos</h2>
+  <div class="info" style="margin-top:28px">
+    <div><span class="ps">dónde</span><p>Gascón 1075, Almagro</p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Abuela%20Perfecta%20Caf%C3%A9%20Gasc%C3%B3n%201075%2C%20CABA" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><span class="ps">cuándo</span><p>Lunes a viernes de 8 a 19 h<br>Sábados de 9 a 18 h<br>Domingos cerrado</p></div>
+    <div><span class="ps">escribinos</span><p><a href="https://www.instagram.com/cafeperfecta/" target="_blank" rel="noopener">@cafeperfecta</a></p><p><a href="https://menu.fu.do/abuelaperfecta/qr-menu" target="_blank" rel="noopener">Ver el menú →</a></p></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Abuela Perfecta Café © 2026</span><span>Gascón 1075 · Almagro</span></div></footer>
+<div class="toast" id="toast" role="status"></div>
+<a class="flota" href="https://ig.me/m/cafeperfecta" target="_blank" rel="noopener" aria-label="Escribinos por Instagram"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg></a>
+<script>
+(function(){
+  // [plato, descripción, foto]: elegidos por sabor + antojo
+  const PLATOS = {
+    "dulce-fruta": ["Strawberry croissant", "Croissant hojaldrado con crema y frutillas frescas.", "img/abuela-2.webp"],
+    "dulce-clasico": ["Carrot cake", "Húmeda, especiada y con su frosting de queso crema.", "img/abuela-3.webp"],
+    "salado-fruta": ["Berry jam grilled cheese", "El viral: queso derretido con mermelada de frutos rojos.", "img/abuela-4.webp"],
+    "salado-clasico": ["Tostado de la abuela", "Jamón y queso en pan de masa madre, bien dorado.", "img/abuela-4.webp"]};
+  const CAFES = {caliente: "un flat white", frio: "un espresso tonic con hielo"};
+  const sel = {sabor: "dulce", temp: "caliente", antojo: "fruta", perro: "no"};
+  document.querySelectorAll(".ops").forEach(g => g.onclick = e => {
+    const b = e.target.closest(".op"); if (!b) return; sel[g.dataset.k] = b.dataset.v;
+    g.querySelectorAll(".op").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); });
+  let msg = "";
+  function pintar(){
+    let p = PLATOS[sel.sabor + "-" + sel.antojo];
+    if (sel.sabor === "dulce" && sel.antojo === "fruta" && sel.temp === "frio") p = ["Key lime pie", "Ácida, dulce y crunch: la más fresca de la vitrina.", "img/abuela-1.webp"];
+    document.getElementById("r-plato").textContent = p[0];
+    document.getElementById("r-desc").textContent = p[1];
+    document.getElementById("r-img").src = p[2]; document.getElementById("r-img").alt = p[0];
+    document.getElementById("r-cafe").textContent = CAFES[sel.temp];
+    document.getElementById("r-perro").hidden = sel.perro !== "si";
+    msg = `Hola Abuela Perfecta! Quiero reservar para retirar: ${p[0]} con ${CAFES[sel.temp]}.` + (sel.perro === "si" ? " Voy con mi perro 🐶" : "");
+  }
+  // Sin WhatsApp: copiamos el pedido y abrimos el chat de Instagram
+  document.getElementById("enviar").onclick = () => {
+    const t = document.getElementById("toast");
+    (navigator.clipboard ? navigator.clipboard.writeText(msg) : Promise.reject()).then(
+      () => t.textContent = "Copiamos tu pedido: pegalo en el chat de Instagram que se abrió.",
+      () => t.textContent = "Abrimos el chat de Instagram: contanos tu pedido ahí.");
+    t.classList.add("ver"); setTimeout(() => t.classList.remove("ver"), 5000);
+    window.open("https://ig.me/m/cafeperfecta", "_blank", "noopener");
+  };
+  pintar();
+})();
+</script>
+</body>
+</html>

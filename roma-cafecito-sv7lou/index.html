@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roma · Sabores con amor · Pastelería en Almagro</title>
+<link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fdf3f6;--rosa:#f7d3df;--rosa2:#ee9fb9;--fucsia:#c4426f;--ink:#3b2a2e;--muted:#7d6268;--cream:#fffafb;--line:#f0d6df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Nunito,system-ui,sans-serif}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+.sc{font-family:Parisienne,cursive;color:var(--fucsia);font-weight:400}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;margin:0}
+header{position:sticky;top:0;z-index:20;background:rgba(253,243,246,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.marca img{width:52px;height:52px;border-radius:50%;box-shadow:0 0 0 3px #fff,0 2px 10px rgba(196,66,111,.25)}
+.marca b{font-family:'Playfair Display',serif;font-size:21px;line-height:1}.marca span{display:block;font-family:Parisienne,cursive;color:var(--fucsia);font-size:19px;line-height:1.1}
+nav{display:flex;gap:26px;font-weight:600}nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--fucsia)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;background:var(--fucsia);color:#fff;text-decoration:none;font:800 16px Nunito,sans-serif;border:0;cursor:pointer}
+.btn:hover{background:var(--ink)}.btn.c{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}.btn.c:hover{box-shadow:inset 0 0 0 2px var(--fucsia)}
+.hero{padding:56px 0 90px}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.hero .sc{font-size:34px;display:block;margin-bottom:4px}
+h1{font-size:clamp(44px,6vw,78px);line-height:1.03;letter-spacing:-.01em;margin-bottom:22px}h1 em{color:var(--fucsia)}
+.hero p{font-size:19px;color:var(--muted);margin:0 0 30px;max-width:500px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.fotos{position:relative;height:520px}
+.fotos img{position:absolute;object-fit:cover;border-radius:28px;border:8px solid #fff;box-shadow:0 18px 40px rgba(59,42,46,.18)}
+.fotos .f1{width:58%;height:74%;left:0;top:4%;transform:rotate(-3deg)}
+.fotos .f2{width:46%;height:52%;right:0;top:0;transform:rotate(4deg)}
+.fotos .f3{width:44%;height:46%;right:6%;bottom:0;transform:rotate(-2deg)}
+.sello{position:absolute;left:38%;bottom:4%;width:132px;height:132px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;text-align:center;transform:rotate(-8deg);line-height:1.15;font-weight:800;font-size:13px;z-index:2}
+.sello b{display:block;font-family:'Playfair Display',serif;font-size:32px}
+section{padding:90px 0}
+h2{font-size:clamp(36px,4.6vw,58px);line-height:1.08;margin:2px 0 14px}
+.lead{color:var(--muted);max-width:600px;margin:0 0 42px;font-size:18px}
+.olvido{background:var(--ink);color:#fff;padding:26px 0}
+.olvido .w{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.olvido p{margin:0;font-family:'Playfair Display',serif;font-size:clamp(22px,2.6vw,30px)}.olvido p em{color:var(--rosa2)}
+.torta{background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tg{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:start}
+.paso{margin-bottom:30px}
+.paso h3{font-family:Nunito,sans-serif;font-size:15px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--fucsia);margin-bottom:12px}
+.ops{display:flex;flex-wrap:wrap;gap:10px}
+.op{border:2px solid var(--line);background:#fff;border-radius:16px;padding:12px 16px;font:600 15px Nunito,sans-serif;color:var(--ink);cursor:pointer;text-align:left}
+.op small{display:block;color:var(--muted);font-weight:600;font-size:13px}
+.op[aria-pressed=true]{border-color:var(--fucsia);background:var(--rosa);box-shadow:0 0 0 3px rgba(196,66,111,.15)}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+input,select{width:100%;border:2px solid var(--line);border-radius:14px;padding:12px 14px;font:600 16px Nunito,sans-serif;color:var(--ink);background:#fff}
+input:focus,select:focus{outline:none;border-color:var(--fucsia)}
+.ticket{position:sticky;top:100px;background:#fff;border-radius:28px;padding:30px;box-shadow:0 20px 50px rgba(196,66,111,.15);border:2px solid var(--rosa)}
+.ticket .sc{font-size:30px}
+.ticket ul{list-style:none;padding:0;margin:10px 0 18px;display:grid;gap:8px}
+.ticket li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding-bottom:8px;font-size:15px}.ticket li span:first-child{color:var(--muted)}.ticket li span:last-child{font-weight:700;text-align:right}
+.ticket .tot{display:flex;justify-content:space-between;align-items:baseline}.ticket .tot b{font-family:'Playfair Display',serif;font-size:36px}
+.ticket .btn{width:100%;margin-top:18px}
+.chica{font-size:12px;color:var(--muted);text-align:center;margin:12px 0 0}
+.aviso48{background:var(--rosa);border-radius:14px;padding:10px 14px;font-size:14px;font-weight:600;margin-top:12px}
+.fiestas .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}
+.prods{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.prod{background:#fff;border:2px solid var(--line);border-radius:22px;padding:20px}
+.prod h3{font-size:20px}.prod p{margin:4px 0 10px;color:var(--muted);font-size:15px}.prod b{color:var(--fucsia);font-size:20px}
+.galeria{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.galeria img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px}
+.may{background:var(--rosa);border-radius:32px;padding:44px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.may h2{font-size:clamp(30px,3.4vw,44px)}.may p{margin:0;color:var(--ink);max-width:560px}
+.locales{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.local{background:#fff;border:2px solid var(--line);border-radius:26px;padding:30px}
+.local .sc{font-size:28px}.local h3{font-size:26px;margin-bottom:10px}.local p{margin:0 0 6px;color:var(--muted)}.local a{color:var(--fucsia);font-weight:800}
+footer{padding:34px 0 100px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:940px){nav{display:none}.hero .w,.tg,.fiestas .w,.locales{grid-template-columns:1fr}.fotos{height:420px}.ticket{position:static}.galeria{grid-template-columns:1fr 1fr}section{padding:64px 0}}
+@media (max-width:520px){.w{padding:0 16px}.fotos{height:340px}.sello{width:104px;height:104px;font-size:11px}.sello b{font-size:24px}.campos,.prods{grid-template-columns:1fr}.may{padding:28px}.marca b{font-size:18px}header .btn{padding:10px 14px;font-size:14px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Roma Sabores con Amor. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="marca" href="#"><img src="img/logo.png" alt="Logo de Roma Sabores con amor" width="52" height="52"><span><b>Roma</b><span>sabores con amor</span></span></a>
+  <nav><a href="#torta">Encargá tu torta</a><a href="#fiestas">Fiestas</a><a href="#mayoristas">Mayoristas</a><a href="#locales">Locales</a></nav>
+  <a class="btn" href="https://wa.me/5491125905289" target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="sc">pastelería con amor · Almagro</span>
+    <h1>Tortas, cookies y cafecito <em>hechos con amor.</em></h1>
+    <p>Hola, soy Ara 👩‍🍳. Te invito a mi pastelería: tortas para tu cumple, cookies, budines y desayunos. Encargá tu torta acá y retirala en Palestina 802 o en Sarmiento 4208.</p>
+    <div class="cta"><a class="btn" href="#torta">Encargar mi torta</a><a class="btn c" href="#locales">Ver locales</a></div>
+  </div>
+  <div class="fotos" aria-hidden="true">
+    <img class="f1" src="img/roma-1.webp" alt="">
+    <img class="f2" src="img/roma-2.webp" alt="">
+    <img class="f3" src="img/roma-3.webp" alt="">
+    <div class="sello"><span><b>4,5★</b>436 reseñas<br>en Google</span></div>
+  </div>
+</div></section>
+
+<div class="olvido"><div class="w"><p>¿Tenés un cumple y te olvidaste de la torta? <em>En Roma te lo solucionamos.</em></p><a class="btn" href="#torta">Armala ahora</a></div></div>
+
+<section class="torta" id="torta"><div class="w">
+  <span class="sc" style="font-size:30px">encargos</span>
+  <h2>Armá tu torta</h2>
+  <p class="lead">Elegí la torta, el tamaño y el relleno, poné qué querés que diga y cuándo la retirás. Te llega todo armado a nuestro WhatsApp y te confirmamos.</p>
+  <div class="tg">
+    <div>
+      <div class="paso"><h3>1 · ¿Qué torta?</h3><div class="ops" id="tipo"></div></div>
+      <div class="paso"><h3>2 · ¿Para cuántos?</h3><div class="ops" id="tam"></div></div>
+      <div class="paso"><h3>3 · Relleno</h3><div class="ops" id="rel"></div></div>
+      <div class="paso"><h3>4 · Los detalles</h3>
+        <div class="campos">
+          <div><label for="texto">¿Qué dice la torta?</label><input id="texto" maxlength="30" placeholder="Feliz cumple Noe"></div>
+          <div><label for="fecha">¿Cuándo la retirás?</label><input id="fecha" type="date"></div>
+          <div><label for="local">¿Dónde?</label><select id="local"><option>Palestina 802 · Cafecito</option><option>Sarmiento 4208 · Roma Express</option></select></div>
+          <div><label for="quien">Tu nombre</label><input id="quien" maxlength="30" placeholder="Para el encargo"></div>
+        </div>
+        <p class="aviso48">🗓️ Los encargos se toman con 48 hs de anticipación.</p>
+      </div>
+    </div>
+    <aside class="ticket" aria-live="polite">
+      <span class="sc">tu encargo</span>
+      <ul id="resumen"></ul>
+      <div class="tot"><span>Total aprox.</span><b id="total">$0</b></div>
+      <a class="btn" id="wa-torta" href="https://wa.me/5491125905289" target="_blank" rel="noopener">Enviar encargo por WhatsApp</a>
+      <p class="chica">Tortas y precios de ejemplo para la demo.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section class="fiestas" id="fiestas"><div class="w">
+  <div>
+    <span class="sc" style="font-size:30px">especial</span>
+    <h2>Navidad con sabor a Roma</h2>
+    <p class="lead" style="margin-bottom:24px">Latas de galletas, cajas para regalar y bolsitas para decorar cookies. Reservá con 48 hs y aceptamos todos los medios de pago.</p>
+    <a class="btn" href="https://wa.me/5491125905289" target="_blank" rel="noopener">Reservar para las fiestas</a>
+  </div>
+  <div class="prods">
+    <div class="prod"><h3>Lata navideña</h3><p>Galletas de miel, alfajores, pepas y más.</p><b>$25.000</b></div>
+    <div class="prod"><h3>Caja visor</h3><p>Galletas navideñas decoradas.</p><b>$13.000</b></div>
+    <div class="prod"><h3>Kit decorá tus cookies</h3><p>Cookies, manga de glasé y sprinkles.</p><b>$4.000</b></div>
+    <div class="prod"><h3>Bolsita de roklets</h3><p>O microgalletitas, 100 g.</p><b>$3.500</b></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="w">
+  <div class="galeria"><img src="img/roma-1.webp" alt="Torta de cumpleaños decorada" loading="lazy"><img src="img/roma-2.webp" alt="Medialunas recién horneadas" loading="lazy"><img src="img/roma-3.webp" alt="Desayuno con panqueques y frutas" loading="lazy"><img src="img/roma-4.webp" alt="Bowl de frutas con granola" loading="lazy"></div>
+</div></section>
+
+<section id="mayoristas" style="padding-top:0"><div class="w">
+  <div class="may">
+    <div><span class="sc" style="font-size:28px">para cafeterías y comercios</span><h2>Catálogo mayorista</h2><p>Tortas enteras, budines y cookies para tu local. Pedinos el catálogo y te lo mandamos por WhatsApp.</p></div>
+    <a class="btn" id="wa-may" href="https://wa.me/5491125905289" target="_blank" rel="noopener">Pedir catálogo</a>
+  </div>
+</div></section>
+
+<section id="locales" style="padding-top:0"><div class="w">
+  <span class="sc" style="font-size:30px">te esperamos</span>
+  <h2>Nuestros locales</h2>
+  <div class="locales" style="margin-top:30px">
+    <div class="local"><span class="sc">cafecito</span><h3>Palestina 802</h3><p>Lunes a viernes de 7:30 a 19:30</p><p>Sábados, domingos y feriados de 9:30 a 19:30</p><p style="margin-top:12px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Roma%20Sabores%20con%20Amor%20Estado%20de%20Palestina%20802%2C%20C1182ADH%20C1182ADH%2C%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div class="local"><span class="sc">roma express</span><h3>Sarmiento 4208</h3><p>Para pasar a buscar tu encargo o llevarte algo rico.</p><p>Consultá horarios por WhatsApp.</p><p style="margin-top:12px"><a href="https://www.google.com/maps/search/?api=1&query=Sarmiento%204208%2C%20Buenos%20Aires" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+  </div>
+  <p style="margin-top:24px;color:var(--muted)">📞 011 2590-5289 · <a href="https://www.instagram.com/roma.saboresconamor/" target="_blank" rel="noopener" style="color:var(--fucsia);font-weight:800">@roma.saboresconamor</a></p>
+</div></section>
+
+<footer><div class="w"><span>Roma · Sabores con amor © 2026</span><span>Palestina 802 · Sarmiento 4208 · Almagro</span></div></footer>
+<a class="flota" href="https://wa.me/5491125905289" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const TIPOS = [["Torta de cumple","Decorada a tu gusto",1],["Cheesecake","De frutos rojos o pistacho",1.1],["Torta frutal","Con frutas de estación",1],["Chocotorta","La de siempre",.85],["Lemon pie","Con merengue italiano",.9]];
+  const TAM = [["8 porciones","Para la familia",26000],["12 porciones","Para el cumple",36000],["20 porciones","Para la fiesta",56000]];
+  const REL = [["Dulce de leche",""],["Crema y frutillas",""],["Chocolate",""],["Oreo",""]];
+  const sel = {tipo:0, tam:1, rel:0};
+  function ops(id, lista, clave){
+    const el = document.getElementById(id);
+    el.innerHTML = lista.map((o, i) => `<button type="button" class="op" data-i="${i}" aria-pressed="${i === sel[clave]}">${o[0]}${o[1] ? `<small>${o[1]}</small>` : ""}</button>`).join("");
+    el.onclick = e => { const b = e.target.closest(".op"); if (!b) return; sel[clave] = +b.dataset.i;
+      el.querySelectorAll(".op").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); };
+  }
+  ops("tipo", TIPOS, "tipo"); ops("tam", TAM, "tam"); ops("rel", REL, "rel");
+  // 48 hs de anticipación: la fecha mínima es pasado mañana
+  const f = document.getElementById("fecha"), min = new Date(Date.now() + 2 * 864e5);
+  f.min = min.toISOString().slice(0, 10); f.value = f.min;
+  ["texto","fecha","local","quien"].forEach(id => document.getElementById(id).addEventListener("input", pintar));
+  function pintar(){
+    const t = TIPOS[sel.tipo], z = TAM[sel.tam], r = REL[sel.rel];
+    const total = Math.round(z[2] * t[2] / 100) * 100;
+    const texto = document.getElementById("texto").value.trim(), quien = document.getElementById("quien").value.trim();
+    const fecha = f.value ? new Date(f.value + "T12:00").toLocaleDateString("es-AR", {weekday:"long", day:"numeric", month:"long"}) : "a coordinar";
+    const local = document.getElementById("local").value;
+    const filas = [["Torta", t[0]], ["Tamaño", z[0]], ["Relleno", r[0]], ["Dice", texto || "—"], ["Retiro", fecha], ["Local", local]];
+    document.getElementById("resumen").innerHTML = filas.map(([a, b]) => `<li><span>${a}</span><span>${b.replace(/</g, "&lt;")}</span></li>`).join("");
+    document.getElementById("total").textContent = "$" + total.toLocaleString("es-AR");
+    const msg = `Hola Roma! Quiero encargar una torta${quien ? " (a nombre de " + quien + ")" : ""}:\n• ${t[0]} de ${z[0]}\n• Relleno: ${r[0]}\n• Que diga: ${texto || "sin texto"}\n• Retiro: ${fecha} en ${local}\nTotal aprox.: $${total.toLocaleString("es-AR")}`;
+    document.getElementById("wa-torta").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  document.getElementById("wa-may").href = WA + "?text=" + encodeURIComponent("Hola Roma! Tengo un local y quiero recibir el catálogo mayorista.");
+  pintar();
+})();
+</script>
+</body>
+</html>

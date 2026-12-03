@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiuma · El Café de los Amigos · Almagro</title>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Libre+Baskerville:ital@1&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#15254b;--navy2:#22356a;--celeste:#c9d6e0;--celeste2:#e6edf2;--arena:#f3ece2;--madera:#b98b5e;--muted:#5d6782;--line:#d6dee6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--celeste2);color:var(--navy);font:400 17px/1.6 Inter,system-ui,sans-serif}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+.af{font-family:'Abril Fatface',Georgia,serif;font-weight:400;letter-spacing:.01em}
+.it{font-family:'Libre Baskerville',Georgia,serif;font-style:italic}
+header .w{display:flex;align-items:center;justify-content:space-between;height:84px;gap:16px}
+.marca{display:flex;align-items:center;gap:12px;color:var(--navy);text-decoration:none}
+.marca img{width:54px;height:54px;border-radius:50%}
+.marca b{font-family:'Abril Fatface',serif;font-weight:400;font-size:30px;line-height:1}
+nav{display:flex;gap:28px;font-weight:500}nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--navy)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:12px;background:var(--navy);color:#fff;text-decoration:none;font:700 16px Inter,sans-serif;border:0;cursor:pointer}
+.btn:hover{background:var(--navy2)}.btn.c{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+.hero{padding:30px 0 90px}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero .it{font-size:22px;color:var(--madera)}
+h1{font-family:'Abril Fatface',serif;font-weight:400;font-size:clamp(52px,7.4vw,104px);line-height:.95;margin:10px 0 24px}
+.hero p{font-size:19px;color:var(--muted);margin:0 0 30px;max-width:500px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.datos{display:flex;gap:26px;margin-top:34px;flex-wrap:wrap;font-size:15px;color:var(--muted)}.datos b{display:block;font-family:'Abril Fatface',serif;font-weight:400;font-size:28px;color:var(--navy)}
+.mosaico{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mosaico img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px}
+.mosaico img:nth-child(2){margin-top:44px}.mosaico img:nth-child(3){margin-top:-44px}
+section{padding:90px 0}
+h2{font-family:'Abril Fatface',serif;font-weight:400;font-size:clamp(40px,5vw,64px);line-height:1;margin:6px 0 16px}
+.lead{color:var(--muted);max-width:600px;margin:0 0 42px;font-size:18px}
+.ronda{background:var(--navy);color:#fff}
+.ronda .it{color:var(--celeste)}.ronda .lead{color:#b9c5dd}
+.rg{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:start}
+.amigos{display:grid;gap:16px}
+.amigo{background:var(--navy2);border-radius:20px;padding:20px;display:grid;grid-template-columns:.7fr 1fr 1.3fr auto;gap:12px;align-items:end}
+label{display:block;font-size:13px;color:#b9c5dd;margin-bottom:6px;font-weight:500}
+input,select{width:100%;border:0;border-radius:10px;padding:12px;font:500 15px Inter,sans-serif;color:var(--navy);background:#fff}
+.quitar{background:transparent;border:2px solid #4b5f93;color:#fff;border-radius:10px;width:44px;height:44px;cursor:pointer;font-size:20px}
+.sumar{background:transparent;color:#fff;border:2px dashed #6b7fb3;border-radius:20px;padding:18px;font:700 16px Inter,sans-serif;cursor:pointer}
+.sumar:hover{border-color:#fff}
+.cuenta{position:sticky;top:24px;background:var(--arena);color:var(--navy);border-radius:24px;padding:28px}
+.cuenta h3{font-family:'Abril Fatface',serif;font-weight:400;font-size:30px;margin:0 0 12px}
+.cuenta ul{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px;font-size:15px}
+.cuenta li b{display:block}.cuenta li span{color:var(--muted)}
+.cuenta .tot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid #dccfbe;padding-top:14px}.cuenta .tot b{font-family:'Abril Fatface',serif;font-weight:400;font-size:34px}
+.cuenta .btn{width:100%;margin-top:14px}
+.chica{font-size:12px;color:var(--muted);margin:10px 0 0;text-align:center}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:14px 20px;border-radius:12px;font-weight:500;box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .2s;z-index:40;max-width:calc(100% - 32px)}
+.toast.ver{opacity:1}
+.carta{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.plato{background:#fff;border-radius:22px;overflow:hidden}
+.plato img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.plato div{padding:16px 18px}.plato h3{margin:0;font-size:18px}.plato p{margin:2px 0 0;color:var(--muted);font-size:14px}
+.perro{display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center;background:var(--celeste);border-radius:28px;padding:36px 40px}
+.perro .emoji{font-size:64px}.perro h2{font-size:clamp(30px,3.4vw,44px);margin:0 0 6px}.perro p{margin:0;color:var(--muted)}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:#fff;border-radius:22px;padding:28px}
+.info h3{margin:0 0 6px;font-family:'Libre Baskerville',serif;font-style:italic;font-weight:400;color:var(--madera);font-size:20px}
+.info p{margin:0}.info a{color:var(--navy);font-weight:700}
+footer{padding:30px 0 100px;color:var(--muted);font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:radial-gradient(circle at 30% 110%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285aeb 90%);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.rg{grid-template-columns:1fr}.carta{grid-template-columns:1fr 1fr}.info{grid-template-columns:1fr}.cuenta{position:static}.perro{grid-template-columns:1fr;text-align:center}section{padding:64px 0}}
+@media (max-width:560px){.w{padding:0 16px}.amigo{grid-template-columns:1fr 1fr}.amigo .nom{grid-column:1/-1}.quitar{width:100%}.perro{padding:28px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Kiuma Café de Especialidad. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="marca" href="#"><img src="img/logo.png" alt="Logo de Kiuma" width="54" height="54"><b>KiUMA</b></a>
+  <nav><a href="#ronda">Armá la ronda</a><a href="#carta">La carta</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn" href="https://menu.fu.do/kiuma" target="_blank" rel="noopener">Ver la carta</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="it">café de especialidad en Almagro</span>
+    <h1>El café de los amigos.</h1>
+    <p>Buen café, algo rico y una mesa para quedarse. En Sánchez de Bustamante 1089, de lunes a sábado de 8 a 20. Y tu perro, siempre bienvenido.</p>
+    <div class="cta"><a class="btn" href="#ronda">Armá la ronda</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Kiuma%20Caf%C3%A9%20de%20Especialidad%20S%C3%A1nchez%20de%20Bustamante%201089%2C%20C1173ABS%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <div class="datos"><span><b>4,7★</b>165 reseñas en Google</span><span><b>8 a 20</b>de lunes a sábado</span><span><b>🐕</b>pet friendly</span></div>
+  </div>
+  <div class="mosaico" aria-hidden="true">
+    <img src="img/kiuma-1.webp" alt=""><img src="img/kiuma-3.webp" alt=""><img src="img/kiuma-2.webp" alt=""><img src="img/kiuma-4.webp" alt="">
+  </div>
+</div></section>
+
+<section class="ronda" id="ronda"><div class="w">
+  <span class="it" style="font-size:22px">para llevar a la oficina, al parque o a casa</span>
+  <h2>Armá la ronda</h2>
+  <p class="lead">Anotá lo que quiere cada uno, elegí a qué hora pasás y mandanos el pedido. Te lo tenemos listo para cuando llegues.</p>
+  <div class="rg">
+    <div>
+      <div class="amigos" id="amigos"></div>
+      <button type="button" class="sumar" id="sumar" style="margin-top:16px;width:100%">+ Sumar a otro amigo</button>
+    </div>
+    <aside class="cuenta" aria-live="polite">
+      <h3>La ronda</h3>
+      <ul id="lista"></ul>
+      <label for="hora" style="color:var(--muted)">¿A qué hora pasás?</label>
+      <select id="hora"><option>En 20 minutos</option><option>En 40 minutos</option><option>En 1 hora</option><option>Mañana a la mañana</option></select>
+      <div class="tot" style="margin-top:16px"><span>Total</span><b id="total">$0</b></div>
+      <button type="button" class="btn" id="enviar">Mandar pedido</button>
+      <p class="chica">Carta y precios de ejemplo para la demo. Con tu WhatsApp en la web, el pedido te llega directo ahí.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="carta"><div class="w">
+  <span class="it" style="font-size:22px;color:var(--madera)">lo que más sale</span>
+  <h2>Para acompañar el café</h2>
+  <p class="lead">Una probadita de la carta. La completa, con todos los cafés y el brunch, está <a href="https://menu.fu.do/kiuma" target="_blank" rel="noopener" style="color:var(--navy);font-weight:700">acá</a>.</p>
+  <div class="carta">
+    <div class="plato"><img src="img/kiuma-2.webp" alt="Cheesecake de arándanos" loading="lazy"><div><h3>Cheesecake de arándanos</h3><p>Cremoso, con base crocante</p></div></div>
+    <div class="plato"><img src="img/kiuma-1.webp" alt="Torta de chocolate con café" loading="lazy"><div><h3>Torta de chocolate</h3><p>Con crema y virutas</p></div></div>
+    <div class="plato"><img src="img/kiuma-3.webp" alt="Croissant con latte" loading="lazy"><div><h3>Croissant + latte</h3><p>El desayuno de siempre</p></div></div>
+    <div class="plato"><img src="img/kiuma-4.webp" alt="Cookie con chocolate" loading="lazy"><div><h3>Cookie rellena</h3><p>Con chocolate y oblea</p></div></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="w">
+  <div class="perro"><span class="emoji" aria-hidden="true">🐕</span><div><h2>¿Venís con tu perro?</h2><p>Siempre. Traelo, que acá también es de la casa.</p></div><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Kiuma%20Caf%C3%A9%20de%20Especialidad%20S%C3%A1nchez%20de%20Bustamante%201089%2C%20C1173ABS%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+</div></section>
+
+<section id="visitanos" style="padding-top:0"><div class="w">
+  <h2>Visitanos</h2>
+  <div class="info" style="margin-top:28px">
+    <div><h3>dónde</h3><p>Sánchez de Bustamante 1089, CABA</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Kiuma%20Caf%C3%A9%20de%20Especialidad%20S%C3%A1nchez%20de%20Bustamante%201089%2C%20C1173ABS%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>cuándo</h3><p>Lunes a sábado de 8 a 20 h<br>Domingos cerrado</p></div>
+    <div><h3>escribinos</h3><p><a href="https://www.instagram.com/kiuma.cafe/" target="_blank" rel="noopener">@kiuma.cafe</a></p><p style="margin-top:8px"><a href="https://menu.fu.do/kiuma" target="_blank" rel="noopener">La carta completa →</a></p></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Kiuma · El Café de los Amigos © 2026</span><span>Sánchez de Bustamante 1089 · Almagro</span></div></footer>
+<div class="toast" id="toast" role="status"></div>
+<a class="flota" href="https://ig.me/m/kiuma.cafe" target="_blank" rel="noopener" aria-label="Escribinos por Instagram"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg></a>
+<script>
+(function(){
+  const BEBIDAS = [["Flat white",4300],["Latte",4100],["Espresso",2900],["Cold brew",4600],["Té en hebras",3200],["Sin bebida",0]];
+  const COMIDAS = [["Nada",0],["Croissant",3200],["Cheesecake de arándanos",6200],["Torta de chocolate",5900],["Cookie rellena",3600],["Huevos revueltos con tostadas",8400]];
+  const opts = l => l.map(([n, p], i) => `<option value="${i}">${n}${p ? " · $" + p.toLocaleString("es-AR") : ""}</option>`).join("");
+  const amigos = [{n:"Sofi", b:0, c:2}, {n:"Tomi", b:3, c:4}];
+  const cont = document.getElementById("amigos");
+  function dibujar(){
+    cont.innerHTML = amigos.map((a, i) => `<div class="amigo">
+      <div class="nom"><label for="n${i}">Nombre</label><input id="n${i}" data-i="${i}" data-k="n" maxlength="20" value="${a.n.replace(/"/g, "")}" placeholder="¿Quién?"></div>
+      <div><label for="b${i}">Para tomar</label><select id="b${i}" data-i="${i}" data-k="b">${opts(BEBIDAS)}</select></div>
+      <div><label for="c${i}">Para comer</label><select id="c${i}" data-i="${i}" data-k="c">${opts(COMIDAS)}</select></div>
+      <button type="button" class="quitar" data-q="${i}" aria-label="Quitar a ${a.n || "este amigo"}">×</button></div>`).join("");
+    amigos.forEach((a, i) => { document.getElementById("b" + i).value = a.b; document.getElementById("c" + i).value = a.c; });
+    pintar();
+  }
+  cont.addEventListener("input", e => { const t = e.target, a = amigos[t.dataset.i]; if (!a) return; a[t.dataset.k] = t.dataset.k === "n" ? t.value : +t.value; pintar(); });
+  cont.addEventListener("click", e => { const q = e.target.closest("[data-q]"); if (!q || amigos.length === 1) return; amigos.splice(+q.dataset.q, 1); dibujar(); });
+  document.getElementById("sumar").onclick = () => { if (amigos.length < 10) { amigos.push({n:"", b:0, c:0}); dibujar(); document.getElementById("n" + (amigos.length - 1)).focus(); } };
+  document.getElementById("hora").addEventListener("input", pintar);
+  let msg = "";
+  function pintar(){
+    const total = amigos.reduce((s, a) => s + BEBIDAS[a.b][1] + COMIDAS[a.c][1], 0);
+    const linea = a => [BEBIDAS[a.b][1] ? BEBIDAS[a.b][0] : "", COMIDAS[a.c][1] ? COMIDAS[a.c][0] : ""].filter(Boolean).join(" + ") || "nada todavía";
+    document.getElementById("lista").innerHTML = amigos.map(a => `<li><b>${(a.n || "Sin nombre").replace(/</g, "&lt;")}</b><span>${linea(a)}</span></li>`).join("");
+    document.getElementById("total").textContent = "$" + total.toLocaleString("es-AR");
+    msg = `Hola Kiuma! Quiero pedir una ronda para llevar (${document.getElementById("hora").value.toLowerCase()}):\n` + amigos.map(a => `• ${a.n || "Sin nombre"}: ${linea(a)}`).join("\n") + `\nTotal: $${total.toLocaleString("es-AR")}`;
+  }
+  // Sin WhatsApp: copiamos el pedido y abrimos el chat de Instagram
+  document.getElementById("enviar").onclick = () => {
+    const t = document.getElementById("toast");
+    (navigator.clipboard ? navigator.clipboard.writeText(msg) : Promise.reject()).then(
+      () => t.textContent = "Copiamos tu pedido: pegalo en el chat de Instagram que se abrió.",
+      () => t.textContent = "Abrimos el chat de Instagram: contanos tu pedido ahí.");
+    t.classList.add("ver"); setTimeout(() => t.classList.remove("ver"), 5000);
+    window.open("https://ig.me/m/kiuma.cafe", "_blank", "noopener");
+  };
+  dibujar();
+})();
+</script>
+</body>
+</html>
