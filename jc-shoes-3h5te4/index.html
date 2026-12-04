@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JC Shoes · Calzado en Villa Crespo</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--hueso:#f3f1ec;--neg:#121212;--gris:#2a2a2a;--nar:#ff5a1f;--nar2:#e04a12;--mu:#62605b;--li:#dedad2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--hueso);color:var(--neg);font:400 17px/1.6 Inter,system-ui,sans-serif}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+.be{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;letter-spacing:.01em}
+header .w{display:flex;align-items:center;justify-content:space-between;height:78px;gap:16px}
+.logo{font:400 38px/1 "Bebas Neue",sans-serif;color:var(--neg);text-decoration:none;letter-spacing:.02em}.logo span{color:var(--nar)}
+nav{display:flex;gap:28px;font-weight:600;font-size:15px;text-transform:uppercase;letter-spacing:.06em}nav a{color:var(--neg);text-decoration:none}nav a:hover{color:var(--nar)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 26px;background:var(--neg);color:#fff;text-decoration:none;font:800 15px Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em;border:0;cursor:pointer}
+.btn:hover{background:var(--gris)}.btn.n{background:var(--nar)}.btn.n:hover{background:var(--nar2)}.btn.c{background:transparent;color:var(--neg);box-shadow:inset 0 0 0 2px var(--neg)}
+.hero{padding:20px 0 70px}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+h1{font:400 clamp(70px,11vw,168px)/.86 "Bebas Neue",sans-serif;margin:0 0 20px}h1 span{color:var(--nar)}
+.hero p{font-size:19px;color:var(--mu);max-width:440px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.zap{position:relative;background:var(--nar);aspect-ratio:1/1;display:grid;place-items:center;overflow:hidden}
+.zap:before{content:"JC";position:absolute;font:400 380px/1 "Bebas Neue",sans-serif;color:rgba(0,0,0,.08);right:-20px;bottom:-60px}
+.zap svg{width:88%;height:auto;transform:rotate(-12deg);position:relative;filter:drop-shadow(0 30px 30px rgba(0,0,0,.25))}
+.cinta{background:var(--neg);color:var(--hueso);overflow:hidden;white-space:nowrap;padding:14px 0;font:400 28px/1 "Bebas Neue",sans-serif;letter-spacing:.04em}
+.cinta span{display:inline-block;padding-right:40px}.cinta b{color:var(--nar);font-weight:400}
+section{padding:90px 0}
+h2{font:400 clamp(48px,7vw,96px)/.9 "Bebas Neue",sans-serif;margin:0 0 14px}
+.lead{color:var(--mu);max-width:600px;margin:0 0 40px;font-size:18px}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cat{background:#fff;padding:26px 22px;border:2px solid var(--neg);position:relative}
+.cat b{font:400 40px/1 "Bebas Neue",sans-serif;display:block}.cat p{margin:6px 0 0;color:var(--mu);font-size:15px}
+.cat i{position:absolute;top:18px;right:18px;width:14px;height:14px;background:var(--nar)}
+.talle{background:var(--neg);color:var(--hueso)}
+.talle .lead{color:#a9a6a0}
+.tg{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+.paso{margin-bottom:28px}.paso h3{font:700 14px Inter,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--nar);margin:0 0 12px}
+.regla{display:flex;align-items:center;gap:16px}
+.regla input[type=range]{flex:1;accent-color:var(--nar);height:30px}
+.regla output{font:400 54px/1 "Bebas Neue",sans-serif;min-width:130px;text-align:right}
+.nota{font-size:14px;color:#a9a6a0;margin:8px 0 0}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:2px solid #444;background:transparent;color:var(--hueso);padding:10px 16px;font:700 14px Inter,sans-serif;text-transform:uppercase;letter-spacing:.05em;cursor:pointer}
+.op[aria-pressed=true]{background:var(--hueso);color:var(--neg);border-color:var(--hueso)}
+.col{width:40px;height:40px;border-radius:50%;border:3px solid #444;cursor:pointer;padding:0}
+.col[aria-pressed=true]{border-color:var(--nar);box-shadow:0 0 0 3px var(--neg),0 0 0 5px var(--nar)}
+.res{background:var(--hueso);color:var(--neg);padding:30px;position:sticky;top:20px}
+.res small{font:700 13px Inter,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--mu)}
+.res .num{font:400 150px/.85 "Bebas Neue",sans-serif;color:var(--nar);margin:6px 0 4px}
+.res p{margin:0 0 6px;color:var(--mu);font-size:15px}.res p b{color:var(--neg)}
+.res .btn{width:100%;margin-top:18px}
+.chica{font-size:12px;color:var(--mu);text-align:center;margin:10px 0 0}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.info div{background:#fff;border:2px solid var(--neg);padding:26px}.info h3{margin:0 0 6px;font:400 34px/1 "Bebas Neue",sans-serif}.info p{margin:0}.info a{color:var(--nar2);font-weight:800}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.tg{grid-template-columns:1fr}.cats{grid-template-columns:1fr 1fr}.info{grid-template-columns:1fr}.res{position:static}section{padding:60px 0}}
+@media (max-width:520px){.w{padding:0 16px}.cats{grid-template-columns:1fr}.regla output{font-size:42px;min-width:100px}.res .num{font-size:120px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para JC Shoes. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#">JC <span>Shoes</span></a>
+  <nav><a href="#calzado">Calzado</a><a href="#talle">Tu talle</a><a href="#local">Local</a></nav>
+  <a class="btn n" href="https://wa.me/5491120832811" target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <h1>Pisá <span>firme</span> en Villa Crespo.</h1>
+    <p>Zapatillas, zapatos y botas en Av. Corrientes 6070. ¿No sabés tu talle? Medí tu pie y te decimos si lo tenemos antes de que vengas.</p>
+    <div class="cta"><a class="btn n" href="#talle">Encontrá tu talle</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=JC%20Shoes%20Av.%20Corrientes%206070%2C%20C1414AKN%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p style="margin-top:22px;font-size:15px"><b style="color:var(--neg)">4,7★</b> en Google · lunes a sábado</p>
+  </div>
+  <div class="zap" aria-hidden="true">
+    <svg viewBox="0 0 400 220">
+      <path d="M30 150c0-30 20-44 40-50l70-20c20-6 34-26 44-44l16-6c10 26 30 40 60 44 40 6 90 18 106 40 10 14 6 36-10 40H50c-14 0-20-2-20-4z" fill="#f3f1ec"/>
+      <path d="M30 154h336c0 16-8 26-24 26H52c-14 0-22-10-22-26z" fill="#121212"/>
+      <path d="M30 166h336" stroke="#ff5a1f" stroke-width="5"/>
+      <path d="M186 40c8 22 26 38 56 42" stroke="#121212" stroke-width="6" fill="none"/>
+      <g stroke="#121212" stroke-width="5" stroke-linecap="round"><path d="M150 80l24 16M164 72l24 16M178 62l24 16"/></g>
+      <path d="M240 104c40 4 80 14 110 30" stroke="#ff5a1f" stroke-width="10" fill="none" stroke-linecap="round"/>
+      <circle cx="70" cy="120" r="6" fill="#121212"/>
+    </svg>
+  </div>
+</div></section>
+<div class="cinta" aria-hidden="true"><span>Zapatillas <b>·</b> Urbanas <b>·</b> Botas <b>·</b> Zapatos <b>·</b> Ojotas <b>·</b> Zapatillas <b>·</b> Urbanas <b>·</b> Botas <b>·</b> Zapatos <b>·</b> Ojotas <b>·</b></span></div>
+
+<section id="calzado"><div class="w">
+  <h2>Para cada pie</h2>
+  <p class="lead">Lo que vas a encontrar en el local. Preguntanos por talles y colores: te mandamos fotos por WhatsApp.</p>
+  <div class="cats">
+    <div class="cat"><i></i><b>Zapatillas</b><p>Deportivas y urbanas para todos los días.</p></div>
+    <div class="cat"><i></i><b>Zapatos</b><p>Para la oficina, un evento o una salida.</p></div>
+    <div class="cat"><i></i><b>Botas</b><p>Borcegos y botinetas para el invierno.</p></div>
+    <div class="cat"><i></i><b>Ojotas</b><p>Sandalias y ojotas para el verano.</p></div>
+  </div>
+</div></section>
+
+<section class="talle" id="talle"><div class="w">
+  <h2>Encontrá tu talle</h2>
+  <p class="lead">Parate sobre una hoja, marcá desde el talón hasta el dedo más largo y medí con una regla. Con eso te decimos tu número y si lo tenemos.</p>
+  <div class="tg">
+    <div>
+      <div class="paso"><h3>1 · Largo de tu pie</h3>
+        <div class="regla"><input type="range" id="cm" min="21" max="30" step="0.5" value="25.5" aria-label="Largo del pie en centímetros"><output id="cmv">25,5 cm</output></div>
+        <p class="nota">Si un pie es más largo que el otro, usá la medida más grande.</p></div>
+      <div class="paso"><h3>2 · ¿Qué buscás?</h3><div class="ops" data-k="tipo">
+        <button type="button" class="op" aria-pressed="true">Zapatillas</button><button type="button" class="op" aria-pressed="false">Zapatos</button><button type="button" class="op" aria-pressed="false">Botas</button><button type="button" class="op" aria-pressed="false">Ojotas</button></div></div>
+      <div class="paso"><h3>3 · Color</h3><div class="ops" data-k="color">
+        <button type="button" class="col" style="background:#121212" aria-label="Negro" aria-pressed="true"></button>
+        <button type="button" class="col" style="background:#fff" aria-label="Blanco" aria-pressed="false"></button>
+        <button type="button" class="col" style="background:#7a5232" aria-label="Marrón" aria-pressed="false"></button>
+        <button type="button" class="col" style="background:#3b4e75" aria-label="Azul" aria-pressed="false"></button>
+        <button type="button" class="col" style="background:conic-gradient(#ff5a1f,#f2c94c,#3ba55c,#3b4e75,#ff5a1f)" aria-label="Me da igual" aria-pressed="false"></button></div></div>
+    </div>
+    <aside class="res" aria-live="polite">
+      <small>Tu talle aproximado</small>
+      <div class="num" id="num">40</div>
+      <p id="resumen"></p>
+      <a class="btn n" id="wa-talle" href="https://wa.me/5491120832811" target="_blank" rel="noopener">Consultar stock</a>
+      <p class="chica">Equivalencia aproximada: cada marca calza distinto. Te confirmamos en el local.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="local"><div class="w">
+  <h2>El local</h2>
+  <div class="info" style="margin-top:26px">
+    <div><h3>Dónde</h3><p>Av. Corrientes 6070, Villa Crespo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=JC%20Shoes%20Av.%20Corrientes%206070%2C%20C1414AKN%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Cuándo</h3><p>Lunes a sábado de 10 a 19 h</p></div>
+    <div><h3>Consultas</h3><p>011 2083-2811</p><p style="margin-top:8px"><a href="https://wa.me/5491120832811" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>JC Shoes © 2026</span><span>Av. Corrientes 6070 · Villa Crespo</span></div></footer>
+<a class="flota" href="https://wa.me/5491120832811" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  // Talle argentino aproximado a partir del largo del pie (≈ EU − 1)
+  const talle = cm => Math.round(1.5 * (cm + 1.5)) - 1;
+  console.assert(talle(25) === 39 && talle(27) === 42, "tabla de talles");
+  const sel = {tipo: "Zapatillas", color: "Negro"};
+  document.querySelectorAll(".ops").forEach(g => g.onclick = e => {
+    const b = e.target.closest("button"); if (!b) return;
+    sel[g.dataset.k] = b.getAttribute("aria-label") || b.textContent;
+    g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); });
+  const cm = document.getElementById("cm");
+  cm.addEventListener("input", pintar);
+  function pintar(){
+    const v = +cm.value, t = talle(v), cmTxt = String(v).replace(".", ",") + " cm";
+    document.getElementById("cmv").textContent = cmTxt;
+    document.getElementById("num").textContent = t;
+    document.getElementById("resumen").innerHTML = `<b>${sel.tipo}</b> · color <b>${sel.color.toLowerCase()}</b> · pie de ${cmTxt}`;
+    const msg = `Hola JC Shoes! ¿Tienen ${sel.tipo.toLowerCase()} en talle ${t}? Mi pie mide ${cmTxt}. Color: ${sel.color.toLowerCase()}.`;
+    document.getElementById("wa-talle").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

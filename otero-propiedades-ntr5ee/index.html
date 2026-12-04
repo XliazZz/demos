@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Otero Propiedades · Inmobiliaria en Villa Crespo</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--verde:#1f3d36;--verde2:#2c5249;--salvia:#dfe7e1;--crema:#f7f4ee;--bronce:#b08d57;--ink:#1b2420;--mu:#5c6863;--li:#d9dfd9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--crema);color:var(--ink);font:400 17px/1.6 Manrope,system-ui,sans-serif}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+.cs{font-family:'Libre Caslon Display',Georgia,serif;font-weight:400}
+header .w{display:flex;align-items:center;justify-content:space-between;height:84px;gap:16px}
+.logo{text-decoration:none;color:var(--verde)}.logo b{font:400 30px 'Libre Caslon Display',serif;display:block;line-height:1}.logo small{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--bronce);font-weight:700}
+nav{display:flex;gap:28px;font-weight:500}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--verde)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 26px;border-radius:4px;background:var(--verde);color:#fff;text-decoration:none;font:700 15px Manrope,sans-serif;letter-spacing:.02em;border:0;cursor:pointer}
+.btn:hover{background:var(--verde2)}.btn.b{background:var(--bronce)}.btn.b:hover{background:#c29f69}.btn.c{background:transparent;color:var(--verde);box-shadow:inset 0 0 0 1.5px var(--verde)}
+.hero{padding:30px 0 0}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:0;min-height:520px}
+.hero .txt{background:var(--verde);color:#fff;padding:60px 50px;display:flex;flex-direction:column;justify-content:center}
+.hero small{color:var(--bronce);font-weight:800;letter-spacing:.24em;text-transform:uppercase;font-size:12px}
+h1{font:400 clamp(44px,5.6vw,76px)/1.04 'Libre Caslon Display',serif;margin:16px 0 20px}
+.hero p{color:#c8d6cf;font-size:18px;margin:0 0 30px;max-width:460px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .plano{background:var(--salvia);display:grid;place-items:center;padding:40px}
+.plano svg{width:100%;max-width:440px;height:auto}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--li)}
+.stats div{padding:26px 0;text-align:center}.stats b{display:block;font:400 34px 'Libre Caslon Display',serif;color:var(--verde)}.stats span{color:var(--mu);font-size:14px}
+section{padding:88px 0}
+h2{font:400 clamp(38px,4.6vw,58px)/1.06 'Libre Caslon Display',serif;margin:6px 0 14px;color:var(--verde)}
+.eti{color:var(--bronce);font-weight:800;letter-spacing:.24em;text-transform:uppercase;font-size:12px}
+.lead{color:var(--mu);max-width:620px;margin:0 0 40px;font-size:18px}
+.tasa{background:#fff;border-top:1px solid var(--li);border-bottom:1px solid var(--li)}
+.tg{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:start}
+.grupo{margin-bottom:24px}.grupo>span{display:block;font-weight:800;font-size:14px;margin-bottom:10px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:1.5px solid var(--li);background:var(--crema);border-radius:4px;padding:10px 16px;font:600 15px Manrope,sans-serif;color:var(--ink);cursor:pointer}
+.op[aria-pressed=true]{background:var(--verde);border-color:var(--verde);color:#fff}
+.fila{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-weight:800;font-size:14px;margin-bottom:8px}
+input,select{width:100%;border:1.5px solid var(--li);border-radius:4px;padding:12px;font:500 16px Manrope,sans-serif;color:var(--ink);background:var(--crema)}
+input:focus,select:focus{outline:none;border-color:var(--verde)}
+.ficha{position:sticky;top:20px;background:var(--verde);color:#fff;padding:30px;border-radius:4px}
+.ficha h3{font:400 30px 'Libre Caslon Display',serif;margin:0 0 14px}
+.ficha dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 16px;font-size:15px}.ficha dt{color:#9fb7ad}.ficha dd{margin:0;font-weight:700;text-align:right}
+.ficha .btn{width:100%;margin-top:22px}
+.chica{font-size:12px;color:#9fb7ad;margin:12px 0 0;text-align:center}
+.props{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.prop{background:#fff;border:1px solid var(--li)}
+.prop .img{aspect-ratio:4/3;background:var(--salvia);display:grid;place-items:center;position:relative}
+.prop .img svg{width:62%;height:auto}
+.prop .tag{position:absolute;left:12px;top:12px;background:var(--bronce);color:#fff;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px}
+.prop div.t{padding:20px}.prop h3{margin:0;font:400 24px 'Libre Caslon Display',serif;color:var(--verde)}.prop p{margin:4px 0 12px;color:var(--mu);font-size:15px}.prop b{font-size:18px}
+.servicios{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.serv{border-top:2px solid var(--bronce);padding-top:18px}.serv h3{margin:0 0 6px;font:400 26px 'Libre Caslon Display',serif;color:var(--verde)}.serv p{margin:0;color:var(--mu)}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:var(--salvia);padding:28px}.info h3{margin:0 0 6px;font:400 24px 'Libre Caslon Display',serif;color:var(--verde)}.info p{margin:0}.info a{color:var(--verde);font-weight:800}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.tg{grid-template-columns:1fr}.props,.servicios,.info{grid-template-columns:1fr}.ficha{position:static}.hero .txt{padding:44px 28px}section{padding:60px 0}}
+@media (max-width:520px){.w{padding:0 16px}.hero .w{padding:0}.fila{grid-template-columns:1fr}.stats b{font-size:26px}.stats span{font-size:12px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Otero Propiedades. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#"><b>Otero</b><small>Propiedades</small></a>
+  <nav><a href="#tasacion">Tasá tu propiedad</a><a href="#propiedades">Propiedades</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a></nav>
+  <a class="btn" href="https://wa.me/5491163976927" target="_blank" rel="noopener">Consultar</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div class="txt">
+    <small>Inmobiliaria en Villa Crespo</small>
+    <h1>Tu próxima casa está en el barrio.</h1>
+    <p>Venta, alquiler y tasaciones en Villa Crespo y alrededores, con atención personal de principio a fin.</p>
+    <div class="cta"><a class="btn b" href="#tasacion">Tasar mi propiedad</a><a class="btn c" style="color:#fff;box-shadow:inset 0 0 0 1.5px #fff" href="#propiedades">Ver propiedades</a></div>
+  </div>
+  <div class="plano" aria-hidden="true">
+    <svg viewBox="0 0 400 300" fill="none" stroke="#1f3d36" stroke-width="4">
+      <rect x="20" y="20" width="360" height="260"/><path d="M200 20v150M20 170h250M270 170v110M120 170v-60M120 80V20"/>
+      <path d="M150 170a30 30 0 0 1 30-30" stroke-width="2"/><path d="M270 230a30 30 0 0 1 30 30" stroke-width="2"/>
+      <rect x="230" y="40" width="120" height="60" stroke-width="2" opacity=".5"/><rect x="40" y="200" width="80" height="50" stroke-width="2" opacity=".5"/>
+      <text x="36" y="100" fill="#1f3d36" stroke="none" font-family="Manrope" font-size="14" font-weight="700">DORMITORIO</text>
+      <text x="230" y="140" fill="#1f3d36" stroke="none" font-family="Manrope" font-size="14" font-weight="700">LIVING</text>
+      <text x="290" y="230" fill="#1f3d36" stroke="none" font-family="Manrope" font-size="14" font-weight="700">COCINA</text>
+      <circle cx="350" cy="250" r="14" fill="#b08d57" stroke="none"/>
+    </svg>
+  </div>
+</div></section>
+<div class="w stats"><div><b>4,6★</b><span>126 reseñas en Google</span></div><div><b>Villa Crespo</b><span>Nicaragua 4813</span></div><div><b>Venta · Alquiler</b><span>y tasaciones</span></div></div>
+
+<section class="tasa" id="tasacion"><div class="w">
+  <span class="eti">¿Pensás vender o alquilar?</span>
+  <h2>Tasá tu propiedad</h2>
+  <p class="lead">Contanos cómo es y te contactamos para coordinar la visita y darte un valor real de mercado.</p>
+  <div class="tg">
+    <div>
+      <div class="grupo"><span>Quiero</span><div class="ops" data-k="op"><button type="button" class="op" data-v="Vender" aria-pressed="true">Vender</button><button type="button" class="op" data-v="Alquilar" aria-pressed="false">Alquilar</button><button type="button" class="op" data-v="Saber cuánto vale" aria-pressed="false">Solo saber cuánto vale</button></div></div>
+      <div class="grupo"><span>Tipo</span><div class="ops" data-k="tipo"><button type="button" class="op" data-v="Departamento" aria-pressed="true">Departamento</button><button type="button" class="op" data-v="PH" aria-pressed="false">PH</button><button type="button" class="op" data-v="Casa" aria-pressed="false">Casa</button><button type="button" class="op" data-v="Local" aria-pressed="false">Local</button></div></div>
+      <div class="grupo"><span>Ambientes</span><div class="ops" data-k="amb"><button type="button" class="op" data-v="1" aria-pressed="false">1</button><button type="button" class="op" data-v="2" aria-pressed="true">2</button><button type="button" class="op" data-v="3" aria-pressed="false">3</button><button type="button" class="op" data-v="4 o más" aria-pressed="false">4 o más</button></div></div>
+      <div class="grupo"><span>Extras</span><div class="ops" data-x="1"><button type="button" class="op" data-v="Balcón" aria-pressed="false">Balcón</button><button type="button" class="op" data-v="Cochera" aria-pressed="false">Cochera</button><button type="button" class="op" data-v="Terraza" aria-pressed="false">Terraza</button><button type="button" class="op" data-v="A estrenar" aria-pressed="false">A estrenar</button></div></div>
+      <div class="fila">
+        <div><label for="m2">Metros cuadrados</label><input id="m2" type="number" min="10" max="2000" value="48"></div>
+        <div><label for="barrio">Barrio</label><select id="barrio"><option>Villa Crespo</option><option>Palermo</option><option>Almagro</option><option>Chacarita</option><option>Caballito</option><option>Otro</option></select></div>
+      </div>
+    </div>
+    <aside class="ficha" aria-live="polite">
+      <h3>Tu propiedad</h3>
+      <dl id="ficha"></dl>
+      <a class="btn b" id="wa-tasa" href="https://wa.me/5491163976927" target="_blank" rel="noopener">Pedir tasación por WhatsApp</a>
+      <p class="chica">Demo: los textos son de ejemplo.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="propiedades"><div class="w">
+  <span class="eti">Destacadas</span>
+  <h2>Propiedades</h2>
+  <p class="lead">Así se verían sus propiedades publicadas, con fotos, ficha y botón para consultar. Las de abajo son de ejemplo.</p>
+  <div class="props">
+    <div class="prop"><div class="img"><span class="tag">Venta</span><svg viewBox="0 0 120 90" fill="none" stroke="#1f3d36" stroke-width="3"><rect x="10" y="10" width="100" height="70"/><path d="M60 10v40M10 50h70"/></svg></div><div class="t"><h3>2 ambientes con balcón</h3><p>Villa Crespo · 48 m² · luminoso</p><b>Consultar valor</b></div></div>
+    <div class="prop"><div class="img"><span class="tag">Alquiler</span><svg viewBox="0 0 120 90" fill="none" stroke="#1f3d36" stroke-width="3"><rect x="10" y="10" width="100" height="70"/><path d="M45 10v70M45 45h65M80 45v35"/></svg></div><div class="t"><h3>PH 3 ambientes con patio</h3><p>Villa Crespo · 75 m² · sin expensas</p><b>Consultar valor</b></div></div>
+    <div class="prop"><div class="img"><span class="tag">Venta</span><svg viewBox="0 0 120 90" fill="none" stroke="#1f3d36" stroke-width="3"><rect x="10" y="10" width="100" height="70"/><path d="M10 40h100M55 40v40"/></svg></div><div class="t"><h3>Local a la calle</h3><p>Corredor Av. Corrientes · 60 m²</p><b>Consultar valor</b></div></div>
+  </div>
+</div></section>
+
+<section id="servicios" style="padding-top:0"><div class="w">
+  <h2>Servicios</h2>
+  <div class="servicios" style="margin-top:26px">
+    <div class="serv"><h3>Venta</h3><p>Tasación, publicación, visitas y acompañamiento hasta la escritura.</p></div>
+    <div class="serv"><h3>Alquiler</h3><p>Buscamos inquilinos, armamos el contrato y te acompañamos durante el alquiler.</p></div>
+    <div class="serv"><h3>Tasaciones</h3><p>Un valor real de mercado para decidir con datos.</p></div>
+  </div>
+</div></section>
+
+<section id="contacto" style="padding-top:0"><div class="w">
+  <h2>Contacto</h2>
+  <div class="info" style="margin-top:26px">
+    <div><h3>Oficina</h3><p>Nicaragua 4813, Villa Crespo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Otero%20Propiedades%20Nicaragua%204813%2C%20C1414BVK%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horario</h3><p>Lunes, miércoles, jueves y viernes de 11 a 18 h<br>Martes de 9 a 17 h</p></div>
+    <div><h3>Teléfono</h3><p>011 15-6397-6927</p><p style="margin-top:8px"><a href="https://wa.me/5491163976927" target="_blank" rel="noopener">Escribinos por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Otero Propiedades © 2026</span><span>Nicaragua 4813 · Villa Crespo</span></div></footer>
+<a class="flota" href="https://wa.me/5491163976927" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const sel = {op: "Vender", tipo: "Departamento", amb: "2"}, extras = new Set();
+  document.querySelectorAll(".ops").forEach(g => g.onclick = e => {
+    const b = e.target.closest(".op"); if (!b) return;
+    if (g.dataset.x) { const v = b.dataset.v; extras.has(v) ? extras.delete(v) : extras.add(v); b.setAttribute("aria-pressed", extras.has(v)); }
+    else { sel[g.dataset.k] = b.dataset.v; g.querySelectorAll(".op").forEach(x => x.setAttribute("aria-pressed", x === b)); }
+    pintar(); });
+  ["m2","barrio"].forEach(id => document.getElementById(id).addEventListener("input", pintar));
+  function pintar(){
+    const m2 = Math.max(0, +document.getElementById("m2").value || 0), barrio = document.getElementById("barrio").value;
+    const filas = [["Quiero", sel.op], ["Tipo", sel.tipo], ["Ambientes", sel.amb], ["Superficie", m2 ? m2 + " m²" : "—"], ["Barrio", barrio], ["Extras", [...extras].join(", ") || "—"]];
+    document.getElementById("ficha").innerHTML = filas.map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join("");
+    const msg = `Hola Otero Propiedades! Quiero ${sel.op === "Saber cuánto vale" ? "saber cuánto vale" : sel.op.toLowerCase()} mi propiedad:\n• ${sel.tipo} de ${sel.amb} ambiente${sel.amb === "1" ? "" : "s"}, ${m2} m²\n• Barrio: ${barrio}` + (extras.size ? `\n• Con ${[...extras].join(", ").toLowerCase()}` : "") + `\n¿Podemos coordinar una tasación?`;
+    document.getElementById("wa-tasa").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tus Finanzas · Estudio contable en Palermo</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--az:#13315c;--az2:#1d4580;--menta:#3ccf9f;--menta2:#dff7ee;--fondo:#f5f7fb;--ink:#101a2b;--mu:#58647a;--li:#dde3ee}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--fondo);color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Sora,sans-serif;margin:0}
+header{background:#fff;border-bottom:1px solid var(--li)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--az)}
+.logo i{width:38px;height:38px;border-radius:10px;background:var(--az);display:grid;place-items:center}
+.logo b{font:800 20px Sora,sans-serif;line-height:1}.logo small{display:block;font:500 12px Inter,sans-serif;color:var(--mu)}
+nav{display:flex;gap:26px;font-weight:500}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--az)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:12px;background:var(--az);color:#fff;text-decoration:none;font:700 16px Inter,sans-serif;border:0;cursor:pointer}
+.btn:hover{background:var(--az2)}.btn.m{background:var(--menta);color:var(--ink)}.btn.m:hover{background:#5bdcb2}.btn.c{background:#fff;color:var(--az);box-shadow:inset 0 0 0 2px var(--li)}
+.hero{padding:70px 0 80px}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.pill{display:inline-flex;gap:8px;align-items:center;background:var(--menta2);color:#127a58;font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px}
+h1{font-weight:800;font-size:clamp(42px,5.6vw,74px);line-height:1.04;letter-spacing:-.03em;margin:18px 0 20px}h1 span{color:var(--az2)}
+.hero p{font-size:19px;color:var(--mu);max-width:520px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.panel{background:#fff;border:1px solid var(--li);border-radius:22px;padding:26px;box-shadow:0 30px 60px rgba(19,49,92,.12)}
+.panel .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.panel .top b{font:700 16px Sora,sans-serif}
+.ok{background:var(--menta2);color:#127a58;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px}
+.barras{display:flex;align-items:flex-end;gap:12px;height:160px;border-bottom:1px solid var(--li);padding-bottom:8px}
+.barras div{flex:1;background:var(--az);border-radius:8px 8px 0 0}.barras div:nth-child(even){background:var(--menta)}
+.venc{margin-top:18px;display:grid;gap:10px}
+.venc div{display:flex;justify-content:space-between;background:var(--fondo);border-radius:12px;padding:12px 14px;font-size:15px}.venc span{color:var(--mu)}
+section{padding:84px 0}
+h2{font-weight:800;font-size:clamp(34px,4.4vw,54px);line-height:1.08;letter-spacing:-.02em;margin:8px 0 14px}
+.eti{font-weight:700;color:var(--az2);font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+.lead{color:var(--mu);max-width:620px;margin:0 0 40px;font-size:18px}
+.serv{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sv{background:#fff;border:1px solid var(--li);border-radius:18px;padding:24px}
+.sv i{width:44px;height:44px;border-radius:12px;background:var(--menta2);display:grid;place-items:center;margin-bottom:14px}
+.sv h3{font-size:19px;margin:0 0 6px}.sv p{margin:0;color:var(--mu);font-size:15px}
+.ayuda{background:var(--az);color:#fff}
+.ayuda .eti{color:var(--menta)}.ayuda .lead{color:#b9c8e4}
+.ag{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:start}
+.preg{margin-bottom:24px}.preg h3{font-size:17px;margin-bottom:10px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:1.5px solid #3a5d93;background:transparent;border-radius:12px;padding:11px 16px;font:600 15px Inter,sans-serif;color:#fff;cursor:pointer;text-align:left}
+.op[aria-pressed=true]{background:var(--menta);border-color:var(--menta);color:var(--ink)}
+.resumen{position:sticky;top:20px;background:#fff;color:var(--ink);border-radius:20px;padding:28px}
+.resumen h3{font-size:24px;margin:0 0 6px}.resumen p{color:var(--mu);margin:0 0 14px;font-size:15px}
+.resumen ul{margin:0 0 12px;padding:0;list-style:none;display:grid;gap:8px;font-size:15px}.resumen li{display:flex;gap:10px}.resumen li:before{content:"✓";color:#127a58;font-weight:800}
+.resumen .btn{width:100%;margin-top:8px}
+.chica{font-size:12px;color:var(--mu);text-align:center;margin:10px 0 0}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:#fff;border:1px solid var(--li);border-radius:18px;padding:26px}.info h3{font-size:18px;margin:0 0 6px;color:var(--az)}.info p{margin:0}.info a{color:var(--az2);font-weight:700}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.ag{grid-template-columns:1fr}.serv{grid-template-columns:1fr 1fr}.info{grid-template-columns:1fr}.resumen{position:static}section{padding:60px 0}.hero{padding:44px 0 60px}}
+@media (max-width:520px){.w{padding:0 16px}.serv{grid-template-columns:1fr}.barras{height:110px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Estudio Contable - Tus Finanzas. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3ccf9f" stroke-width="2.6" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></i><span><b>Tus Finanzas</b><small>Estudio contable</small></span></a>
+  <nav><a href="#servicios">Servicios</a><a href="#ayuda">¿En qué te ayudamos?</a><a href="#contacto">Contacto</a></nav>
+  <a class="btn" href="https://wa.me/5491156553518" target="_blank" rel="noopener">Consultar</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="pill">★ 5,0 · 49 reseñas en Google</span>
+    <h1>Tus impuestos al día, <span>sin dolores de cabeza.</span></h1>
+    <p>Monotributo, responsables inscriptos, sueldos y sociedades. Te explicamos todo en criollo y te avisamos antes de cada vencimiento.</p>
+    <div class="cta"><a class="btn m" href="#ayuda">Contanos tu caso</a><a class="btn c" href="#servicios">Ver servicios</a></div>
+  </div>
+  <div class="panel" aria-hidden="true">
+    <div class="top"><b>Tu mes, ordenado</b><span class="ok">Todo al día</span></div>
+    <div class="barras"><div style="height:40%"></div><div style="height:62%"></div><div style="height:48%"></div><div style="height:80%"></div><div style="height:66%"></div><div style="height:92%"></div></div>
+    <div class="venc"><div><span>Monotributo</span><b>Pagado ✓</b></div><div><span>Facturación del mes</span><b>Cargada ✓</b></div><div><span>Próximo vencimiento</span><b>Te avisamos</b></div></div>
+  </div>
+</div></section>
+
+<section id="servicios" style="padding-top:0"><div class="w">
+  <span class="eti">Servicios</span>
+  <h2>Lo que hacemos por vos</h2>
+  <p class="lead">Para personas, profesionales independientes, comercios y pymes.</p>
+  <div class="serv">
+    <div class="sv"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#127a58" stroke-width="2.2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></i><h3>Monotributo</h3><p>Alta, recategorización, facturación y bajas.</p></div>
+    <div class="sv"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#127a58" stroke-width="2.2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></i><h3>Responsable inscripto</h3><p>IVA, Ingresos Brutos y declaraciones juradas.</p></div>
+    <div class="sv"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#127a58" stroke-width="2.2"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c.5-3 3-5 6-5s5.5 2 6 5M15 15c3 0 5 2 5.5 5"/></svg></i><h3>Sueldos</h3><p>Liquidación de sueldos y cargas sociales.</p></div>
+    <div class="sv"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#127a58" stroke-width="2.2"><path d="M3 21h18M5 21V9l7-5 7 5v12M10 21v-6h4v6"/></svg></i><h3>Sociedades</h3><p>Balances, ganancias y bienes personales.</p></div>
+  </div>
+</div></section>
+
+<section class="ayuda" id="ayuda"><div class="w">
+  <span class="eti">Primera consulta</span>
+  <h2>¿En qué te ayudamos?</h2>
+  <p class="lead">Marcá tu situación y te respondemos con lo que necesitás y cómo seguir. Sin compromiso.</p>
+  <div class="ag">
+    <div>
+      <div class="preg"><h3>¿Qué sos hoy?</h3><div class="ops" data-k="soy">
+        <button type="button" class="op" data-v="Todavía no estoy inscripto" aria-pressed="false">Todavía no estoy inscripto</button>
+        <button type="button" class="op" data-v="Monotributista" aria-pressed="true">Monotributista</button>
+        <button type="button" class="op" data-v="Responsable inscripto" aria-pressed="false">Responsable inscripto</button>
+        <button type="button" class="op" data-v="Tengo una empresa o sociedad" aria-pressed="false">Empresa o sociedad</button></div></div>
+      <div class="preg"><h3>¿Qué necesitás?</h3><div class="ops" data-k="nec">
+        <button type="button" class="op" data-v="Que me lleven todo todos los meses" aria-pressed="true">Que me lleven todo</button>
+        <button type="button" class="op" data-v="Darme de alta" aria-pressed="false">Darme de alta</button>
+        <button type="button" class="op" data-v="Recategorizarme" aria-pressed="false">Recategorizarme</button>
+        <button type="button" class="op" data-v="Liquidar sueldos" aria-pressed="false">Liquidar sueldos</button>
+        <button type="button" class="op" data-v="Resolver una deuda o intimación" aria-pressed="false">Resolver una deuda o intimación</button></div></div>
+      <div class="preg"><h3>¿A qué te dedicás?</h3><div class="ops" data-k="act">
+        <button type="button" class="op" data-v="Servicios o profesión" aria-pressed="true">Servicios o profesión</button>
+        <button type="button" class="op" data-v="Comercio" aria-pressed="false">Comercio</button>
+        <button type="button" class="op" data-v="Alquileres" aria-pressed="false">Alquileres</button>
+        <button type="button" class="op" data-v="Trabajo para el exterior" aria-pressed="false">Trabajo para el exterior</button></div></div>
+      <div class="preg"><h3>¿Es urgente?</h3><div class="ops" data-k="urg">
+        <button type="button" class="op" data-v="Sí, tengo un vencimiento cerca" aria-pressed="false">Sí, tengo un vencimiento cerca</button>
+        <button type="button" class="op" data-v="No, quiero ordenarme" aria-pressed="true">No, quiero ordenarme</button></div></div>
+    </div>
+    <aside class="resumen" aria-live="polite">
+      <h3>Tu consulta</h3><p>Esto es lo que nos va a llegar:</p>
+      <ul id="res"></ul>
+      <a class="btn m" id="wa-consulta" href="https://wa.me/5491156553518" target="_blank" rel="noopener">Enviar consulta por WhatsApp</a>
+      <p class="chica">Demo: los textos son de ejemplo.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="contacto"><div class="w">
+  <h2>Contacto</h2>
+  <div class="info" style="margin-top:26px">
+    <div><h3>Estudio</h3><p>Paraguay 5600, Palermo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Estudio%20Contable%20-%20Tus%20Finanzas%20Paraguay%205600%2C%20C1425%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horario</h3><p>Lunes a viernes de 9 a 21 h<br>Sábados de 9 a 16 h</p></div>
+    <div><h3>Teléfono</h3><p>011 5655-3518</p><p style="margin-top:8px"><a href="https://wa.me/5491156553518" target="_blank" rel="noopener">Escribinos por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Tus Finanzas · Estudio contable © 2026</span><span>Paraguay 5600 · Palermo</span></div></footer>
+<a class="flota" href="https://wa.me/5491156553518" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const sel = {soy: "Monotributista", nec: "Que me lleven todo todos los meses", act: "Servicios o profesión", urg: "No, quiero ordenarme"};
+  document.querySelectorAll(".ops").forEach(g => g.onclick = e => {
+    const b = e.target.closest(".op"); if (!b) return; sel[g.dataset.k] = b.dataset.v;
+    g.querySelectorAll(".op").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); });
+  function pintar(){
+    const filas = [sel.soy, sel.nec, "Actividad: " + sel.act.toLowerCase(), sel.urg];
+    document.getElementById("res").innerHTML = filas.map(f => `<li>${f}</li>`).join("");
+    const msg = `Hola Tus Finanzas! Quiero hacer una consulta.\n• Situación: ${sel.soy}\n• Necesito: ${sel.nec.toLowerCase()}\n• Actividad: ${sel.act.toLowerCase()}\n• ${sel.urg}`;
+    document.getElementById("wa-consulta").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ferretería Portugal · Almagro</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--am:#f5c518;--am2:#ffe27a;--ne:#151515;--gr:#2a2a2a;--ac:#e7e5df;--pa:#f6f4ee;--mu:#5e5b55;--li:#d8d4ca}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--pa);color:var(--ne);font:400 17px/1.55 Barlow,system-ui,sans-serif}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+.bc{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.cinta{height:12px;background:repeating-linear-gradient(-45deg,var(--am) 0 18px,var(--ne) 18px 36px)}
+header{background:var(--ne);color:#fff}
+header .w{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.logo{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
+.logo i{width:44px;height:44px;background:var(--am);display:grid;place-items:center;border-radius:8px}
+.logo b{font:800 26px/1 'Barlow Condensed',sans-serif;text-transform:uppercase}.logo small{display:block;font:500 12px Barlow,sans-serif;color:#aaa;letter-spacing:.2em;text-transform:uppercase}
+nav{display:flex;gap:26px}nav a{color:#ccc;text-decoration:none;font-weight:500}nav a:hover{color:var(--am)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:8px;background:var(--am);color:var(--ne);text-decoration:none;font:800 18px 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.03em;border:0;cursor:pointer}
+.btn:hover{background:var(--am2)}.btn.o{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.hero{background:linear-gradient(#ffffff08 1px,transparent 1px) 0 0/28px 28px,var(--ne);color:#fff;padding:50px 0 80px}
+.hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
+.chip{display:inline-block;background:var(--am);color:var(--ne);font:800 15px 'Barlow Condensed',sans-serif;text-transform:uppercase;padding:4px 10px;border-radius:4px}
+h1{font:800 clamp(56px,8vw,112px)/.9 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:16px 0 20px}h1 span{color:var(--am)}
+.hero p{font-size:19px;color:#cfcfcf;max-width:520px;margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.tablero{background:#1f1f1f;border:2px solid #333;border-radius:16px;padding:26px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tablero div{background:#2a2a2a;border-radius:10px;aspect-ratio:1;display:grid;place-items:center;text-align:center;font:600 15px 'Barlow Condensed',sans-serif;text-transform:uppercase;color:#ddd;padding:8px}
+.tablero svg{width:44px;height:44px;margin-bottom:6px}
+.datos{display:flex;gap:30px;margin-top:30px;flex-wrap:wrap}.datos b{display:block;font:800 30px 'Barlow Condensed',sans-serif;color:var(--am)}.datos span{color:#aaa;font-size:14px}
+section{padding:84px 0}
+h2{font:800 clamp(40px,5vw,64px)/.95 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:10px 0 14px}
+.lead{color:var(--mu);max-width:620px;margin:0 0 40px;font-size:18px}
+.lg{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:start}
+.arreglos{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.arr{border:2px solid var(--li);background:#fff;border-radius:8px;padding:10px 14px;font:600 15px Barlow,sans-serif;cursor:pointer;color:var(--ne)}
+.arr:hover{border-color:var(--ne)}
+label{display:block;font-weight:700;margin-bottom:6px}
+textarea,input,select{width:100%;border:2px solid var(--li);border-radius:8px;padding:12px;font:500 16px Barlow,sans-serif;color:var(--ne);background:#fff}
+textarea{min-height:200px;resize:vertical;line-height:1.6;background:#fff repeating-linear-gradient(transparent 0 25px,#eceae4 25px 26px)}
+textarea:focus,input:focus,select:focus{outline:none;border-color:var(--ne)}
+.fila{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.ticket{background:var(--ne);color:#fff;border-radius:14px;padding:26px;position:sticky;top:20px}
+.ticket h3{font:800 30px 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:0 0 10px}
+.ticket ol{margin:0 0 14px;padding-left:22px;color:#ddd;max-height:260px;overflow:auto}
+.ticket .vacio{color:#888;font-style:italic;list-style:none;margin-left:-22px}
+.ticket .btn{width:100%;margin-top:6px}
+.chica{font-size:13px;color:#999;margin:12px 0 0}
+.rubros{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.rub{background:#fff;border:2px solid var(--li);border-radius:12px;padding:22px}
+.rub h3{font:800 24px 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:0 0 6px}.rub p{margin:0;color:var(--mu);font-size:15px}
+.rub i{display:block;width:40px;height:6px;background:var(--am);margin-bottom:14px}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.info div{background:var(--ne);color:#fff;border-radius:12px;padding:26px}
+.info h3{font:800 22px 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--am);margin:0 0 6px}.info p{margin:0;color:#ddd}.info a{color:#fff;font-weight:700}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+@media (max-width:940px){nav{display:none}.hero .w,.lg{grid-template-columns:1fr}.rubros{grid-template-columns:1fr 1fr}.info{grid-template-columns:1fr}.ticket{position:static}section{padding:60px 0}}
+@media (max-width:520px){.w{padding:0 16px}.rubros,.fila{grid-template-columns:1fr}.tablero{padding:14px;gap:8px}.tablero svg{width:32px;height:32px}.tablero div{font-size:13px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Ferretería Portugal. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#"><i><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#151515" stroke-width="2.4" stroke-linecap="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4Z"/></svg></i><span><b>Ferretería Portugal</b><small>Almagro</small></span></a>
+  <nav><a href="#lista">Mandá tu lista</a><a href="#rubros">Qué tenemos</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn" href="https://wa.me/5491131037352" target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+<div class="cinta"></div>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="chip">Ferretería de barrio · Rawson 349</span>
+    <h1>Lo que necesitás <span>para arreglarlo</span>, acá.</h1>
+    <p>Tornillería, pinturería, electricidad, plomería y herramientas. Mandanos tu lista por WhatsApp y te la tenemos preparada, o pasá y te asesoramos.</p>
+    <div class="cta"><a class="btn" href="#lista">Mandar mi lista</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&amp;query=Ferreter%C3%ADa%20Portugal%20Rawson%20349%2C%20C1182ACE%20C1182ACE%2C%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <div class="datos"><div><b>4,7★</b><span>142 reseñas en Google</span></div><div><b>Todos los días</b><span>también sábados y domingos</span></div></div>
+  </div>
+  <div class="tablero" aria-hidden="true">
+    <div><span><svg viewBox="0 0 24 24" fill="none" stroke="#f5c518" stroke-width="2"><path d="M12 2v6M9 8h6l-1 14h-4Z"/></svg><br>Tornillos</span></div>
+    <div><span><svg viewBox="0 0 24 24" fill="none" stroke="#f5c518" stroke-width="2"><rect x="4" y="3" width="13" height="7" rx="1"/><path d="M17 6h3v6h-8v3"/><rect x="10" y="15" width="4" height="7" rx="1"/></svg><br>Pintura</span></div>
+    <div><span><svg viewBox="0 0 24 24" fill="none" stroke="#f5c518" stroke-width="2"><path d="M13 2 4 14h7l-1 8 9-12h-7Z"/></svg><br>Electricidad</span></div>
+    <div><span><svg viewBox="0 0 24 24" fill="none" stroke="#f5c518" stroke-width="2"><path d="M4 8h10a4 4 0 0 1 4 4v8M4 5v6M18 20h3"/></svg><br>Plomería</span></div>
+    <div><span><svg viewBox="0 0 24 24" fill="none" stroke="#f5c518" stroke-width="2"><path d="M3 21 14 10M14 10l3-3 4 4-3 3M14 10l3 3"/></svg><br>Herramientas</span></div>
+    <div><span><svg viewBox="0 0 24 24" fill="none" stroke="#f5c518" stroke-width="2"><circle cx="8" cy="15" r="5"/><path d="m12 11 8-8M17 3h3v3"/></svg><br>Llaves</span></div>
+  </div>
+</div></section>
+
+<section id="lista"><div class="w">
+  <span class="chip">Sin hacer fila</span>
+  <h2>Mandá tu lista</h2>
+  <p class="lead">Escribí lo que necesitás, uno por renglón (si sabés la medida, mejor). Te avisamos qué hay, cuánto sale y te lo dejamos listo para retirar.</p>
+  <div class="lg">
+    <div>
+      <label>¿No sabés qué pedir? Tocá lo que querés arreglar:</label>
+      <div class="arreglos" id="arreglos"></div>
+      <label for="txt">Tu lista</label>
+      <textarea id="txt" placeholder="10 tarugos del 8 con tornillo&#10;1 cinta aisladora&#10;Pintura látex blanca 4 litros"></textarea>
+      <div class="fila">
+        <div><label for="ent">¿Cómo la querés?</label><select id="ent"><option>Paso a retirarla</option><option>Envío a domicilio (zona Almagro)</option></select></div>
+        <div><label for="nom">Tu nombre</label><input id="nom" maxlength="30" placeholder="Para el pedido"></div>
+      </div>
+    </div>
+    <aside class="ticket" aria-live="polite">
+      <h3>Tu pedido</h3>
+      <ol id="items"></ol>
+      <a class="btn" id="wa-lista" href="https://wa.me/5491131037352" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+      <p class="chica">Si no sabés cómo se llama la pieza, mandá una foto en el mismo chat. Demo: la lista es de ejemplo.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="rubros" style="background:var(--ac)"><div class="w">
+  <h2>Qué tenemos</h2>
+  <p class="lead">Lo de todos los días para la casa y la obra, y asesoramiento para que te lleves lo justo.</p>
+  <div class="rubros">
+    <div class="rub"><i></i><h3>Tornillería</h3><p>Tornillos, tarugos, bulones y fijaciones por unidad.</p></div>
+    <div class="rub"><i></i><h3>Pinturería</h3><p>Látex, esmaltes, rodillos, pinceles y todo para preparar.</p></div>
+    <div class="rub"><i></i><h3>Electricidad</h3><p>Cables, enchufes, lámparas, cinta y térmicas.</p></div>
+    <div class="rub"><i></i><h3>Plomería</h3><p>Canillas, flexibles, sopapas, teflón y repuestos.</p></div>
+  </div>
+</div></section>
+
+<section id="visitanos"><div class="w">
+  <h2>Visitanos</h2>
+  <div class="info" style="margin-top:28px">
+    <div><h3>Dónde</h3><p>Rawson 349, Almagro</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Ferreter%C3%ADa%20Portugal%20Rawson%20349%2C%20C1182ACE%20C1182ACE%2C%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horario</h3><p>Lunes a viernes de 9 a 19 h<br>Sábados y domingos de 9 a 13 h</p></div>
+    <div><h3>Contacto</h3><p>011 3103-7352</p><p style="margin-top:8px"><a href="https://wa.me/5491131037352" target="_blank" rel="noopener">Escribinos por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Ferretería Portugal © 2026</span><span>Rawson 349 · Almagro</span></div></footer>
+<a class="flota" href="https://wa.me/5491131037352" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const ARREGLOS = {
+    "Canilla que gotea": ["Cueritos para canilla (medida a confirmar)", "Cinta de teflón"],
+    "Colgar un cuadro o estante": ["Tarugos del 8 con tornillo", "Mecha del 8 para pared"],
+    "Cambiar un enchufe": ["Toma doble con tierra", "Cinta aisladora"],
+    "Pintar un ambiente": ["Látex interior 4 L", "Rodillo y bandeja", "Cinta de papel"],
+    "Destapar una pileta": ["Sopapa", "Destapador en gel"]};
+  const txt = document.getElementById("txt");
+  document.getElementById("arreglos").innerHTML = Object.keys(ARREGLOS).map(a => `<button type="button" class="arr">${a}</button>`).join("");
+  document.getElementById("arreglos").onclick = e => { const b = e.target.closest(".arr"); if (!b) return;
+    const sum = ARREGLOS[b.textContent].filter(x => !txt.value.includes(x));
+    txt.value = (txt.value.trim() ? txt.value.trim() + "\n" : "") + sum.join("\n"); pintar(); };
+  ["txt","ent","nom"].forEach(id => document.getElementById(id).addEventListener("input", pintar));
+  txt.value = "10 tarugos del 8 con tornillo\n1 cinta aisladora";
+  function pintar(){
+    const items = txt.value.split("\n").map(s => s.trim()).filter(Boolean);
+    document.getElementById("items").innerHTML = items.length ? items.map(i => `<li>${i.replace(/</g, "&lt;")}</li>`).join("") : '<li class="vacio">Todavía está vacía.</li>';
+    const nom = document.getElementById("nom").value.trim();
+    const msg = `Hola Ferretería Portugal! ${nom ? "Soy " + nom + ". " : ""}¿Me preparan este pedido?\n` + items.map(i => "• " + i).join("\n") + `\n${document.getElementById("ent").value}. ¡Gracias!`;
+    const b = document.getElementById("wa-lista"); b.href = WA + "?text=" + encodeURIComponent(msg);
+    b.style.opacity = items.length ? 1 : .45; b.style.pointerEvents = items.length ? "" : "none";
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

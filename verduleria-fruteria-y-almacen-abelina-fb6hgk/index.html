@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abelina · Verdulería, frutería y almacén en Villa Crespo</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--piz:#1f3d2a;--piz2:#2a5038;--tiza:#f6f3ea;--tom:#d9432b;--tom2:#b8341f;--caja:#c89a62;--caja2:#a87a45;--papel:#fbf7ee;--ink:#1d241e;--mu:#5f665c;--li:#e4dccb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--papel);color:var(--ink);font:400 17px/1.6 Archivo,system-ui,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+.cv{font-family:Caveat,cursive;font-weight:700}
+header{background:var(--piz);color:var(--tiza)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.logo{color:var(--tiza);text-decoration:none;font:700 40px/1 Caveat,cursive}
+.logo span{color:#f2b13b}
+nav{display:flex;gap:26px;font-weight:500}nav a{color:#cfe0d2;text-decoration:none}nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:10px;background:var(--tom);color:#fff;text-decoration:none;font:800 16px Archivo,sans-serif;border:0;cursor:pointer}
+.btn:hover{background:var(--tom2)}.btn.c{background:transparent;color:var(--tiza);box-shadow:inset 0 0 0 2px #5f8a6b}
+.hero{background:var(--piz);color:var(--tiza);padding:40px 0 0;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
+.hero .txt{padding-bottom:80px}
+.hero small{font:700 26px Caveat,cursive;color:#f2b13b}
+h1{font:800 clamp(44px,6vw,80px)/1 Archivo,sans-serif;letter-spacing:-.03em;margin:8px 0 20px}
+.hero p{font-size:19px;color:#cfe0d2;max-width:470px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.cajon{position:relative;background:var(--caja);border-radius:14px 14px 0 0;padding:26px 22px 0;box-shadow:inset 0 -14px 0 var(--caja2)}
+.cajon:before,.cajon:after{content:"";position:absolute;left:0;right:0;height:8px;background:var(--caja2)}
+.cajon:before{top:44%}.cajon:after{top:72%}
+.cajon svg{display:block;width:100%;height:auto;position:relative;z-index:1}
+.pizarra{background:var(--piz);color:var(--tiza);border:10px solid #8a623a;border-radius:12px;padding:22px 26px;position:absolute;right:-6px;top:-30px;transform:rotate(3deg);z-index:2;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.pizarra b{font:700 30px/1 Caveat,cursive;display:block}.pizarra span{font:600 22px Caveat,cursive;color:#f2b13b}
+section{padding:88px 0}
+h2{font:800 clamp(36px,4.6vw,58px)/1.05 Archivo,sans-serif;letter-spacing:-.02em;margin:0 0 12px}
+h2 .cv{font-size:1.15em;color:var(--tom);font-weight:700;letter-spacing:0}
+.lead{color:var(--mu);max-width:620px;margin:0 0 36px;font-size:18px}
+.modos{display:flex;gap:8px;background:#fff;border:1px solid var(--li);padding:6px;border-radius:14px;width:max-content;max-width:100%;margin-bottom:24px}
+.modo{border:0;background:transparent;border-radius:10px;padding:10px 20px;font:700 15px Archivo,sans-serif;color:var(--mu);cursor:pointer}
+.modo[aria-pressed=true]{background:var(--piz);color:#fff}
+.bg{display:grid;grid-template-columns:1.25fr .75fr;gap:34px;align-items:start}
+.presets{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pre{display:flex;flex-direction:column;align-items:flex-start;background:#fff;border:2px solid var(--li);border-radius:18px;padding:22px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.pre[aria-pressed=true]{border-color:var(--tom);box-shadow:0 0 0 4px #f7d4cd}
+.pre b{font:700 34px/1 Caveat,cursive;color:var(--piz);display:block}.pre .pz{font-weight:800;font-size:20px;margin:6px 0 10px;display:block}
+.pre ul{margin:0;padding-left:18px;color:var(--mu);font-size:14px}
+.kg{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 22px}
+.it{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px dashed var(--li)}
+.it h3{margin:0;font-size:16px;font-weight:700}.it p{margin:0;font-size:13px;color:var(--mu)}
+.st{display:flex;align-items:center;gap:6px}
+.st button{width:34px;height:34px;border-radius:50%;border:2px solid var(--li);background:#fff;font:800 18px Archivo,sans-serif;color:var(--piz);cursor:pointer;line-height:1}
+.st output{min-width:54px;text-align:center;font-weight:700;font-size:15px}
+.ticket{position:sticky;top:20px;background:#fff;border:1px solid var(--li);border-radius:16px;padding:26px;box-shadow:0 18px 40px rgba(31,61,42,.1)}
+.ticket h3{font:700 36px/1 Caveat,cursive;color:var(--piz);margin:0 0 12px}
+.ticket ul{list-style:none;padding:0;margin:0 0 10px;display:grid;gap:6px;font-size:15px;max-height:220px;overflow:auto}.ticket li{display:flex;justify-content:space-between;gap:10px}
+.ticket label{display:block;font-size:14px;color:var(--mu);margin:12px 0 6px;font-weight:500}
+.ticket input,.ticket select{width:100%;border:2px solid var(--li);border-radius:10px;padding:11px 12px;font:500 15px Archivo,sans-serif;color:var(--ink);background:#fff}
+.ticket .tot{display:flex;justify-content:space-between;align-items:baseline;border-top:2px dashed var(--li);margin-top:14px;padding-top:12px;font-weight:700}.ticket .tot b{font-size:28px}
+.ticket .btn{width:100%;margin-top:16px}
+.chica{font-size:12px;color:var(--mu);text-align:center;margin:10px 0 0}
+.hoy{background:var(--tiza);border-top:1px solid var(--li);border-bottom:1px solid var(--li)}
+.carteles{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.cartel{background:var(--piz);color:var(--tiza);border-radius:14px;padding:22px;border:8px solid #8a623a}
+.cartel b{font:700 30px/1.05 Caveat,cursive;display:block}.cartel span{font:700 26px Caveat,cursive;color:#f2b13b}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:#fff;border:1px solid var(--li);border-radius:16px;padding:26px}.info h3{margin:0 0 6px;font:700 32px/1 Caveat,cursive;color:var(--tom)}.info p{margin:0}.info a{color:var(--piz);font-weight:800}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+[hidden]{display:none!important}
+@media (max-width:960px){nav{display:none}.hero .w,.bg{grid-template-columns:1fr}.hero .txt{padding-bottom:30px}.presets{grid-template-columns:1fr}.carteles{grid-template-columns:1fr 1fr}.info{grid-template-columns:1fr}.ticket{position:static}section{padding:60px 0}.pizarra{top:-20px;right:6px;padding:14px 18px}}
+@media (max-width:560px){.w{padding:0 16px}.kg{grid-template-columns:1fr}.carteles{grid-template-columns:1fr}.modo{padding:10px 12px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Verdulería, Frutería y Almacén &quot;Abelina&quot;. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#">Abelina<span>.</span></a>
+  <nav><a href="#bolson">Armá tu bolsón</a><a href="#hoy">Lo de hoy</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn" href="https://wa.me/5491139398471" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+</div></header>
+
+<section class="hero" style="padding-bottom:0"><div class="w">
+  <div class="txt">
+    <small>Verdulería · frutería · almacén</small>
+    <h1>Lo fresco del día, en la puerta de tu casa.</h1>
+    <p>En Castillo 299, Villa Crespo. Armá tu bolsón online y te lo llevamos al barrio, o pasá a buscarlo ya listo.</p>
+    <div class="cta"><a class="btn" href="#bolson">Armar mi bolsón</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Verduler%C3%ADa%2C%20Fruter%C3%ADa%20y%20Almac%C3%A9n%20%22Abelina%22%20Castillo%20299%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p style="margin-top:22px;font-size:15px"><b style="color:#fff">4,8★</b> en Google · todos los días</p>
+  </div>
+  <div class="cajon" aria-hidden="true">
+    <div class="pizarra"><b>Tomate perita</b><span>¡recién llegado!</span></div>
+    <svg viewBox="0 0 400 220">
+      <g><circle cx="70" cy="150" r="46" fill="#d9432b"/><circle cx="56" cy="134" r="10" fill="#ee6a52"/><path d="M70 104c-6-10-18-12-26-8 10 2 16 6 20 12M70 104c6-10 18-12 26-8-10 2-16 6-20 12" fill="#3d7a3f"/></g>
+      <g><circle cx="160" cy="140" r="52" fill="#f29a2e"/><circle cx="144" cy="122" r="10" fill="#f6b45e"/><path d="M160 88c0-8 4-14 10-16" stroke="#5a3c1d" stroke-width="5" fill="none" stroke-linecap="round"/><ellipse cx="178" cy="80" rx="14" ry="7" fill="#3d7a3f" transform="rotate(-20 178 80)"/></g>
+      <g><path d="M240 196c-20-50 0-110 40-120 18 30 10 90-20 122z" fill="#6aa84f"/><path d="M262 84c4 30 2 70-14 106" stroke="#3d7a3f" stroke-width="4" fill="none"/></g>
+      <g><circle cx="340" cy="152" r="44" fill="#8e2a49"/><circle cx="326" cy="138" r="9" fill="#b4486b"/><path d="M340 108c-2-14 4-24 14-28" stroke="#3d7a3f" stroke-width="6" fill="none" stroke-linecap="round"/></g>
+      <g><ellipse cx="114" cy="198" rx="40" ry="18" fill="#f2c94c"/><ellipse cx="300" cy="204" rx="38" ry="16" fill="#e9862e"/></g>
+    </svg>
+  </div>
+</div></section>
+
+<section id="bolson"><div class="w">
+  <h2>Armá tu <span class="cv">bolsón</span></h2>
+  <p class="lead">Elegí uno armado o armá el tuyo por kilo. Nos llega por WhatsApp y te avisamos cuando sale.</p>
+  <div class="modos" role="group" aria-label="Tipo de pedido">
+    <button type="button" class="modo" data-m="pre" aria-pressed="true">Bolsones armados</button>
+    <button type="button" class="modo" data-m="kg" aria-pressed="false">Armo el mío</button>
+  </div>
+  <div class="bg">
+    <div>
+      <div class="presets" id="presets"></div>
+      <div class="kg" id="kg" hidden></div>
+    </div>
+    <aside class="ticket" aria-live="polite">
+      <h3>Tu pedido</h3>
+      <ul id="lista"></ul>
+      <label for="ent">Entrega</label>
+      <select id="ent"><option>Envío en Villa Crespo</option><option>Paso a retirarlo</option></select>
+      <label for="dir" id="ldir">Dirección</label>
+      <input id="dir" placeholder="Calle, número y depto">
+      <div class="tot"><span>Total aprox.</span><b id="total">$0</b></div>
+      <a class="btn" id="wa-bolson" href="https://wa.me/5491139398471" target="_blank" rel="noopener">Enviar pedido</a>
+      <p class="chica">Bolsones y precios de ejemplo para la demo.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section class="hoy" id="hoy"><div class="w">
+  <h2>Lo de <span class="cv">hoy</span></h2>
+  <p class="lead">Lo que entró fresco esta mañana. Lo cambiamos en la pizarra todos los días.</p>
+  <div class="carteles">
+    <div class="cartel"><b>Frutillas</b><span>de estación</span></div>
+    <div class="cartel"><b>Palta Hass</b><span>lista para comer</span></div>
+    <div class="cartel"><b>Huevos de campo</b><span>maple x 30</span></div>
+    <div class="cartel"><b>Miel pura</b><span>del almacén</span></div>
+  </div>
+</div></section>
+
+<section id="visitanos"><div class="w">
+  <h2>Visitanos</h2>
+  <div class="info" style="margin-top:26px">
+    <div><h3>Dónde</h3><p>Castillo 299, Villa Crespo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Verduler%C3%ADa%2C%20Fruter%C3%ADa%20y%20Almac%C3%A9n%20%22Abelina%22%20Castillo%20299%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Cuándo</h3><p>Lunes de 9:30 a 21 h<br>Martes a sábado de 9 a 21 h<br>Domingos de 10 a 14:30 h</p></div>
+    <div><h3>Pedidos</h3><p>011 3939-8471</p><p style="margin-top:8px"><a href="https://wa.me/5491139398471" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Abelina · Verdulería, frutería y almacén © 2026</span><span>Castillo 299 · Villa Crespo</span></div></footer>
+<a class="flota" href="https://wa.me/5491139398471" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const PRE = [
+    ["Chico", 9000, ["1 kg de papa", "1 kg de tomate", "½ kg de cebolla", "1 kg de manzana", "Verdura de hoja"]],
+    ["Mediano", 16000, ["2 kg de papa", "1 kg de tomate", "1 kg de cebolla", "1 kg de zanahoria", "2 kg de fruta de estación", "Verdura de hoja"]],
+    ["Grande", 24000, ["3 kg de papa", "2 kg de tomate", "1 kg de cebolla", "1 kg de zanahoria", "1 calabaza", "3 kg de fruta de estación", "2 verduras de hoja"]]];
+  // [producto, precio por kg]
+  const KG = [["Papa", 1200], ["Tomate", 2800], ["Cebolla", 1100], ["Zanahoria", 1300], ["Zapallito", 2200], ["Lechuga", 3000], ["Banana", 2400], ["Manzana", 2600], ["Naranja", 1500], ["Palta", 7500]];
+  const q = KG.map(() => 0); q[1] = 1; q[6] = 1.5;  // pedido de ejemplo
+  let modo = "pre", pre = 1;
+  document.getElementById("presets").innerHTML = PRE.map((p, i) => `<button type="button" class="pre" data-i="${i}" aria-pressed="${i === pre}"><b>${p[0]}</b><span class="pz">$${p[1].toLocaleString("es-AR")}</span><ul>${p[2].map(x => `<li>${x}</li>`).join("")}</ul></button>`).join("");
+  const kgEl = document.getElementById("kg");
+  const fmt = v => v ? (v < 1 ? v * 1000 + " g" : String(v).replace(".", ",") + " kg") : "—";
+  function dibujarKg(){
+    kgEl.innerHTML = KG.map((p, i) => `<div class="it"><div><h3>${p[0]}</h3><p>$${p[1].toLocaleString("es-AR")} el kilo</p></div><div class="st"><button type="button" data-i="${i}" data-d="-0.5" aria-label="Menos ${p[0]}">−</button><output>${fmt(q[i])}</output><button type="button" data-i="${i}" data-d="0.5" aria-label="Más ${p[0]}">+</button></div></div>`).join("");
+  }
+  document.querySelector(".modos").onclick = e => { const b = e.target.closest(".modo"); if (!b) return; modo = b.dataset.m;
+    document.querySelectorAll(".modo").forEach(x => x.setAttribute("aria-pressed", x === b));
+    document.getElementById("presets").hidden = modo !== "pre"; kgEl.hidden = modo !== "kg"; pintar(); };
+  document.getElementById("presets").onclick = e => { const b = e.target.closest(".pre"); if (!b) return; pre = +b.dataset.i;
+    document.querySelectorAll(".pre").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); };
+  kgEl.onclick = e => { const b = e.target.closest("button"); if (!b) return; const i = +b.dataset.i; q[i] = Math.max(0, Math.min(10, q[i] + +b.dataset.d)); dibujarKg(); pintar(); };
+  const ent = document.getElementById("ent"), dir = document.getElementById("dir");
+  ent.addEventListener("input", pintar); dir.addEventListener("input", pintar);
+  function pintar(){
+    const envio = ent.selectedIndex === 0;
+    dir.hidden = !envio; document.getElementById("ldir").hidden = !envio;
+    let filas, total, detalle;
+    if (modo === "pre") { const p = PRE[pre]; filas = [[`Bolsón ${p[0].toLowerCase()}`, p[1]]]; total = p[1]; detalle = `• Bolsón ${p[0].toLowerCase()} ($${p[1].toLocaleString("es-AR")})`; }
+    else { filas = KG.map((p, i) => [`${fmt(q[i])} ${p[0].toLowerCase()}`, Math.round(p[1] * q[i]), q[i]]).filter(f => f[2]); total = filas.reduce((s, f) => s + f[1], 0); detalle = filas.map(f => `• ${f[0]}`).join("\n"); }
+    document.getElementById("lista").innerHTML = filas.length ? filas.map(f => `<li><span>${f[0]}</span><span>$${f[1].toLocaleString("es-AR")}</span></li>`).join("") : "<li>Sumá algo con el +</li>";
+    document.getElementById("total").textContent = "$" + total.toLocaleString("es-AR");
+    const msg = `Hola Abelina! Quiero hacer un pedido:\n${detalle}\n${envio ? "Envío a: " + (dir.value.trim() || "(te paso la dirección)") : "Paso a retirarlo"}\nTotal aprox.: $${total.toLocaleString("es-AR")}`;
+    const b = document.getElementById("wa-bolson"); b.href = WA + "?text=" + encodeURIComponent(msg);
+    b.style.opacity = filas.length ? "" : ".45"; b.style.pointerEvents = filas.length ? "" : "none";
+  }
+  dibujarKg(); pintar();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gringa · Panadería 100% masa madre · Almagro</title>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--kraft:#eadcc2;--kraft2:#f5ecdc;--harina:#fbf7ef;--corteza:#8a5a2b;--tostado:#b97a3c;--ink:#2b2118;--mu:#6f5e4c;--li:#dcc9aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--harina);color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+.ys{font-family:'Young Serif',Georgia,serif;font-weight:400}
+header .w{display:flex;align-items:center;justify-content:space-between;height:82px;gap:16px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.logo b{font:400 34px 'Young Serif',serif;letter-spacing:.02em}.logo small{display:block;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--mu)}
+nav{display:flex;gap:26px;font-weight:500}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--corteza)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:6px;background:var(--ink);color:var(--harina);text-decoration:none;font:700 16px Inter,sans-serif;border:0;cursor:pointer}
+.btn:hover{background:var(--corteza)}.btn.c{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.hero{padding:30px 0 90px}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.sello{display:inline-flex;align-items:center;gap:8px;border:2px dashed var(--corteza);color:var(--corteza);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px}
+h1{font:400 clamp(48px,6.4vw,86px)/1.02 'Young Serif',serif;margin:18px 0 22px}h1 em{font-style:normal;color:var(--corteza)}
+.hero p{font-size:19px;color:var(--mu);max-width:470px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.bolsa{background:var(--kraft);border-radius:18px 18px 8px 8px;padding:40px 30px 30px;position:relative;box-shadow:0 24px 50px rgba(138,90,43,.18)}
+.bolsa:before{content:"";position:absolute;top:-14px;left:12%;right:12%;height:28px;background:var(--kraft2);border-radius:8px;transform:rotate(-1deg)}
+.bolsa svg{width:100%;height:auto;display:block}
+.bolsa .et{position:absolute;right:22px;bottom:22px;background:var(--harina);border-radius:6px;padding:10px 14px;font-size:14px;transform:rotate(3deg);box-shadow:0 4px 12px rgba(0,0,0,.08)}.bolsa .et b{font:400 22px 'Young Serif',serif;display:block}
+section{padding:88px 0}
+h2{font:400 clamp(38px,4.8vw,60px)/1.05 'Young Serif',serif;margin:4px 0 14px}
+.lead{color:var(--mu);max-width:620px;margin:0 0 40px;font-size:18px}
+.reserva{background:var(--kraft2);border-top:2px dashed var(--li);border-bottom:2px dashed var(--li)}
+.rg{display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:start}
+.pan{display:flex;align-items:center;gap:16px;background:var(--harina);border:1px solid var(--li);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+.pan .t{flex:1}.pan h3{margin:0;font:400 21px 'Young Serif',serif}.pan p{margin:2px 0 0;font-size:14px;color:var(--mu)}
+.pan .pr{font-weight:700;min-width:84px;text-align:right}
+.cant{display:flex;align-items:center;gap:6px}.cant button{width:34px;height:34px;border-radius:50%;border:2px solid var(--li);background:#fff;font:700 18px Inter,sans-serif;color:var(--ink);cursor:pointer}.cant button:hover{border-color:var(--corteza)}.cant span{min-width:20px;text-align:center;font-weight:700}
+.dias{display:flex;gap:8px;flex-wrap:wrap}
+.dia{border:2px solid var(--li);background:var(--harina);border-radius:10px;padding:10px 12px;font:600 14px Inter,sans-serif;cursor:pointer;color:var(--ink);text-align:center;min-width:64px}.dia small{display:block;font-weight:500;color:var(--mu)}
+.dia[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--harina)}.dia[aria-pressed=true] small{color:#d8c9b2}
+.chk{display:flex;gap:10px;align-items:flex-start;margin-top:18px;font-weight:500}.chk input{width:20px;height:20px;margin-top:3px;accent-color:var(--corteza)}
+.canasta{position:sticky;top:20px;background:var(--ink);color:var(--harina);border-radius:18px;padding:28px}
+.canasta h3{font:400 30px 'Young Serif',serif;margin:0 0 12px}
+.canasta ul{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:6px;font-size:15px}.canasta li{display:flex;justify-content:space-between;gap:10px}
+.canasta .vacia{color:#a8977f;font-style:italic}
+.canasta .tot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px dashed #5a4a3a;padding-top:12px}.canasta .tot b{font:400 32px 'Young Serif',serif}
+.canasta .btn{width:100%;margin-top:16px;background:var(--tostado)}.canasta .btn:hover{background:#cf8d4c}
+.canasta .btn[aria-disabled=true]{opacity:.45;pointer-events:none}
+.chica{font-size:12px;color:#a8977f;text-align:center;margin:10px 0 0}
+.proceso{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pz{border-top:3px solid var(--corteza);padding-top:18px}.pz b{font:400 44px 'Young Serif',serif;color:var(--tostado)}.pz h3{font:400 24px 'Young Serif',serif;margin:4px 0 6px}.pz p{margin:0;color:var(--mu)}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:var(--kraft2);border:1px solid var(--li);border-radius:16px;padding:26px}
+.info h3{font:400 22px 'Young Serif',serif;margin:0 0 6px;color:var(--corteza)}.info p{margin:0}.info a{color:var(--ink);font-weight:700}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:940px){nav{display:none}.hero .w,.rg{grid-template-columns:1fr}.proceso,.info{grid-template-columns:1fr}.canasta{position:static}section{padding:60px 0}}
+@media (max-width:520px){.w{padding:0 16px}.pan{flex-wrap:wrap}.pan .t{flex-basis:100%}.pan .pr{text-align:left;min-width:0;margin-right:auto}.bolsa{padding:30px 16px 20px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Gringa | Panadería 100% masa madre. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4v32M20 10c-6-2-8-6-8-6s6 0 8 4M20 10c6-2 8-6 8-6s-6 0-8 4M20 18c-6-2-8-6-8-6s6 0 8 4M20 18c6-2 8-6 8-6s-6 0-8 4M20 26c-6-2-8-6-8-6s6 0 8 4M20 26c6-2 8-6 8-6s-6 0-8 4" stroke="#8a5a2b" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg><span><b>Gringa</b><small>panadería · masa madre</small></span></a>
+  <nav><a href="#reserva">Reservá tu pan</a><a href="#proceso">Cómo lo hacemos</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn" href="#reserva">Reservar</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="sello">● 100% masa madre</span>
+    <h1>Pan de verdad, <em>hecho sin apuro.</em></h1>
+    <p>Hogazas de fermentación lenta, panes con semillas y cosas dulces, horneados todos los días en Sánchez de Bustamante 814. Reservá el tuyo y pasá a buscarlo calentito.</p>
+    <div class="cta"><a class="btn" href="#reserva">Reservar mi pan</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Gringa%20%7C%20Panader%C3%ADa%20100%25%20masa%20madre%20S%C3%A1nchez%20de%20Bustamante%20814%2C%20C1173%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p style="margin-top:24px;font-size:15px;color:var(--mu)"><b style="color:var(--ink)">4,8★</b> · 168 reseñas en Google</p>
+  </div>
+  <div class="bolsa" aria-hidden="true">
+    <svg viewBox="0 0 420 260">
+      <ellipse cx="210" cy="230" rx="180" ry="18" fill="#8a5a2b" opacity=".18"/>
+      <path d="M40 200c0-90 80-150 170-150s170 60 170 150c0 18-14 28-30 28H70c-16 0-30-10-30-28Z" fill="#b97a3c" stroke="#5e3a17" stroke-width="5"/>
+      <path d="M100 120c40 20 80 22 120 0M150 90c40 22 90 22 130 0M120 160c50 18 120 18 170-4" stroke="#f5ecdc" stroke-width="9" fill="none" stroke-linecap="round" opacity=".85"/>
+      <circle cx="90" cy="180" r="3" fill="#5e3a17"/><circle cx="320" cy="170" r="3" fill="#5e3a17"/><circle cx="260" cy="200" r="3" fill="#5e3a17"/>
+    </svg>
+    <div class="et"><b>Hogaza de campo</b>48 h de fermentación</div>
+  </div>
+</div></section>
+
+<section class="reserva" id="reserva"><div class="w">
+  <h2>Reservá tu pan</h2>
+  <p class="lead">Las hogazas vuelan. Elegí qué querés y qué día pasás, y te lo separamos. Si lo querés todas las semanas, marcalo y queda fijo.</p>
+  <div class="rg">
+    <div>
+      <div id="panes"></div>
+      <h3 class="ys" style="font-size:22px;margin:26px 0 12px">¿Qué día pasás?</h3>
+      <div class="dias" id="dias"></div>
+      <label class="chk"><input type="checkbox" id="fijo"> Quiero que me lo reserven todas las semanas ese día</label>
+      <div style="margin-top:16px"><label for="nom" style="font-weight:700;display:block;margin-bottom:6px">Tu nombre</label><input id="nom" maxlength="30" placeholder="Para la reserva" style="width:100%;border:2px solid var(--li);border-radius:10px;padding:12px;font:500 16px Inter,sans-serif;background:var(--harina)"></div>
+    </div>
+    <aside class="canasta" aria-live="polite">
+      <h3>Tu canasta</h3>
+      <ul id="lista"></ul>
+      <div class="tot"><span>Total</span><b id="total">$0</b></div>
+      <a class="btn" id="wa-pan" href="https://wa.me/5491161448216" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+      <p class="chica">Panes y precios de ejemplo para la demo.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="proceso"><div class="w">
+  <h2>Cómo lo hacemos</h2>
+  <div class="proceso" style="margin-top:30px">
+    <div class="pz"><b>01</b><h3>Masa madre</h3><p>Sin levadura comercial: nuestra masa madre se alimenta todos los días.</p></div>
+    <div class="pz"><b>02</b><h3>Fermentación lenta</h3><p>Horas de reposo que le dan sabor, una miga húmeda y una corteza crocante.</p></div>
+    <div class="pz"><b>03</b><h3>Horno diario</h3><p>Horneamos todos los días que abrimos, para que te lo lleves del día.</p></div>
+  </div>
+</div></section>
+
+<section id="visitanos" style="padding-top:0"><div class="w">
+  <h2>Visitanos</h2>
+  <div class="info" style="margin-top:26px">
+    <div><h3>Dónde</h3><p>Sánchez de Bustamante 814, Almagro</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Gringa%20%7C%20Panader%C3%ADa%20100%25%20masa%20madre%20S%C3%A1nchez%20de%20Bustamante%20814%2C%20C1173%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Cuándo</h3><p>Martes a sábado de 10 a 20 h<br>Domingos de 10 a 16 h<br>Lunes cerrado</p></div>
+    <div><h3>Reservas</h3><p>011 15-6144-8216</p><p style="margin-top:8px"><a href="https://wa.me/5491161448216" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Gringa · Panadería 100% masa madre © 2026</span><span>Sánchez de Bustamante 814 · Almagro</span></div></footer>
+<a class="flota" href="https://wa.me/5491161448216" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const PANES = [["Hogaza de campo","Blanca, 48 h de fermentación · 1 kg",7800],["Hogaza integral","Con harina integral · 1 kg",8400],["Pan de semillas","Lino, girasol y sésamo",8900],["Focaccia","Con aceite de oliva y romero",6500],["Budín de banana","Endulzado con mascabo",6200],["Roll de canela","Masa madre y glaseado",3300]];
+  const cant = PANES.map((_, i) => i === 0 ? 1 : 0);
+  document.getElementById("panes").innerHTML = PANES.map((p, i) => `<div class="pan"><div class="t"><h3>${p[0]}</h3><p>${p[1]}</p></div><span class="pr">$${p[2].toLocaleString("es-AR")}</span>
+    <div class="cant"><button type="button" data-i="${i}" data-d="-1" aria-label="Quitar ${p[0]}">−</button><span id="c${i}">0</span><button type="button" data-i="${i}" data-d="1" aria-label="Sumar ${p[0]}">+</button></div></div>`).join("");
+  document.getElementById("panes").onclick = e => { const b = e.target.closest("[data-d]"); if (!b) return; const i = +b.dataset.i; cant[i] = Math.max(0, Math.min(10, cant[i] + +b.dataset.d)); pintar(); };
+  // próximos días abiertos: martes a domingo (lunes cerrado)
+  const dias = [], hoy = new Date();
+  for (let k = 0; dias.length < 6; k++) { const d = new Date(hoy.getTime() + k * 864e5); if (d.getDay() !== 1) dias.push(d); }
+  let dia = 0;
+  const dEl = document.getElementById("dias");
+  dEl.innerHTML = dias.map((d, i) => `<button type="button" class="dia" data-i="${i}" aria-pressed="${i === 0}">${i === 0 ? "Hoy" : d.toLocaleDateString("es-AR", {weekday: "short"})}<small>${d.getDate()}/${d.getMonth() + 1}</small></button>`).join("");
+  dEl.onclick = e => { const b = e.target.closest(".dia"); if (!b) return; dia = +b.dataset.i; dEl.querySelectorAll(".dia").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); };
+  ["fijo","nom"].forEach(id => document.getElementById(id).addEventListener("input", pintar));
+  function pintar(){
+    cant.forEach((c, i) => document.getElementById("c" + i).textContent = c);
+    const sel = PANES.map((p, i) => [p, cant[i]]).filter(x => x[1]);
+    const total = sel.reduce((s, [p, c]) => s + p[2] * c, 0);
+    document.getElementById("lista").innerHTML = sel.length ? sel.map(([p, c]) => `<li><span>${c}× ${p[0]}</span><span>$${(p[2] * c).toLocaleString("es-AR")}</span></li>`).join("") : '<li class="vacia">Sumá algún pan.</li>';
+    document.getElementById("total").textContent = "$" + total.toLocaleString("es-AR");
+    const d = dias[dia], cuando = d.toLocaleDateString("es-AR", {weekday: "long", day: "numeric", month: "numeric"});
+    const fijo = document.getElementById("fijo").checked, nom = document.getElementById("nom").value.trim();
+    const msg = `Hola Gringa! Quiero reservar${nom ? " a nombre de " + nom : ""}:\n` + sel.map(([p, c]) => `• ${c}× ${p[0]}`).join("\n") + `\nPaso el ${cuando}.` + (fijo ? " ¿Me lo pueden dejar reservado todas las semanas ese día?" : "") + `\nTotal: $${total.toLocaleString("es-AR")}`;
+    const b = document.getElementById("wa-pan"); b.href = WA + "?text=" + encodeURIComponent(msg); b.setAttribute("aria-disabled", !sel.length);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

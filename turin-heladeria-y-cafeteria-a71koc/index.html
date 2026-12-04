@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turín · Heladería y cafetería · Almagro</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--menta:#bfe3d3;--menta2:#e5f4ec;--choco:#4a2c22;--crema:#fff8ec;--rosa:#f6c9c4;--pist:#c8d89a;--mu:#7a6158;--li:#ecdcc8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--crema);color:var(--choco);font:400 17px/1.6 'DM Sans',system-ui,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+.pf{font-family:'Playfair Display',Georgia,serif}
+header .w{display:flex;align-items:center;justify-content:space-between;height:80px;gap:16px}
+.logo{font:italic 600 34px 'Playfair Display',serif;color:var(--choco);text-decoration:none}.logo small{font:500 12px 'DM Sans',sans-serif;letter-spacing:.24em;text-transform:uppercase;display:block;margin-top:-6px;color:var(--mu)}
+nav{display:flex;gap:26px;font-weight:500}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--choco)}
+.estado{font-size:14px;font-weight:700;display:flex;gap:8px;align-items:center}.estado i{width:10px;height:10px;border-radius:50%;background:#3a9d6a}.estado.no i{background:#c9a99b}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;background:var(--choco);color:var(--crema);text-decoration:none;font:700 16px 'DM Sans',sans-serif;border:0;cursor:pointer}
+.btn:hover{background:#6b4234}.btn.c{background:transparent;color:var(--choco);box-shadow:inset 0 0 0 2px var(--choco)}
+.hero{padding:30px 0 90px}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.hero small{font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#3a9d6a;font-size:13px}
+h1{font:700 clamp(48px,6.6vw,90px)/1 'Playfair Display',serif;margin:12px 0 22px}h1 em{font-weight:600;color:#c96f63}
+.hero p{font-size:19px;color:var(--mu);max-width:470px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.cucurucho{position:relative;max-width:460px;width:100%;justify-self:center}
+.cucurucho .disco{position:absolute;inset:8% 4% 18%;border-radius:50%;background:var(--menta)}
+.cucurucho svg{position:relative;width:100%;height:auto}
+section{padding:88px 0}
+h2{font:700 clamp(38px,5vw,62px)/1.05 'Playfair Display',serif;margin:4px 0 14px}
+.lead{color:var(--mu);max-width:600px;margin:0 0 40px;font-size:18px}
+.pote{background:var(--menta2)}
+.pg{display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:start}
+.paso h3{font:700 14px 'DM Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#3a9d6a;margin:0 0 12px}
+.paso{margin-bottom:30px}
+.tams{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tam{border:2px solid var(--li);background:#fff;border-radius:18px;padding:16px;text-align:left;cursor:pointer;font:500 15px 'DM Sans',sans-serif;color:var(--choco)}
+.tam b{display:block;font:700 22px 'Playfair Display',serif}.tam span{color:var(--mu);font-size:14px}
+.tam[aria-pressed=true]{border-color:var(--choco);box-shadow:0 0 0 3px rgba(74,44,34,.12)}
+.gustos{display:flex;flex-wrap:wrap;gap:10px}
+.gusto{border:0;border-radius:999px;padding:10px 16px;font:500 15px 'DM Sans',sans-serif;color:var(--choco);cursor:pointer;background:#fff;box-shadow:inset 0 0 0 2px var(--li);display:flex;align-items:center;gap:8px}
+.gusto i{width:14px;height:14px;border-radius:50%}
+.gusto[aria-pressed=true]{background:var(--choco);color:var(--crema);box-shadow:none}
+.gusto:disabled{opacity:.4;cursor:not-allowed}
+.cats h4{margin:16px 0 8px;font:italic 600 20px 'Playfair Display',serif}
+input,select{width:100%;border:2px solid var(--li);border-radius:14px;padding:12px;font:500 16px 'DM Sans',sans-serif;color:var(--choco);background:#fff}
+label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+.vaso{position:sticky;top:20px;background:#fff;border-radius:28px;padding:28px;box-shadow:0 20px 50px rgba(74,44,34,.12)}
+.vaso h3{font:700 30px 'Playfair Display',serif;margin:0 0 4px}
+.vaso .cont{color:var(--mu);font-size:14px;margin:0 0 12px}
+.bolas{display:flex;gap:6px;margin:0 0 16px;min-height:40px;flex-wrap:wrap}
+.bola{padding:8px 12px;border-radius:999px;font-size:14px;font-weight:700}
+.vaso .tot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px dashed var(--li);padding-top:12px;margin-top:14px}.vaso .tot b{font:700 34px 'Playfair Display',serif}
+.vaso .btn{width:100%;margin-top:16px}
+.chica{font-size:12px;color:var(--mu);text-align:center;margin:10px 0 0}
+.cafe .w{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border-radius:24px;padding:28px;border:2px solid var(--li)}
+.card h3{font:700 26px 'Playfair Display',serif;margin:0 0 6px}.card p{margin:0;color:var(--mu)}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:var(--choco);color:var(--crema);border-radius:24px;padding:28px}
+.info h3{font:italic 600 24px 'Playfair Display',serif;margin:0 0 6px;color:var(--menta)}.info p{margin:0}.info a{color:var(--crema);font-weight:700}
+footer{padding:28px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:940px){nav{display:none}.hero .w,.pg,.cafe .w{grid-template-columns:1fr}.info{grid-template-columns:1fr}.vaso{position:static}.cucurucho{max-width:320px}section{padding:60px 0}}
+@media (max-width:520px){.w{padding:0 16px}.tams{grid-template-columns:1fr}.estado{display:none}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Turín heladería y cafetería. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#">Turín<small>heladería · cafetería</small></a>
+  <nav><a href="#pote">Armá tu pote</a><a href="#cafe">Cafetería</a><a href="#visitanos">Visitanos</a></nav>
+  <span class="estado" id="estado"><i></i><span>Abierto</span></span>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <small>Heladería artesanal en Almagro</small>
+    <h1>Helado <em>de verdad,</em> en Bulnes 829.</h1>
+    <p>Gustos clásicos y de estación, café para acompañar y la tarde que se estira. Armá tu pote acá y pasalo a buscar, o te lo mandamos.</p>
+    <div class="cta"><a class="btn" href="#pote">Armar mi pote</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Tur%C3%ADn%20helader%C3%ADa%20y%20cafeter%C3%ADa%20Bulnes%20829%2C%20C1176ABO%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p style="margin-top:26px;font-size:15px"><b>4,7★</b> · 208 reseñas en Google</p>
+  </div>
+  <div class="cucurucho" aria-hidden="true">
+    <div class="disco"></div>
+    <svg viewBox="0 0 400 460">
+      <circle cx="200" cy="120" r="70" fill="#f6c9c4" stroke="#4a2c22" stroke-width="5"/>
+      <circle cx="140" cy="200" r="72" fill="#c8d89a" stroke="#4a2c22" stroke-width="5"/>
+      <circle cx="260" cy="200" r="72" fill="#8a5a44" stroke="#4a2c22" stroke-width="5"/>
+      <path d="M78 236h244L200 450Z" fill="#e9b97a" stroke="#4a2c22" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M118 270l130 120M160 250l120 110M98 300l110 100M245 250 150 400M288 262 190 430M200 250l-80 90" stroke="#4a2c22" stroke-width="3" opacity=".35"/>
+      <path d="M180 80c10-14 30-14 40 0" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" opacity=".7"/>
+    </svg>
+  </div>
+</div></section>
+
+<section class="pote" id="pote"><div class="w">
+  <h2>Armá tu pote</h2>
+  <p class="lead">Elegí el tamaño y los gustos, decinos si lo retirás o te lo mandamos, y te llega el pedido armado a nuestro WhatsApp.</p>
+  <div class="pg">
+    <div>
+      <div class="paso"><h3>1 · Tamaño</h3><div class="tams" id="tams"></div></div>
+      <div class="paso cats"><h3>2 · Gustos <span id="cuantos" style="text-transform:none;letter-spacing:0;color:var(--mu)"></span></h3><div id="gustos"></div></div>
+      <div class="paso"><h3>3 · Entrega</h3>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <div><label for="ent">¿Cómo?</label><select id="ent"><option>Paso a retirarlo</option><option>Envío a domicilio</option></select></div>
+          <div><label for="dir">Dirección (si es envío)</label><input id="dir" maxlength="60" placeholder="Calle, número, piso"></div>
+        </div>
+      </div>
+    </div>
+    <aside class="vaso" aria-live="polite">
+      <h3>Tu pote</h3><p class="cont" id="cont"></p>
+      <div class="bolas" id="bolas"></div>
+      <div class="tot"><span>Total</span><b id="total">$0</b></div>
+      <a class="btn" id="wa-pote" href="https://wa.me/5491153710679" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+      <p class="chica">Gustos y precios de ejemplo para la demo.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="cafe" class="cafe"><div class="w">
+  <div class="card"><h3>Café</h3><p>Espresso, cortado o un latte para acompañar tu helado.</p></div>
+  <div class="card"><h3>Para la merienda</h3><p>Medialunas, tortas y algo dulce mientras charlás.</p></div>
+  <div class="card"><h3>Affogato</h3><p>Una bocha de crema americana con un espresso caliente encima.</p></div>
+</div></section>
+
+<section id="visitanos" style="padding-top:0"><div class="w">
+  <h2>Visitanos</h2>
+  <div class="info" style="margin-top:26px">
+    <div><h3>dónde</h3><p>Bulnes 829, Almagro</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Tur%C3%ADn%20helader%C3%ADa%20y%20cafeter%C3%ADa%20Bulnes%20829%2C%20C1176ABO%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>cuándo</h3><p>Miércoles a domingo de 15 a 23 h<br>Lunes y martes cerrado</p></div>
+    <div><h3>pedidos</h3><p>011 5371-0679</p><p style="margin-top:8px"><a href="https://wa.me/5491153710679" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Turín Heladería y Cafetería © 2026</span><span>Bulnes 829 · Almagro</span></div></footer>
+<a class="flota" href="https://wa.me/5491153710679" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const TAMS = [["¼ kg", "hasta 3 gustos", 3, 6500], ["½ kg", "hasta 3 gustos", 3, 11500], ["1 kg", "hasta 4 gustos", 4, 21000]];
+  const GUSTOS = {
+    "Cremas": [["Dulce de leche granizado","#b57a4b"],["Sambayón","#f2d27a"],["Crema americana","#fff3d6"],["Tramontana","#d9a66b"],["Pistacho","#c8d89a"]],
+    "Chocolates": [["Chocolate amargo","#4a2c22"],["Chocolate suizo","#6b4234"],["Chocolate blanco","#f7efe2"]],
+    "Al agua": [["Frutilla","#f19a9a"],["Limón","#f3eb8b"],["Maracuyá","#f5c25b"]]};
+  let tam = 1, sel = ["Dulce de leche granizado", "Chocolate amargo"];
+  const color = Object.fromEntries(Object.values(GUSTOS).flat());
+  const tamsEl = document.getElementById("tams"), gEl = document.getElementById("gustos");
+  tamsEl.innerHTML = TAMS.map((t, i) => `<button type="button" class="tam" data-i="${i}" aria-pressed="${i === tam}"><b>${t[0]}</b><span>${t[1]}</span><br>$${t[3].toLocaleString("es-AR")}</button>`).join("");
+  tamsEl.onclick = e => { const b = e.target.closest(".tam"); if (!b) return; tam = +b.dataset.i; sel = sel.slice(0, TAMS[tam][2]);
+    tamsEl.querySelectorAll(".tam").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); };
+  gEl.innerHTML = Object.entries(GUSTOS).map(([c, gs]) => `<h4>${c}</h4><div class="gustos">` + gs.map(([g, col]) => `<button type="button" class="gusto" data-g="${g}"><i style="background:${col};box-shadow:inset 0 0 0 1px #0002"></i>${g}</button>`).join("") + `</div>`).join("");
+  gEl.onclick = e => { const b = e.target.closest(".gusto"); if (!b || b.disabled) return; const g = b.dataset.g;
+    sel = sel.includes(g) ? sel.filter(x => x !== g) : sel.concat(g); pintar(); };
+  ["ent","dir"].forEach(id => document.getElementById(id).addEventListener("input", pintar));
+  // abierto ahora: miércoles a domingo de 15 a 23 (hora de Buenos Aires)
+  const ahora = new Date(new Date().toLocaleString("en-US", {timeZone: "America/Argentina/Buenos_Aires"}));
+  const abierto = ahora.getDay() !== 1 && ahora.getDay() !== 2 && ahora.getHours() >= 15 && ahora.getHours() < 23;
+  const est = document.getElementById("estado"); est.classList.toggle("no", !abierto); est.lastElementChild.textContent = abierto ? "Abierto ahora" : "Abrimos de miércoles a domingo a las 15";
+  function pintar(){
+    const t = TAMS[tam], max = t[2];
+    gEl.querySelectorAll(".gusto").forEach(b => { const on = sel.includes(b.dataset.g); b.setAttribute("aria-pressed", on); b.disabled = !on && sel.length >= max; });
+    document.getElementById("cuantos").textContent = `(${sel.length} de ${max})`;
+    document.getElementById("cont").textContent = `${t[0]} · ${t[1]}`;
+    document.getElementById("bolas").innerHTML = sel.length ? sel.map(g => `<span class="bola" style="background:${color[g]};color:${["Chocolate amargo","Chocolate suizo"].includes(g) ? "#fff" : "#4a2c22"}">${g}</span>`).join("") : '<span style="color:var(--mu);font-style:italic">Elegí tus gustos</span>';
+    document.getElementById("total").textContent = "$" + t[3].toLocaleString("es-AR");
+    const ent = document.getElementById("ent").value, dir = document.getElementById("dir").value.trim();
+    const msg = `Hola Turín! Quiero pedir ${t[0]} de helado con: ${sel.join(", ") || "(a elegir)"}.\n${ent}${ent.startsWith("Envío") && dir ? " a " + dir : ""}.\nTotal: $${t[3].toLocaleString("es-AR")}`;
+    const b = document.getElementById("wa-pote"); b.href = WA + "?text=" + encodeURIComponent(msg);
+    b.style.opacity = sel.length ? 1 : .45; b.style.pointerEvents = sel.length ? "" : "none";
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>
