@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carpintería El Umbral · Muebles a medida en Almagro</title>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--roble:#8a5a34;--roble2:#6f4626;--viruta:#f3e9da;--pino:#e7c89b;--plano:#1f3a5f;--plano2:#2b4d78;--ink:#2b2119;--mu:#6c5d4f;--li:#e0d2bd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--viruta);color:var(--ink);font:400 17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Zilla Slab",Georgia,serif;font-weight:700;margin:0}
+.mono{font-family:"IBM Plex Mono",monospace}
+header .w{display:flex;align-items:center;justify-content:space-between;height:78px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}.logo b{font:700 24px "Zilla Slab",serif}
+nav{display:flex;gap:26px;font-weight:500}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--roble)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:6px;background:var(--roble);color:#fff;text-decoration:none;font:600 16px "IBM Plex Sans",sans-serif;border:0;cursor:pointer}
+.btn:hover{background:var(--roble2)}.btn.c{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.btn.p{background:#fff;color:var(--plano)}
+.hero{padding:40px 0 90px;background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(138,90,52,.06) 46px 48px)}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.hero small{font:500 13px "IBM Plex Mono",monospace;color:var(--roble);letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:clamp(46px,6.2vw,84px);line-height:1;margin:14px 0 22px}h1 span{color:var(--roble)}
+.hero p{font-size:19px;color:var(--mu);max-width:480px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.tabla{background:linear-gradient(90deg,#c99561,#b98250 30%,#c99561 60%,#b07a48);border-radius:10px;aspect-ratio:4/3;position:relative;box-shadow:0 30px 50px rgba(43,33,25,.25);overflow:hidden}
+.tabla:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 22px,rgba(80,45,20,.15) 22px 24px)}
+.tabla svg{position:absolute;inset:8%;width:84%;height:84%}
+section{padding:88px 0}
+h2{font-size:clamp(38px,5vw,62px);line-height:1.04;margin-bottom:12px}
+.lead{color:var(--mu);max-width:620px;margin:0 0 38px;font-size:18px}
+.dis{background:var(--plano);color:#fff;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:24px 24px}
+.dis .lead{color:#b9c8dd}
+.dg{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.ctl h3{font:500 13px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.08em;color:#9fb6d4;margin:0 0 10px}
+.ctl>div{margin-bottom:24px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:1.5px solid #4f6d96;background:transparent;border-radius:6px;padding:10px 14px;font:500 15px "IBM Plex Sans",sans-serif;color:#fff;cursor:pointer}
+.op[aria-pressed=true]{background:#fff;color:var(--plano);border-color:#fff}
+.med{display:grid;grid-template-columns:110px 1fr 90px;gap:12px;align-items:center;margin-bottom:8px}
+.med span{font-size:15px;color:#cfdbea}.med input{accent-color:#e7c89b}.med output{font:500 16px "IBM Plex Mono",monospace;text-align:right}
+.mad{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.md{border:2px solid transparent;border-radius:8px;padding:0;cursor:pointer;background:none;color:#fff;font:500 14px "IBM Plex Sans",sans-serif;text-align:left}
+.md i{display:block;height:44px;border-radius:6px;margin-bottom:6px}
+.md[aria-pressed=true] i{outline:3px solid #fff;outline-offset:2px}
+.plano{position:sticky;top:20px;background:#fff;color:var(--ink);border-radius:12px;padding:24px}
+.plano svg{width:100%;height:auto;display:block;background:#f7f9fc;border-radius:8px}
+.plano h3{font-size:26px;margin:16px 0 4px}.plano p{margin:0;color:var(--mu);font-size:15px}
+.plano .btn{width:100%;margin-top:16px}
+.chica{font-size:12px;color:var(--mu);text-align:center;margin:10px 0 0}
+.pasos{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:p}
+.ps{border-top:3px solid var(--roble);padding-top:16px;counter-increment:p}.ps:before{content:"0" counter(p);font:500 14px "IBM Plex Mono",monospace;color:var(--roble)}
+.ps h3{font-size:24px;margin:6px 0}.ps p{margin:0;color:var(--mu);font-size:15px}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:#fff;border:1px solid var(--li);border-radius:10px;padding:26px}.info h3{font-size:22px;margin-bottom:6px;color:var(--roble)}.info p{margin:0}.info a{color:var(--plano);font-weight:600}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.dg{grid-template-columns:1fr}.pasos{grid-template-columns:1fr 1fr}.info{grid-template-columns:1fr}.plano{position:static}section{padding:60px 0}}
+@media (max-width:520px){.w{padding:0 16px}.pasos{grid-template-columns:1fr}.med{grid-template-columns:90px 1fr 70px}.mad{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Carpintería El Umbral. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 36V10l14-6 14 6v26" fill="none" stroke="#8a5a34" stroke-width="3"/><rect x="14" y="18" width="12" height="18" fill="#8a5a34"/></svg><b>El Umbral</b></a>
+  <nav><a href="#disenar">Diseñá tu mueble</a><a href="#como">Cómo trabajamos</a><a href="#taller">Taller</a></nav>
+  <a class="btn" href="https://wa.me/5491166552234" target="_blank" rel="noopener">Presupuesto</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <small>Carpintería · Castro 563 · Almagro</small>
+    <h1>Muebles a medida, <span>hechos para durar.</span></h1>
+    <p>Bibliotecas, mesas, racks, placares y escritorios pensados para tu espacio. Diseñalo acá con tus medidas y te pasamos el presupuesto.</p>
+    <div class="cta"><a class="btn" href="#disenar">Diseñar mi mueble</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Carpinter%C3%ADa%20El%20Umbral%20C1217AAA%2C%20Castro%20563%2C%20C1217AAA%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p style="margin-top:24px;font-size:15px;color:var(--mu)"><b style="color:var(--ink)">4,6★</b> en Google · lunes a viernes de 10 a 17 h</p>
+  </div>
+  <div class="tabla" aria-hidden="true"><svg viewBox="0 0 400 300" fill="none" stroke="#fff" stroke-width="2.5" opacity=".9">
+    <rect x="60" y="30" width="200" height="240"/><path d="M60 110h200M60 190h200M160 30v240"/><path d="M290 270v-80h90v80M280 190h110"/>
+    <path d="M40 30v240M30 30h20M30 270h20" stroke-width="1.5"/><text x="12" y="155" fill="#fff" stroke="none" font-family="IBM Plex Mono" font-size="14" transform="rotate(-90 22 150)">200 cm</text>
+  </svg></div>
+</div></section>
+
+<section class="dis" id="disenar"><div class="w">
+  <h2>Diseñá tu mueble</h2>
+  <p class="lead">Elegí qué necesitás, poné las medidas y la madera. El plano se dibuja en vivo y nos llega por WhatsApp para presupuestarlo.</p>
+  <div class="dg">
+    <div class="ctl">
+      <div><h3>01 · Mueble</h3><div class="ops" id="tipos"></div></div>
+      <div><h3>02 · Medidas</h3><div id="medidas"></div></div>
+      <div><h3>03 · Madera</h3><div class="mad" id="maderas"></div></div>
+      <div><h3>04 · Terminación</h3><div class="ops" id="term"></div></div>
+    </div>
+    <aside class="plano" aria-live="polite">
+      <svg id="dibujo" viewBox="0 0 400 300"></svg>
+      <h3 id="tt"></h3>
+      <p id="det"></p>
+      <a class="btn" id="wa-mueble" href="https://wa.me/5491166552234" target="_blank" rel="noopener">Pedir presupuesto</a>
+      <p class="chica">Muebles y maderas de ejemplo para la demo.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="como"><div class="w">
+  <h2>Cómo trabajamos</h2>
+  <p class="lead">Del boceto a tu casa, sin sorpresas.</p>
+  <div class="pasos">
+    <div class="ps"><h3>Medimos</h3><p>Nos pasás las medidas o vamos a tomarlas.</p></div>
+    <div class="ps"><h3>Diseñamos</h3><p>Te mandamos el plano y el presupuesto.</p></div>
+    <div class="ps"><h3>Fabricamos</h3><p>Lo hacemos en nuestro taller de Almagro.</p></div>
+    <div class="ps"><h3>Instalamos</h3><p>Lo llevamos y lo dejamos listo para usar.</p></div>
+  </div>
+</div></section>
+
+<section id="taller" style="padding-top:0"><div class="w">
+  <h2>El taller</h2>
+  <div class="info" style="margin-top:26px">
+    <div><h3>Dónde</h3><p>Castro 563, Almagro</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Carpinter%C3%ADa%20El%20Umbral%20C1217AAA%2C%20Castro%20563%2C%20C1217AAA%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horario</h3><p>Lunes a viernes de 10 a 17 h</p></div>
+    <div><h3>Presupuestos</h3><p>011 6655-2234</p><p style="margin-top:8px"><a href="https://wa.me/5491166552234" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Carpintería El Umbral © 2026</span><span>Castro 563 · Almagro</span></div></footer>
+<a class="flota" href="https://wa.me/5491166552234" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  // [mueble, ancho, alto, profundidad por defecto (cm)]
+  const T = [["Biblioteca", 120, 200, 35], ["Rack de TV", 180, 55, 40], ["Mesa", 160, 75, 90], ["Escritorio", 120, 75, 60], ["Placard", 200, 240, 60]];
+  const M = [["Pino", "#e7c89b"], ["Paraíso", "#c9925e"], ["Guatambú", "#efe0bf"], ["Melamina blanca", "#f4f4f2"]];
+  const TE = ["Natural", "Lustre mate", "Laqueado"];
+  const s = {t: 0, m: 1, te: 1, med: T[0].slice(1)};
+  const ops = (id, arr, k) => { const el = document.getElementById(id);
+    el.innerHTML = arr.map((x, i) => `<button type="button" class="op" data-i="${i}" aria-pressed="${i === s[k]}">${Array.isArray(x) ? x[0] : x}</button>`).join("");
+    el.onclick = e => { const b = e.target.closest("button"); if (!b) return; s[k] = +b.dataset.i; if (k === "t") { s.med = T[s.t].slice(1); medidas(); }
+      el.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); }; };
+  ops("tipos", T, "t"); ops("term", TE, "te");
+  const mad = document.getElementById("maderas");
+  mad.innerHTML = M.map((m, i) => `<button type="button" class="md" data-i="${i}" aria-pressed="${i === s.m}"><i style="background:${m[1]}"></i>${m[0]}</button>`).join("");
+  mad.onclick = e => { const b = e.target.closest("button"); if (!b) return; s.m = +b.dataset.i; mad.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); };
+  const NOM = ["Ancho", "Alto", "Profundidad"], LIM = [[40, 300], [30, 260], [20, 100]];
+  function medidas(){
+    document.getElementById("medidas").innerHTML = NOM.map((n, i) => `<label class="med"><span>${n}</span><input type="range" data-i="${i}" min="${LIM[i][0]}" max="${LIM[i][1]}" step="5" value="${s.med[i]}"><output>${s.med[i]} cm</output></label>`).join("");
+  }
+  document.getElementById("medidas").oninput = e => { const i = +e.target.dataset.i; s.med[i] = +e.target.value; e.target.nextElementSibling.textContent = s.med[i] + " cm"; pintar(); };
+  function pintar(){
+    const [an, al, pr] = s.med, c = M[s.m][1], tipo = T[s.t][0];
+    const k = Math.min(300 / an, 220 / al), w = an * k, h = al * k, x = (400 - w) / 2 + 10, y = 260 - h;
+    let d = `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}" stroke="#1f3a5f" stroke-width="2"/>`;
+    if (tipo === "Biblioteca") for (let i = 1; i < Math.max(2, Math.round(al / 38)); i++) d += `<path d="M${x} ${y + h * i / Math.max(2, Math.round(al / 38))}h${w}" stroke="#1f3a5f" stroke-width="2"/>`;
+    if (tipo === "Rack de TV") d += `<path d="M${x + w / 3} ${y}v${h}M${x + 2 * w / 3} ${y}v${h}" stroke="#1f3a5f" stroke-width="2"/>`;
+    if (tipo === "Mesa" || tipo === "Escritorio") d = `<rect x="${x}" y="${y}" width="${w}" height="${Math.max(8, h * .1)}" fill="${c}" stroke="#1f3a5f" stroke-width="2"/><rect x="${x + 8}" y="${y + Math.max(8, h * .1)}" width="10" height="${h - Math.max(8, h * .1)}" fill="${c}" stroke="#1f3a5f" stroke-width="2"/><rect x="${x + w - 18}" y="${y + Math.max(8, h * .1)}" width="10" height="${h - Math.max(8, h * .1)}" fill="${c}" stroke="#1f3a5f" stroke-width="2"/>` + (tipo === "Escritorio" ? `<rect x="${x + w - 18 - w * .3}" y="${y + Math.max(8, h * .1)}" width="${w * .3}" height="${h * .4}" fill="${c}" stroke="#1f3a5f" stroke-width="2"/>` : "");
+    if (tipo === "Placard") { const n = an > 150 ? 3 : 2; for (let i = 1; i < n; i++) d += `<path d="M${x + w * i / n} ${y}v${h}" stroke="#1f3a5f" stroke-width="2"/>`; for (let i = 0; i < n; i++) d += `<path d="M${x + w * (i + .5) / n} ${y + h * .45}v${h * .1}" stroke="#1f3a5f" stroke-width="3"/>`; }
+    d += `<path d="M${x} 280h${w}M${x} 275v10M${x + w} 275v10" stroke="#c46d4a" stroke-width="1.5"/><text x="${x + w / 2}" y="296" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" fill="#c46d4a">${an} cm</text>`;
+    d += `<path d="M${x - 14} ${y}v${h}M${x - 19} ${y}h10M${x - 19} ${y + h}h10" stroke="#c46d4a" stroke-width="1.5"/><text x="${x - 20}" y="${y + h / 2}" text-anchor="end" font-family="IBM Plex Mono" font-size="12" fill="#c46d4a">${al}</text>`;
+    document.getElementById("dibujo").innerHTML = d;
+    document.getElementById("tt").textContent = `${tipo} de ${M[s.m][0].toLowerCase()}`;
+    document.getElementById("det").textContent = `${an} × ${al} × ${pr} cm (ancho × alto × prof.) · ${TE[s.te].toLowerCase()}`;
+    const msg = `Hola El Umbral! Quiero presupuesto para un mueble a medida:\n• ${tipo}\n• Medidas: ${an} × ${al} × ${pr} cm (ancho × alto × profundidad)\n• Madera: ${M[s.m][0].toLowerCase()}\n• Terminación: ${TE[s.te].toLowerCase()}`;
+    document.getElementById("wa-mueble").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  medidas(); pintar();
+})();
+</script>
+</body>
+</html>

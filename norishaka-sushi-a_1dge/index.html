@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Norishaka Sushi · Villa Crespo</title>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--sumi:#161616;--sumi2:#212121;--beni:#d23b2a;--beni2:#b02d1e;--washi:#f5efe4;--sake:#e8dcc6;--mu:#a59d90;--li:#333}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--sumi);color:var(--washi);font:400 17px/1.7 "Zen Kaku Gothic New",system-ui,sans-serif}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Shippori Mincho B1",serif;font-weight:800;margin:0}
+header .w{display:flex;align-items:center;justify-content:space-between;height:80px;gap:16px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--washi);font:800 24px "Shippori Mincho B1",serif;letter-spacing:.04em}
+.logo i{width:30px;height:30px;border-radius:50%;background:var(--beni)}
+nav{display:flex;gap:28px;font-weight:500}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--washi)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:4px;background:var(--beni);color:#fff;text-decoration:none;font:700 15px "Zen Kaku Gothic New",sans-serif;letter-spacing:.06em;border:0;cursor:pointer}
+.btn:hover{background:var(--beni2)}.btn.c{background:transparent;color:var(--washi);box-shadow:inset 0 0 0 1px #666}
+.hero{padding:40px 0 90px}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.tate{font:600 14px "Zen Kaku Gothic New",sans-serif;letter-spacing:.3em;color:var(--beni);text-transform:uppercase}
+h1{font-size:clamp(46px,6.4vw,86px);line-height:1.04;margin:16px 0 22px}h1 span{color:var(--beni)}
+.hero p{font-size:19px;color:#cfc7b8;max-width:470px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.tabla{background:#2a1f17;border-radius:10px;padding:34px;box-shadow:inset 0 0 0 6px #3a2b20,0 30px 60px rgba(0,0,0,.4);display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.pz{aspect-ratio:1;border-radius:50%;background:#111;display:grid;place-items:center;box-shadow:0 6px 10px rgba(0,0,0,.4)}
+.pz i{width:72%;height:72%;border-radius:50%;background:#f8f4ea;display:grid;place-items:center}.pz i b{width:46%;height:46%;border-radius:50%}
+section{padding:90px 0}
+h2{font-size:clamp(38px,5vw,62px);line-height:1.08;margin-bottom:12px}
+.lead{color:#cfc7b8;max-width:620px;margin:0 0 40px;font-size:18px}
+.combo{background:var(--washi);color:var(--sumi)}
+.combo .lead{color:#5d564c}
+.cg{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start}
+.tam{display:flex;gap:10px;margin-bottom:26px;flex-wrap:wrap}
+.tam button{border:1px solid #cbbfa8;background:#fff;border-radius:6px;padding:12px 18px;font:700 15px "Zen Kaku Gothic New",sans-serif;cursor:pointer;color:var(--sumi)}
+.tam button b{display:block;font:800 26px "Shippori Mincho B1",serif}
+.tam button[aria-pressed=true]{background:var(--sumi);color:var(--washi);border-color:var(--sumi)}
+.var{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid #ddd2bd}
+.var .dot{width:34px;height:34px;border-radius:50%;background:#111;display:grid;place-items:center}.var .dot b{width:46%;height:46%;border-radius:50%}
+.var h3{font-size:19px}.var p{margin:0;font-size:14px;color:#6d6558}
+.st{display:flex;align-items:center;gap:8px}
+.st button{width:36px;height:36px;border-radius:50%;border:1px solid #cbbfa8;background:#fff;font:700 18px sans-serif;cursor:pointer;color:var(--sumi)}
+.st output{min-width:30px;text-align:center;font-weight:700}
+.st button:disabled{opacity:.35;cursor:default}
+.bandeja{position:sticky;top:20px;background:var(--sumi);color:var(--washi);border-radius:8px;padding:28px}
+.bandeja h3{font-size:28px;margin-bottom:4px}
+.falta{font-size:15px;color:var(--mu);margin:0 0 14px}.falta b{color:var(--beni)}
+.grilla{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;background:#2a1f17;padding:14px;border-radius:6px;margin-bottom:16px}
+.grilla i{aspect-ratio:1;border-radius:50%;background:#3a2b20}
+.bandeja label{display:block;font-size:14px;color:var(--mu);margin:12px 0 6px}
+.bandeja input,.bandeja select{width:100%;border:0;border-radius:4px;padding:12px;font:500 15px "Zen Kaku Gothic New",sans-serif}
+.bandeja .tot{display:flex;justify-content:space-between;align-items:baseline;margin-top:16px;border-top:1px solid #333;padding-top:12px}.bandeja .tot b{font:800 30px "Shippori Mincho B1",serif}
+.bandeja .btn{width:100%;margin-top:16px}
+.bandeja .btn[aria-disabled=true]{opacity:.4;pointer-events:none}
+.chica{font-size:12px;color:var(--mu);text-align:center;margin:10px 0 0}
+[hidden]{display:none!important}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--li);border:1px solid var(--li)}
+.info div{background:var(--sumi);padding:30px}.info h3{font-size:24px;margin-bottom:6px;color:var(--beni)}.info p{margin:0;color:#cfc7b8}.info a{color:var(--washi);font-weight:700}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.cg{grid-template-columns:1fr}.info{grid-template-columns:1fr}.bandeja{position:static}section{padding:60px 0}.tabla{padding:22px;gap:10px}}
+@media (max-width:520px){.w{padding:0 16px}.var{grid-template-columns:auto 1fr}.var .st{grid-column:1/-1;justify-content:flex-end}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Norishaka sushi. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#"><i aria-hidden="true"></i>NORISHAKA</a>
+  <nav><a href="#combo">Armá tu combo</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn" href="https://wa.me/5491170766844" target="_blank" rel="noopener">Pedir</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="tate">Sushi · Villa Crespo</span>
+    <h1>Sushi armado <span>a tu gusto,</span> esta noche.</h1>
+    <p>De martes a domingo desde las 16 h, en Av. Honorio Pueyrredón 1714. Elegí cuántas piezas y cuáles, y te lo llevamos o lo pasás a buscar.</p>
+    <div class="cta"><a class="btn" href="#combo">Armar mi combo</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Norishaka%20sushi%20Av.%20Dr.%20Honorio%20Pueyrred%C3%B3n%201714%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p style="margin-top:24px;font-size:15px;color:var(--mu)"><b style="color:var(--washi)">4,7★</b> · 230 reseñas en Google</p>
+  </div>
+  <div class="tabla" aria-hidden="true" id="tabla"></div>
+</div></section>
+
+<section class="combo" id="combo"><div class="w">
+  <h2>Armá tu combo</h2>
+  <p class="lead">Elegí el tamaño y repartí las piezas como quieras. La bandeja se va llenando; cuando está completa, nos mandás el pedido.</p>
+  <div class="cg">
+    <div>
+      <div class="tam" id="tam"></div>
+      <div id="vars"></div>
+    </div>
+    <aside class="bandeja" aria-live="polite">
+      <h3>Tu bandeja</h3>
+      <p class="falta" id="falta"></p>
+      <div class="grilla" id="grilla"></div>
+      <label for="ent">Entrega</label>
+      <select id="ent"><option>Delivery</option><option>Paso a retirar</option></select>
+      <label for="dir" id="ldir">Dirección</label>
+      <input id="dir" placeholder="Calle, número y depto">
+      <div class="tot"><span>Total</span><b id="total">$0</b></div>
+      <a class="btn" id="wa-combo" href="https://wa.me/5491170766844" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+      <p class="chica">Variedades y precios de ejemplo para la demo.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="visitanos"><div class="w">
+  <h2>Visitanos</h2>
+  <div class="info" style="margin-top:26px">
+    <div><h3>Dónde</h3><p>Av. Honorio Pueyrredón 1714, Villa Crespo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Norishaka%20sushi%20Av.%20Dr.%20Honorio%20Pueyrred%C3%B3n%201714%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Cuándo</h3><p>Martes a domingo de 16 a 24 h<br>Lunes cerrado</p></div>
+    <div><h3>Pedidos</h3><p>011 7076-6844</p><p style="margin-top:8px"><a href="https://wa.me/5491170766844" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Norishaka Sushi © 2026</span><span>Av. Honorio Pueyrredón 1714 · Villa Crespo</span></div></footer>
+<a class="flota" href="https://wa.me/5491170766844" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const TAM = [[15, 16000], [30, 29000], [45, 41000]];
+  // [nombre, detalle, color del centro]; las piezas se venden de a 5
+  const V = [["Philadelphia", "Salmón, queso y palta", "#f08a5d"], ["New York", "Salmón y palta", "#ff9f6e"], ["Hot roll", "Rebozado, salmón y queso", "#d9a441"],
+             ["Nigiri de salmón", "Arroz y salmón", "#f37b52"], ["Sashimi", "Salmón en láminas", "#ea6a45"], ["Veggie", "Palta, pepino y zanahoria", "#7fb347"]];
+  let t = 1; const q = [10, 5, 5, 5, 5, 0];
+  document.getElementById("tabla").innerHTML = Array.from({length: 12}, (_, i) => `<div class="pz"><i><b style="background:${V[i % 6][2]}"></b></i></div>`).join("");
+  const tam = document.getElementById("tam"), vars = document.getElementById("vars");
+  const usadas = () => q.reduce((a, b) => a + b, 0);
+  function dibujar(){
+    tam.innerHTML = TAM.map((x, i) => `<button type="button" data-i="${i}" aria-pressed="${i === t}"><b>${x[0]}</b>piezas · $${x[1].toLocaleString("es-AR")}</button>`).join("");
+    const lleno = usadas() >= TAM[t][0];
+    vars.innerHTML = V.map((v, i) => `<div class="var"><span class="dot"><b style="background:${v[2]}"></b></span><div><h3>${v[0]}</h3><p>${v[1]}</p></div><div class="st"><button type="button" data-i="${i}" data-d="-5" aria-label="Menos ${v[0]}"${q[i] ? "" : " disabled"}>−</button><output>${q[i]}</output><button type="button" data-i="${i}" data-d="5" aria-label="Más ${v[0]}"${lleno ? " disabled" : ""}>+</button></div></div>`).join("");
+  }
+  tam.onclick = e => { const b = e.target.closest("button"); if (!b) return; t = +b.dataset.i;
+    while (usadas() > TAM[t][0]) { const i = q.findLastIndex(x => x > 0); q[i] -= 5; }
+    dibujar(); pintar(); };
+  vars.onclick = e => { const b = e.target.closest("button"); if (!b || b.disabled) return; q[+b.dataset.i] += +b.dataset.d; dibujar(); pintar(); };
+  const ent = document.getElementById("ent"), dir = document.getElementById("dir");
+  ent.addEventListener("input", pintar); dir.addEventListener("input", pintar);
+  function pintar(){
+    const n = TAM[t][0], u = usadas(), falta = n - u, delivery = ent.selectedIndex === 0;
+    dir.hidden = document.getElementById("ldir").hidden = !delivery;
+    const colores = V.flatMap((v, i) => Array(q[i]).fill(v[2]));
+    document.getElementById("grilla").innerHTML = Array.from({length: n}, (_, i) => `<i style="${colores[i] ? `background:#f8f4ea;box-shadow:inset 0 0 0 5px #111,inset 0 0 0 9px ${colores[i]}` : ""}"></i>`).join("");
+    document.getElementById("falta").innerHTML = falta ? `Te faltan <b>${falta} piezas</b> para completar el combo de ${n}.` : `¡Bandeja completa! ${n} piezas.`;
+    document.getElementById("total").textContent = "$" + TAM[t][1].toLocaleString("es-AR");
+    const det = V.map((v, i) => q[i] ? `• ${q[i]} ${v[0]}` : "").filter(Boolean).join("\n");
+    const msg = `Hola Norishaka! Quiero un combo de ${n} piezas:\n${det}\n${delivery ? "Delivery a: " + (dir.value.trim() || "(te paso la dirección)") : "Paso a retirarlo"}\nTotal: $${TAM[t][1].toLocaleString("es-AR")}`;
+    const b = document.getElementById("wa-combo"); b.href = WA + "?text=" + encodeURIComponent(msg); b.setAttribute("aria-disabled", falta > 0);
+  }
+  dibujar(); pintar();
+})();
+</script>
+</body>
+</html>

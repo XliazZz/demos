@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mundo Feliz · Juguetería, cotillón y repostería en Villa Crespo</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--violeta:#6c3fd1;--violeta2:#5530ad;--rosa:#ff5fa2;--amar:#ffd23f;--celeste:#3ec5f0;--verde:#43c47a;--fondo:#fffaf2;--ink:#2a1f45;--mu:#6c6482;--li:#ece3f7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--fondo);color:var(--ink);font:400 17px/1.6 Nunito,system-ui,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Fredoka,sans-serif;font-weight:700;margin:0}
+header .w{display:flex;align-items:center;justify-content:space-between;height:80px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--violeta);font:700 26px Fredoka,sans-serif}
+.logo i{display:flex;gap:3px}.logo i b{width:10px;height:26px;border-radius:6px}
+nav{display:flex;gap:26px;font-weight:800}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--violeta)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;background:var(--violeta);color:#fff;text-decoration:none;font:800 16px Nunito,sans-serif;border:0;cursor:pointer;box-shadow:0 5px 0 var(--violeta2)}
+.btn:hover{transform:translateY(1px);box-shadow:0 4px 0 var(--violeta2)}.btn.r{background:var(--rosa);box-shadow:0 5px 0 #d93f83}.btn.c{background:#fff;color:var(--violeta);box-shadow:inset 0 0 0 2px var(--li),0 5px 0 var(--li)}
+.hero{padding:40px 0 90px;position:relative;overflow:hidden}
+.conf{position:absolute;inset:0;pointer-events:none}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;position:relative}
+.pill{display:inline-block;background:#fff;border:2px solid var(--li);border-radius:999px;padding:6px 14px;font-weight:800;font-size:14px;color:var(--violeta)}
+h1{font-size:clamp(46px,6.4vw,84px);line-height:1;margin:16px 0 20px;letter-spacing:-.01em}
+h1 .a{color:var(--rosa)}h1 .b{color:var(--celeste)}h1 .c{color:var(--verde)}
+.hero p{font-size:19px;color:var(--mu);max-width:470px;margin:0 0 32px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.globos svg{width:100%;height:auto}
+section{padding:86px 0}
+h2{font-size:clamp(36px,4.8vw,58px);line-height:1.05;margin-bottom:12px}
+.lead{color:var(--mu);max-width:620px;margin:0 0 36px;font-size:18px}
+.cumple{background:var(--violeta);color:#fff;border-radius:40px;margin:0 16px}
+.cumple .lead{color:#dcd0fb}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.q{background:#fff;color:var(--ink);border-radius:24px;padding:26px}
+.q h3{font-size:18px;margin:0 0 10px}.q .bloque{margin-bottom:22px}.q .bloque:last-child{margin-bottom:0}
+.num{display:flex;align-items:center;gap:12px}
+.num button{width:44px;height:44px;border-radius:50%;border:0;background:var(--li);font:700 22px Fredoka,sans-serif;color:var(--violeta);cursor:pointer}
+.num output{font:700 34px Fredoka,sans-serif;min-width:50px;text-align:center}.num span{color:var(--mu);font-size:15px}
+.temas{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tema{border:2px solid var(--li);background:#fff;border-radius:16px;padding:12px 8px;font:700 15px Fredoka,sans-serif;color:var(--ink);cursor:pointer;text-align:center}
+.tema span{display:block;font-size:26px;line-height:1.2}
+.tema[aria-pressed=true]{border-color:var(--rosa);background:#fff0f7}
+.lista{background:var(--amar);color:var(--ink);border-radius:24px;padding:26px;position:sticky;top:20px;transform:rotate(1deg)}
+.lista h3{font-size:30px;margin:0 0 4px}.lista>p{margin:0 0 14px;font-size:15px}
+.lista ul{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:6px}
+.lista li{display:flex;align-items:center;gap:10px;background:#fff8d6;border-radius:12px;padding:8px 12px;font-size:15px}
+.lista li input{width:20px;height:20px;accent-color:var(--violeta)}.lista li b{margin-left:auto;font-family:Fredoka,sans-serif}
+.lista .btn{width:100%}
+.chica{font-size:12px;color:#6b5a1e;text-align:center;margin:16px 0 0}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.t3{border-radius:28px;padding:30px;color:#fff}.t3 h3{font-size:30px;margin-bottom:6px}.t3 p{margin:0;opacity:.92}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:#fff;border:2px solid var(--li);border-radius:24px;padding:26px}.info h3{font-size:24px;color:var(--violeta);margin-bottom:6px}.info p{margin:0}.info a{color:var(--rosa);font-weight:800}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.cg{grid-template-columns:1fr}.tres,.info{grid-template-columns:1fr}.lista{position:static;transform:none}section{padding:60px 0}.cumple{margin:0;border-radius:0}.globos{max-width:420px}}
+@media (max-width:520px){.w{padding:0 16px}.temas{grid-template-columns:1fr 1fr}.q{padding:20px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Jugueteria Cotillón y repostería Mundo Feliz. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#"><i aria-hidden="true"><b style="background:#ff5fa2"></b><b style="background:#ffd23f"></b><b style="background:#3ec5f0"></b><b style="background:#43c47a"></b></i>Mundo Feliz</a>
+  <nav><a href="#cumple">Armá tu cumple</a><a href="#tenemos">Qué tenemos</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn" href="https://wa.me/5491160429073" target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+
+<section class="hero">
+  <svg class="conf" aria-hidden="true" width="100%" height="100%"><g opacity=".7"><rect x="8%" y="12%" width="12" height="6" fill="#ff5fa2" transform="rotate(20)"/><rect x="46%" y="8%" width="12" height="6" fill="#3ec5f0"/><circle cx="40%" cy="88%" r="6" fill="#ffd23f"/><rect x="92%" y="14%" width="12" height="6" fill="#43c47a"/><circle cx="4%" cy="70%" r="5" fill="#6c3fd1"/><circle cx="60%" cy="92%" r="5" fill="#ff5fa2"/></g></svg>
+  <div class="w">
+  <div>
+    <span class="pill">Juguetería · cotillón · repostería</span>
+    <h1>Todo para el <span class="a">cum</span><span class="b">ple</span>, en un <span class="c">solo lugar.</span></h1>
+    <p>Juguetes, cotillón temático y todo para la torta, en Serrano 475. Decinos cuántos chicos vienen y te armamos la lista completa.</p>
+    <div class="cta"><a class="btn r" href="#cumple">Armar mi cumple</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Jugueteria%20Cotill%C3%B3n%20y%20reposter%C3%ADa%20Mundo%20Feliz%20Serrano%20475%2C%20C1414%20DEI%2C%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p style="margin-top:24px;font-size:15px"><b style="color:var(--ink)">4,6★</b> en Google · lunes a sábado de 11 a 20 h</p>
+  </div>
+  <div class="globos" aria-hidden="true"><svg viewBox="0 0 400 380">
+    <path d="M110 190q-10 80 30 180M200 160q0 100 0 210M290 190q10 80-30 180" stroke="#2a1f45" stroke-width="2" fill="none"/>
+    <ellipse cx="110" cy="130" rx="70" ry="84" fill="#ff5fa2"/><ellipse cx="88" cy="100" rx="14" ry="22" fill="#fff" opacity=".35"/><path d="M104 212l12 0-6 10z" fill="#ff5fa2"/>
+    <ellipse cx="290" cy="130" rx="70" ry="84" fill="#3ec5f0"/><ellipse cx="268" cy="100" rx="14" ry="22" fill="#fff" opacity=".35"/><path d="M284 212l12 0-6 10z" fill="#3ec5f0"/>
+    <ellipse cx="200" cy="94" rx="76" ry="90" fill="#ffd23f"/><ellipse cx="176" cy="62" rx="15" ry="24" fill="#fff" opacity=".4"/><path d="M194 182l12 0-6 10z" fill="#ffd23f"/>
+    <rect x="120" y="300" width="160" height="70" rx="10" fill="#6c3fd1"/><rect x="190" y="300" width="20" height="70" fill="#43c47a"/><path d="M200 300c-30-30-60-10-40 0zM200 300c30-30 60-10 40 0z" fill="#43c47a"/>
+  </svg></div>
+</div></section>
+
+<section class="cumple" id="cumple"><div class="w">
+  <h2>Armá tu cumple</h2>
+  <p class="lead">Decinos cuántos son y la temática: te calculamos todo lo que hace falta y te lo dejamos separado.</p>
+  <div class="cg">
+    <div class="q">
+      <div class="bloque"><h3>¿Cuántos chicos vienen?</h3><div class="num"><button type="button" data-n="chicos" data-d="-1" aria-label="Menos chicos">−</button><output id="chicos">15</output><button type="button" data-n="chicos" data-d="1" aria-label="Más chicos">+</button></div></div>
+      <div class="bloque"><h3>¿Y adultos?</h3><div class="num"><button type="button" data-n="adultos" data-d="-1" aria-label="Menos adultos">−</button><output id="adultos">8</output><button type="button" data-n="adultos" data-d="1" aria-label="Más adultos">+</button></div></div>
+      <div class="bloque"><h3>¿Cuántos cumple?</h3><div class="num"><button type="button" data-n="edad" data-d="-1" aria-label="Menos años">−</button><output id="edad">5</output><button type="button" data-n="edad" data-d="1" aria-label="Más años">+</button><span>años</span></div></div>
+      <div class="bloque"><h3>Temática</h3><div class="temas" id="temas"></div></div>
+    </div>
+    <aside class="lista" aria-live="polite">
+      <h3>Tu lista</h3><p id="sub"></p>
+      <ul id="items"></ul>
+      <a class="btn" id="wa-cumple" href="https://wa.me/5491160429073" target="_blank" rel="noopener">Pedir que me la separen</a>
+      <p class="chica">Cantidades sugeridas. Temáticas de ejemplo para la demo.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="tenemos"><div class="w">
+  <h2>Qué tenemos</h2>
+  <p class="lead">Lo que necesitás para regalar, decorar y hornear.</p>
+  <div class="tres">
+    <div class="t3" style="background:var(--rosa)"><h3>Juguetes</h3><p>Didácticos, peluches, juegos de mesa y regalos para todas las edades.</p></div>
+    <div class="t3" style="background:var(--celeste)"><h3>Cotillón</h3><p>Globos, piñatas, velas, vajilla y decoración por temática.</p></div>
+    <div class="t3" style="background:var(--verde)"><h3>Repostería</h3><p>Moldes, colorantes, granas, toppers y todo para la torta.</p></div>
+  </div>
+</div></section>
+
+<section id="visitanos" style="padding-top:0"><div class="w">
+  <h2>Visitanos</h2>
+  <div class="info" style="margin-top:26px">
+    <div><h3>Dónde</h3><p>Serrano 475, Villa Crespo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Jugueteria%20Cotill%C3%B3n%20y%20reposter%C3%ADa%20Mundo%20Feliz%20Serrano%20475%2C%20C1414%20DEI%2C%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Cuándo</h3><p>Lunes a sábado de 11 a 20 h</p></div>
+    <div><h3>Consultas</h3><p>011 6042-9073</p><p style="margin-top:8px"><a href="https://wa.me/5491160429073" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Mundo Feliz · Juguetería, cotillón y repostería © 2026</span><span>Serrano 475 · Villa Crespo</span></div></footer>
+<a class="flota" href="https://wa.me/5491160429073" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const TEMAS = [["🦸", "Superhéroes"], ["👑", "Princesas"], ["🦖", "Dinosaurios"], ["⚽", "Fútbol"], ["🦄", "Unicornios"], ["🚀", "Espacio"]];
+  const v = {chicos: 15, adultos: 8, edad: 5}, LIM = {chicos: [1, 60], adultos: [0, 60], edad: [1, 15]};
+  let tema = 2;
+  const temas = document.getElementById("temas");
+  temas.innerHTML = TEMAS.map((t, i) => `<button type="button" class="tema" data-i="${i}" aria-pressed="${i === tema}"><span aria-hidden="true">${t[0]}</span>${t[1]}</button>`).join("");
+  temas.onclick = e => { const b = e.target.closest(".tema"); if (!b) return; tema = +b.dataset.i; temas.querySelectorAll(".tema").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); };
+  document.querySelectorAll("[data-n]").forEach(b => b.onclick = () => { const k = b.dataset.n; v[k] = Math.max(LIM[k][0], Math.min(LIM[k][1], v[k] + +b.dataset.d)); document.getElementById(k).textContent = v[k]; pintar(); });
+  // Cantidades: vajilla para todos + 20 % de repuesto, redondeado a paquetes de 10
+  const paq = n => Math.ceil(n * 1.2 / 10) * 10;
+  console.assert(paq(23) === 30 && paq(10) === 20, "paquetes");
+  function pintar(){
+    const t = TEMAS[tema][1], todos = v.chicos + v.adultos;
+    const items = [
+      [`Vasos ${t.toLowerCase()}`, paq(todos)], [`Platos ${t.toLowerCase()}`, paq(todos)], ["Servilletas", paq(todos * 2)],
+      ["Globos", Math.max(20, v.chicos * 2)], [`Piñata de ${t.toLowerCase()}`, 1], [`Vela número ${v.edad}`, 1],
+      ["Bolsitas sorpresa", v.chicos], ["Guirnalda «Feliz cumple»", 1]];
+    document.getElementById("sub").textContent = `${v.chicos} chicos y ${v.adultos} adultos · ${t} · ${v.edad} años`;
+    document.getElementById("items").innerHTML = items.map(([n, q]) => `<li><input type="checkbox" checked aria-label="${n}">${n}<b>${q}</b></li>`).join("");
+    const pedir = () => { const ok = [...document.querySelectorAll("#items li")].filter(li => li.querySelector("input").checked).map(li => `• ${li.querySelector("b").textContent} ${li.textContent.replace(li.querySelector("b").textContent, "").trim()}`);
+      const msg = `Hola Mundo Feliz! Estoy armando un cumple de ${v.edad} años, temática ${t.toLowerCase()} (${v.chicos} chicos y ${v.adultos} adultos). ¿Me separan esto?\n${ok.join("\n")}`;
+      document.getElementById("wa-cumple").href = WA + "?text=" + encodeURIComponent(msg); };
+    document.getElementById("items").onchange = pedir; pedir();
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

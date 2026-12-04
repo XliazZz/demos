@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet Friendly · Pet shop en Villa Crespo</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--turq:#0fa3a3;--turq2:#0b8080;--sol:#ffbf3c;--coral:#ff7a59;--fondo:#f4fbfa;--ink:#16302f;--mu:#557170;--li:#d5ebe9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--fondo);color:var(--ink);font:400 17px/1.6 Outfit,system-ui,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Baloo 2",sans-serif;margin:0;line-height:1.05}
+header .w{display:flex;align-items:center;justify-content:space-between;height:78px;gap:16px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--turq2);font:800 28px "Baloo 2",sans-serif}
+nav{display:flex;gap:26px;font-weight:500}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--turq2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:16px;background:var(--turq);color:#fff;text-decoration:none;font:700 16px Outfit,sans-serif;border:0;cursor:pointer}
+.btn:hover{background:var(--turq2)}.btn.s{background:var(--sol);color:var(--ink)}.btn.s:hover{background:#ffcd62}.btn.c{background:#fff;color:var(--turq2);box-shadow:inset 0 0 0 2px var(--li)}
+.hero{padding:30px 0 80px}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.pill{display:inline-flex;gap:6px;background:#fff;border:2px solid var(--li);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px}
+h1{font-size:clamp(48px,6.6vw,88px);font-weight:800;margin:16px 0 18px}h1 span{color:var(--turq)}
+.hero p{font-size:19px;color:var(--mu);max-width:470px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.circ{position:relative;width:100%;aspect-ratio:1;max-width:480px;margin-left:auto;background:var(--sol);border-radius:50%;display:grid;place-items:center}
+.circ svg{width:82%;height:auto}
+.hueso{position:absolute;background:#fff;border-radius:16px;padding:10px 16px;font-weight:700;font-size:15px;box-shadow:0 10px 30px rgba(22,48,47,.12)}
+section{padding:86px 0}
+h2{font-size:clamp(38px,5vw,60px);font-weight:800;margin-bottom:12px}
+.lead{color:var(--mu);max-width:620px;margin:0 0 36px;font-size:18px}
+.calc{background:#fff;border-top:2px solid var(--li);border-bottom:2px solid var(--li)}
+.cg{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:start}
+.paso{margin-bottom:24px}.paso h3{font-size:20px;margin-bottom:10px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:2px solid var(--li);background:var(--fondo);border-radius:14px;padding:10px 16px;font:700 15px Outfit,sans-serif;color:var(--ink);cursor:pointer}
+.op[aria-pressed=true]{background:var(--turq);border-color:var(--turq);color:#fff}
+.peso{display:flex;align-items:center;gap:16px}.peso input{flex:1;accent-color:var(--turq)}.peso output{font:800 40px "Baloo 2",sans-serif;min-width:120px;text-align:right}
+.plato{position:sticky;top:20px;background:var(--ink);color:#fff;border-radius:28px;padding:28px}
+.plato small{color:#9fd6d3;font-weight:500}
+.plato .g{font:800 78px/1 "Baloo 2",sans-serif;color:var(--sol);margin:4px 0}
+.plato .g span{font-size:28px;color:#fff}
+.dura{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0}
+.dura button{background:#24413f;border:2px solid #24413f;border-radius:14px;padding:12px 6px;color:#fff;font:500 14px Outfit,sans-serif;cursor:pointer}
+.dura button b{display:block;font:800 24px "Baloo 2",sans-serif}
+.dura button[aria-pressed=true]{border-color:var(--sol)}
+.plato p{margin:0;color:#cfe7e5;font-size:15px}
+.plato label{display:flex;gap:10px;align-items:center;margin:14px 0 0;font-size:15px}.plato label input{width:20px;height:20px;accent-color:var(--sol)}
+.plato .btn{width:100%;margin-top:18px}
+.chica{font-size:12px;color:#8fb3b1;text-align:center;margin:10px 0 0}
+.serv{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sv{background:#fff;border:2px solid var(--li);border-radius:22px;padding:24px}.sv h3{font-size:24px;margin-bottom:4px}.sv p{margin:0;color:var(--mu);font-size:15px}
+.sv i{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;margin-bottom:12px;font-style:normal;font-size:24px}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:var(--turq);color:#fff;border-radius:22px;padding:26px}.info h3{font-size:26px;margin-bottom:4px}.info p{margin:0}.info a{color:#fff;font-weight:700}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.cg{grid-template-columns:1fr}.serv{grid-template-columns:1fr 1fr}.info{grid-template-columns:1fr}.plato{position:static}section{padding:60px 0}.circ{margin:0 auto;max-width:380px}}
+@media (max-width:520px){.w{padding:0 16px}.serv{grid-template-columns:1fr}.peso output{font-size:32px;min-width:90px}.hueso{font-size:13px;padding:8px 12px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Pet Friendly. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true" fill="#0fa3a3"><ellipse cx="20" cy="27" rx="9" ry="8"/><circle cx="9" cy="17" r="4"/><circle cx="15.5" cy="10" r="4"/><circle cx="24.5" cy="10" r="4"/><circle cx="31" cy="17" r="4"/></svg>Pet Friendly</a>
+  <nav><a href="#calculadora">Calculá su alimento</a><a href="#servicios">Qué tenemos</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn" href="https://wa.me/5491123599913" target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="pill">★ 4,9 en Google · Vera 21</span>
+    <h1>Que nunca le falte <span>su comida.</span></h1>
+    <p>Alimento, piedritas, accesorios y mimos para perros y gatos en Villa Crespo. Calculá cuánto le dura la bolsa y te la llevamos antes de que se termine.</p>
+    <div class="cta"><a class="btn s" href="#calculadora">Calcular su alimento</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Pet%20Friendly%20Vera%2021%2C%20C1414AOA%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+  </div>
+  <div class="circ" aria-hidden="true">
+    <svg viewBox="0 0 300 260">
+      <ellipse cx="150" cy="236" rx="110" ry="16" fill="#e5a52c"/>
+      <path d="M70 230c-6-60 20-110 80-110s86 50 80 110z" fill="#fff"/>
+      <path d="M150 120c-40 0-62-30-62-66 0-26 22-44 62-44s62 18 62 44c0 36-22 66-62 66z" fill="#fff"/>
+      <path d="M92 40c-26-6-42 20-34 52 8 18 26 8 30-6z" fill="#c98a4b"/><path d="M208 40c26-6 42 20 34 52-8 18-26 8-30-6z" fill="#c98a4b"/>
+      <circle cx="128" cy="64" r="8" fill="#16302f"/><circle cx="172" cy="64" r="8" fill="#16302f"/><circle cx="131" cy="61" r="2.5" fill="#fff"/><circle cx="175" cy="61" r="2.5" fill="#fff"/>
+      <ellipse cx="150" cy="88" rx="12" ry="8" fill="#16302f"/><path d="M150 96v8m-12 2q12 10 24 0" stroke="#16302f" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M144 106q6 16 12 0" fill="#ff7a59"/>
+      <path d="M100 130q50 24 100 0" stroke="#0fa3a3" stroke-width="12" fill="none" stroke-linecap="round"/><circle cx="150" cy="150" r="10" fill="#ffbf3c"/>
+    </svg>
+    <span class="hueso" style="left:-4%;top:18%">🦴 Envío en el barrio</span>
+    <span class="hueso" style="right:-2%;bottom:16%">🐾 Perros y gatos</span>
+  </div>
+</div></section>
+
+<section class="calc" id="calculadora"><div class="w">
+  <h2>¿Cuánto come y cuánto le dura?</h2>
+  <p class="lead">Contanos de tu mascota y te decimos cuántos gramos por día le tocan y cuánto le rinde cada bolsa. Así la pedís a tiempo.</p>
+  <div class="cg">
+    <div>
+      <div class="paso"><h3>¿Perro o gato?</h3><div class="ops" data-k="esp"><button type="button" class="op" aria-pressed="true" data-v="perro">🐶 Perro</button><button type="button" class="op" aria-pressed="false" data-v="gato">🐱 Gato</button></div></div>
+      <div class="paso"><h3>¿Cuánto pesa?</h3><div class="peso"><input type="range" id="kg" min="1" max="50" step="0.5" value="12" aria-label="Peso en kilos"><output id="kgv">12 kg</output></div></div>
+      <div class="paso"><h3>Edad</h3><div class="ops" data-k="edad"><button type="button" class="op" aria-pressed="false" data-v="cachorro">Cachorro</button><button type="button" class="op" aria-pressed="true" data-v="adulto">Adulto</button><button type="button" class="op" aria-pressed="false" data-v="senior">Senior</button></div></div>
+      <div class="paso"><h3>¿Qué tan activo es?</h3><div class="ops" data-k="act"><button type="button" class="op" aria-pressed="false" data-v="tranqui">Tranqui, casero</button><button type="button" class="op" aria-pressed="true" data-v="normal">Normal</button><button type="button" class="op" aria-pressed="false" data-v="activo">Muy activo</button></div></div>
+    </div>
+    <aside class="plato" aria-live="polite">
+      <small>Le tocan aproximadamente</small>
+      <div class="g" id="g">0<span> g por día</span></div>
+      <p id="txt"></p>
+      <div class="dura" id="dura"></div>
+      <label><input type="checkbox" id="aviso" checked> Avisame por WhatsApp cuando se esté por terminar</label>
+      <a class="btn s" id="wa-alimento" href="https://wa.me/5491123599913" target="_blank" rel="noopener">Pedir la bolsa</a>
+      <p class="chica">Cálculo orientativo: seguí la tabla de tu alimento y lo que indique tu veterinario.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="servicios"><div class="w">
+  <h2>Qué tenemos</h2>
+  <p class="lead">Todo lo de todos los días, y algún gustito.</p>
+  <div class="serv">
+    <div class="sv"><i style="background:#fff2d6">🥣</i><h3>Alimentos</h3><p>Balanceados para perros y gatos de todas las edades.</p></div>
+    <div class="sv"><i style="background:#ddf5f3">🧼</i><h3>Higiene</h3><p>Piedritas, pañales, shampoo y antipulgas.</p></div>
+    <div class="sv"><i style="background:#ffe6de">🎾</i><h3>Juguetes</h3><p>Pelotas, mordillos, rascadores y peluches.</p></div>
+    <div class="sv"><i style="background:#e9e6ff">🦮</i><h3>Accesorios</h3><p>Correas, collares, camas y comederos.</p></div>
+  </div>
+</div></section>
+
+<section id="visitanos" style="padding-top:0"><div class="w">
+  <h2>Visitanos</h2>
+  <div class="info" style="margin-top:26px">
+    <div><h3>Dónde</h3><p>Vera 21, Villa Crespo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Pet%20Friendly%20Vera%2021%2C%20C1414AOA%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Cuándo</h3><p>Lunes a sábado de 9 a 20 h</p></div>
+    <div><h3>Pedidos</h3><p>011 2359-9913</p><p style="margin-top:8px"><a href="https://wa.me/5491123599913" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Pet Friendly © 2026</span><span>Vera 21 · Villa Crespo</span></div></footer>
+<a class="flota" href="https://wa.me/5491123599913" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const s = {esp: "perro", edad: "adulto", act: "normal"};
+  // Energía diaria ≈ 70·kg^0,75 kcal × factor; balanceado seco ≈ 3,7 kcal por gramo
+  const F = {perro: {cachorro: 2.5, adulto: 1.6, senior: 1.3}, gato: {cachorro: 2.2, adulto: 1.2, senior: 1.0}};
+  const A = {tranqui: .9, normal: 1, activo: 1.25};
+  const gramos = (esp, kg, edad, act) => Math.round(70 * Math.pow(kg, .75) * F[esp][edad] * A[act] / 3.7 / 5) * 5;
+  console.assert(gramos("perro", 10, "adulto", "normal") === 170, "calculo perro");
+  const BOLSAS = {perro: [3, 7.5, 15], gato: [1.5, 3, 7.5]};
+  let bolsa = 1;
+  const kg = document.getElementById("kg");
+  document.querySelectorAll(".ops").forEach(g => g.onclick = e => { const b = e.target.closest(".op"); if (!b) return; s[g.dataset.k] = b.dataset.v;
+    g.querySelectorAll(".op").forEach(x => x.setAttribute("aria-pressed", x === b));
+    if (g.dataset.k === "esp") { kg.max = s.esp === "gato" ? 10 : 50; if (+kg.value > +kg.max) kg.value = s.esp === "gato" ? 4 : 12; }
+    pintar(); });
+  kg.addEventListener("input", pintar);
+  document.getElementById("dura").onclick = e => { const b = e.target.closest("button"); if (!b) return; bolsa = +b.dataset.i; pintar(); };
+  document.getElementById("aviso").addEventListener("input", pintar);
+  const n = x => String(x).replace(".", ",");
+  function pintar(){
+    const p = +kg.value, g = gramos(s.esp, p, s.edad, s.act), B = BOLSAS[s.esp];
+    document.getElementById("kgv").textContent = n(p) + " kg";
+    document.getElementById("g").innerHTML = `${g}<span> g por día</span>`;
+    document.getElementById("txt").textContent = `Para un ${s.esp} ${s.edad} de ${n(p)} kg, ${s.act === "tranqui" ? "tranquilo" : s.act === "activo" ? "muy activo" : "con actividad normal"}. Repartilo en ${s.edad === "cachorro" ? "3" : "2"} comidas.`;
+    document.getElementById("dura").innerHTML = B.map((b, i) => `<button type="button" data-i="${i}" aria-pressed="${i === bolsa}">Bolsa de ${n(b)} kg<b>${Math.floor(b * 1000 / g)} días</b></button>`).join("");
+    const dias = Math.floor(B[bolsa] * 1000 / g), aviso = document.getElementById("aviso").checked;
+    const msg = `Hola Pet Friendly! Quiero una bolsa de ${n(B[bolsa])} kg de alimento para mi ${s.esp} (${s.edad}, ${n(p)} kg). ¿Qué marcas tienen y cuánto sale?${aviso ? `\nComo le dura unos ${dias} días, ¿me avisan cuando se esté por terminar?` : ""}`;
+    document.getElementById("wa-alimento").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

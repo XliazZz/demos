@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiropraxia y Osteopatía TUI-NA · Villa Crespo</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--salvia:#5f7c64;--salvia2:#4a6550;--hoja:#e3ebdf;--arena:#f6f2ea;--terra:#c46d4a;--ink:#24302a;--mu:#64706a;--li:#dcd6c8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--arena);color:var(--ink);font:400 17px/1.65 Karla,system-ui,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:600;margin:0}
+header .w{display:flex;align-items:center;justify-content:space-between;height:80px;gap:16px}
+.logo{text-decoration:none;color:var(--ink);line-height:1.1}.logo b{font:600 24px Lora,serif;display:block}.logo small{font-size:13px;color:var(--mu);letter-spacing:.08em;text-transform:uppercase}
+nav{display:flex;gap:26px;font-weight:500}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--salvia2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;background:var(--salvia);color:#fff;text-decoration:none;font:700 16px Karla,sans-serif;border:0;cursor:pointer}
+.btn:hover{background:var(--salvia2)}.btn.t{background:var(--terra)}.btn.t:hover{background:#ac5b3b}.btn.c{background:transparent;color:var(--salvia2);box-shadow:inset 0 0 0 1.5px var(--salvia)}
+.hero{padding:40px 0 90px}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero small{font-weight:700;color:var(--terra);letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(44px,5.8vw,78px);line-height:1.04;margin:14px 0 22px}h1 em{color:var(--salvia);font-weight:500}
+.hero p{font-size:19px;color:var(--mu);max-width:500px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.arco{background:var(--hoja);border-radius:240px 240px 24px 24px;padding:40px 30px 30px;text-align:center}
+.arco svg{width:70%;height:auto}
+.arco p{margin:14px 0 0;font:italic 500 20px Lora,serif;color:var(--salvia2)}
+section{padding:88px 0}
+h2{font-size:clamp(36px,4.6vw,56px);line-height:1.08;margin-bottom:12px}
+.lead{color:var(--mu);max-width:620px;margin:0 0 38px;font-size:18px}
+.dolor{background:#fff;border-top:1px solid var(--li);border-bottom:1px solid var(--li)}
+.dg{display:grid;grid-template-columns:.8fr 1.2fr .9fr;gap:30px;align-items:start}
+.cuerpo{background:var(--arena);border-radius:24px;padding:20px}
+.cuerpo svg{width:100%;height:auto;display:block}
+.zona{cursor:pointer}.zona circle{fill:var(--terra);opacity:.18;transition:.2s}.zona:hover circle{opacity:.4}.zona[aria-pressed=true] circle{opacity:.9}
+.zona:focus{outline:none}.zona:focus-visible circle{stroke:var(--ink);stroke-width:3}
+.preg h3{font-size:20px;margin:0 0 10px}.preg>div{margin-bottom:24px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--li);background:var(--arena);border-radius:999px;padding:9px 16px;font:500 15px Karla,sans-serif;color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--salvia);border-color:var(--salvia);color:#fff}
+.int{display:flex;align-items:center;gap:14px}.int input{flex:1;accent-color:var(--terra)}.int output{font:600 30px Lora,serif;min-width:60px;text-align:right}
+.ficha{position:sticky;top:20px;background:var(--salvia2);color:#fff;border-radius:24px;padding:26px}
+.ficha h3{font-size:26px;margin-bottom:12px}
+.ficha ul{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px;font-size:15px}.ficha li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #6c8a72;padding-bottom:8px}.ficha li span{color:#cfe0d1}
+.ficha label{display:block;font-size:14px;color:#cfe0d1;margin:10px 0 6px}
+.ficha select{width:100%;border:0;border-radius:12px;padding:12px;font:500 15px Karla,sans-serif}
+.ficha .btn{width:100%;margin-top:16px}
+.chica{font-size:12px;color:#cfe0d1;text-align:center;margin:10px 0 0}
+.aviso{font-size:13px;color:var(--mu);margin:18px 0 0;padding:12px 14px;border-left:3px solid var(--terra);background:var(--arena);border-radius:0 10px 10px 0}
+.trat{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tr{border-top:2px solid var(--salvia);padding-top:18px}.tr h3{font-size:26px;margin-bottom:6px}.tr p{margin:0;color:var(--mu)}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:var(--hoja);border-radius:22px;padding:26px}.info h3{font-size:22px;margin-bottom:6px;color:var(--salvia2)}.info p{margin:0}.info a{color:var(--terra);font-weight:700}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:1020px){.dg{grid-template-columns:1fr 1fr}.ficha{grid-column:1/-1;position:static}}
+@media (max-width:900px){nav{display:none}.hero .w{grid-template-columns:1fr}.trat,.info{grid-template-columns:1fr}section{padding:60px 0}.arco{max-width:420px}}
+@media (max-width:620px){.w{padding:0 16px}.dg{grid-template-columns:1fr}.cuerpo{max-width:300px;margin:0 auto}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Quiropraxia Osteópata TUI-NA. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#"><b>TUI-NA</b><small>Quiropraxia · Osteopatía</small></a>
+  <nav><a href="#dolor">¿Dónde te duele?</a><a href="#tratamientos">Tratamientos</a><a href="#consultorio">Consultorio</a></nav>
+  <a class="btn" href="https://wa.me/5491161002617" target="_blank" rel="noopener">Pedir turno</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <small>Malabia 509 · Villa Crespo</small>
+    <h1>Volvé a moverte <em>sin dolor.</em></h1>
+    <p>Quiropraxia, osteopatía y masaje tui-na para contracturas, dolor de espalda, cuello y articulaciones. Atención personalizada, de lunes a sábado.</p>
+    <div class="cta"><a class="btn t" href="#dolor">Contanos qué te duele</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Quiropraxia%20Oste%C3%B3pata%20TUI-NA%20Malabia%20509%20A%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p style="margin-top:24px;font-size:15px;color:var(--mu)"><b style="color:var(--ink)">4,9★</b> · 222 reseñas en Google</p>
+  </div>
+  <div class="arco" aria-hidden="true">
+    <svg viewBox="0 0 200 260"><g fill="none" stroke="#4a6550" stroke-width="3" stroke-linecap="round">
+      <path d="M100 20c-20 30 20 50 0 80s20 50 0 80-10 40 0 60"/>
+      <g fill="#c46d4a" stroke="none" opacity=".85"><rect x="88" y="40" width="24" height="12" rx="6"/><rect x="86" y="70" width="28" height="12" rx="6"/><rect x="86" y="100" width="28" height="13" rx="6.5"/><rect x="85" y="130" width="30" height="14" rx="7"/><rect x="84" y="162" width="32" height="15" rx="7.5"/><rect x="83" y="195" width="34" height="16" rx="8"/></g>
+      <path d="M60 60c-20 20-20 60 0 90M140 60c20 20 20 60 0 90" opacity=".4"/></g></svg>
+    <p>«Cada cuerpo es distinto.»</p>
+  </div>
+</div></section>
+
+<section class="dolor" id="dolor"><div class="w">
+  <h2>¿Dónde te duele?</h2>
+  <p class="lead">Tocá la zona, contanos cuánto y desde cuándo. Con eso te recomendamos el tratamiento y te damos turno.</p>
+  <div class="dg">
+    <div class="cuerpo"><svg viewBox="0 0 160 330" id="cuerpo" role="group" aria-label="Zonas del cuerpo">
+      <g fill="#dcd6c8"><circle cx="80" cy="32" r="22"/><rect x="70" y="52" width="20" height="16" rx="6"/><path d="M42 72q38-14 76 0l6 96q-44 10-88 0z"/><path d="M42 74l-18 90 12 4 20-70z"/><path d="M118 74l18 90-12 4-20-70z"/><path d="M48 168h30l-4 150h-18zM82 168h30l-8 150h-18z"/></g>
+    </svg></div>
+    <div class="preg">
+      <div><h3>Zonas</h3><div class="chips" id="zchips"></div></div>
+      <div><h3>¿Cuánto te duele?</h3><div class="int"><input type="range" id="int" min="1" max="10" value="6" aria-label="Intensidad del dolor de 1 a 10"><output id="intv">6/10</output></div></div>
+      <div><h3>¿Desde cuándo?</h3><div class="chips" data-k="desde"><button type="button" class="chip" aria-pressed="false">Unos días</button><button type="button" class="chip" aria-pressed="true">Semanas</button><button type="button" class="chip" aria-pressed="false">Meses o más</button></div></div>
+      <div><h3>¿Cómo empezó?</h3><div class="chips" data-k="como"><button type="button" class="chip" aria-pressed="false">Un mal movimiento</button><button type="button" class="chip" aria-pressed="true">Postura / trabajo</button><button type="button" class="chip" aria-pressed="false">Deporte</button><button type="button" class="chip" aria-pressed="false">No sé</button></div></div>
+    </div>
+    <aside class="ficha" aria-live="polite">
+      <h3>Tu consulta</h3>
+      <ul id="ficha"></ul>
+      <label for="franja">¿Cuándo te queda mejor?</label>
+      <select id="franja"><option>A la mañana</option><option>Al mediodía</option><option>A la tarde</option><option>Después de las 18 h</option><option>Sábado</option></select>
+      <a class="btn t" id="wa-turno" href="https://wa.me/5491161002617" target="_blank" rel="noopener">Pedir turno por WhatsApp</a>
+      <p class="chica">Demo: los textos son de ejemplo.</p>
+    </aside>
+  </div>
+  <p class="aviso">Si el dolor es muy intenso, vino después de un golpe fuerte o tenés hormigueo o pérdida de fuerza, consultá primero a una guardia médica.</p>
+</div></section>
+
+<section id="tratamientos"><div class="w">
+  <h2>Tratamientos</h2>
+  <p class="lead">Combinamos técnicas según lo que necesita tu cuerpo.</p>
+  <div class="trat">
+    <div class="tr"><h3>Quiropraxia</h3><p>Ajustes suaves para devolverle movilidad a la columna y aliviar el dolor.</p></div>
+    <div class="tr"><h3>Osteopatía</h3><p>Trabajo manual sobre músculos, articulaciones y tejidos para tratar la causa.</p></div>
+    <div class="tr"><h3>Masaje tui-na</h3><p>Técnica de la medicina china que descontractura y mejora la circulación.</p></div>
+  </div>
+</div></section>
+
+<section id="consultorio" style="padding-top:0"><div class="w">
+  <h2>Consultorio</h2>
+  <div class="info" style="margin-top:26px">
+    <div><h3>Dónde</h3><p>Malabia 509, Villa Crespo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Quiropraxia%20Oste%C3%B3pata%20TUI-NA%20Malabia%20509%20A%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horario</h3><p>Lunes a viernes de 8 a 21 h<br>Sábados de 10 a 19 h</p></div>
+    <div><h3>Turnos</h3><p>011 6100-2617</p><p style="margin-top:8px"><a href="https://wa.me/5491161002617" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Quiropraxia y Osteopatía TUI-NA © 2026</span><span>Malabia 509 · Villa Crespo</span></div></footer>
+<a class="flota" href="https://wa.me/5491161002617" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  // [zona, x, y en el dibujo, tratamiento sugerido]
+  const Z = [["Cabeza", 80, 30, "osteopatía"], ["Cuello", 80, 62, "quiropraxia y tui-na"], ["Hombros", 52, 82, "tui-na"], ["Espalda alta", 80, 100, "quiropraxia"],
+             ["Zona lumbar", 80, 150, "quiropraxia y osteopatía"], ["Cadera", 108, 170, "osteopatía"], ["Rodillas", 64, 245, "osteopatía"], ["Brazos y manos", 30, 150, "tui-na"]];
+  const on = new Set([1, 4]), s = {desde: "Semanas", como: "Postura / trabajo"};
+  const cuerpo = document.getElementById("cuerpo"), zc = document.getElementById("zchips");
+  cuerpo.insertAdjacentHTML("beforeend", Z.map((z, i) => `<g class="zona" data-i="${i}" role="button" tabindex="0" aria-label="${z[0]}" aria-pressed="${on.has(i)}"><circle cx="${z[1]}" cy="${z[2]}" r="13"/></g>`).join(""));
+  const toggle = i => { on.has(i) ? on.delete(i) : on.add(i); pintar(); };
+  cuerpo.onclick = e => { const g = e.target.closest(".zona"); if (g) toggle(+g.dataset.i); };
+  cuerpo.onkeydown = e => { const g = e.target.closest(".zona"); if (g && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); toggle(+g.dataset.i); } };
+  zc.onclick = e => { const b = e.target.closest(".chip"); if (b) toggle(+b.dataset.i); };
+  document.querySelectorAll("[data-k]").forEach(g => g.onclick = e => { const b = e.target.closest(".chip"); if (!b) return; s[g.dataset.k] = b.textContent;
+    g.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); });
+  const int = document.getElementById("int"), fr = document.getElementById("franja");
+  int.addEventListener("input", pintar); fr.addEventListener("input", pintar);
+  function pintar(){
+    zc.innerHTML = Z.map((z, i) => `<button type="button" class="chip" data-i="${i}" aria-pressed="${on.has(i)}">${z[0]}</button>`).join("");
+    cuerpo.querySelectorAll(".zona").forEach(g => g.setAttribute("aria-pressed", on.has(+g.dataset.i)));
+    const zonas = [...on].sort((a, b) => a - b).map(i => Z[i]);
+    const trat = [...new Set(zonas.flatMap(z => z[3].split(" y ")))];
+    document.getElementById("intv").textContent = int.value + "/10";
+    const filas = [["Zonas", zonas.length ? zonas.map(z => z[0]).join(", ") : "—"], ["Intensidad", int.value + "/10"], ["Desde", s.desde.toLowerCase()], ["Origen", s.como.toLowerCase()], ["Sugerido", trat.length ? trat.join(" + ") : "—"]];
+    document.getElementById("ficha").innerHTML = filas.map(f => `<li><span>${f[0]}</span><b>${f[1]}</b></li>`).join("");
+    const msg = `Hola! Quiero pedir un turno.\n• Me duele: ${zonas.map(z => z[0].toLowerCase()).join(", ") || "(te cuento)"}\n• Intensidad: ${int.value}/10, desde hace ${s.desde.toLowerCase()}\n• Empezó por: ${s.como.toLowerCase()}\n• Me queda mejor: ${fr.value.toLowerCase()}`;
+    document.getElementById("wa-turno").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

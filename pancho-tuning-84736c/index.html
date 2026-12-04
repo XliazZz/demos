@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pancho Tuning · Panchos tuneados en Villa Crespo</title>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--rojo:#e1261c;--rojo2:#b81c14;--mostaza:#ffc425;--negro:#141414;--asf:#232323;--crema:#fff8ea;--mu:#6b6257;--li:#eadfc8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--crema);color:var(--negro);font:400 17px/1.6 Rubik,system-ui,sans-serif}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+.bu{font-family:Bungee,Impact,sans-serif;font-weight:400}
+header{background:var(--negro);color:#fff}
+header .w{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
+.logo{font:400 24px/1 Bungee,sans-serif;color:#fff;text-decoration:none}.logo span{color:var(--mostaza)}
+nav{display:flex;gap:26px;font-weight:500}nav a{color:#cfcfcf;text-decoration:none}nav a:hover{color:var(--mostaza)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;background:var(--rojo);color:#fff;text-decoration:none;font:800 16px Rubik,sans-serif;border:0;cursor:pointer}
+.btn:hover{background:var(--rojo2)}.btn.a{background:var(--mostaza);color:var(--negro)}.btn.a:hover{background:#ffd457}.btn.c{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.cuadros{height:18px;background:repeating-conic-gradient(var(--negro) 0 25%,#fff 0 50%) 0 0/18px 18px}
+.hero{background:var(--asf);color:#fff;padding:60px 0 70px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:auto -10% -30% auto;width:620px;height:620px;border-radius:50%;background:radial-gradient(var(--rojo) 0 55%,transparent 56%);opacity:.9}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;position:relative}
+.chip{display:inline-block;background:var(--mostaza);color:var(--negro);font:800 13px Rubik,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;border-radius:6px;transform:rotate(-2deg)}
+h1{font:400 clamp(44px,6.4vw,86px)/.98 Bungee,sans-serif;margin:18px 0 20px}h1 span{color:var(--mostaza)}
+.hero p{font-size:19px;color:#d6d6d6;max-width:470px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero svg{width:100%;height:auto;filter:drop-shadow(0 24px 24px rgba(0,0,0,.35))}
+section{padding:86px 0}
+h2{font:400 clamp(34px,4.8vw,58px)/1 Bungee,sans-serif;margin:0 0 12px}
+.lead{color:var(--mu);max-width:620px;margin:0 0 36px;font-size:18px}
+.taller{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:start}
+.grupo{margin-bottom:24px}.grupo h3{font:800 14px Rubik,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px;color:var(--rojo)}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:2px solid var(--li);background:#fff;border-radius:12px;padding:10px 14px;font:600 15px Rubik,sans-serif;color:var(--negro);cursor:pointer}
+.op small{display:block;font-weight:500;color:var(--mu);font-size:12px}
+.op[aria-pressed=true]{border-color:var(--negro);background:var(--negro);color:#fff}.op[aria-pressed=true] small{color:var(--mostaza)}
+.box{position:sticky;top:20px;background:var(--negro);color:#fff;border-radius:22px;padding:26px;overflow:hidden}
+.box .cuadros{margin:-26px -26px 20px}
+.box h3{font:400 26px Bungee,sans-serif;margin:0 0 6px}
+.vista{background:#2c2c2c;border-radius:16px;padding:10px;margin:12px 0}
+.vista svg{display:block;width:100%;height:auto}
+.desc{font-size:14px;color:#cfcfcf;min-height:44px;margin:0}
+.fila{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px}
+.st{display:flex;align-items:center;gap:8px}.st button{width:36px;height:36px;border-radius:50%;border:2px solid #555;background:transparent;color:#fff;font:800 18px Rubik,sans-serif;cursor:pointer}
+.st output{min-width:28px;text-align:center;font-weight:800;font-size:18px}
+.box .tot{font:400 32px Bungee,sans-serif;color:var(--mostaza)}
+.box label{display:block;font-size:14px;color:#bdbdbd;margin:14px 0 6px}
+.box select{width:100%;border:0;border-radius:10px;padding:12px;font:600 15px Rubik,sans-serif}
+.box .btn{width:100%;margin-top:16px}
+.chica{font-size:12px;color:#9a9a9a;text-align:center;margin:10px 0 0}
+.carta{background:#fff;border-top:1px solid var(--li);border-bottom:1px solid var(--li)}
+.platos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.plato{border:2px solid var(--negro);border-radius:18px;padding:22px;background:var(--crema);box-shadow:6px 6px 0 var(--negro)}
+.plato b{font:400 20px Bungee,sans-serif;display:block;margin-bottom:6px}.plato p{margin:0;color:var(--mu);font-size:15px}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:var(--negro);color:#fff;border-radius:18px;padding:26px}.info h3{margin:0 0 6px;font:400 20px Bungee,sans-serif;color:var(--mostaza)}.info p{margin:0}.info a{color:#fff;font-weight:800}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.taller{grid-template-columns:1fr}.platos{grid-template-columns:1fr 1fr}.info{grid-template-columns:1fr}.box{position:static}section{padding:60px 0}}
+@media (max-width:520px){.w{padding:0 16px}.platos{grid-template-columns:1fr}.hero:before{width:360px;height:360px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Pancho Tuning. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#">Pancho <span>Tuning</span></a>
+  <nav><a href="#taller">Tuneá tu pancho</a><a href="#carta">Clásicos</a><a href="#boxes">Dónde estamos</a></nav>
+  <a class="btn a" href="https://wa.me/5491151270058" target="_blank" rel="noopener">Pedir</a>
+</div></header>
+<div class="cuadros" aria-hidden="true"></div>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="chip">4,9★ · 164 reseñas en Google</span>
+    <h1>Tu pancho, <span>tuneado</span> a tu manera.</h1>
+    <p>Pan, salchicha y todos los agregados que quieras. En Av. Honorio Pueyrredón 2106, de lunes a sábado desde las 8.</p>
+    <div class="cta"><a class="btn" href="#taller">Tunear el mío</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Pancho%20Tuning%20cuidad%20autonoma%20de%20buenos%20aires%20Ciudad%20Aut%C3%B3noma%20de%20Buenos%20Aires%20AR%2C%20Av.%20Dr.%20Honorio%20Pueyrred%C3%B3n%202106%2C%20C1414%20CEW%2C%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+  </div>
+  <svg viewBox="0 0 420 220" aria-hidden="true">
+    <ellipse cx="210" cy="150" rx="190" ry="52" fill="#e9a54b"/><ellipse cx="210" cy="140" rx="182" ry="40" fill="#f6c27a"/>
+    <rect x="34" y="104" width="352" height="44" rx="22" fill="#b5452c"/><rect x="40" y="108" width="340" height="14" rx="7" fill="#d4643f"/>
+    <path d="M60 110q20-14 40 0t40 0 40 0 40 0 40 0 40 0 40 0 30 0" stroke="#ffc425" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <g fill="#f3e2a0"><rect x="70" y="86" width="5" height="22" rx="2" transform="rotate(-20 72 96)"/><rect x="130" y="84" width="5" height="22" rx="2" transform="rotate(14 132 94)"/><rect x="200" y="82" width="5" height="22" rx="2" transform="rotate(-8 202 92)"/><rect x="260" y="84" width="5" height="22" rx="2" transform="rotate(22 262 94)"/><rect x="320" y="86" width="5" height="22" rx="2" transform="rotate(-16 322 96)"/></g>
+    <path d="M70 124q30 10 60 0t60 0 60 0 60 0 50 0" stroke="#e1261c" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </svg>
+</div></section>
+
+<section id="taller"><div class="w">
+  <h2>Tuneá tu pancho</h2>
+  <p class="lead">Elegí pan, salchicha, agregados y salsas. Lo vas viendo armado, y el pedido nos llega por WhatsApp para tenerlo listo cuando llegás.</p>
+  <div class="taller">
+    <div id="opciones"></div>
+    <aside class="box" aria-live="polite">
+      <div class="cuadros" aria-hidden="true"></div>
+      <h3>Tu pancho</h3>
+      <div class="vista"><svg id="vista" viewBox="0 0 400 150"></svg></div>
+      <p class="desc" id="desc"></p>
+      <div class="fila"><div class="st"><button type="button" id="menos" aria-label="Uno menos">−</button><output id="cant">1</output><button type="button" id="mas" aria-label="Uno más">+</button></div><span class="tot" id="total">$0</span></div>
+      <label for="hora">¿A qué hora pasás?</label>
+      <select id="hora"></select>
+      <a class="btn a" id="wa-pancho" href="https://wa.me/5491151270058" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+      <p class="chica">Opciones y precios de ejemplo para la demo.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section class="carta" id="carta"><div class="w">
+  <h2>Los clásicos del box</h2>
+  <p class="lead">Si no querés pensar, pedí uno de estos.</p>
+  <div class="platos">
+    <div class="plato"><b>El Turbo</b><p>Alemana, cheddar, panceta y cebolla crispy.</p></div>
+    <div class="plato"><b>El Original</b><p>Clásica con mostaza, ketchup y papas pay.</p></div>
+    <div class="plato"><b>El Picante</b><p>Jalapeños, salsa picante y queso.</p></div>
+    <div class="plato"><b>El Verde</b><p>Salchicha veggie con guacamole y tomate.</p></div>
+  </div>
+</div></section>
+
+<section id="boxes"><div class="w">
+  <h2>Dónde estamos</h2>
+  <div class="info" style="margin-top:26px">
+    <div><h3>Box</h3><p>Av. Honorio Pueyrredón 2106, Villa Crespo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Pancho%20Tuning%20cuidad%20autonoma%20de%20buenos%20aires%20Ciudad%20Aut%C3%B3noma%20de%20Buenos%20Aires%20AR%2C%20Av.%20Dr.%20Honorio%20Pueyrred%C3%B3n%202106%2C%20C1414%20CEW%2C%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horario</h3><p>Lunes a viernes de 8 a 16 h<br>Sábados de 8 a 14 h</p></div>
+    <div><h3>Pedidos</h3><p>011 5127-0058</p><p style="margin-top:8px"><a href="https://wa.me/5491151270058" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Pancho Tuning © 2026</span><span>Av. Honorio Pueyrredón 2106 · Villa Crespo</span></div></footer>
+<a class="flota" href="https://wa.me/5491151270058" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  // grupo: [título, múltiple?, opciones [nombre, precio, color]]
+  const G = {
+    pan: ["Pan", false, [["Clásico", 0, "#f6c27a"], ["De papa", 500, "#f2d38a"], ["Integral", 500, "#b98a55"]]],
+    sal: ["Salchicha", false, [["Clásica", 3500, "#c65a3a"], ["Alemana", 4500, "#9c3b23"], ["Veggie", 4500, "#8a9a4a"]]],
+    agr: ["Agregados", true, [["Papas pay", 600, "#f3e2a0"], ["Cheddar", 900, "#ff9f1c"], ["Panceta", 1200, "#a3332a"], ["Cebolla crispy", 800, "#c7883b"], ["Guacamole", 1100, "#7fb347"], ["Jalapeños", 700, "#3e8a3a"]]],
+    sal2: ["Salsas", true, [["Mostaza", 0, "#ffc425"], ["Ketchup", 0, "#e1261c"], ["Mayo", 0, "#fff3c4"], ["Barbacoa", 0, "#5a2a1a"], ["Picante", 0, "#ff5a1f"]]]};
+  const sel = {pan: [0], sal: [1], agr: [1, 2], sal2: [0]};
+  let cant = 1;
+  const op = document.getElementById("opciones");
+  op.innerHTML = Object.entries(G).map(([k, [t, m, ops]]) => `<div class="grupo"><h3>${t}${m ? " · los que quieras" : ""}</h3><div class="ops" data-k="${k}">${ops.map((o, i) => `<button type="button" class="op" data-i="${i}" aria-pressed="${sel[k].includes(i)}">${o[0]}<small>${o[1] ? "+$" + o[1].toLocaleString("es-AR") : "sin cargo"}</small></button>`).join("")}</div></div>`).join("");
+  op.onclick = e => { const b = e.target.closest(".op"); if (!b) return; const k = b.parentNode.dataset.k, i = +b.dataset.i;
+    if (G[k][1]) sel[k] = sel[k].includes(i) ? sel[k].filter(x => x !== i) : [...sel[k], i]; else sel[k] = [i];
+    b.parentNode.querySelectorAll(".op").forEach(x => x.setAttribute("aria-pressed", sel[k].includes(+x.dataset.i))); pintar(); };
+  const hs = document.getElementById("hora");
+  hs.innerHTML = ["Lo antes posible", ...Array.from({length: 15}, (_, i) => `${8 + Math.floor(i / 2)}:${i % 2 ? "30" : "00"}`)].map(h => `<option>${h}</option>`).join("");
+  document.getElementById("menos").onclick = () => { cant = Math.max(1, cant - 1); pintar(); };
+  document.getElementById("mas").onclick = () => { cant = Math.min(20, cant + 1); pintar(); };
+  hs.addEventListener("input", pintar);
+  const o = k => sel[k].map(i => G[k][2][i]);
+  function pintar(){
+    const pan = o("pan")[0], sal = o("sal")[0];
+    let svg = `<ellipse cx="200" cy="100" rx="180" ry="40" fill="${pan[2]}" filter="brightness(.88)"/><ellipse cx="200" cy="92" rx="172" ry="30" fill="${pan[2]}"/><rect x="34" y="62" width="332" height="36" rx="18" fill="${sal[2]}"/>`;
+    o("agr").forEach((a, j) => { for (let x = 60 + j * 9; x < 350; x += 46) svg += `<circle cx="${x}" cy="${58 + (j % 3) * 6}" r="${5 + (j % 2) * 2}" fill="${a[2]}"/>`; });
+    o("sal2").forEach((s, j) => { svg += `<path d="M50 ${70 + j * 6}q18-12 36 0t36 0 36 0 36 0 36 0 36 0 36 0 36 0 30 0" stroke="${s[2]}" stroke-width="5" fill="none" stroke-linecap="round"/>`; });
+    document.getElementById("vista").innerHTML = svg;
+    const unit = [pan, sal, ...o("agr"), ...o("sal2")].reduce((s, x) => s + x[1], 0), total = unit * cant;
+    const agr = o("agr").map(x => x[0].toLowerCase()), sls = o("sal2").map(x => x[0].toLowerCase());
+    const txt = `Pan ${pan[0].toLowerCase()}, salchicha ${sal[0].toLowerCase()}${agr.length ? ", con " + agr.join(", ") : ""}${sls.length ? ". Salsas: " + sls.join(", ") : ""}.`;
+    document.getElementById("desc").textContent = txt;
+    document.getElementById("cant").textContent = cant;
+    document.getElementById("total").textContent = "$" + total.toLocaleString("es-AR");
+    const msg = `Hola Pancho Tuning! Quiero ${cant} pancho${cant > 1 ? "s" : ""} así:\n${txt}\nPaso a buscarlo: ${hs.value.toLowerCase()}.\nTotal aprox.: $${total.toLocaleString("es-AR")}`;
+    document.getElementById("wa-pancho").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>
