@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Morne · Vinería y ronería en Palermo</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ve:#0f2a22;--ve2:#163a2f;--am:#d9932f;--vi:#7a1f2b;--cr:#f3e9d6;--mu:#a9b8a8;--li:#2a4a3e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--ve);color:var(--cr);font:400 17px/1.6 Manrope,system-ui,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.logo{font-family:Fraunces,serif;font-weight:600}
+header .w{display:flex;align-items:center;justify-content:space-between;height:80px;gap:16px}
+.logo{font-size:28px;color:var(--cr);text-decoration:none}.logo em{color:var(--am)}
+nav{display:flex;gap:28px;font-weight:600;font-size:15px}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--am)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;background:var(--am);color:var(--ve);text-decoration:none;font:800 15px Manrope,sans-serif;letter-spacing:.04em;border:1px solid var(--am);cursor:pointer}
+.btn:hover{filter:brightness(1.08)}.btn.c{background:transparent;color:var(--cr);border-color:#f3e9d655}
+.hero{padding:30px 0 0;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
+.tag{font-size:13px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--am)}
+h1{font-size:clamp(50px,6.6vw,94px);line-height:.98;margin:16px 0 22px}h1 em{color:var(--am);font-weight:500}
+.hero p{font-size:19px;color:var(--mu);max-width:470px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.estr{margin:22px 0 90px;color:var(--mu);font-size:15px}.estr b{color:var(--cr)}
+.morne{width:100%;display:block}
+section{padding:90px 0}
+h2{font-size:clamp(40px,5vw,64px);line-height:1.04;margin:0 0 12px}h2 em{color:var(--am);font-weight:500}
+.lead{color:var(--mu);max-width:640px;margin:0 0 40px;font-size:18px}
+.deg{background:var(--ve2)}
+.dg{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:start}
+.q{margin-bottom:26px}.q h3{font:800 13px Manrope;margin:0 0 12px;text-transform:uppercase;letter-spacing:.14em;color:var(--am)}
+.carta{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cop{display:flex;gap:12px;align-items:center;border:1px solid var(--li);background:var(--ve);border-radius:14px;padding:12px 14px;color:var(--cr);font:400 15px Manrope;cursor:pointer;text-align:left}
+.cop i{width:16px;height:30px;border-radius:3px 3px 8px 8px;flex:none}.cop b{display:block;font-weight:800}.cop small{color:var(--mu)}
+.cop[aria-pressed=true]{border-color:var(--am);box-shadow:inset 0 0 0 1px var(--am)}
+.cop[disabled]{opacity:.4;cursor:not-allowed}
+.rs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.rs label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--mu)}
+select{padding:12px;border-radius:12px;border:1px solid var(--li);background:var(--ve);color:var(--cr);font:600 15px Manrope}
+.mesa{position:sticky;top:20px;background:var(--cr);color:var(--ve);border-radius:24px;padding:26px}
+.mesa h3{font-size:28px;margin:0 0 6px}.mesa .sub{color:#56685d;margin:0 0 10px}
+.mesa svg{width:100%;height:auto;display:block}
+.sel{list-style:none;margin:10px 0 18px;padding:0}.sel li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px dashed #0f2a2233;font-size:15px}.sel li span{color:#56685d}
+.mesa .btn{width:100%;background:var(--ve);color:var(--cr);border-color:var(--ve)}
+.chica{font-size:12px;color:#56685d;margin:12px 0 0}
+.casa{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.casa div{border-top:1px solid var(--am);padding-top:18px}.casa h3{margin:0 0 6px;font-size:26px}.casa p{margin:0;color:var(--mu)}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:var(--ve2);border-radius:20px;padding:26px}.info h3{margin:0 0 6px;font-size:24px}.info p{margin:0;color:var(--mu)}.info a{color:var(--am);font-weight:800}
+.aviso{font-size:13px;color:var(--mu);margin-top:24px}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px;border-top:1px solid var(--li)}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+@media (max-width:960px){nav{display:none}.hero .w,.dg{grid-template-columns:1fr}.casa,.info{grid-template-columns:1fr}.mesa{position:static}section{padding:60px 0}.estr{margin-bottom:30px}}
+@media (max-width:560px){.w{padding:0 16px}.carta{grid-template-columns:1fr}.rs{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Le Morne Vineria - Roneria. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#">Le <em>Morne</em></a>
+  <nav><a href="#degustacion">Degustación</a><a href="#casa">La casa</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn" href="https://wa.me/5491133989367" target="_blank" rel="noopener">Reservar</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="tag">Vinería · Ronería · Bonpland 1613</span>
+    <h1>Vino, ron y <em>charla larga.</em></h1>
+    <p>Un bar chico para probar cosas nuevas: vinos argentinos, rones del Caribe y algo rico para picar. Armá tu degustación y reservá tu mesa.</p>
+    <div class="cta"><a class="btn" href="#degustacion">Armar mi degustación</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Le%20Morne%20Vineria%20-%20Roneria%20Bonpland%201613%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p class="estr"><b>4,9★</b> · 445 reseñas en Google · martes a sábado desde las 18 h</p>
+  </div>
+  <svg class="morne" viewBox="0 0 400 240" aria-hidden="true"><circle cx="300" cy="80" r="38" fill="#d9932f"/><path d="M0 240V170l70-40 60 20 90-90 50 50 40-20 90 60v90z" fill="#163a2f"/><path d="M0 240v-40l90-30 80 20 100-40 130 50v40z" fill="#2a4a3e"/><g fill="#d9932f" opacity=".9"><path d="M120 240v-40h12l-2 40zM118 200q8-20 0-40M126 200q-10-14 6-34"/></g><path d="M250 240q0-40 10-56h14q10 16 10 56z" fill="#7a1f2b"/><rect x="262" y="164" width="10" height="22" fill="#7a1f2b"/></svg>
+</div></section>
+
+<section class="deg" id="degustacion"><div class="w">
+  <h2>Armá tu <em>degustación</em></h2>
+  <p class="lead">Elegí tres copas para probar: vino, ron o una mezcla. Después elegí día y hora, y te reservamos la mesa por WhatsApp.</p>
+  <div class="dg">
+    <div>
+      <div class="q"><h3>Tus tres copas</h3><div class="carta" id="carta"></div></div>
+      <div class="q"><h3>Tu mesa</h3>
+        <div class="rs">
+          <label>Personas<select id="pers"></select></label>
+          <label>Día<select id="dia"></select></label>
+          <label>Hora<select id="hora"></select></label>
+        </div>
+      </div>
+    </div>
+    <aside class="mesa" aria-live="polite">
+      <h3>Tu degustación</h3><p class="sub" id="sub"></p>
+      <svg viewBox="0 0 300 130" id="copas"></svg>
+      <ul class="sel" id="sel"></ul>
+      <a class="btn" id="wa-mesa" href="https://wa.me/5491133989367" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+      <p class="chica">Carta de ejemplo para la demo: van los vinos y rones de Le Morne.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="casa"><div class="w">
+  <h2>La casa</h2>
+  <p class="lead">Textos de ejemplo para la demo: va la propuesta real de Le Morne.</p>
+  <div class="casa">
+    <div><h3>Vinos</h3><p>Etiquetas de bodegas chicas, por copa o por botella.</p></div>
+    <div><h3>Rones</h3><p>Blancos, añejos y especiados, solos o en cóctel.</p></div>
+    <div><h3>Para picar</h3><p>Tablas, quesos y platitos para compartir.</p></div>
+  </div>
+</div></section>
+
+<section id="visitanos" style="padding-top:0"><div class="w">
+  <h2>Visitanos</h2>
+  <div class="info" style="margin-top:30px">
+    <div><h3>Dónde</h3><p>Bonpland 1613, Palermo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Le%20Morne%20Vineria%20-%20Roneria%20Bonpland%201613%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horario</h3><p>Martes y miércoles de 18 a 0 h<br>Jueves de 18 a 1 h<br>Viernes y sábados de 18 a 2 h</p></div>
+    <div><h3>Reservas</h3><p>011 3398-9367</p><p style="margin-top:8px"><a href="https://wa.me/5491133989367" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+  <p class="aviso">Venta de alcohol solo a mayores de 18 años. Beber con moderación.</p>
+</div></section>
+<footer><div class="w"><span>Le Morne Vinería · Ronería © 2026</span><span>Bonpland 1613 · Palermo</span></div></footer>
+<a class="flota" href="https://wa.me/5491133989367" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  // [nombre, nota, color, tipo]
+  const C = [["Malbec de altura", "Mendoza · frutado", "#5b0f1e", "vino"], ["Pinot noir", "Patagonia · liviano", "#8e2638", "vino"], ["Torrontés", "Salta · aromático", "#e8d27a", "vino"], ["Espumante brut", "Para arrancar", "#f1e3a6", "vino"],
+             ["Ron blanco", "Caribe · seco", "#f4efe2", "ron"], ["Ron añejo 7 años", "Caramelo y madera", "#b8641f", "ron"], ["Ron especiado", "Vainilla y canela", "#9a4b16", "ron"], ["Ron agrícola", "De jugo de caña", "#e2b660", "ron"]];
+  // cierre en horas (24 = medianoche); domingo y lunes cerrado
+  const CIERRE = {2: 24, 3: 24, 4: 25, 5: 26, 6: 26};
+  const abre = d => d.getDay() in CIERRE;
+  const s = new Set([0, 5, 6]);
+  const carta = document.getElementById("carta");
+  function pintarCarta(){
+    carta.innerHTML = C.map((o, i) => `<button type="button" class="cop" data-i="${i}" aria-pressed="${s.has(i)}"${!s.has(i) && s.size >= 3 ? " disabled" : ""}><i style="background:${o[2]}"></i><span><b>${o[0]}</b><small>${o[1]}</small></span></button>`).join("");
+  }
+  carta.onclick = e => { const b = e.target.closest("button"); if (!b || b.disabled) return; const i = +b.dataset.i;
+    s.has(i) ? s.delete(i) : s.add(i); pintarCarta(); pintar(); };
+  const pers = document.getElementById("pers"), dia = document.getElementById("dia"), hora = document.getElementById("hora");
+  pers.innerHTML = Array.from({length: 9}, (_, i) => `<option${i === 0 ? " selected" : ""}>${i + 2}</option>`).join("");
+  const hoy = new Date(), dias = [];
+  for (let i = 0; dias.length < 10; i++) { const d = new Date(hoy); d.setDate(hoy.getDate() + i); if (abre(d)) dias.push(d); }
+  console.assert(dias.every(d => d.getDay() !== 0 && d.getDay() !== 1) && dias.length === 10, "días");
+  dia.innerHTML = dias.map((d, i) => `<option value="${i}">${d.toLocaleDateString("es-AR", {weekday: "short", day: "numeric", month: "numeric"})}</option>`).join("");
+  function horas(){ const c = CIERRE[dias[+dia.value].getDay()], prev = hora.value, op = [];
+    for (let t = 18 * 60; t <= (c - 1.5) * 60; t += 30) op.push(`${Math.floor(t / 60) % 24}:${String(t % 60).padStart(2, "0")}`);
+    hora.innerHTML = op.map(o => `<option${o === (prev || "20:30") ? " selected" : ""}>${o}</option>`).join(""); }
+  console.assert((() => { const c = CIERRE[5], n = Math.floor(((c - 1.5) * 60 - 18 * 60) / 30) + 1; return n === 14; })(), "horas viernes");
+  dia.onchange = () => { horas(); pintar(); }; [pers, hora].forEach(x => x.onchange = pintar);
+  function pintar(){
+    const sel = [...s].sort((a, b) => a - b);
+    document.getElementById("copas").innerHTML = [0, 1, 2].map(k => { const x = 50 + k * 100, o = C[sel[k]];
+      const glass = o && o[3] === "ron"
+        ? `<path d="M${x - 26} 30h52l-6 80h-40z" fill="none" stroke="#0f2a22" stroke-width="3"/>${o ? `<path d="M${x - 22} 70h44l-3 37h-38z" fill="${o[2]}" stroke="#0f2a2222"/>` : ""}`
+        : `<path d="M${x - 24} 14q0 54 24 58q24-4 24-58z" fill="none" stroke="#0f2a22" stroke-width="3"/>${o ? `<path d="M${x - 21} 38q4 30 21 32q17-2 21-32z" fill="${o[2]}" stroke="#0f2a2222"/>` : ""}<path d="M${x} 72v34M${x - 18} 110h36" stroke="#0f2a22" stroke-width="3" stroke-linecap="round"/>`;
+      return glass; }).join("");
+    document.getElementById("sel").innerHTML = [0, 1, 2].map(k => sel[k] !== undefined ? `<li><b>${C[sel[k]][0]}</b><span>${C[sel[k]][1]}</span></li>` : `<li><span>Elegí otra copa</span></li>`).join("");
+    const d = dias[+dia.value].toLocaleDateString("es-AR", {weekday: "long", day: "numeric", month: "long"});
+    document.getElementById("sub").textContent = `${pers.value} personas · ${d} · ${hora.value} h`;
+    const msg = `Hola Le Morne! Quiero reservar una mesa para ${pers.value} el ${d} a las ${hora.value} h.\n${sel.length ? "Nos gustaría arrancar con una degustación de:\n" + sel.map(i => "• " + C[i][0]).join("\n") + "\n" : ""}¿Tienen lugar?`;
+    document.getElementById("wa-mesa").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintarCarta(); horas(); pintar();
+})();
+</script>
+</body>
+</html>

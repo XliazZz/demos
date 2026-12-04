@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Cambacito · Fiambrería y granja en Almagro</title>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--rojo:#b3261e;--ve:#23412f;--pa:#f6efe1;--pa2:#ece1c9;--ink:#2a211b;--mu:#6e6253;--ma:#c79a5b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--pa);color:var(--ink);font:400 17px/1.6 "Work Sans",system-ui,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.logo{font-family:"Alfa Slab One",serif;font-weight:400}
+.cuadri{height:14px;background:repeating-conic-gradient(var(--rojo) 0 25%,#fff 0 50%) 0 0/14px 14px}
+header .w{display:flex;align-items:center;justify-content:space-between;height:80px;gap:16px}
+.logo{font-size:26px;color:var(--rojo);text-decoration:none;line-height:1}.logo small{display:block;font:700 11px "Work Sans";letter-spacing:.18em;color:var(--ve);text-transform:uppercase;margin-top:4px}
+nav{display:flex;gap:28px;font-weight:500}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--rojo)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:8px;background:var(--rojo);color:#fff;text-decoration:none;font:700 16px "Work Sans",sans-serif;border:2px solid var(--rojo);cursor:pointer}
+.btn:hover{background:#951f18}.btn.c{background:transparent;color:var(--ink);border-color:var(--ink)}.btn.v{background:var(--ve);border-color:var(--ve)}
+.hero{padding:30px 0 80px}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.tag{display:inline-block;background:var(--ve);color:#fff;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:4px}
+h1{font-size:clamp(46px,6vw,82px);line-height:1;margin:18px 0 22px;color:var(--ink)}h1 span{color:var(--rojo)}
+.hero p{font-size:19px;color:var(--mu);max-width:470px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.estr{margin-top:22px;color:var(--mu);font-size:15px}.estr b{color:var(--ink)}
+.tabla{background:var(--ma);border-radius:28px;aspect-ratio:5/4;position:relative;box-shadow:inset 0 0 0 10px #b5874a,0 20px 40px rgba(42,33,27,.2)}
+.tabla svg{position:absolute;inset:0;width:100%;height:100%}
+section{padding:90px 0}
+h2{font-size:clamp(38px,4.6vw,58px);line-height:1.05;margin:0 0 12px}
+.lead{color:var(--mu);max-width:620px;margin:0 0 40px;font-size:18px}
+.pic{background:#fff}
+.pg{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.q{margin-bottom:24px}.q h3{font:700 13px "Work Sans";margin:0 0 10px;text-transform:uppercase;letter-spacing:.12em;color:var(--ve)}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:2px solid var(--pa2);background:var(--pa);border-radius:8px;padding:9px 15px;font:500 15px "Work Sans";color:var(--ink);cursor:pointer}
+.op[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.inv{display:flex;align-items:center;gap:16px}.inv input{flex:1;accent-color:var(--rojo)}.inv b{font:400 30px "Alfa Slab One";min-width:48px;text-align:right;color:var(--rojo)}
+.its{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.it{display:flex;align-items:center;gap:10px;border:2px solid var(--pa2);border-radius:8px;padding:9px 12px;cursor:pointer;font-weight:500}
+.it input{width:18px;height:18px;accent-color:var(--rojo)}.it i{width:14px;height:14px;border-radius:50%;flex:none}
+.ticket{position:sticky;top:20px;background:var(--pa);padding:26px;border-radius:4px;box-shadow:0 14px 30px rgba(42,33,27,.12);font-family:"Work Sans"}
+.ticket h3{font-size:26px;margin:0 0 4px;color:var(--rojo)}.ticket .sub{color:var(--mu);font-size:14px;margin:0 0 14px}
+.ticket ul{list-style:none;margin:0;padding:0;border-top:2px dashed var(--pa2)}
+.ticket li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:2px dashed var(--pa2)}.ticket li b{font-variant-numeric:tabular-nums}
+.tot{display:flex;justify-content:space-between;font:400 22px "Alfa Slab One";margin:14px 0 18px}
+.ticket .btn{width:100%}
+.chica{font-size:13px;color:var(--mu);margin:12px 0 0}
+.gr{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.gr div{background:#fff;border-radius:16px;padding:26px;border:2px solid var(--pa2)}.gr h3{margin:0 0 6px;font-size:24px;color:var(--ve)}.gr p{margin:0;color:var(--mu)}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{border:2px solid var(--ink);border-radius:16px;padding:24px}.info h3{margin:0 0 6px;font-size:22px}.info p{margin:0}.info a{color:var(--rojo);font-weight:700}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.pg{grid-template-columns:1fr}.gr,.info{grid-template-columns:1fr}.ticket{position:static}section{padding:60px 0}.tabla{max-width:460px}}
+@media (max-width:520px){.w{padding:0 16px}.its{grid-template-columns:1fr}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Fiambrería y Granja EL CAMBACITO. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<div class="cuadri"></div>
+<header><div class="w">
+  <a class="logo" href="#">El Cambacito<small>Fiambrería y granja</small></a>
+  <nav><a href="#picada">Armá tu picada</a><a href="#granja">Granja</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn v" href="https://wa.me/5491138029316" target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="tag">Pringles 1217 · Almagro</span>
+    <h1>La picada <span>bien cortada</span>, como en el barrio.</h1>
+    <p>Fiambres, quesos y productos de granja. Decinos cuántos son y te calculamos cuánto llevar de cada cosa, sin que sobre ni falte.</p>
+    <div class="cta"><a class="btn" href="#picada">Armar mi picada</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Fiambrer%C3%ADa%20y%20Granja%20EL%20CAMBACITO%20Pringles%201217%2C%20C1183AEW%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p class="estr"><b>4,7★</b> en Google · lunes a sábado desde las 9 h</p>
+  </div>
+  <div class="tabla" aria-hidden="true">
+    <svg viewBox="0 0 250 200"><circle cx="70" cy="70" r="34" fill="#d9777a"/><circle cx="70" cy="70" r="24" fill="none" stroke="#f3c2c0" stroke-width="3" stroke-dasharray="4 5"/><circle cx="170" cy="60" r="26" fill="#9c2f2a"/><circle cx="162" cy="54" r="3" fill="#f3d3c8"/><circle cx="176" cy="66" r="3" fill="#f3d3c8"/><circle cx="168" cy="72" r="3" fill="#f3d3c8"/><path d="M110 120l50-26 30 40-60 20z" fill="#f2cf63"/><circle cx="150" cy="124" r="5" fill="#e3b843"/><circle cx="170" cy="134" r="4" fill="#e3b843"/><circle cx="60" cy="145" r="9" fill="#5a6b2f"/><circle cx="80" cy="152" r="9" fill="#5a6b2f"/><circle cx="72" cy="134" r="9" fill="#5a6b2f"/><rect x="190" y="110" width="40" height="8" rx="4" fill="#e7c48a" transform="rotate(-20 210 114)"/><rect x="196" y="126" width="40" height="8" rx="4" fill="#e7c48a" transform="rotate(-20 216 130)"/></svg>
+  </div>
+</div></section>
+<div class="cuadri"></div>
+
+<section class="pic" id="picada"><div class="w">
+  <h2>Armá tu picada</h2>
+  <p class="lead">Elegí cuántos son, si es para picar antes de comer o es la comida, y qué querés. Te calculamos los gramos de cada cosa y nos mandás el pedido.</p>
+  <div class="pg">
+    <div>
+      <div class="q"><h3>¿Cuántos son?</h3><div class="inv"><input type="range" id="n" min="2" max="30" value="6" aria-label="Cantidad de personas"><b id="nv">6</b></div></div>
+      <div class="q"><h3>¿Qué tipo de picada?</h3><div class="ops" id="tipo"></div></div>
+      <div class="q"><h3>¿Qué ponemos?</h3><div class="its" id="its"></div></div>
+    </div>
+    <aside class="ticket" aria-live="polite">
+      <h3>Tu picada</h3><p class="sub" id="sub"></p>
+      <ul id="lista"></ul>
+      <div class="tot"><span>Total</span><span id="tot"></span></div>
+      <a class="btn" id="wa-pic" href="https://wa.me/5491138029316" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+      <p class="chica">Cantidades orientativas. Productos de ejemplo para la demo: van los del local.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="granja"><div class="w">
+  <h2>Granja</h2>
+  <p class="lead">Ejemplos para la demo: van los productos reales de El Cambacito.</p>
+  <div class="gr">
+    <div><h3>Pollo</h3><p>Entero, pechugas, patamuslos y suprema.</p></div>
+    <div><h3>Huevos</h3><p>Por docena o por maple.</p></div>
+    <div><h3>Almacén</h3><p>Aceitunas, encurtidos, panes y grisines para acompañar.</p></div>
+  </div>
+</div></section>
+
+<section id="visitanos" style="padding-top:0"><div class="w">
+  <h2>Visitanos</h2>
+  <div class="info" style="margin-top:30px">
+    <div><h3>Dónde</h3><p>Pringles 1217, Almagro</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Fiambrer%C3%ADa%20y%20Granja%20EL%20CAMBACITO%20Pringles%201217%2C%20C1183AEW%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horario</h3><p>Lunes a viernes de 9 a 20:30 h<br>Sábados de 10 a 20:30 h</p></div>
+    <div><h3>Pedidos</h3><p>011 3802-9316</p><p style="margin-top:8px"><a href="https://wa.me/5491138029316" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Fiambrería y Granja El Cambacito © 2026</span><span>Pringles 1217 · Almagro</span></div></footer>
+<a class="flota" href="https://wa.me/5491138029316" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  // [tipo, gramos de fiambre y queso por persona]
+  const TIPO = [["Para picar antes de comer", 100], ["La picada es la comida", 250]];
+  const ITEMS = [["Jamón cocido", "#e8a3a3"], ["Jamón crudo", "#b4413b"], ["Salame", "#8e2c27"], ["Bondiola", "#a8524a"], ["Queso de máquina", "#f2cf63"], ["Provolone", "#e9c26a"], ["Queso azul", "#d8dccf"], ["Mortadela", "#f0b3b0"]];
+  // reparte en partes iguales y redondea a 50 g (mínimo 100 g, lo que se pide en el mostrador)
+  function reparto(n, gr, k){ if (!k) return 0; return Math.max(100, Math.round(n * gr / k / 50) * 50); }
+  console.assert(reparto(6, 250, 4) === 400 && reparto(2, 100, 5) === 100 && reparto(6, 250, 0) === 0, "reparto");
+  const s = {tipo: 1, sel: new Set([0, 2, 4, 5])};
+  const t = document.getElementById("tipo");
+  t.innerHTML = TIPO.map((o, i) => `<button type="button" class="op" data-i="${i}" aria-pressed="${i === s.tipo}">${o[0]}</button>`).join("");
+  t.onclick = e => { const b = e.target.closest("button"); if (!b) return; s.tipo = +b.dataset.i;
+    t.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); };
+  const its = document.getElementById("its");
+  its.innerHTML = ITEMS.map((o, i) => `<label class="it"><input type="checkbox" data-i="${i}"${s.sel.has(i) ? " checked" : ""}><i style="background:${o[1]}"></i>${o[0]}</label>`).join("");
+  its.onchange = e => { const i = +e.target.dataset.i; e.target.checked ? s.sel.add(i) : s.sel.delete(i); pintar(); };
+  const n = document.getElementById("n"); n.addEventListener("input", pintar);
+  const g = x => x >= 1000 ? (x / 1000).toLocaleString("es-AR") + " kg" : x + " g";
+  function pintar(){
+    const p = +n.value, sel = [...s.sel].sort((a, b) => a - b), c = reparto(p, TIPO[s.tipo][1], sel.length);
+    document.getElementById("nv").textContent = p;
+    document.getElementById("sub").textContent = `${p} personas · ${TIPO[s.tipo][0].toLowerCase()}`;
+    document.getElementById("lista").innerHTML = sel.length ? sel.map(i => `<li><span>${ITEMS[i][0]}</span><b>${g(c)}</b></li>`).join("") : "<li><span>Elegí al menos un fiambre o queso</span></li>";
+    document.getElementById("tot").textContent = g(c * sel.length);
+    const msg = `Hola El Cambacito! Quiero armar una picada para ${p} personas (${TIPO[s.tipo][0].toLowerCase()}):\n${sel.map(i => `• ${g(c)} de ${ITEMS[i][0].toLowerCase()}`).join("\n")}\n¿Me la tienen lista? ¿Cuánto sale?`;
+    document.getElementById("wa-pic").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

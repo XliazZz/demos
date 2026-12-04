@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pinturería Marcos · Pinturas en Villa Crespo</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#16181d;--mu:#5d6270;--li:#e6e3dc;--fondo:#faf8f4;--rojo:#e4412b;--az:#1f4e8c;--am:#f2b632;--ve:#2f8f6b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--fondo);color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.logo{font-family:"Bricolage Grotesque",sans-serif}
+header .w{display:flex;align-items:center;justify-content:space-between;height:78px;gap:16px}
+.logo{font-weight:800;font-size:24px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{display:flex;gap:3px}.logo i b{width:8px;height:24px;border-radius:3px}
+nav{display:flex;gap:28px;font-weight:500}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font:700 16px Inter,sans-serif;border:2px solid var(--ink);cursor:pointer}
+.btn:hover{background:#000}.btn.c{background:transparent;color:var(--ink)}.btn.r{background:var(--rojo);border-color:var(--rojo)}
+.hero{padding:40px 0 90px}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.tag{font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--rojo)}
+h1{font-weight:800;font-size:clamp(46px,6.4vw,86px);line-height:.98;margin:16px 0 22px;letter-spacing:-.02em}
+h1 u{text-decoration:none;background:linear-gradient(transparent 62%,var(--am) 62%)}
+.hero p{font-size:19px;color:var(--mu);max-width:480px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.estr{margin-top:22px;font-size:15px;color:var(--mu)}.estr b{color:var(--ink)}
+.carta{position:relative;height:440px}
+.chip{position:absolute;width:190px;height:300px;border-radius:16px;background:#fff;box-shadow:0 18px 40px rgba(22,24,29,.14);padding:12px;display:flex;flex-direction:column;transform-origin:50% 100%}
+.chip div{flex:1;border-radius:9px}.chip span{font:700 13px Inter;margin-top:10px}.chip small{font-size:12px;color:var(--mu)}
+section{padding:90px 0}
+h2{font-weight:800;font-size:clamp(36px,4.6vw,58px);line-height:1.02;margin:0 0 12px;letter-spacing:-.02em}
+.lead{color:var(--mu);max-width:640px;margin:0 0 40px;font-size:18px}
+.calc{background:#fff;border-top:1px solid var(--li);border-bottom:1px solid var(--li)}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.q{margin-bottom:22px}.q h3{font:700 13px Inter;margin:0 0 10px;text-transform:uppercase;letter-spacing:.1em;color:var(--mu)}
+.med{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.med label{display:flex;flex-direction:column;font-size:14px;color:var(--mu);gap:6px}
+input[type=number]{width:100%;padding:12px 14px;border:2px solid var(--li);border-radius:12px;font:700 18px Inter;color:var(--ink);background:var(--fondo)}
+input[type=number]:focus{outline:none;border-color:var(--ink)}
+.cont{display:flex;gap:14px;flex-wrap:wrap}
+.ct{display:flex;align-items:center;gap:10px;border:2px solid var(--li);border-radius:12px;padding:6px 8px 6px 14px;font-weight:500}
+.ct button{width:34px;height:34px;border-radius:9px;border:0;background:var(--fondo);font:700 18px Inter;cursor:pointer}.ct b{min-width:16px;text-align:center}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:2px solid var(--li);background:#fff;border-radius:999px;padding:9px 16px;font:500 15px Inter;color:var(--ink);cursor:pointer}
+.op[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}
+.sw{width:42px;height:42px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px var(--li);cursor:pointer}.sw[aria-pressed=true]{box-shadow:0 0 0 3px var(--ink)}
+.chk{display:flex;gap:10px;align-items:center;font-weight:500;cursor:pointer}.chk input{width:20px;height:20px;accent-color:var(--ink)}
+.res{position:sticky;top:20px;background:var(--fondo);border:1px solid var(--li);border-radius:24px;padding:26px}
+.res svg{width:100%;height:auto;display:block;border-radius:14px}
+.num{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+.num div{background:#fff;border-radius:14px;padding:14px 16px;border:1px solid var(--li)}.num small{display:block;color:var(--mu);font-size:13px}.num b{font:800 30px "Bricolage Grotesque"}
+.latas{font-weight:500;margin:0 0 16px}
+.res .btn{width:100%}
+.chica{font-size:13px;color:var(--mu);margin:12px 0 0}
+.prod{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.prod div{background:#fff;border:1px solid var(--li);border-radius:20px;padding:24px}
+.prod i{display:block;width:44px;height:8px;border-radius:4px;margin-bottom:18px}.prod h3{margin:0 0 6px;font-size:22px}.prod p{margin:0;color:var(--mu);font-size:15px}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.info div{border-top:4px solid var(--ink);padding-top:16px}.info h3{margin:0 0 6px;font-size:22px}.info p{margin:0}.info a{color:var(--az);font-weight:700}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px;border-top:1px solid var(--li)}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.cg{grid-template-columns:1fr}.prod{grid-template-columns:1fr 1fr}.info{grid-template-columns:1fr}.res{position:static}section{padding:60px 0}.carta{height:360px;max-width:420px}}
+@media (max-width:520px){.w{padding:0 16px}.prod{grid-template-columns:1fr}.carta{height:250px}.chip{width:120px;height:190px}.chip:nth-child(1){left:14%!important}.chip:nth-child(2){left:36%!important}.chip:nth-child(3){left:56%!important}.logo{font-size:20px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Pinturería Marcos. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#"><i aria-hidden="true"><b style="background:var(--rojo)"></b><b style="background:var(--am)"></b><b style="background:var(--az)"></b></i>Pinturería Marcos</a>
+  <nav><a href="#calcula">¿Cuánta pintura?</a><a href="#productos">Productos</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn" href="https://wa.me/5491159361980" target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="tag">Pinturería · Muñecas 761 · Villa Crespo</span>
+    <h1>Pintá sin que te <u>sobre</u> ni te falte.</h1>
+    <p>Látex, esmaltes, impermeabilizantes y todo lo que hace falta para pintar. Pasá las medidas del ambiente y te decimos cuántos litros llevar.</p>
+    <div class="cta"><a class="btn r" href="#calcula">Calcular mi pintura</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Pinturer%C3%ADa%20Marcos%20Mu%C3%B1ecas%20761%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p class="estr"><b>4,7★</b> · 168 reseñas en Google</p>
+  </div>
+  <div class="carta" aria-hidden="true">
+    <div class="chip" style="left:8%;top:40px;transform:rotate(-14deg)"><div style="background:#2f8f6b"></div><span>Salvia</span><small>de ejemplo</small></div>
+    <div class="chip" style="left:30%;top:20px;transform:rotate(-4deg)"><div style="background:#f2b632"></div><span>Mostaza</span><small>de ejemplo</small></div>
+    <div class="chip" style="left:52%;top:30px;transform:rotate(7deg)"><div style="background:#e4412b"></div><span>Terracota</span><small>de ejemplo</small></div>
+  </div>
+</div></section>
+
+<section class="calc" id="calcula"><div class="w">
+  <h2>¿Cuánta pintura necesito?</h2>
+  <p class="lead">Poné las medidas del ambiente y te calculamos los litros y qué latas llevar. Mandanos el cálculo por WhatsApp y te lo dejamos listo.</p>
+  <div class="cg">
+    <div>
+      <div class="q"><h3>Qué vas a pintar</h3><div class="ops" id="sup"></div></div>
+      <div class="q"><h3>Medidas del ambiente (metros)</h3>
+        <div class="med">
+          <label>Largo<input type="number" id="L" value="4" min="0.5" step="0.1" inputmode="decimal"></label>
+          <label>Ancho<input type="number" id="A" value="3" min="0.5" step="0.1" inputmode="decimal"></label>
+          <label>Alto<input type="number" id="H" value="2.6" min="1" step="0.1" inputmode="decimal"></label>
+        </div>
+      </div>
+      <div class="q"><h3>Aberturas (no se pintan)</h3>
+        <div class="cont">
+          <div class="ct">Puertas <button type="button" data-c="p" data-d="-1" aria-label="Una puerta menos">−</button><b id="np">1</b><button type="button" data-c="p" data-d="1" aria-label="Una puerta más">+</button></div>
+          <div class="ct">Ventanas <button type="button" data-c="v" data-d="-1" aria-label="Una ventana menos">−</button><b id="nv">1</b><button type="button" data-c="v" data-d="1" aria-label="Una ventana más">+</button></div>
+        </div>
+      </div>
+      <div class="q"><h3>Manos</h3><div class="ops" id="manos"></div></div>
+      <div class="q"><label class="chk"><input type="checkbox" id="techo"> Pintar también el techo</label></div>
+      <div class="q"><h3>Color (para ver cómo queda)</h3><div class="ops" id="col"></div></div>
+    </div>
+    <aside class="res" aria-live="polite">
+      <svg viewBox="0 0 400 230" role="img" aria-label="Vista del ambiente con el color elegido">
+        <rect width="400" height="230" fill="#eee"/>
+        <polygon id="pi" points="0,0 120,40 120,190 0,230" fill="#ccc"/>
+        <polygon id="pf" points="120,40 280,40 280,190 120,190" fill="#ddd"/>
+        <polygon id="pd" points="280,40 400,0 400,230 280,190" fill="#ccc"/>
+        <polygon id="te" points="0,0 400,0 280,40 120,40" fill="#f6f4ef"/>
+        <polygon points="0,230 120,190 280,190 400,230" fill="#c9a77c"/>
+        <rect x="170" y="80" width="60" height="50" fill="#bfe0f5" stroke="#fff" stroke-width="5"/>
+        <polygon points="300,70 340,58 340,205 300,186" fill="#8a6a48"/>
+      </svg>
+      <div class="num"><div><small>Superficie a pintar</small><b id="m2">0</b> m²</div><div><small>Pintura necesaria</small><b id="lt">0</b> L</div></div>
+      <p class="latas" id="latas"></p>
+      <a class="btn r" id="wa-calc" href="https://wa.me/5491159361980" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+      <p class="chica">Cálculo orientativo: el rendimiento cambia según la marca y la pared. Colores de ejemplo para la demo.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="productos"><div class="w">
+  <h2>Lo que encontrás</h2>
+  <p class="lead">Productos de ejemplo para la demo: van las marcas y líneas que trabaja el local.</p>
+  <div class="prod">
+    <div><i style="background:var(--rojo)"></i><h3>Látex</h3><p>Interior, exterior y cielorrasos. Mate, satinado y lavable.</p></div>
+    <div><i style="background:var(--am)"></i><h3>Esmaltes y barnices</h3><p>Para puertas, rejas, muebles y madera.</p></div>
+    <div><i style="background:var(--az)"></i><h3>Impermeabilizantes</h3><p>Membranas líquidas para techos y terrazas.</p></div>
+    <div><i style="background:var(--ve)"></i><h3>Herramientas</h3><p>Rodillos, pinceles, lijas, cintas y enduido.</p></div>
+  </div>
+</div></section>
+
+<section id="visitanos" style="padding-top:0"><div class="w">
+  <h2>Visitanos</h2>
+  <div class="info" style="margin-top:30px">
+    <div><h3>Dónde</h3><p>Muñecas 761, Villa Crespo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Pinturer%C3%ADa%20Marcos%20Mu%C3%B1ecas%20761%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horario</h3><p>Lunes a viernes de 8 a 17 h<br>Sábados de 9 a 13 h</p></div>
+    <div><h3>Pedidos</h3><p>011 5936-1980</p><p style="margin-top:8px"><a href="https://wa.me/5491159361980" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Pinturería Marcos © 2026</span><span>Muñecas 761 · Villa Crespo</span></div></footer>
+<a class="flota" href="https://wa.me/5491159361980" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  // [nombre, m² por litro y por mano]
+  const SUP = [["Paredes interiores", 10], ["Paredes exteriores", 8], ["Cielorraso", 10]];
+  const MANOS = [1, 2, 3];
+  const COL = [["Blanco", "#f4f2ec"], ["Tiza", "#e7e1d4"], ["Arena", "#d9c3a0"], ["Salvia", "#9fb59a"], ["Terracota", "#c9654a"], ["Azul petróleo", "#2f5d6b"]];
+  const s = {sup: 0, manos: 1, col: 3, p: 1, v: 1};
+  function calc(L, A, H, p, v, techo, manos, rinde){
+    const area = Math.max(0, 2 * (L + A) * H - p * 1.8 - v * 1.5) + (techo ? L * A : 0);
+    return {area, litros: Math.ceil(area * manos / rinde)};
+  }
+  // latas de 20, 10, 4 y 1 L; si sobran más de 2 L conviene otra de 4
+  function latas(l){ const c = {20: 0, 10: 0, 4: 0, 1: 0}; let r = l;
+    for (const t of [20, 10, 4]) { c[t] = Math.floor(r / t); r %= t; }
+    if (r > 2) { c[4]++; r = 0; } c[1] = r; return c; }
+  console.assert(calc(4, 3, 2.6, 1, 1, false, 2, 10).litros === 7, "calc");
+  console.assert(JSON.stringify(latas(7)) === JSON.stringify({1: 0, 4: 2, 10: 0, 20: 0}) && latas(13)[10] === 1 && latas(13)[4] === 1, "latas");
+  function texLatas(c){ return [20, 10, 4, 1].filter(t => c[t]).map(t => `${c[t]} ${c[t] > 1 ? "latas" : "lata"} de ${t} L`).join(" + "); }
+  function ops(id, arr, k, fn){ const g = document.getElementById(id);
+    g.innerHTML = arr.map((o, i) => fn(o, i)).join("");
+    g.onclick = e => { const b = e.target.closest("button"); if (!b) return; s[k] = +b.dataset.i;
+      g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); }; }
+  ops("sup", SUP, "sup", (o, i) => `<button type="button" class="op" data-i="${i}" aria-pressed="${i === s.sup}">${o[0]}</button>`);
+  ops("manos", MANOS, "manos", (o, i) => `<button type="button" class="op" data-i="${i}" aria-pressed="${i === s.manos}">${o} ${o > 1 ? "manos" : "mano"}</button>`);
+  ops("col", COL, "col", (o, i) => `<button type="button" class="sw" data-i="${i}" aria-pressed="${i === s.col}" style="background:${o[1]}" aria-label="${o[0]}" title="${o[0]}"></button>`);
+  document.querySelectorAll(".ct button").forEach(b => b.onclick = () => { const k = b.dataset.c;
+    s[k] = Math.max(0, Math.min(6, s[k] + +b.dataset.d)); document.getElementById("n" + k).textContent = s[k]; pintar(); });
+  ["L", "A", "H", "techo"].forEach(id => document.getElementById(id).addEventListener("input", pintar));
+  const num = id => Math.max(0, parseFloat(String(document.getElementById(id).value).replace(",", ".")) || 0);
+  const coma = x => String(x).replace(".", ",");
+  function pintar(){
+    const L = num("L"), A = num("A"), H = num("H"), techo = document.getElementById("techo").checked;
+    const sup = SUP[s.sup], manos = MANOS[s.manos], col = COL[s.col];
+    const cielo = s.sup === 2;
+    const r = cielo ? {area: L * A, litros: Math.ceil(L * A * manos / sup[1])} : calc(L, A, H, s.p, s.v, techo, manos, sup[1]);
+    const c = latas(r.litros);
+    document.getElementById("m2").textContent = r.area.toFixed(1).replace(".", ",");
+    document.getElementById("lt").textContent = r.litros;
+    document.getElementById("latas").textContent = r.litros ? "Te conviene llevar: " + texLatas(c) : "Completá las medidas.";
+    ["pi", "pf", "pd"].forEach(id => document.getElementById(id).setAttribute("fill", cielo ? "#e9e6df" : col[1]));
+    document.getElementById("pf").style.filter = "brightness(1.08)";
+    document.getElementById("te").setAttribute("fill", cielo || techo ? col[1] : "#f6f4ef");
+    const ab = cielo ? "" : `, ${s.p} ${s.p === 1 ? "puerta" : "puertas"} y ${s.v} ${s.v === 1 ? "ventana" : "ventanas"}`;
+    const msg = `Hola Pinturería Marcos! Quiero pintar ${sup[0].toLowerCase()}${!cielo && techo ? " y el techo" : ""} de un ambiente de ${coma(L)} x ${coma(A)} m y ${coma(H)} m de alto${ab}, a ${manos} ${manos > 1 ? "manos" : "mano"}.\nLa calculadora me da ${coma(r.area.toFixed(1))} m² y ${r.litros} L (${texLatas(c)}).\nColor que me gusta: ${col[0]}. ¿Qué me recomiendan y cuánto sale?`;
+    document.getElementById("wa-calc").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

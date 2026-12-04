@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Del Fino Dulce · Tortas y pastelería en Villa Crespo</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--cho:#3b2218;--cre:#fff7ee;--ro:#f3b7c3;--rof:#d9667f;--dl:#c98a4b;--mu:#7a6157;--li:#f0dfd0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--cre);color:var(--cho);font:400 17px/1.6 Nunito,system-ui,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.logo{font-family:"Playfair Display",serif}
+header .w{display:flex;align-items:center;justify-content:space-between;height:80px;gap:16px}
+.logo{font-size:26px;font-weight:800;color:var(--cho);text-decoration:none}.logo em{color:var(--rof)}
+nav{display:flex;gap:28px;font-weight:600}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--rof)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;background:var(--cho);color:#fff;text-decoration:none;font:800 16px Nunito,sans-serif;border:2px solid var(--cho);cursor:pointer}
+.btn:hover{background:#26150e}.btn.r{background:var(--rof);border-color:var(--rof)}.btn.c{background:transparent;color:var(--cho)}
+.hero{padding:30px 0 80px}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.tag{font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--rof)}
+h1{font-size:clamp(46px,6vw,84px);line-height:1.02;margin:14px 0 22px;font-weight:800}h1 em{color:var(--rof);font-weight:600}
+.hero p{font-size:19px;color:var(--mu);max-width:470px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.estr{margin-top:22px;color:var(--mu);font-size:15px}.estr b{color:var(--cho)}
+.plato{background:radial-gradient(circle at 50% 45%,#fff 0 55%,transparent 56%),var(--ro);border-radius:50%;aspect-ratio:1;display:grid;place-items:center;max-width:500px;margin-left:auto;width:100%}
+.plato svg{width:74%}
+section{padding:90px 0}
+h2{font-size:clamp(38px,4.8vw,60px);line-height:1.05;margin:0 0 12px}
+.lead{color:var(--mu);max-width:620px;margin:0 0 40px;font-size:18px}
+.arma{background:#fff;border-top:1px solid var(--li);border-bottom:1px solid var(--li)}
+.ag{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start}
+.q{margin-bottom:24px}.q h3{font:800 14px Nunito;margin:0 0 10px;text-transform:uppercase;letter-spacing:.08em;color:var(--mu)}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:2px solid var(--li);background:var(--cre);border-radius:999px;padding:9px 16px;font:600 15px Nunito;color:var(--cho);cursor:pointer}
+.op[aria-pressed=true]{background:var(--cho);border-color:var(--cho);color:#fff}
+.sw{width:40px;height:40px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px var(--li);cursor:pointer}.sw[aria-pressed=true]{box-shadow:0 0 0 3px var(--cho)}
+.inv{display:flex;align-items:center;gap:16px}.inv input{flex:1;accent-color:var(--rof)}.inv b{font:800 28px "Playfair Display";min-width:54px;text-align:right}
+input[type=text],input[type=date]{width:100%;padding:12px 14px;border:2px solid var(--li);border-radius:12px;font:600 16px Nunito;color:var(--cho);background:var(--cre)}
+input:focus{outline:none;border-color:var(--rof)}
+.vista{position:sticky;top:20px;background:var(--cre);border:1px solid var(--li);border-radius:28px;padding:26px;text-align:center}
+.vista svg{width:100%;max-width:380px;height:auto}
+.resu{text-align:left;background:#fff;border-radius:18px;padding:16px 18px;margin:14px 0 18px;border:1px solid var(--li)}
+.resu p{margin:0;display:flex;justify-content:space-between;gap:12px;font-size:15px}.resu p+p{border-top:1px dashed var(--li);padding-top:6px;margin-top:6px}.resu b{text-align:right}
+.vista .btn{width:100%}
+.chica{font-size:13px;color:var(--mu);margin:12px 0 0}
+.carta{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.carta div{background:#fff;border-radius:24px;padding:28px;border:1px solid var(--li)}
+.carta svg{width:70px;height:70px}.carta h3{margin:12px 0 6px;font-size:24px}.carta p{margin:0;color:var(--mu)}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:#fff;border-radius:22px;padding:26px;border:1px solid var(--li)}.info h3{margin:0 0 6px;font-size:22px}.info p{margin:0}.info a{color:var(--rof);font-weight:800}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.ag{grid-template-columns:1fr}.carta,.info{grid-template-columns:1fr}.vista{position:static}section{padding:60px 0}.plato{max-width:380px;margin:0 auto}}
+@media (max-width:520px){.w{padding:0 16px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Del Fino Dulce. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#">Del Fino <em>Dulce</em></a>
+  <nav><a href="#torta">Armá tu torta</a><a href="#carta">Lo nuestro</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn" href="https://wa.me/5491163461257" target="_blank" rel="noopener">Encargar</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="tag">Pastelería · Aráoz 162 · Villa Crespo</span>
+    <h1>La torta que <em>imaginaste</em>, para el día que importa.</h1>
+    <p>Tortas, tartas y pastelería para cumpleaños y festejos. Contanos cuántos son y cómo la querés: te decimos el tamaño y te la dejamos lista.</p>
+    <div class="cta"><a class="btn r" href="#torta">Armar mi torta</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Del%20Fino%20Dulce%20C1414DPD%2C%20Ar%C3%A1oz%20162%2C%20C1414DPD%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p class="estr"><b>4,5★</b> · 527 reseñas en Google · todos los días de 9 a 21 h</p>
+  </div>
+  <div class="plato" aria-hidden="true">
+    <svg viewBox="0 0 200 170"><ellipse cx="100" cy="150" rx="90" ry="14" fill="#f0dfd0"/><rect x="30" y="80" width="140" height="66" rx="12" fill="#3b2218"/><path d="M30 92q12 14 24 0t23 0 23 0 23 0 23 0 24 0" fill="#f3b7c3" stroke="#f3b7c3" stroke-width="10" stroke-linejoin="round"/><rect x="58" y="34" width="84" height="50" rx="10" fill="#f3b7c3"/><path d="M58 46q10 12 21 0t21 0 21 0 21 0" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><rect x="97" y="8" width="6" height="26" rx="3" fill="#c98a4b"/><path d="M100 0q6 7 0 10-6-3 0-10" fill="#f2b632"/><circle cx="62" cy="114" r="6" fill="#d9667f"/><circle cx="100" cy="120" r="6" fill="#d9667f"/><circle cx="138" cy="114" r="6" fill="#d9667f"/></svg>
+  </div>
+</div></section>
+
+<section class="arma" id="torta"><div class="w">
+  <h2>Armá tu torta</h2>
+  <p class="lead">Elegí para cuántos es, el sabor y cómo la decoramos. La ves armada acá al lado y nos mandás el pedido por WhatsApp.</p>
+  <div class="ag">
+    <div>
+      <div class="q"><h3>¿Para cuántas personas?</h3><div class="inv"><input type="range" id="n" min="6" max="50" value="20" aria-label="Cantidad de personas"><b id="nv">20</b></div></div>
+      <div class="q"><h3>Bizcochuelo</h3><div class="ops" data-k="biz"></div></div>
+      <div class="q"><h3>Relleno</h3><div class="ops" data-k="rel"></div></div>
+      <div class="q"><h3>Color de la cobertura</h3><div class="ops" data-k="col"></div></div>
+      <div class="q"><h3>¿Qué escribimos arriba?</h3><input type="text" id="txt" maxlength="22" value="Feliz cumple Sofi"></div>
+      <div class="q"><h3>¿Para qué día?</h3><input type="date" id="dia"></div>
+    </div>
+    <aside class="vista" aria-live="polite">
+      <svg viewBox="0 0 240 210" role="img" aria-label="Vista previa de la torta">
+        <ellipse cx="120" cy="192" rx="110" ry="14" fill="#f0dfd0"/>
+        <g id="pisos"></g>
+        <text id="tt" x="120" y="0" text-anchor="middle" font-family="Playfair Display" font-style="italic" font-size="13" fill="#3b2218"></text>
+      </svg>
+      <div class="resu">
+        <p><span>Tamaño sugerido</span><b id="tam"></b></p>
+        <p><span>Sabor</span><b id="sab"></b></p>
+        <p><span>Día</span><b id="fec"></b></p>
+      </div>
+      <a class="btn r" id="wa-torta" href="https://wa.me/5491163461257" target="_blank" rel="noopener">Encargar por WhatsApp</a>
+      <p class="chica">Tamaños, sabores y colores de ejemplo para la demo: van los de la casa.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="carta"><div class="w">
+  <h2>Lo nuestro</h2>
+  <p class="lead">Ejemplos para la demo: van los productos y fotos reales de Del Fino Dulce.</p>
+  <div class="carta">
+    <div><svg viewBox="0 0 70 70"><rect x="8" y="30" width="54" height="30" rx="6" fill="#3b2218"/><rect x="8" y="26" width="54" height="10" rx="5" fill="#f3b7c3"/><circle cx="35" cy="20" r="6" fill="#d9667f"/></svg><h3>Tortas de cumpleaños</h3><p>Personalizadas, con cartel y el sabor que elijas.</p></div>
+    <div><svg viewBox="0 0 70 70"><path d="M8 48h54l-6 12H14z" fill="#c98a4b"/><ellipse cx="35" cy="46" rx="27" ry="8" fill="#f2b632"/><circle cx="24" cy="44" r="4" fill="#d9667f"/><circle cx="40" cy="42" r="4" fill="#d9667f"/></svg><h3>Tartas</h3><p>Frutilla, lemon pie, coco y dulce de leche.</p></div>
+    <div><svg viewBox="0 0 70 70"><rect x="14" y="20" width="42" height="40" rx="8" fill="#fff" stroke="#3b2218" stroke-width="3"/><circle cx="27" cy="34" r="6" fill="#c98a4b"/><circle cx="44" cy="34" r="6" fill="#3b2218"/><circle cx="35" cy="48" r="6" fill="#f3b7c3"/></svg><h3>Mesa dulce</h3><p>Masas, alfajores y bocaditos para eventos.</p></div>
+  </div>
+</div></section>
+
+<section id="visitanos" style="padding-top:0"><div class="w">
+  <h2>Visitanos</h2>
+  <div class="info" style="margin-top:30px">
+    <div><h3>Dónde</h3><p>Aráoz 162, Villa Crespo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Del%20Fino%20Dulce%20C1414DPD%2C%20Ar%C3%A1oz%20162%2C%20C1414DPD%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horario</h3><p>Todos los días<br>de 9 a 21 h</p></div>
+    <div><h3>Encargos</h3><p>011 6346-1257</p><p style="margin-top:8px"><a href="https://wa.me/5491163461257" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Del Fino Dulce © 2026</span><span>Aráoz 162 · Villa Crespo</span></div></footer>
+<a class="flota" href="https://wa.me/5491163461257" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const O = {biz: ["Vainilla", "Chocolate", "Marmolado"],
+             rel: ["Dulce de leche", "DDL y merengue", "Crema y frutillas", "Mousse de chocolate"],
+             col: [["Rosa", "#f3b7c3"], ["Celeste", "#a9d6ee"], ["Blanco", "#fbf6ef"], ["Chocolate", "#5a3324"]]};
+  // [tamaño, porciones aprox.]
+  const TAM = [["18 cm", 10], ["22 cm", 16], ["26 cm", 24], ["30 cm", 32], ["2 pisos (30 + 20 cm)", 44]];
+  const tam = n => TAM.find(t => t[1] >= n) || null;
+  console.assert(tam(18)[0] === "26 cm" && tam(10)[0] === "18 cm" && tam(50) === null, "tam");
+  const s = {biz: 1, rel: 0, col: 0};
+  document.querySelectorAll(".ops[data-k]").forEach(g => { const k = g.dataset.k;
+    g.innerHTML = O[k].map((o, i) => k === "col"
+      ? `<button type="button" class="sw" data-i="${i}" aria-pressed="${i === s[k]}" style="background:${o[1]}" aria-label="${o[0]}" title="${o[0]}"></button>`
+      : `<button type="button" class="op" data-i="${i}" aria-pressed="${i === s[k]}">${o}</button>`).join("");
+    g.onclick = e => { const b = e.target.closest("button"); if (!b) return; s[k] = +b.dataset.i;
+      g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); }; });
+  const n = document.getElementById("n"), txt = document.getElementById("txt"), dia = document.getElementById("dia");
+  const man = new Date(); man.setDate(man.getDate() + 1);
+  const iso = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  dia.min = iso(man); const sug = new Date(); sug.setDate(sug.getDate() + 3); dia.value = iso(sug);
+  [n, txt, dia].forEach(x => x.addEventListener("input", pintar));
+  function pintar(){
+    const p = +n.value, t = tam(p), col = O.col[s.col][1], bz = s.biz === 1 ? "#3b2218" : s.biz === 0 ? "#f1d9a8" : "#b07a52";
+    document.getElementById("nv").textContent = p;
+    const dos = !t || t[1] === 44, ancho = !t ? 200 : dos ? 190 : 110 + TAM.indexOf(t) * 22;
+    const capa = (w, y, h) => `<rect x="${120 - w / 2}" y="${y}" width="${w}" height="${h}" rx="10" fill="${bz}"/><rect x="${120 - w / 2}" y="${y}" width="${w}" height="${h}" rx="10" fill="${col}" opacity=".92"/><path d="M${120 - w / 2} ${y + 8} ${Array.from({length: Math.round(w / 14)}, (_, i) => `q7 9 14 0`).join(" ")}" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".8"/><rect x="${120 - w / 2 + 8}" y="${y + h - 14}" width="${w - 16}" height="6" rx="3" fill="${bz}" opacity=".55"/>`;
+    let svg = capa(ancho, dos ? 120 : 110, dos ? 70 : 80), ytxt = dos ? 74 : 104;
+    if (dos) svg += capa(120, 60, 62);
+    const top = dos ? 60 : 110;
+    svg += `<rect x="112" y="${top - 30}" width="4" height="30" rx="2" fill="#c98a4b"/><rect x="124" y="${top - 30}" width="4" height="30" rx="2" fill="#c98a4b"/><circle cx="114" cy="${top - 34}" r="4" fill="#f2b632"/><circle cx="126" cy="${top - 34}" r="4" fill="#f2b632"/>`;
+    document.getElementById("pisos").innerHTML = svg;
+    const tt = document.getElementById("tt"); tt.textContent = txt.value; tt.setAttribute("y", ytxt + (dos ? 30 : 34));
+    tt.setAttribute("fill", s.col === 3 ? "#fff" : "#3b2218");
+    const sab = `${O.biz[s.biz]} con ${O.rel[s.rel].toLowerCase()}`;
+    const f = dia.value ? new Date(dia.value + "T12:00").toLocaleDateString("es-AR", {weekday: "long", day: "numeric", month: "long"}) : "a confirmar";
+    document.getElementById("tam").textContent = t ? `${t[0]} · ~${t[1]} porciones` : "Consultanos";
+    document.getElementById("sab").textContent = sab;
+    document.getElementById("fec").textContent = f;
+    const msg = `Hola Del Fino Dulce! Quiero encargar una torta para ${p} personas${t ? ` (la web me sugiere ${t[0]})` : ""}.\n• Bizcochuelo de ${O.biz[s.biz].toLowerCase()}, relleno de ${O.rel[s.rel].toLowerCase()}\n• Cobertura ${O.col[s.col][0].toLowerCase()}${txt.value.trim() ? `, que diga: «${txt.value.trim()}»` : ""}\n• Para el ${f}\n¿Tienen disponibilidad y cuánto sale?`;
+    document.getElementById("wa-torta").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

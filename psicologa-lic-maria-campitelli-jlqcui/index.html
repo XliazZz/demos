@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lic. María Campitelli · Psicóloga en Villa Crespo</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sa:#5f8270;--sa2:#e4ece6;--te:#c98b6b;--fondo:#f7f5f0;--ink:#26332c;--mu:#66736b;--li:#dfe4dd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--fondo);color:var(--ink);font:400 18px/1.65 "Source Sans 3",system-ui,sans-serif}
+.w{max-width:1140px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.logo{font-family:Lora,serif;font-weight:500}
+header .w{display:flex;align-items:center;justify-content:space-between;height:80px;gap:16px}
+.logo{font-size:22px;color:var(--ink);text-decoration:none;line-height:1.2}.logo small{display:block;font:600 12px "Source Sans 3";letter-spacing:.14em;text-transform:uppercase;color:var(--sa)}
+nav{display:flex;gap:28px;font-weight:600;font-size:16px}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--sa)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;background:var(--sa);color:#fff;text-decoration:none;font:700 16px "Source Sans 3",sans-serif;border:1px solid var(--sa);cursor:pointer}
+.btn:hover{background:#4d6d5c}.btn.c{background:transparent;color:var(--ink);border-color:var(--li)}
+.hero{padding:40px 0 90px}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.tag{font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--sa)}
+h1{font-size:clamp(42px,5.4vw,72px);line-height:1.08;margin:16px 0 22px}h1 em{color:var(--te)}
+.hero p{font-size:20px;color:var(--mu);max-width:500px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.estr{margin-top:22px;color:var(--mu);font-size:16px}.estr b{color:var(--ink)}
+.org{background:var(--sa2);border-radius:48% 52% 44% 56%/56% 44% 56% 44%;aspect-ratio:1;display:grid;place-items:center;max-width:440px;width:100%;margin-left:auto}
+.org svg{width:66%}
+section{padding:90px 0}
+h2{font-size:clamp(36px,4.4vw,54px);line-height:1.1;margin:0 0 12px}
+.lead{color:var(--mu);max-width:640px;margin:0 0 40px;font-size:19px}
+.pedi{background:#fff;border-top:1px solid var(--li);border-bottom:1px solid var(--li)}
+.pg{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.q{margin-bottom:26px}.q h3{font:700 13px "Source Sans 3";margin:0 0 10px;text-transform:uppercase;letter-spacing:.14em;color:var(--sa)}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:1px solid var(--li);background:var(--fondo);border-radius:999px;padding:9px 18px;font:600 16px "Source Sans 3";color:var(--ink);cursor:pointer}
+.op[aria-pressed=true]{background:var(--sa);border-color:var(--sa);color:#fff}
+textarea{width:100%;min-height:84px;padding:12px 14px;border:1px solid var(--li);border-radius:14px;font:400 16px "Source Sans 3";color:var(--ink);background:var(--fondo);resize:vertical}
+textarea:focus{outline:2px solid var(--sa);outline-offset:1px}
+.nota{font-size:14px;color:var(--mu);margin:6px 0 0}
+.agenda{position:sticky;top:20px;background:var(--fondo);border:1px solid var(--li);border-radius:26px;padding:26px}
+.agenda h3{font-size:26px;margin:0 0 4px}.agenda .sub{color:var(--mu);margin:0 0 16px;font-size:16px}
+.grid{display:grid;grid-template-columns:70px repeat(6,1fr);gap:5px;font-size:13px;margin-bottom:18px}
+.grid span{text-align:center;color:var(--mu);font-weight:600}.grid em{font-style:normal;color:var(--mu);font-size:12px;align-self:center}
+.grid i{height:34px;border-radius:8px;background:#fff;border:1px solid var(--li)}.grid i.on{background:var(--sa);border-color:var(--sa)}
+.agenda .btn{width:100%}
+.chica{font-size:13px;color:var(--mu);margin:12px 0 0}
+.urg{background:#fbefe8;border-radius:16px;padding:14px 16px;font-size:15px;margin-top:16px;color:#7a4a33}.urg b{color:#5c3420}
+.temas{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.temas div{background:#fff;border:1px solid var(--li);border-radius:20px;padding:24px}.temas h3{margin:0 0 6px;font-size:22px}.temas p{margin:0;color:var(--mu);font-size:16px}
+.faq details,.faq h2{max-width:780px}
+details{border-bottom:1px solid var(--li);padding:16px 0}summary{cursor:pointer;font:500 22px Lora;list-style:none}summary::after{content:"+";float:right;color:var(--sa)}details[open] summary::after{content:"–"}details p{color:var(--mu);margin:10px 0 0}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:var(--sa2);border-radius:20px;padding:26px}.info h3{margin:0 0 6px;font-size:22px}.info p{margin:0}.info a{color:#3f6150;font-weight:700}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.pg{grid-template-columns:1fr}.temas{grid-template-columns:1fr 1fr}.info{grid-template-columns:1fr}.agenda{position:static}section{padding:60px 0}.org{max-width:340px;margin:0}}
+@media (max-width:520px){.w{padding:0 16px}.logo{font-size:18px}.temas{grid-template-columns:1fr}.grid{grid-template-columns:56px repeat(6,1fr)}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Psicologa Lic. Maria Campitelli. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#">Lic. María Campitelli<small>Psicóloga</small></a>
+  <nav><a href="#primera">Primera entrevista</a><a href="#temas">Consultas</a><a href="#preguntas">Preguntas</a><a href="#consultorio">Consultorio</a></nav>
+  <a class="btn" href="https://wa.me/5491150472536" target="_blank" rel="noopener">Escribirme</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="tag">Psicología · Malabia 384 · Villa Crespo</span>
+    <h1>Un espacio para <em>pensar lo que te pasa</em>, a tu ritmo.</h1>
+    <p>Atiendo en mi consultorio de Villa Crespo. Pedir la primera entrevista es simple: elegís cuándo te queda cómodo y me escribís.</p>
+    <div class="cta"><a class="btn" href="#primera">Pedir primera entrevista</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Psicologa%20Lic.%20Maria%20Campitelli%20Malabia%20384%2C%20C1414DLH%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p class="estr"><b>5,0★</b> · 100 reseñas en Google</p>
+  </div>
+  <div class="org" aria-hidden="true">
+    <svg viewBox="0 0 200 200"><path d="M100 170c0-40 0-70 0-100" stroke="#5f8270" stroke-width="5" stroke-linecap="round"/><path d="M100 120c-30-4-46-22-48-50 26 2 44 18 48 50zM100 96c26-6 40-26 40-52-24 4-38 22-40 52z" fill="#5f8270"/><path d="M100 70c-12-12-12-32 0-46 12 14 12 34 0 46z" fill="#c98b6b"/><ellipse cx="100" cy="172" rx="48" ry="8" fill="#5f827033"/></svg>
+  </div>
+</div></section>
+
+<section class="pedi" id="primera"><div class="w">
+  <h2>Primera entrevista</h2>
+  <p class="lead">Elegí cómo, para quién y en qué momento de la semana te queda mejor. Con eso me escribís por WhatsApp y coordinamos un horario.</p>
+  <div class="pg">
+    <div>
+      <div class="q"><h3>Modalidad</h3><div class="ops" data-k="mod"></div></div>
+      <div class="q"><h3>¿Para quién es?</h3><div class="ops" data-k="quien"></div></div>
+      <div class="q"><h3>Días que podés</h3><div class="ops" id="dias"></div></div>
+      <div class="q"><h3>Momento del día</h3><div class="ops" id="franjas"></div></div>
+      <div class="q"><h3>Si querés, contame en una línea qué te trae</h3><textarea id="motivo" maxlength="240" placeholder="No es obligatorio. Lo hablamos en la entrevista."></textarea></div>
+    </div>
+    <aside class="agenda" aria-live="polite">
+      <h3>Tu disponibilidad</h3><p class="sub" id="sub"></p>
+      <div class="grid" id="grid" aria-hidden="true"></div>
+      <a class="btn" id="wa-pedi" href="https://wa.me/5491150472536" target="_blank" rel="noopener">Escribirme por WhatsApp</a>
+      <p class="chica">Opciones de ejemplo para la demo: van las modalidades y horarios reales.</p>
+      <div class="urg"><b>Si estás en una crisis, no esperes al turno.</b> Llamá al 135 (asistencia al suicida, gratis desde CABA y GBA) o al 911.</div>
+    </aside>
+  </div>
+</div></section>
+
+<section id="temas"><div class="w">
+  <h2>Consultas frecuentes</h2>
+  <p class="lead">Temas de ejemplo para la demo: van los que trabaja María.</p>
+  <div class="temas">
+    <div><h3>Ansiedad</h3><p>Cuando la preocupación ocupa demasiado lugar.</p></div>
+    <div><h3>Vínculos</h3><p>Pareja, familia, amistades y trabajo.</p></div>
+    <div><h3>Duelos</h3><p>Pérdidas, cambios y separaciones.</p></div>
+    <div><h3>Momentos de cambio</h3><p>Mudanzas, decisiones y etapas nuevas.</p></div>
+  </div>
+</div></section>
+
+<section id="preguntas" style="padding-top:0"><div class="w faq">
+  <h2>Preguntas</h2>
+  <details open><summary>¿Cómo es la primera entrevista?</summary><p>Es un primer encuentro para conocernos, contar qué te trae y ver juntas o juntos cómo seguir. Texto de ejemplo para la demo.</p></details>
+  <details><summary>¿Cada cuánto son las sesiones?</summary><p>Se acuerda en la primera entrevista según lo que necesites. Texto de ejemplo para la demo.</p></details>
+  <details><summary>¿Trabajás con obras sociales?</summary><p>Consultalo por WhatsApp. Texto de ejemplo para la demo.</p></details>
+</div></section>
+
+<section id="consultorio" style="padding-top:0"><div class="w">
+  <h2>Consultorio</h2>
+  <div class="info" style="margin-top:30px">
+    <div><h3>Dónde</h3><p>Malabia 384, Villa Crespo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Psicologa%20Lic.%20Maria%20Campitelli%20Malabia%20384%2C%20C1414DLH%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horario</h3><p>Lunes a sábado<br>de 8 a 22 h, con turno</p></div>
+    <div><h3>Contacto</h3><p>011 5047-2536</p><p style="margin-top:8px"><a href="https://wa.me/5491150472536" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Lic. María Campitelli © 2026</span><span>Malabia 384 · Villa Crespo</span></div></footer>
+<a class="flota" href="https://wa.me/5491150472536" target="_blank" rel="noopener" aria-label="Escribime por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const O = {mod: ["Presencial", "Online"], quien: ["Para mí", "Para un/a adolescente", "Para pareja"]};
+  const DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábados"];
+  const FR = [["Mañana", "8 a 12 h"], ["Tarde", "12 a 18 h"], ["Noche", "18 a 22 h"]];
+  // "lunes, miércoles y viernes"
+  const enLista = a => a.length < 2 ? (a[0] || "") : a.slice(0, -1).join(", ") + " y " + a[a.length - 1];
+  console.assert(enLista(["lunes", "miércoles", "viernes"]) === "lunes, miércoles y viernes" && enLista(["martes"]) === "martes" && enLista([]) === "", "enLista");
+  const s = {mod: 0, quien: 0, dias: new Set([0, 2]), fr: new Set([2])};
+  document.querySelectorAll(".ops[data-k]").forEach(g => { const k = g.dataset.k;
+    g.innerHTML = O[k].map((o, i) => `<button type="button" class="op" data-i="${i}" aria-pressed="${i === s[k]}">${o}</button>`).join("");
+    g.onclick = e => { const b = e.target.closest("button"); if (!b) return; s[k] = +b.dataset.i;
+      g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); }; });
+  function multi(id, arr, set, lab){ const g = document.getElementById(id);
+    g.innerHTML = arr.map((o, i) => `<button type="button" class="op" data-i="${i}" aria-pressed="${set.has(i)}">${lab(o)}</button>`).join("");
+    g.onclick = e => { const b = e.target.closest("button"); if (!b) return; const i = +b.dataset.i;
+      set.has(i) ? set.delete(i) : set.add(i); b.setAttribute("aria-pressed", set.has(i)); pintar(); }; }
+  multi("dias", DIAS, s.dias, d => d[0].toUpperCase() + d.slice(1, 3));
+  multi("franjas", FR, s.fr, f => `${f[0]} <small style="opacity:.7">(${f[1]})</small>`);
+  document.getElementById("motivo").addEventListener("input", pintar);
+  function pintar(){
+    const d = [...s.dias].sort().map(i => DIAS[i]), f = [...s.fr].sort().map(i => "a la " + FR[i][0].toLowerCase());
+    document.getElementById("grid").innerHTML = "<em></em>" + DIAS.map(x => `<span>${x.slice(0, 3)}</span>`).join("") +
+      FR.map((fr, j) => `<em>${fr[0]}</em>` + DIAS.map((_, i) => `<i class="${s.dias.has(i) && s.fr.has(j) ? "on" : ""}"></i>`).join("")).join("");
+    document.getElementById("sub").textContent = `${O.mod[s.mod]} · ${O.quien[s.quien].toLowerCase()}`;
+    const mot = document.getElementById("motivo").value.trim();
+    const msg = `Hola María, ¿cómo estás? Te escribo desde tu web para pedir una primera entrevista ${s.mod ? "online" : "presencial"}${s.quien ? " (" + O.quien[s.quien].toLowerCase() + ")" : ""}.\n${d.length ? `Podría los ${enLista(d)}` : "Tengo días flexibles"}${f.length ? `, ${enLista(f)}` : ""}.${mot ? "\nEn pocas palabras: " + mot : ""}\n¿Tenés algún horario disponible?`;
+    document.getElementById("wa-pedi").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>
