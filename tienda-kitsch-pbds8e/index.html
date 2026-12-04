@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tienda Kitsch · Regalos originales en Villa Crespo</title>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--rosa:#ff7eb6;--menta:#7fe0c4;--amar:#ffe14d;--azul:#3d5afe;--fondo:#fff6fb;--ink:#1c1530;--mu:#655a78;--li:#f0d9e6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--fondo);color:var(--ink);font:400 17px/1.6 "Space Grotesk",system-ui,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+.sh{font-family:Shrikhand,cursive;font-weight:400}
+header .w{display:flex;align-items:center;justify-content:space-between;height:80px;gap:16px}
+.logo{font:400 32px Shrikhand,cursive;color:var(--ink);text-decoration:none;transform:rotate(-3deg);display:inline-block}.logo span{color:var(--rosa)}
+nav{display:flex;gap:26px;font-weight:500}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--azul)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:14px;background:var(--ink);color:#fff;text-decoration:none;font:700 16px "Space Grotesk",sans-serif;border:2px solid var(--ink);cursor:pointer;box-shadow:4px 4px 0 var(--rosa)}
+.btn:hover{transform:translate(1px,1px);box-shadow:3px 3px 0 var(--rosa)}.btn.a{background:var(--amar);color:var(--ink);box-shadow:4px 4px 0 var(--ink)}.btn.c{background:#fff;color:var(--ink);box-shadow:4px 4px 0 var(--menta)}
+.hero{padding:30px 0 90px}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.tag{display:inline-block;background:var(--menta);border:2px solid var(--ink);border-radius:999px;padding:4px 14px;font-weight:700;font-size:14px;transform:rotate(-2deg)}
+h1{font:400 clamp(48px,6.8vw,92px)/1 Shrikhand,cursive;margin:18px 0 22px}h1 span{color:var(--rosa);-webkit-text-stroke:2px var(--ink)}
+.hero p{font-size:19px;color:var(--mu);max-width:470px;margin:0 0 30px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.vidriera{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.vid{aspect-ratio:1;border:2px solid var(--ink);border-radius:24px;display:grid;place-items:center;box-shadow:6px 6px 0 var(--ink)}
+.vid svg{width:62%;height:auto}
+section{padding:86px 0}
+h2{font:400 clamp(38px,5vw,62px)/1.05 Shrikhand,cursive;margin:0 0 12px}
+.lead{color:var(--mu);max-width:620px;margin:0 0 36px;font-size:18px}
+.bus{background:var(--amar);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.bus .lead{color:#5b4b1f}
+.bg{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:start}
+.q{margin-bottom:24px}.q h3{font:700 15px "Space Grotesk",sans-serif;margin:0 0 10px;text-transform:uppercase;letter-spacing:.06em}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:2px solid var(--ink);background:#fff;border-radius:12px;padding:9px 14px;font:500 15px "Space Grotesk",sans-serif;color:var(--ink);cursor:pointer}
+.op[aria-pressed=true]{background:var(--ink);color:#fff}
+.ideas{position:sticky;top:20px;background:#fff;border:2px solid var(--ink);border-radius:24px;padding:26px;box-shadow:8px 8px 0 var(--ink)}
+.ideas h3{font:400 30px Shrikhand,cursive;margin:0 0 14px}
+.idea{display:flex;gap:14px;align-items:center;padding:12px;border:2px dashed var(--li);border-radius:16px;margin-bottom:10px;cursor:pointer}
+.idea input{width:20px;height:20px;accent-color:var(--azul)}
+.idea i{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-style:normal;font-size:24px;flex:none;border:2px solid var(--ink)}
+.idea b{display:block}.idea span{font-size:14px;color:var(--mu)}
+.ideas label.env{display:flex;gap:10px;align-items:center;margin:8px 0 0;font-size:15px}.ideas label.env input{width:18px;height:18px;accent-color:var(--rosa)}
+.ideas .btn{width:100%;margin-top:18px}
+.chica{font-size:12px;color:var(--mu);text-align:center;margin:12px 0 0}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:#fff;border:2px solid var(--ink);border-radius:20px;padding:26px;box-shadow:5px 5px 0 var(--menta)}.info h3{font:400 24px Shrikhand,cursive;margin:0 0 6px}.info p{margin:0}.info a{color:var(--azul);font-weight:700}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.bg{grid-template-columns:1fr}.info{grid-template-columns:1fr}.ideas{position:static}section{padding:60px 0}.vidriera{max-width:440px}}
+@media (max-width:520px){.w{padding:0 16px}h1 span{-webkit-text-stroke:1px var(--ink)}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Tienda Kitsch. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#">Kitsch<span>!</span></a>
+  <nav><a href="#regalo">Buscá un regalo</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn a" href="https://wa.me/5491173664706" target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="tag">4,6★ · 262 reseñas en Google</span>
+    <h1>Regalos que <span>nadie</span> más va a regalar.</h1>
+    <p>Juguetes originales, objetos para la casa y deco con humor, en la Galería Galecor (Av. Corrientes 5239, local 22). ¿No sabés qué regalar? Te damos ideas.</p>
+    <div class="cta"><a class="btn" href="#regalo">Buscar un regalo</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Tienda%20Kitsch%20Galer%C3%ADa%20Galecor%2C%20Av.%20Corrientes%205239%20Loc%2022%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+  </div>
+  <div class="vidriera" aria-hidden="true">
+    <div class="vid" style="background:var(--rosa)"><svg viewBox="0 0 100 100"><rect x="20" y="30" width="60" height="56" rx="10" fill="#fff" stroke="#1c1530" stroke-width="4"/><path d="M80 44h8a8 8 0 0 1 0 16h-8" fill="none" stroke="#1c1530" stroke-width="4"/><circle cx="40" cy="54" r="4" fill="#1c1530"/><circle cx="60" cy="54" r="4" fill="#1c1530"/><path d="M42 66q8 6 16 0" stroke="#1c1530" stroke-width="4" fill="none" stroke-linecap="round"/></svg></div>
+    <div class="vid" style="background:var(--menta);transform:translateY(24px)"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="34" fill="#ffe14d" stroke="#1c1530" stroke-width="4"/><circle cx="38" cy="44" r="5" fill="#1c1530"/><circle cx="62" cy="44" r="5" fill="#1c1530"/><path d="M34 60q16 16 32 0" stroke="#1c1530" stroke-width="4" fill="none" stroke-linecap="round"/></svg></div>
+    <div class="vid" style="background:var(--amar)"><svg viewBox="0 0 100 100"><path d="M50 14l10 24 26 2-20 17 7 26-23-14-23 14 7-26-20-17 26-2z" fill="#ff7eb6" stroke="#1c1530" stroke-width="4" stroke-linejoin="round"/></svg></div>
+    <div class="vid" style="background:#fff;transform:translateY(24px)"><svg viewBox="0 0 100 100"><path d="M28 40h44l-4 46H32z" fill="#3d5afe" stroke="#1c1530" stroke-width="4" stroke-linejoin="round"/><path d="M50 40c-4-16 10-28 18-20s-8 18-18 20c-10-2-26-12-18-20s22 4 18 20" fill="#ff7eb6" stroke="#1c1530" stroke-width="4"/></svg></div>
+  </div>
+</div></section>
+
+<section class="bus" id="regalo"><div class="w">
+  <h2>¿Qué le regalo?</h2>
+  <p class="lead">Decinos para quién es, qué le gusta y cuánto querés gastar. Te tiramos ideas, marcás las que te gustan y te mandamos fotos de lo que hay en el local.</p>
+  <div class="bg">
+    <div>
+      <div class="q"><h3>¿Para quién?</h3><div class="ops" data-k="quien"></div></div>
+      <div class="q"><h3>¿Qué onda tiene?</h3><div class="ops" data-k="onda"></div></div>
+      <div class="q"><h3>Presupuesto</h3><div class="ops" data-k="pres"></div></div>
+    </div>
+    <aside class="ideas" aria-live="polite">
+      <h3>Ideas para vos</h3>
+      <div id="lista"></div>
+      <label class="env"><input type="checkbox" id="env" checked> Lo quiero envuelto para regalo</label>
+      <a class="btn" id="wa-regalo" href="https://wa.me/5491173664706" target="_blank" rel="noopener">Pedir fotos por WhatsApp</a>
+      <p class="chica">Ideas de ejemplo para la demo: van los productos reales del local.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="visitanos"><div class="w">
+  <h2>Visitanos</h2>
+  <div class="info" style="margin-top:26px">
+    <div><h3>Dónde</h3><p>Galería Galecor, Av. Corrientes 5239, local 22, Villa Crespo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Tienda%20Kitsch%20Galer%C3%ADa%20Galecor%2C%20Av.%20Corrientes%205239%20Loc%2022%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Cuándo</h3><p>Lunes a viernes de 12 a 17 h<br>Sábados de 12 a 16 h</p></div>
+    <div><h3>Consultas</h3><p>011 7366-4706</p><p style="margin-top:8px"><a href="https://wa.me/5491173664706" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Tienda Kitsch © 2026</span><span>Galería Galecor · Av. Corrientes 5239 · Villa Crespo</span></div></footer>
+<a class="flota" href="https://wa.me/5491173664706" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const O = {quien: ["Amiga/o", "Pareja", "Un/a chico/a", "Compañero/a de trabajo", "Casa nueva", "Para mí"],
+             onda: ["Divertida", "Deco", "Cocinera", "Gamer / nerd", "Plantas", "Retro"],
+             pres: ["Hasta $10.000", "$10.000 a $25.000", "Más de $25.000"]};
+  // Ideas por onda: [nombre, detalle, emoji, color]
+  const I = {
+    "Divertida": [["Taza con frase", "La de humor que más sale", "☕", "#ff7eb6"], ["Juego de mesa rápido", "Para la previa", "🎲", "#7fe0c4"], ["Medias locas", "Estampas que no pasan desapercibidas", "🧦", "#ffe14d"]],
+    "Deco": [["Lámpara de diseño", "Luz cálida y forma rara", "💡", "#ffe14d"], ["Florero de cerámica", "Hecho a mano", "🏺", "#7fe0c4"], ["Lámina enmarcada", "Ilustración de artista local", "🖼️", "#ff7eb6"]],
+    "Cocinera": [["Set de especieros", "Con etiquetas lindas", "🧂", "#7fe0c4"], ["Delantal estampado", "Para lucirse", "👩‍🍳", "#ff7eb6"], ["Tabla de madera", "Para picadas", "🧀", "#ffe14d"]],
+    "Gamer / nerd": [["Figura coleccionable", "De su saga favorita", "🤖", "#3d5afe"], ["Rompecabezas 3D", "Para armar con paciencia", "🧩", "#7fe0c4"], ["Taza que cambia de color", "Con agua caliente", "☕", "#ff7eb6"]],
+    "Plantas": [["Maceta con cara", "Para su planta preferida", "🪴", "#7fe0c4"], ["Regadera mini", "Colorida", "💧", "#ffe14d"], ["Kit de semillas", "Para empezar su huerta", "🌱", "#ff7eb6"]],
+    "Retro": [["Radio vintage", "Con bluetooth", "📻", "#ffe14d"], ["Juego de cartas clásico", "Con diseño ilustrado", "🃏", "#ff7eb6"], ["Cuaderno tapa dura", "Estilo años 70", "📓", "#7fe0c4"]]};
+  const s = {quien: 0, onda: 0, pres: 1};
+  let marcadas = new Set([0, 1]);
+  document.querySelectorAll(".ops[data-k]").forEach(g => { const k = g.dataset.k;
+    g.innerHTML = O[k].map((o, i) => `<button type="button" class="op" data-i="${i}" aria-pressed="${i === s[k]}">${o}</button>`).join("");
+    g.onclick = e => { const b = e.target.closest(".op"); if (!b) return; s[k] = +b.dataset.i; if (k === "onda") marcadas = new Set([0, 1]);
+      g.querySelectorAll(".op").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); }; });
+  const lista = document.getElementById("lista"), env = document.getElementById("env");
+  lista.onchange = e => { const i = +e.target.dataset.i; e.target.checked ? marcadas.add(i) : marcadas.delete(i); mensaje(); };
+  env.addEventListener("input", mensaje);
+  function pintar(){
+    const ideas = I[O.onda[s.onda]];
+    lista.innerHTML = ideas.map((x, i) => `<label class="idea"><input type="checkbox" data-i="${i}"${marcadas.has(i) ? " checked" : ""}><i style="background:${x[3]}" aria-hidden="true">${x[2]}</i><span><b>${x[0]}</b><span>${x[1]}</span></span></label>`).join("");
+    mensaje();
+  }
+  function mensaje(){
+    const ideas = I[O.onda[s.onda]].filter((_, i) => marcadas.has(i)).map(x => "• " + x[0].toLowerCase());
+    const msg = `Hola Kitsch! Busco un regalo para ${O.quien[s.quien].toLowerCase()}, onda ${O.onda[s.onda].toLowerCase()}, ${O.pres[s.pres].toLowerCase()}.\n${ideas.length ? "Me gustaron estas ideas:\n" + ideas.join("\n") + "\n" : ""}¿Me mandan fotos de lo que tienen?${env.checked ? " Lo quiero envuelto para regalo." : ""}`;
+    document.getElementById("wa-regalo").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buenos Aires Wines &amp; Co. · Vinoteca en Villa Crespo</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:wght@400;700&family=Libre+Franklin:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--vino:#5b1a2b;--vino2:#43111f;--uva:#7d2a43;--corcho:#c8a47a;--papel:#f8f3ec;--ink:#241417;--mu:#77656a;--li:#e7dbd0;--verde:#56633a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--papel);color:var(--ink);font:400 17px/1.65 "Libre Franklin",system-ui,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Playfair Display SC",Georgia,serif;font-weight:700;margin:0}
+header .w{display:flex;align-items:center;justify-content:space-between;height:82px;gap:16px}
+.logo{text-decoration:none;color:var(--vino);line-height:1.05}.logo b{font:700 22px "Playfair Display SC",serif;display:block}.logo small{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mu)}
+nav{display:flex;gap:26px;font-weight:500;font-size:15px}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--vino)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:2px;background:var(--vino);color:#fff;text-decoration:none;font:700 14px "Libre Franklin",sans-serif;letter-spacing:.1em;text-transform:uppercase;border:0;cursor:pointer}
+.btn:hover{background:var(--vino2)}.btn.k{background:var(--corcho);color:var(--ink)}.btn.k:hover{background:#d6b58d}.btn.c{background:transparent;color:var(--vino);box-shadow:inset 0 0 0 1px var(--vino)}
+.hero{padding:30px 0 90px}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.hero small{font-weight:700;color:var(--uva);letter-spacing:.2em;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(44px,6vw,82px);line-height:1.02;margin:14px 0 22px;color:var(--vino)}
+.hero p{font-size:19px;color:var(--mu);max-width:470px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.estante{background:var(--vino);border-radius:4px;padding:30px 30px 0;display:flex;align-items:flex-end;justify-content:center;gap:16px;height:420px;box-shadow:inset 0 -20px 0 var(--vino2)}
+.estante svg{height:86%;width:auto}
+section{padding:88px 0}
+h2{font-size:clamp(36px,4.8vw,58px);line-height:1.06;margin-bottom:12px;color:var(--vino)}
+.lead{color:var(--mu);max-width:620px;margin:0 0 38px;font-size:18px}
+.som{background:var(--vino);color:#fff}.som h2{color:#fff}.som .lead{color:#e0c9cf}
+.sg{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start}
+.q{margin-bottom:26px}.q h3{font:700 13px "Libre Franklin",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--corcho);margin:0 0 12px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:1px solid #8c4a5c;background:transparent;border-radius:2px;padding:10px 16px;font:500 15px "Libre Franklin",sans-serif;color:#fff;cursor:pointer}
+.op[aria-pressed=true]{background:#fff;color:var(--vino);border-color:#fff}
+.ficha{position:sticky;top:20px;background:var(--papel);color:var(--ink);border-radius:2px;padding:30px;border-top:6px solid var(--corcho)}
+.ficha small{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mu);font-weight:700}
+.ficha h3{font-size:36px;color:var(--vino);margin:6px 0 4px}
+.ficha .cepa{font-style:italic;color:var(--uva);margin:0 0 14px}
+.ficha ul{list-style:none;padding:0;margin:0 0 14px;display:grid;gap:6px;font-size:15px}.ficha li{display:flex;gap:10px}.ficha li:before{content:"◆";color:var(--corcho);font-size:11px;margin-top:4px}
+.ficha label{display:flex;gap:10px;align-items:center;font-size:15px;margin:10px 0 0}.ficha label input{width:18px;height:18px;accent-color:var(--vino)}
+.ficha .btn{width:100%;margin-top:18px}
+.chica{font-size:12px;color:var(--mu);text-align:center;margin:10px 0 0}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.t{border-top:1px solid var(--vino);padding-top:18px}.t h3{font-size:28px;margin-bottom:6px;color:var(--vino)}.t p{margin:0;color:var(--mu)}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:#fff;border:1px solid var(--li);padding:26px}.info h3{font-size:22px;margin-bottom:6px;color:var(--vino)}.info p{margin:0}.info a{color:var(--uva);font-weight:700}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.sg{grid-template-columns:1fr}.tres,.info{grid-template-columns:1fr}.ficha{position:static}section{padding:60px 0}.estante{height:300px}}
+@media (max-width:520px){.w{padding:0 16px}.estante{height:240px;gap:8px;padding:20px 16px 0}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Buenos Aires Wines &amp; Co.. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#"><b>Buenos Aires Wines</b><small>&amp; Co. · Vinoteca</small></a>
+  <nav><a href="#que-vino">¿Qué vino llevo?</a><a href="#tienda">La vinoteca</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn" href="https://wa.me/5491170608066" target="_blank" rel="noopener">Consultar</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <small>Vinoteca · Scalabrini Ortiz 1415</small>
+    <h1>El vino justo para cada ocasión.</h1>
+    <p>Vinos argentinos elegidos uno por uno, espumantes y cajas para regalar. Contanos qué vas a comer o a quién le regalás y te recomendamos qué llevar.</p>
+    <div class="cta"><a class="btn" href="#que-vino">¿Qué vino llevo?</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Buenos%20Aires%20Wines%20%26%20Co.%20Av.%20Ra%C3%BAl%20Scalabrini%20Ortiz%201415%2C%20C1414DOB%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p style="margin-top:24px;font-size:15px;color:var(--mu)"><b style="color:var(--ink)">4,5★</b> · 85 reseñas en Google</p>
+  </div>
+  <div class="estante" aria-hidden="true">
+    <svg viewBox="0 0 60 240"><path d="M22 0h16v60c0 14 18 26 18 50v120c0 6-4 10-10 10H14c-6 0-10-4-10-10V110c0-24 18-36 18-50z" fill="#2a0c14"/><rect x="8" y="130" width="44" height="60" fill="#f8f3ec"/><rect x="14" y="146" width="32" height="4" fill="#5b1a2b"/><rect x="18" y="156" width="24" height="3" fill="#c8a47a"/><rect x="22" y="0" width="16" height="22" fill="#c8a47a"/></svg>
+    <svg viewBox="0 0 60 260"><path d="M22 0h16v70c0 14 18 26 18 50v130c0 6-4 10-10 10H14c-6 0-10-4-10-10V120c0-24 18-36 18-50z" fill="#3d4a1f"/><rect x="8" y="150" width="44" height="54" fill="#efe4c8"/><rect x="14" y="166" width="32" height="4" fill="#56633a"/><rect x="22" y="0" width="16" height="22" fill="#d9c27a"/></svg>
+    <svg viewBox="0 0 60 240"><path d="M22 0h16v60c0 14 18 26 18 50v120c0 6-4 10-10 10H14c-6 0-10-4-10-10V110c0-24 18-36 18-50z" fill="#1d0a10"/><rect x="8" y="130" width="44" height="60" fill="#c8a47a"/><rect x="14" y="146" width="32" height="4" fill="#241417"/><rect x="22" y="0" width="16" height="22" fill="#7d2a43"/></svg>
+  </div>
+</div></section>
+
+<section class="som" id="que-vino"><div class="w">
+  <h2>¿Qué vino llevo?</h2>
+  <p class="lead">Tres preguntas y te sugerimos la cepa y el estilo. Después te mandamos por WhatsApp las opciones que tenemos en la vinoteca.</p>
+  <div class="sg">
+    <div>
+      <div class="q"><h3>¿Para qué es?</h3><div class="ops" data-k="oc"></div></div>
+      <div class="q"><h3>¿Qué te gusta?</h3><div class="ops" data-k="gusto"></div></div>
+      <div class="q"><h3>¿Cuánto querés gastar por botella?</h3><div class="ops" data-k="pres"></div></div>
+      <div class="q"><h3>¿Cuántas botellas?</h3><div class="ops" data-k="cant"></div></div>
+    </div>
+    <aside class="ficha" aria-live="polite">
+      <small>Te recomendamos</small>
+      <h3 id="cepa"></h3>
+      <p class="cepa" id="estilo"></p>
+      <ul id="porque"></ul>
+      <label><input type="checkbox" id="regalo"> Es para regalar: armame la caja con tarjeta</label>
+      <a class="btn k" id="wa-vino" href="https://wa.me/5491170608066" target="_blank" rel="noopener">Ver opciones por WhatsApp</a>
+      <p class="chica">Recomendaciones y rangos de ejemplo para la demo. Venta solo a mayores de 18 años.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="tienda"><div class="w">
+  <h2>La vinoteca</h2>
+  <p class="lead">Pasá a probar, a preguntar o a llevarte algo distinto.</p>
+  <div class="tres">
+    <div class="t"><h3>Bodegas chicas</h3><p>Etiquetas de productores que no se consiguen en el súper.</p></div>
+    <div class="t"><h3>Cajas regalo</h3><p>Armadas a tu gusto, con tarjeta y envoltorio.</p></div>
+    <div class="t"><h3>Para empresas</h3><p>Regalos de fin de año con envío a cada destinatario.</p></div>
+  </div>
+</div></section>
+
+<section id="visitanos" style="padding-top:0"><div class="w">
+  <h2>Visitanos</h2>
+  <div class="info" style="margin-top:26px">
+    <div><h3>Dónde</h3><p>Av. Raúl Scalabrini Ortiz 1415, Villa Crespo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Buenos%20Aires%20Wines%20%26%20Co.%20Av.%20Ra%C3%BAl%20Scalabrini%20Ortiz%201415%2C%20C1414DOB%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horario</h3><p>Lunes de 14 a 19 h<br>Martes a jueves de 12:30 a 19 h<br>Viernes y sábados de 12 a 20:30 h</p></div>
+    <div><h3>Pedidos</h3><p>011 7060-8066</p><p style="margin-top:8px"><a href="https://wa.me/5491170608066" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Buenos Aires Wines &amp; Co. © 2026 · Beber con moderación. Prohibida su venta a menores de 18 años.</span><span>Scalabrini Ortiz 1415 · Villa Crespo</span></div></footer>
+<a class="flota" href="https://wa.me/5491170608066" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const O = {oc: ["Asado", "Pastas", "Pescado o sushi", "Picada", "Brindis", "Regalo"],
+             gusto: ["Tinto", "Blanco", "Rosado", "Espumante", "Sorprendeme"],
+             pres: ["Hasta $10.000", "$10.000 a $20.000", "Más de $20.000"], cant: ["1", "2", "3", "6 (caja)"]};
+  // Recomendación por ocasión; si el gusto elegido no es «Sorprendeme», manda el color
+  const R = {
+    "Asado": {Tinto: ["Malbec", "de Mendoza, con cuerpo"], Blanco: ["Chardonnay", "con paso por roble"], Rosado: ["Rosado de Malbec", "seco y frutado"], Espumante: ["Espumante brut", "para la previa"], def: ["Malbec", "de Mendoza, con cuerpo"]},
+    "Pastas": {Tinto: ["Bonarda", "frutada y fácil de tomar"], Blanco: ["Chardonnay", "fresco"], Rosado: ["Rosado", "seco"], Espumante: ["Espumante extra brut", "liviano"], def: ["Bonarda", "frutada y fácil de tomar"]},
+    "Pescado o sushi": {Tinto: ["Pinot Noir", "de la Patagonia"], Blanco: ["Sauvignon Blanc", "fresco y cítrico"], Rosado: ["Rosado", "de Pinot Noir"], Espumante: ["Espumante nature", "seco"], def: ["Sauvignon Blanc", "fresco y cítrico"]},
+    "Picada": {Tinto: ["Cabernet Franc", "especiado"], Blanco: ["Torrontés", "aromático, de Salta"], Rosado: ["Rosado", "frutado"], Espumante: ["Espumante brut", "clásico"], def: ["Cabernet Franc", "especiado"]},
+    "Brindis": {Tinto: ["Espumante de Malbec", "rosado"], Blanco: ["Espumante brut", "método tradicional"], Rosado: ["Espumante rosé", ""], Espumante: ["Espumante extra brut", "método tradicional"], def: ["Espumante extra brut", "método tradicional"]},
+    "Regalo": {Tinto: ["Blend de alta gama", "para guardar"], Blanco: ["Chardonnay", "de altura"], Rosado: ["Rosado", "de autor"], Espumante: ["Espumante", "de bodega boutique"], def: ["Blend de alta gama", "para guardar"]}};
+  const s = {oc: 0, gusto: 4, pres: 1, cant: 0};
+  document.querySelectorAll(".ops[data-k]").forEach(g => { const k = g.dataset.k;
+    g.innerHTML = O[k].map((o, i) => `<button type="button" class="op" data-i="${i}" aria-pressed="${i === s[k]}">${o}</button>`).join("");
+    g.onclick = e => { const b = e.target.closest(".op"); if (!b) return; s[k] = +b.dataset.i; g.querySelectorAll(".op").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); }; });
+  const reg = document.getElementById("regalo"); reg.addEventListener("input", pintar);
+  function pintar(){
+    const oc = O.oc[s.oc], gu = O.gusto[s.gusto], rec = R[oc][gu] || R[oc].def;
+    if (oc === "Regalo") reg.checked = true;
+    document.getElementById("cepa").textContent = rec[0];
+    document.getElementById("estilo").textContent = rec[1] ? "Un " + rec[0].split(" ")[0].toLowerCase() + " " + rec[1] + "." : "";
+    document.getElementById("porque").innerHTML = [`Para ${oc.toLowerCase()}`, `${O.pres[s.pres]} por botella`, `${O.cant[s.cant]} botella${s.cant ? "s" : ""}`].map(x => `<li>${x}</li>`).join("");
+    const msg = `Hola! Busco vino para ${oc.toLowerCase()}${gu !== "Sorprendeme" ? ", me gusta el " + gu.toLowerCase() : ""}.\nLa web me sugirió: ${rec[0]}.\n• Presupuesto: ${O.pres[s.pres].toLowerCase()} por botella\n• Cantidad: ${O.cant[s.cant]}${reg.checked ? "\n• Es para regalar: ¿me arman la caja con tarjeta?" : ""}\n¿Qué opciones tienen?`;
+    document.getElementById("wa-vino").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

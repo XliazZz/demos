@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mil Grullas · Pastelería y café de especialidad en Caballito</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wght@0,500;0,700;1,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--papel:#fbf7f1;--sakura:#f4c9cf;--sakura2:#e8a6b0;--tinta:#1f2a44;--tinta2:#2e3d5f;--oro:#c49a4a;--mu:#6b6f7f;--li:#ece2d6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 17px/1.65 "Work Sans",system-ui,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Noto Serif Display",Georgia,serif;font-weight:500;margin:0}
+header .w{display:flex;align-items:center;justify-content:space-between;height:82px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--tinta)}.logo b{font:700 24px "Noto Serif Display",serif}
+nav{display:flex;gap:26px;font-weight:500;font-size:15px}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--tinta)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;background:var(--tinta);color:#fff;text-decoration:none;font:600 15px "Work Sans",sans-serif;border:0;cursor:pointer}
+.btn:hover{background:var(--tinta2)}.btn.s{background:var(--sakura2);color:var(--tinta)}.btn.s:hover{background:#f0b7c0}.btn.c{background:transparent;color:var(--tinta);box-shadow:inset 0 0 0 1.5px var(--tinta)}
+.hero{padding:30px 0 90px;position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.hero small{font-weight:600;color:var(--oro);letter-spacing:.18em;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(46px,6.2vw,84px);line-height:1.02;margin:14px 0 22px}h1 em{color:var(--sakura2)}
+.hero p{font-size:19px;color:var(--mu);max-width:480px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.caja{position:relative;background:var(--sakura);border-radius:50%;aspect-ratio:1;width:100%;max-width:470px;margin-left:auto;display:grid;place-items:center}
+.caja svg{width:78%;height:auto}
+section{padding:88px 0}
+h2{font-size:clamp(38px,5vw,62px);line-height:1.05;margin-bottom:12px}
+.lead{color:var(--mu);max-width:620px;margin:0 0 38px;font-size:18px}
+.des{background:var(--tinta);color:#fff}.des .lead{color:#c7cde0}
+.dg{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start}
+.cajas{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:26px}
+.cj{background:var(--tinta2);border:2px solid transparent;border-radius:20px;padding:20px;cursor:pointer;text-align:left;font:inherit;color:#fff;display:flex;flex-direction:column;align-items:flex-start}
+.cj b{font:500 26px "Noto Serif Display",serif}.cj .pz{color:var(--sakura);font-weight:600;margin:2px 0 8px}
+.cj ul{margin:0;padding-left:18px;font-size:14px;color:#c7cde0}
+.cj[aria-pressed=true]{border-color:var(--sakura);background:#34466e}
+.q{margin-bottom:22px}.q h3{font:600 13px "Work Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--sakura);margin:0 0 10px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:1.5px solid #4b5c82;background:transparent;border-radius:999px;padding:9px 16px;font:500 15px "Work Sans",sans-serif;color:#fff;cursor:pointer}
+.op[aria-pressed=true]{background:#fff;color:var(--tinta);border-color:#fff}
+.des textarea,.des input{width:100%;border:0;border-radius:14px;padding:12px 14px;font:400 15px "Work Sans",sans-serif;color:var(--tinta)}
+.des textarea{min-height:84px;resize:vertical}
+.fila{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tarjeta{position:sticky;top:20px;background:var(--papel);color:var(--tinta);border-radius:6px;padding:30px;box-shadow:0 30px 60px rgba(0,0,0,.25);transform:rotate(-1.5deg)}
+.tarjeta:before{content:"";position:absolute;top:-14px;left:50%;width:70px;height:28px;margin-left:-35px;background:var(--sakura);opacity:.8;transform:rotate(3deg)}
+.tarjeta small{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--oro);font-weight:600}
+.tarjeta .para{font:italic 500 30px "Noto Serif Display",serif;margin:8px 0}
+.tarjeta .texto{font:italic 500 19px/1.5 "Noto Serif Display",serif;color:var(--tinta2);min-height:60px;margin:0 0 16px;white-space:pre-line}
+.tarjeta .det{border-top:1px dashed var(--li);padding-top:12px;font-size:15px;color:var(--mu)}
+.tarjeta .det b{color:var(--tinta)}
+.tarjeta .tot{display:flex;justify-content:space-between;align-items:baseline;margin-top:12px}.tarjeta .tot b{font:700 30px "Noto Serif Display",serif}
+.tarjeta .btn{width:100%;margin-top:16px}
+.chica{font-size:12px;color:var(--mu);text-align:center;margin:10px 0 0}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.t{text-align:center}.t i{display:grid;place-items:center;width:84px;height:84px;margin:0 auto 14px;border-radius:50%;background:var(--sakura);font-style:normal;font-size:34px}
+.t h3{font-size:26px;margin-bottom:6px}.t p{margin:0;color:var(--mu)}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:#fff;border:1px solid var(--li);border-radius:20px;padding:26px}.info h3{font-size:24px;margin-bottom:6px}.info p{margin:0;color:var(--mu)}.info a{color:var(--tinta);font-weight:600}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.dg{grid-template-columns:1fr}.tres,.info{grid-template-columns:1fr}.tarjeta{position:relative;top:auto;transform:none}section{padding:60px 0}.caja{margin:0 auto;max-width:360px}}
+@media (max-width:620px){.w{padding:0 16px}.cajas{grid-template-columns:1fr}.fila{grid-template-columns:1fr}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Mil Grullas Pastelería y Café de especialidad. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#"><svg width="36" height="30" viewBox="0 0 48 40" aria-hidden="true"><path d="M2 26 20 4l6 14 20-6-14 14 6 12-14-8-12 6 4-12z" fill="#e8a6b0" stroke="#1f2a44" stroke-width="2" stroke-linejoin="round"/></svg><b>Mil Grullas</b></a>
+  <nav><a href="#desayuno">Desayuno para regalar</a><a href="#casa">La casa</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn" href="https://wa.me/5491127429359" target="_blank" rel="noopener">Encargar</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <small>Pastelería · café de especialidad · Caballito</small>
+    <h1>Mil maneras de decir <em>«pensé en vos».</em></h1>
+    <p>Pastelería de autor y café de especialidad en Aranguren 37. Y para sorprender a alguien, desayunos y meriendas para regalar, con tarjeta escrita a mano.</p>
+    <div class="cta"><a class="btn s" href="#desayuno">Armar un desayuno</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Mil%20Grullas%20Pasteler%C3%ADa%20y%20Caf%C3%A9%20de%20especialidad%20CRA%2C%20C.%20Dr.%20Juan%20Felipe%20Aranguren%2037%2C%20C1405%20C1405CRA%2C%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p style="margin-top:24px;font-size:15px;color:var(--mu)"><b style="color:var(--tinta)">4,6★</b> · 318 reseñas en Google</p>
+  </div>
+  <div class="caja" aria-hidden="true"><svg viewBox="0 0 300 260">
+    <rect x="30" y="110" width="240" height="130" rx="10" fill="#fbf7f1" stroke="#1f2a44" stroke-width="3"/>
+    <path d="M30 140h240" stroke="#1f2a44" stroke-width="3"/>
+    <rect x="50" y="70" width="60" height="70" rx="8" fill="#fff" stroke="#1f2a44" stroke-width="3"/><path d="M110 90h14a10 10 0 0 1 0 22h-14" fill="none" stroke="#1f2a44" stroke-width="3"/><ellipse cx="80" cy="74" rx="26" ry="6" fill="#7a4b2a"/>
+    <path d="M150 108c10-30 60-30 70 0" fill="#d79a52" stroke="#1f2a44" stroke-width="3"/><path d="M162 104q22-14 46 0" stroke="#b5763a" stroke-width="3" fill="none"/>
+    <circle cx="240" cy="96" r="16" fill="#e8a6b0" stroke="#1f2a44" stroke-width="3"/><circle cx="234" cy="90" r="3" fill="#fff"/>
+    <rect x="120" y="170" width="60" height="40" fill="#e8a6b0"/><path d="M150 170v40M120 190h60" stroke="#c49a4a" stroke-width="4"/>
+    <path d="M150 170c-10-14-26-10-22 0zM150 170c10-14 26-10 22 0z" fill="#c49a4a"/>
+  </svg></div>
+</div></section>
+
+<section class="des" id="desayuno"><div class="w">
+  <h2>Desayuno para regalar</h2>
+  <p class="lead">Elegí la caja, el café y el día. Escribí la tarjeta y mirá cómo queda. Nosotros lo preparamos y lo llevamos.</p>
+  <div class="dg">
+    <div>
+      <div class="cajas" id="cajas"></div>
+      <div class="q"><h3>Bebida</h3><div class="ops" data-k="beb"></div></div>
+      <div class="q"><h3>Franja de entrega</h3><div class="ops" data-k="franja"></div></div>
+      <div class="q"><h3>Para quién y qué le decís</h3>
+        <div class="fila"><input id="para" placeholder="Para (ej.: Sofi)" value="Sofi" aria-label="Para quién"><input id="dia" type="date" aria-label="Día de entrega"></div>
+        <textarea id="msj" style="margin-top:10px" aria-label="Texto de la tarjeta">¡Feliz cumple! Que hoy arranque dulce. Te quiero mucho.</textarea>
+        <input id="dir" style="margin-top:10px" placeholder="Dirección de entrega" aria-label="Dirección de entrega">
+      </div>
+    </div>
+    <aside class="tarjeta" aria-live="polite">
+      <small>Así va la tarjeta</small>
+      <p class="para" id="tPara"></p>
+      <p class="texto" id="tTexto"></p>
+      <div class="det" id="tDet"></div>
+      <div class="tot"><span>Total</span><b id="tTot"></b></div>
+      <a class="btn" id="wa-desayuno" href="https://wa.me/5491127429359" target="_blank" rel="noopener">Encargar por WhatsApp</a>
+      <p class="chica">Cajas y precios de ejemplo para la demo.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="casa"><div class="w">
+  <h2>La casa</h2>
+  <p class="lead">Todo lo hacemos acá, todos los días.</p>
+  <div class="tres">
+    <div class="t"><i aria-hidden="true">☕</i><h3>Café de especialidad</h3><p>Granos seleccionados y baristas que saben lo que hacen.</p></div>
+    <div class="t"><i aria-hidden="true">🍰</i><h3>Pastelería de autor</h3><p>Tortas, tartas y masas finas para quedarse o llevar.</p></div>
+    <div class="t"><i aria-hidden="true">🎁</i><h3>Para regalar</h3><p>Desayunos, meriendas y cajas dulces con tarjeta.</p></div>
+  </div>
+</div></section>
+
+<section id="visitanos" style="padding-top:0"><div class="w">
+  <h2>Visitanos</h2>
+  <div class="info" style="margin-top:26px">
+    <div><h3>Dónde</h3><p>Dr. Juan Felipe Aranguren 37, Caballito</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Mil%20Grullas%20Pasteler%C3%ADa%20y%20Caf%C3%A9%20de%20especialidad%20CRA%2C%20C.%20Dr.%20Juan%20Felipe%20Aranguren%2037%2C%20C1405%20C1405CRA%2C%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Cuándo</h3><p>Martes a sábado de 8:30 a 19:30 h<br>Domingos de 9 a 18:30 h · Lunes cerrado</p></div>
+    <div><h3>Encargos</h3><p>011 2742-9359</p><p style="margin-top:8px"><a href="https://wa.me/5491127429359" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Mil Grullas · Pastelería y café de especialidad © 2026</span><span>Aranguren 37 · Caballito</span></div></footer>
+<a class="flota" href="https://wa.me/5491127429359" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const C = [["Clásico", 18000, ["Café o té", "2 medialunas", "Porción de budín", "Jugo de naranja"]],
+             ["Dulce", 26000, ["Café o té", "Porción de torta", "Cookies", "Jugo de naranja", "Frutillas"]],
+             ["Para dos", 42000, ["2 cafés o tés", "4 medialunas", "2 porciones de torta", "2 jugos", "Globo"]]];
+  const O = {beb: ["Café con leche", "Flat white", "Té", "Chocolate"], franja: ["8 a 10 h", "10 a 12 h", "Merienda, 16 a 18 h"]};
+  const s = {c: 1, beb: 1, franja: 0};
+  const cajas = document.getElementById("cajas");
+  cajas.innerHTML = C.map((c, i) => `<button type="button" class="cj" data-i="${i}" aria-pressed="${i === s.c}"><b>${c[0]}</b><span class="pz">$${c[1].toLocaleString("es-AR")}</span><ul>${c[2].map(x => `<li>${x}</li>`).join("")}</ul></button>`).join("");
+  cajas.onclick = e => { const b = e.target.closest(".cj"); if (!b) return; s.c = +b.dataset.i; cajas.querySelectorAll(".cj").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); };
+  document.querySelectorAll(".ops[data-k]").forEach(g => { const k = g.dataset.k;
+    g.innerHTML = O[k].map((o, i) => `<button type="button" class="op" data-i="${i}" aria-pressed="${i === s[k]}">${o}</button>`).join("");
+    g.onclick = e => { const b = e.target.closest(".op"); if (!b) return; s[k] = +b.dataset.i; g.querySelectorAll(".op").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); }; });
+  const para = document.getElementById("para"), dia = document.getElementById("dia"), msj = document.getElementById("msj"), dir = document.getElementById("dir");
+  // Primer día posible: mañana, salteando los lunes (cerrado)
+  const d = new Date(); d.setDate(d.getDate() + 1); if (d.getDay() === 1) d.setDate(d.getDate() + 1);
+  dia.value = d.toISOString().slice(0, 10); dia.min = dia.value;
+  [para, dia, msj, dir].forEach(x => x.addEventListener("input", pintar));
+  function pintar(){
+    const c = C[s.c], f = dia.value ? new Date(dia.value + "T12:00").toLocaleDateString("es-AR", {weekday: "long", day: "numeric", month: "long"}) : "a coordinar";
+    const lunes = dia.value && new Date(dia.value + "T12:00").getDay() === 1;
+    document.getElementById("tPara").textContent = "Para " + (para.value.trim() || "…");
+    document.getElementById("tTexto").textContent = msj.value.trim() || "Escribí tu mensaje…";
+    document.getElementById("tDet").innerHTML = `Desayuno <b>${c[0].toLowerCase()}</b> con ${O.beb[s.beb].toLowerCase()}<br>${f}, de ${O.franja[s.franja]}${lunes ? '<br><b style="color:#c0392b">Los lunes estamos cerrados: elegí otro día.</b>' : ""}`;
+    document.getElementById("tTot").textContent = "$" + c[1].toLocaleString("es-AR");
+    const msg = `Hola Mil Grullas! Quiero encargar un desayuno para regalar:\n• Caja: ${c[0].toLowerCase()} ($${c[1].toLocaleString("es-AR")})\n• Bebida: ${O.beb[s.beb].toLowerCase()}\n• Entrega: ${f}, de ${O.franja[s.franja]}\n• Dirección: ${dir.value.trim() || "(te la paso)"}\n• Tarjeta para ${para.value.trim() || "…"}: «${msj.value.trim()}»`;
+    const b = document.getElementById("wa-desayuno"); b.href = WA + "?text=" + encodeURIComponent(msg);
+    b.style.opacity = lunes ? ".45" : ""; b.style.pointerEvents = lunes ? "none" : "";
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foto San Juan · Laboratorio fotográfico y fotos carnet</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--amar:#ffcc00;--neg:#151515;--rojo:#e4312b;--azul:#1f6feb;--papel:#f6f4ef;--mu:#66615a;--li:#e1dcd2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--papel);color:var(--neg);font:400 17px/1.6 Archivo,system-ui,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Archivo Black",sans-serif;font-weight:400;margin:0;letter-spacing:-.01em}
+.cp{font-family:"Courier Prime",monospace}
+header{background:var(--amar);border-bottom:3px solid var(--neg)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--neg);font:400 22px "Archivo Black",sans-serif}
+nav{display:flex;gap:26px;font-weight:700}nav a{color:var(--neg);text-decoration:none}nav a:hover{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:8px;background:var(--neg);color:#fff;text-decoration:none;font:700 16px Archivo,sans-serif;border:0;cursor:pointer}
+.btn:hover{background:#333}.btn.r{background:var(--rojo)}.btn.r:hover{background:#c62822}.btn.c{background:#fff;color:var(--neg);box-shadow:inset 0 0 0 2px var(--neg)}
+.hero{padding:56px 0 80px}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.sello{display:inline-block;border:2px solid var(--rojo);color:var(--rojo);font:700 14px "Courier Prime",monospace;padding:4px 12px;transform:rotate(-3deg);text-transform:uppercase}
+h1{font-size:clamp(44px,6.2vw,84px);line-height:1;margin:18px 0 22px}h1 span{background:var(--amar);padding:0 8px}
+.hero p{font-size:19px;color:var(--mu);max-width:480px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.tira{background:var(--neg);padding:18px 14px;border-radius:6px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px;transform:rotate(3deg);max-width:340px;margin:0 auto;box-shadow:0 30px 50px rgba(0,0,0,.25);position:relative}
+.tira:before,.tira:after{content:"";position:absolute;top:0;bottom:0;width:8px;background:repeating-linear-gradient(var(--neg) 0 8px,#fff 8px 14px,var(--neg) 14px 22px);opacity:.25}.tira:before{left:2px}.tira:after{right:2px}
+.tira div{background:#fff;aspect-ratio:3/4;display:grid;place-items:end center;overflow:hidden}
+.tira svg{width:80%;height:auto}
+section{padding:84px 0}
+h2{font-size:clamp(36px,4.8vw,58px);line-height:1.04;margin-bottom:12px}
+.lead{color:var(--mu);max-width:620px;margin:0 0 36px;font-size:18px}
+.pedido{background:#fff;border-top:3px solid var(--neg);border-bottom:3px solid var(--neg)}
+.tabs{display:inline-flex;border:2px solid var(--neg);border-radius:10px;overflow:hidden;margin-bottom:26px}
+.tab{border:0;background:#fff;padding:12px 22px;font:700 16px Archivo,sans-serif;cursor:pointer;color:var(--neg)}
+.tab[aria-pressed=true]{background:var(--neg);color:#fff}
+.pg{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:start}
+.tipos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:22px}
+.tp{border:2px solid var(--li);background:var(--papel);border-radius:12px;padding:14px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.tp b{display:block;font-size:16px}.tp span{font:400 13px "Courier Prime",monospace;color:var(--mu)}
+.tp[aria-pressed=true]{border-color:var(--neg);background:var(--amar)}
+.fila{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px dashed var(--li)}
+.fila b{font-size:16px}.fila span{font:400 13px "Courier Prime",monospace;color:var(--mu)}
+.st{display:flex;align-items:center;gap:8px}.st button{width:34px;height:34px;border-radius:8px;border:2px solid var(--neg);background:#fff;font:800 18px Archivo,sans-serif;cursor:pointer;color:var(--neg)}
+.st output{min-width:30px;text-align:center;font-weight:700}
+.fila .pr{font:700 16px "Courier Prime",monospace;min-width:84px;text-align:right}
+.q{margin-bottom:22px}.q h3{font:700 14px Archivo,sans-serif;text-transform:uppercase;letter-spacing:.08em;margin:0 0 10px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:2px solid var(--li);background:var(--papel);border-radius:10px;padding:9px 14px;font:500 15px Archivo,sans-serif;color:var(--neg);cursor:pointer}
+.op[aria-pressed=true]{border-color:var(--neg);background:var(--neg);color:#fff}
+.ticket{position:sticky;top:20px;background:var(--papel);border:2px solid var(--neg);padding:24px;font-family:"Courier Prime",monospace}
+.ticket h3{font:400 22px "Archivo Black",sans-serif;margin-bottom:10px}
+.ticket ul{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:4px;font-size:15px}.ticket li{display:flex;justify-content:space-between;gap:10px}
+.ticket .tips{font-size:14px;color:var(--mu);border-top:1px dashed var(--neg);padding-top:10px;margin:10px 0}
+.ticket .tips b{color:var(--neg)}
+.ticket .tot{display:flex;justify-content:space-between;border-top:2px solid var(--neg);padding-top:10px;font-size:18px;font-weight:700}
+.ticket .btn{width:100%;margin-top:16px;font-family:Archivo,sans-serif}
+.chica{font-size:12px;color:var(--mu);text-align:center;margin:10px 0 0}
+[hidden]{display:none!important}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:#fff;border:2px solid var(--neg);border-radius:12px;padding:26px}.info h3{font-size:20px;margin-bottom:6px}.info p{margin:0}.info a{color:var(--rojo);font-weight:700}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.pg{grid-template-columns:1fr}.info{grid-template-columns:1fr}.ticket{position:static}section{padding:60px 0}.tira{max-width:260px}}
+@media (max-width:560px){.w{padding:0 16px}.tipos{grid-template-columns:1fr 1fr}.fila{grid-template-columns:1fr auto}.fila .pr{grid-column:1/-1;text-align:left}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para FOTO SAN JUAN- Laboratorio Fotográfico- Carnet. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="8" width="28" height="20" rx="4" fill="#151515"/><rect x="10" y="4" width="12" height="6" rx="2" fill="#151515"/><circle cx="16" cy="18" r="6" fill="#ffcc00" stroke="#151515" stroke-width="2"/></svg>Foto San Juan</a>
+  <nav><a href="#pedido">Carnet y copias</a><a href="#local">El local</a></nav>
+  <a class="btn" href="https://wa.me/5491164466980" target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="sello">Laboratorio fotográfico</span>
+    <h1>Fotos carnet y copias, <span>al toque.</span></h1>
+    <p>Fotos para DNI, pasaporte, visa y trámites, y copias de tus fotos del celular, en Av. Gaona 1725. Armá tu pedido acá y pasá a buscarlo.</p>
+    <div class="cta"><a class="btn r" href="#pedido">Armar mi pedido</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=FOTO%20SAN%20JUAN-%20Laboratorio%20Fotogr%C3%A1fico-%20Carnet%20PB%2C%20Av.%20Gaona%201725%2C%201416%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p style="margin-top:24px;font-size:15px;color:var(--mu)"><b style="color:var(--neg)">4,5★</b> · 110 reseñas en Google</p>
+  </div>
+  <div class="tira" aria-hidden="true">
+    <div><svg viewBox="0 0 60 70"><circle cx="30" cy="26" r="14" fill="#d9b48f"/><path d="M8 70c0-16 10-26 22-26s22 10 22 26z" fill="#1f6feb"/><path d="M16 22c0-12 28-14 28 2-8-6-20-6-28-2z" fill="#151515"/></svg></div>
+    <div><svg viewBox="0 0 60 70"><circle cx="30" cy="26" r="14" fill="#d9b48f"/><path d="M8 70c0-16 10-26 22-26s22 10 22 26z" fill="#1f6feb"/><path d="M16 22c0-12 28-14 28 2-8-6-20-6-28-2z" fill="#151515"/></svg></div>
+    <div><svg viewBox="0 0 60 70"><circle cx="30" cy="26" r="14" fill="#d9b48f"/><path d="M8 70c0-16 10-26 22-26s22 10 22 26z" fill="#1f6feb"/><path d="M16 22c0-12 28-14 28 2-8-6-20-6-28-2z" fill="#151515"/></svg></div>
+    <div><svg viewBox="0 0 60 70"><circle cx="30" cy="26" r="14" fill="#d9b48f"/><path d="M8 70c0-16 10-26 22-26s22 10 22 26z" fill="#1f6feb"/><path d="M16 22c0-12 28-14 28 2-8-6-20-6-28-2z" fill="#151515"/></svg></div>
+  </div>
+</div></section>
+
+<section class="pedido" id="pedido"><div class="w">
+  <h2>Armá tu pedido</h2>
+  <p class="lead">Elegí qué necesitás. Te decimos cómo venir para la foto carnet, y las copias nos las mandás por WhatsApp para tenerlas listas.</p>
+  <div class="tabs" role="group" aria-label="Tipo de pedido"><button type="button" class="tab" data-m="carnet" aria-pressed="true">Foto carnet</button><button type="button" class="tab" data-m="copias" aria-pressed="false">Copias</button></div>
+  <div class="pg">
+    <div>
+      <div id="mCarnet">
+        <div class="q"><h3>¿Para qué trámite?</h3><div class="tipos" id="tipos"></div></div>
+        <div class="q"><h3>¿Cuántas personas?</h3><div class="ops" data-k="pers"></div></div>
+      </div>
+      <div id="mCopias" hidden>
+        <div id="filas"></div>
+        <div class="q" style="margin-top:22px"><h3>Papel</h3><div class="ops" data-k="papel"></div></div>
+      </div>
+    </div>
+    <aside class="ticket" aria-live="polite">
+      <h3>Tu pedido</h3>
+      <ul id="lista"></ul>
+      <div class="tips" id="tips"></div>
+      <div class="tot"><span>TOTAL</span><span id="total"></span></div>
+      <a class="btn r" id="wa-foto" href="https://wa.me/5491164466980" target="_blank" rel="noopener">Enviar pedido</a>
+      <p class="chica">Medidas, requisitos y precios de ejemplo para la demo.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="local"><div class="w">
+  <h2>El local</h2>
+  <div class="info" style="margin-top:26px">
+    <div><h3>Dónde</h3><p>Av. Gaona 1725, planta baja</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=FOTO%20SAN%20JUAN-%20Laboratorio%20Fotogr%C3%A1fico-%20Carnet%20PB%2C%20Av.%20Gaona%201725%2C%201416%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horario</h3><p>Lunes a jueves de 10:30 a 13 y de 16:30 a 18:30 h<br>Viernes de 10:30 a 13 h</p></div>
+    <div><h3>Pedidos</h3><p>011 6446-6980</p><p style="margin-top:8px"><a href="https://wa.me/5491164466980" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Foto San Juan · Laboratorio fotográfico © 2026</span><span>Av. Gaona 1725</span></div></footer>
+<a class="flota" href="https://wa.me/5491164466980" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  // [trámite, medida, precio por juego, consejo]
+  const T = [["Carnet 4×4", "4 × 4 cm · fondo blanco", 6000, "Fondo blanco, de frente y sin anteojos."],
+             ["Pasaporte", "4 × 4 cm · fondo blanco", 6000, "Sin anteojos ni accesorios en la cabeza."],
+             ["Visa EE. UU.", "5 × 5 cm · fondo blanco", 8000, "Sin anteojos, orejas a la vista, ropa de color."],
+             ["Visa Schengen", "3,5 × 4,5 cm", 8000, "Expresión neutra y boca cerrada."],
+             ["Título / CV", "Medida a elección", 7000, "Vení con la ropa con la que querés salir."],
+             ["Otro trámite", "Traé los requisitos", 7000, "Mostranos los requisitos del trámite y la hacemos igual."]];
+  const C = [["10 × 15", 600], ["13 × 18", 1200], ["15 × 21", 1800], ["20 × 30", 4500]];
+  const O = {pers: ["1", "2", "3", "4"], papel: ["Brillo", "Mate"]};
+  const s = {t: 0, pers: 0, papel: 0, modo: "carnet"}, q = [10, 2, 0, 0];
+  const tipos = document.getElementById("tipos");
+  tipos.innerHTML = T.map((t, i) => `<button type="button" class="tp" data-i="${i}" aria-pressed="${i === s.t}"><b>${t[0]}</b><span>${t[1]}</span></button>`).join("");
+  tipos.onclick = e => { const b = e.target.closest(".tp"); if (!b) return; s.t = +b.dataset.i; tipos.querySelectorAll(".tp").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); };
+  document.querySelectorAll(".ops[data-k]").forEach(g => { const k = g.dataset.k;
+    g.innerHTML = O[k].map((o, i) => `<button type="button" class="op" data-i="${i}" aria-pressed="${i === s[k]}">${o}</button>`).join("");
+    g.onclick = e => { const b = e.target.closest(".op"); if (!b) return; s[k] = +b.dataset.i; g.querySelectorAll(".op").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); }; });
+  document.querySelector(".tabs").onclick = e => { const b = e.target.closest(".tab"); if (!b) return; s.modo = b.dataset.m;
+    document.querySelectorAll(".tab").forEach(x => x.setAttribute("aria-pressed", x === b));
+    document.getElementById("mCarnet").hidden = s.modo !== "carnet"; document.getElementById("mCopias").hidden = s.modo !== "copias"; pintar(); };
+  const filas = document.getElementById("filas");
+  const $ = v => "$" + v.toLocaleString("es-AR");
+  function dibujarFilas(){ filas.innerHTML = C.map((c, i) => `<div class="fila"><div><b>${c[0]} cm</b><br><span>${$(c[1])} c/u</span></div><div class="st"><button type="button" data-i="${i}" data-d="-1" aria-label="Menos copias ${c[0]}">−</button><output>${q[i]}</output><button type="button" data-i="${i}" data-d="1" aria-label="Más copias ${c[0]}">+</button></div><span class="pr">${q[i] ? $(q[i] * c[1]) : ""}</span></div>`).join(""); }
+  filas.onclick = e => { const b = e.target.closest("button"); if (!b) return; const i = +b.dataset.i; q[i] = Math.max(0, Math.min(200, q[i] + +b.dataset.d)); dibujarFilas(); pintar(); };
+  function pintar(){
+    let items, tips, msg;
+    if (s.modo === "carnet") {
+      const t = T[s.t], p = +O.pers[s.pers];
+      items = [[`${t[0]} × ${p} persona${p > 1 ? "s" : ""}`, t[2] * p]];
+      tips = `<b>Para la foto:</b> ${t[3]}`;
+      msg = `Hola Foto San Juan! Quiero sacarme fotos para ${t[0].toLowerCase()} (${t[1]}), somos ${p}. ¿Puedo pasar hoy?`;
+    } else {
+      items = C.map((c, i) => [`${q[i]} × ${c[0]}`, q[i] * c[1], q[i]]).filter(x => x[2]);
+      tips = `<b>Cómo mandarlas:</b> enviá las fotos por WhatsApp como documento, así no pierden calidad.`;
+      msg = `Hola Foto San Juan! Quiero imprimir copias en papel ${O.papel[s.papel].toLowerCase()}:\n${items.map(x => "• " + x[0]).join("\n")}\nTe mando las fotos por acá.`;
+    }
+    const total = items.reduce((a, x) => a + x[1], 0);
+    document.getElementById("lista").innerHTML = items.length ? items.map(x => `<li><span>${x[0]}</span><span>${$(x[1])}</span></li>`).join("") : "<li>Sumá copias con el +</li>";
+    document.getElementById("tips").innerHTML = tips;
+    document.getElementById("total").textContent = $(total);
+    const b = document.getElementById("wa-foto"); b.href = WA + "?text=" + encodeURIComponent(msg + `\nTotal aprox.: ${$(total)}`);
+    b.style.opacity = items.length ? "" : ".45"; b.style.pointerEvents = items.length ? "" : "none";
+  }
+  dibujarFilas(); pintar();
+})();
+</script>
+</body>
+</html>

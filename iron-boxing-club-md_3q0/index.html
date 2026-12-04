@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iron Boxing Club · Boxeo en Villa Crespo</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--neg:#0e0e10;--gris:#1b1b1f;--gris2:#2a2a30;--rojo:#e10f2b;--rojo2:#b80b22;--oro:#d4a537;--hueso:#f2efe9;--mu:#9a98a0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--neg);color:var(--hueso);font:400 17px/1.6 Barlow,system-ui,sans-serif}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Oswald,Impact,sans-serif;font-weight:700;text-transform:uppercase;margin:0;letter-spacing:.01em}
+header .w{display:flex;align-items:center;justify-content:space-between;height:78px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--hueso);font:700 24px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.04em}.logo span{color:var(--rojo)}
+nav{display:flex;gap:28px;font:500 15px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.08em}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 28px;background:var(--rojo);color:#fff;text-decoration:none;font:700 15px Oswald,sans-serif;letter-spacing:.1em;text-transform:uppercase;border:0;cursor:pointer;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+.btn:hover{background:var(--rojo2)}.btn.c{background:var(--hueso);color:var(--neg)}
+.hero{position:relative;padding:60px 0 100px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 120px,rgba(255,255,255,.04) 120px 124px)}
+.hero .w{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero small{font:500 14px Oswald,sans-serif;color:var(--oro);letter-spacing:.2em;text-transform:uppercase}
+h1{font-size:clamp(56px,8.4vw,124px);line-height:.92;margin:14px 0 22px}h1 span{color:var(--rojo)}
+.hero p{font-size:19px;color:#c9c6cf;max-width:470px;margin:0 0 30px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.ring{position:relative;aspect-ratio:1;max-width:460px;width:100%;margin-left:auto;border:3px solid var(--gris2);display:grid;place-items:center}
+.ring:before,.ring:after{content:"";position:absolute;left:-3px;right:-3px;height:3px;background:var(--rojo)}.ring:before{top:30%}.ring:after{top:60%}
+.ring svg{width:70%;height:auto;position:relative;z-index:1;filter:drop-shadow(0 20px 30px rgba(225,15,43,.35))}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--gris2);border-bottom:1px solid var(--gris2)}
+.stats div{padding:26px 24px}.stats div+div{border-left:1px solid var(--gris2)}.stats b{display:block;font:700 40px Oswald,sans-serif;color:var(--oro)}.stats span{color:var(--mu);font-size:15px}
+section{padding:90px 0}
+h2{font-size:clamp(42px,6vw,80px);line-height:.95;margin-bottom:14px}
+.lead{color:#c9c6cf;max-width:620px;margin:0 0 40px;font-size:18px}
+.pg{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start}
+.q{margin-bottom:26px}.q h3{font-size:16px;letter-spacing:.14em;color:var(--oro);margin:0 0 12px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:1px solid #3a3a42;background:var(--gris);padding:12px 18px;font:500 16px Barlow,sans-serif;color:var(--hueso);cursor:pointer}
+.op[aria-pressed=true]{background:var(--hueso);color:var(--neg);border-color:var(--hueso)}
+.tarjeta{position:sticky;top:20px;background:var(--hueso);color:var(--neg);padding:30px;border-top:8px solid var(--rojo)}
+.tarjeta small{font:500 13px Oswald,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#6a6870}
+.tarjeta h3{font-size:44px;line-height:1;margin:6px 0 10px}
+.tarjeta p{margin:0 0 12px;color:#4a4850}
+.tarjeta ul{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:8px}.tarjeta li{display:flex;gap:10px;font-weight:500}.tarjeta li:before{content:"";width:10px;height:10px;background:var(--rojo);margin-top:8px;flex:none}
+.tarjeta .btn{width:100%;margin-top:16px}
+.chica{font-size:12px;color:#6a6870;text-align:center;margin:10px 0 0}
+.clases{background:var(--gris)}
+.cg{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--gris2)}
+.cl{background:var(--gris);padding:30px}.cl h3{font-size:30px;margin-bottom:8px}.cl p{margin:0;color:#c9c6cf}.cl span{display:inline-block;margin-top:14px;font:500 13px Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--oro)}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--gris2)}
+.info div{background:var(--neg);padding:30px}.info h3{font-size:22px;margin-bottom:6px;color:var(--rojo)}.info p{margin:0;color:#c9c6cf}.info a{color:#fff;font-weight:700}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.pg{grid-template-columns:1fr}.cg,.info{grid-template-columns:1fr}.tarjeta{position:static}section{padding:60px 0}.ring{margin:0 auto;max-width:340px}}
+@media (max-width:560px){.w{padding:0 16px}.stats{grid-template-columns:1fr}.stats div+div{border-left:0;border-top:1px solid var(--gris2)}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Iron Boxing Club. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#">Iron <span>Boxing</span> Club</a>
+  <nav><a href="#prueba">Clase de prueba</a><a href="#clases">Clases</a><a href="#gimnasio">El club</a></nav>
+  <a class="btn" href="https://wa.me/5491162860478" target="_blank" rel="noopener">Clase de prueba</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <small>Boxeo · Villa Crespo · Olaya 1650</small>
+    <h1>Subí <span>al ring.</span></h1>
+    <p>Boxeo recreativo, técnica y entrenamiento funcional para todos los niveles. No hace falta experiencia: vení a una clase de prueba y arrancá.</p>
+    <div class="cta"><a class="btn" href="#prueba">Reservar clase de prueba</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Iron%20Boxing%20Club%20Olaya%201650%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+  </div>
+  <div class="ring" aria-hidden="true"><svg viewBox="0 0 200 200">
+    <path d="M60 70c0-30 22-50 52-50s50 22 50 52v40c0 22-16 38-38 38H92c-18 0-32-14-32-32z" fill="#e10f2b"/>
+    <path d="M60 104c-22 0-34 12-34 28s14 26 34 26" fill="#b80b22"/>
+    <rect x="76" y="150" width="84" height="34" rx="6" fill="#f2efe9"/><path d="M76 164h84" stroke="#0e0e10" stroke-width="4"/>
+    <path d="M92 50q30-12 56 8" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".35"/>
+  </svg></div>
+</div></section>
+<div class="w stats"><div><b>4,9★</b><span>en Google</span></div><div><b>Todos</b><span>los niveles, desde cero</span></div><div><b>6 días</b><span>por semana, mañana, tarde y noche</span></div></div>
+
+<section id="prueba"><div class="w">
+  <h2>Tu primera clase</h2>
+  <p class="lead">Contanos qué buscás y en qué horario podés. Te recomendamos la clase justa y te reservamos un lugar para que pruebes.</p>
+  <div class="pg">
+    <div>
+      <div class="q"><h3>¿Qué buscás?</h3><div class="ops" data-k="obj"></div></div>
+      <div class="q"><h3>¿Boxeaste alguna vez?</h3><div class="ops" data-k="nivel"></div></div>
+      <div class="q"><h3>¿Cuándo podés?</h3><div class="ops" data-k="hora"></div></div>
+      <div class="q"><h3>¿Cuántas veces por semana?</h3><div class="ops" data-k="veces"></div></div>
+    </div>
+    <aside class="tarjeta" aria-live="polite">
+      <small>Te recomendamos</small>
+      <h3 id="clase"></h3>
+      <p id="desc"></p>
+      <ul id="traer"></ul>
+      <a class="btn" id="wa-prueba" href="https://wa.me/5491162860478" target="_blank" rel="noopener">Reservar mi clase de prueba</a>
+      <p class="chica">Clases y horarios de ejemplo para la demo.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section class="clases" id="clases"><div class="w">
+  <h2>Clases</h2>
+  <p class="lead">Grupos chicos y profes que te corrigen la técnica.</p>
+  <div class="cg">
+    <div class="cl"><h3>Boxeo inicial</h3><p>Guardia, golpes básicos, desplazamientos y defensa.</p><span>Para empezar de cero</span></div>
+    <div class="cl"><h3>Boxeo fitness</h3><p>Bolsa, soga y circuitos: entrenás fuerte sin contacto.</p><span>Para ponerte en forma</span></div>
+    <div class="cl"><h3>Técnica y guanteo</h3><p>Combinaciones, trabajo con pareja y guanteo controlado.</p><span>Para los que ya entrenan</span></div>
+  </div>
+</div></section>
+
+<section id="gimnasio"><div class="w">
+  <h2>El club</h2>
+  <div class="info" style="margin-top:26px">
+    <div><h3>Dónde</h3><p>Olaya 1650, Villa Crespo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Iron%20Boxing%20Club%20Olaya%201650%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horario</h3><p>Lunes a viernes de 9/10 a 22 h<br>Sábados de 13:30 a 17 h</p></div>
+    <div><h3>Contacto</h3><p>011 6286-0478</p><p style="margin-top:8px"><a href="https://wa.me/5491162860478" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Iron Boxing Club © 2026</span><span>Olaya 1650 · Villa Crespo</span></div></footer>
+<a class="flota" href="https://wa.me/5491162860478" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const O = {obj: ["Aprender a boxear", "Ponerme en forma", "Descargar el estrés", "Competir"], nivel: ["Nunca", "Un poco", "Sí, entreno"],
+             hora: ["A la mañana", "Al mediodía", "A la tarde", "A la noche", "Sábados"], veces: ["1", "2", "3 o más"]};
+  const s = {obj: 0, nivel: 0, hora: 3, veces: 1};
+  // Clase sugerida: competir o nivel alto → técnica; forma/estrés → fitness; si no, inicial
+  const clase = (obj, nivel) => obj === 3 || nivel === 2 ? ["Técnica y guanteo", "Combinaciones, trabajo con pareja y guanteo controlado, siempre con protección."]
+    : obj === 1 || obj === 2 ? ["Boxeo fitness", "Bolsa, soga y circuitos de alta intensidad. Entrenás fuerte y sin contacto."]
+    : ["Boxeo inicial", "Arrancás desde cero: guardia, golpes, desplazamientos y defensa, a tu ritmo."];
+  console.assert(clase(3, 0)[0] === "Técnica y guanteo" && clase(0, 0)[0] === "Boxeo inicial", "clase");
+  document.querySelectorAll(".ops[data-k]").forEach(g => { const k = g.dataset.k;
+    g.innerHTML = O[k].map((o, i) => `<button type="button" class="op" data-i="${i}" aria-pressed="${i === s[k]}">${o}</button>`).join("");
+    g.onclick = e => { const b = e.target.closest(".op"); if (!b) return; s[k] = +b.dataset.i; g.querySelectorAll(".op").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); }; });
+  function pintar(){
+    const [c, d] = clase(s.obj, s.nivel);
+    document.getElementById("clase").textContent = c;
+    document.getElementById("desc").textContent = d;
+    document.getElementById("traer").innerHTML = ["Ropa cómoda y zapatillas", "Toalla y botella de agua", "Vendas y guantes si tenés (si no, consultanos)"].map(x => `<li>${x}</li>`).join("");
+    const msg = `Hola Iron Boxing! Quiero una clase de prueba.\n• Busco: ${O.obj[s.obj].toLowerCase()}\n• Experiencia: ${O.nivel[s.nivel].toLowerCase()}\n• Puedo ${O.hora[s.hora].toLowerCase()}, ${s.veces ? O.veces[s.veces] + " veces" : "1 vez"} por semana\nLa web me recomendó: ${c}.`;
+    document.getElementById("wa-prueba").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

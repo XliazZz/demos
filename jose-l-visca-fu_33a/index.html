@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>José L. Visca · Kinesiología y fisioterapia en Caballito</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#0b5cab;--azul2:#08487f;--cielo:#e6f1fb;--verde:#10b981;--fondo:#f7fafc;--ink:#0f1f33;--mu:#5b6b80;--li:#dbe5ef}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--fondo);color:var(--ink);font:400 17px/1.65 "Plus Jakarta Sans",system-ui,sans-serif}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-weight:800;letter-spacing:-.025em;margin:0}
+header{background:#fff;border-bottom:1px solid var(--li)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);line-height:1.1}.logo i{width:38px;height:38px;border-radius:12px;background:var(--azul);display:grid;place-items:center}.logo b{display:block;font-size:18px}.logo small{font-size:12px;color:var(--mu)}
+nav{display:flex;gap:26px;font-weight:500;font-size:15px}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--azul)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:12px;background:var(--azul);color:#fff;text-decoration:none;font:700 16px "Plus Jakarta Sans",sans-serif;border:0;cursor:pointer}
+.btn:hover{background:var(--azul2)}.btn.v{background:var(--verde)}.btn.v:hover{background:#0ea371}.btn.c{background:#fff;color:var(--azul);box-shadow:inset 0 0 0 2px var(--li)}
+.hero{padding:64px 0 80px}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--cielo);color:var(--azul);font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px}
+h1{font-size:clamp(42px,5.6vw,72px);line-height:1.05;margin:18px 0 20px}h1 span{color:var(--azul)}
+.hero p{font-size:19px;color:var(--mu);max-width:520px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.card{background:#fff;border:1px solid var(--li);border-radius:24px;padding:26px;box-shadow:0 30px 60px rgba(11,92,171,.12)}
+.card h3{font-size:17px;margin-bottom:14px}
+.prog{display:grid;gap:12px}
+.prog div{display:grid;grid-template-columns:110px 1fr 40px;gap:12px;align-items:center;font-size:14px}
+.prog span{color:var(--mu)}.prog i{height:10px;border-radius:5px;background:var(--cielo);position:relative;overflow:hidden}.prog i:after{content:"";position:absolute;inset:0;width:var(--p);background:var(--azul);border-radius:5px}
+.prog b{text-align:right}
+section{padding:84px 0}
+h2{font-size:clamp(34px,4.6vw,56px);line-height:1.08;margin-bottom:12px}
+.lead{color:var(--mu);max-width:640px;margin:0 0 38px;font-size:18px}
+.agenda{background:#fff;border-top:1px solid var(--li);border-bottom:1px solid var(--li)}
+.ag{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.q{margin-bottom:24px}.q h3{font-size:16px;margin-bottom:10px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:1.5px solid var(--li);background:var(--fondo);border-radius:12px;padding:10px 14px;font:600 15px "Plus Jakarta Sans",sans-serif;color:var(--ink);cursor:pointer}
+.op[aria-pressed=true]{background:var(--azul);border-color:var(--azul);color:#fff}
+.dias{display:flex;gap:6px;flex-wrap:wrap}
+.dias button{width:52px;height:52px;border-radius:14px;border:1.5px solid var(--li);background:var(--fondo);font:700 15px "Plus Jakarta Sans",sans-serif;color:var(--ink);cursor:pointer}
+.dias button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.num{display:flex;align-items:center;gap:14px}.num input{flex:1;accent-color:var(--azul)}.num output{font-weight:800;font-size:28px;min-width:50px;text-align:right}
+.cal{position:sticky;top:20px;background:var(--ink);color:#fff;border-radius:24px;padding:26px}
+.cal h3{font-size:24px;margin-bottom:4px}.cal>p{color:#a9b8cc;margin:0 0 16px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:16px}
+.ses{background:#1b3250;border-radius:12px;padding:10px 6px;text-align:center;font-size:12px;color:#a9b8cc}
+.ses b{display:block;font-size:16px;color:#fff}.ses.u{background:var(--verde)}.ses.u b,.ses.u{color:#fff}
+.cal .fin{display:flex;justify-content:space-between;border-top:1px solid #24405f;padding-top:12px;font-size:15px}.cal .fin b{color:var(--verde)}
+.cal .btn{width:100%;margin-top:16px}
+.chica{font-size:12px;color:#8fa1b8;text-align:center;margin:10px 0 0}
+.motivos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.mt{background:#fff;border:1px solid var(--li);border-radius:20px;padding:24px}.mt h3{font-size:19px;margin-bottom:6px}.mt p{margin:0;color:var(--mu);font-size:15px}
+.mt i{width:44px;height:44px;border-radius:12px;background:var(--cielo);display:grid;place-items:center;margin-bottom:12px}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:#fff;border:1px solid var(--li);border-radius:20px;padding:26px}.info h3{font-size:18px;margin-bottom:6px;color:var(--azul)}.info p{margin:0}.info a{color:var(--azul);font-weight:700}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.ag{grid-template-columns:1fr}.motivos{grid-template-columns:1fr 1fr}.info{grid-template-columns:1fr}.cal{position:static}section{padding:60px 0}.hero{padding:44px 0 60px}}
+@media (max-width:520px){.w{padding:0 16px}.motivos{grid-template-columns:1fr}.grid{grid-template-columns:repeat(4,1fr)}.prog div{grid-template-columns:90px 1fr 36px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Jose L Visca. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="4.5" r="2"/><path d="M12 7v7l-4 7M12 14l4 7M6 10h12"/></svg></i><span><b>José L. Visca</b><small>Kinesiología y fisioterapia</small></span></a>
+  <nav><a href="#sesiones">Tus sesiones</a><a href="#tratamos">Qué tratamos</a><a href="#consultorio">Consultorio</a></nav>
+  <a class="btn" href="https://wa.me/5491124046977" target="_blank" rel="noopener">Pedir turno</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="pill">★ 4,9 en Google · Av. Rivadavia 4704</span>
+    <h1>Recuperate con un plan <span>hecho para vos.</span></h1>
+    <p>Kinesiología, fisioterapia y rehabilitación en Caballito. ¿Tenés la orden médica? Organizá todas tus sesiones de una vez y te las reservamos.</p>
+    <div class="cta"><a class="btn v" href="#sesiones">Organizar mis sesiones</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Jose%20L%20Visca%20Av.%20Rivadavia%204704%201B%2C%20C1424%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+  </div>
+  <div class="card" aria-hidden="true">
+    <h3>Tu evolución</h3>
+    <div class="prog">
+      <div><span>Dolor</span><i style="--p:25%"></i><b>2/10</b></div>
+      <div><span>Movilidad</span><i style="--p:85%"></i><b>85%</b></div>
+      <div><span>Fuerza</span><i style="--p:70%"></i><b>70%</b></div>
+      <div><span>Sesiones</span><i style="--p:80%"></i><b>8/10</b></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="agenda" id="sesiones"><div class="w">
+  <h2>Organizá tus sesiones</h2>
+  <p class="lead">Decinos cuántas sesiones te indicaron y qué días podés venir. Te mostramos el calendario completo y nos mandás el pedido para reservarlas.</p>
+  <div class="ag">
+    <div>
+      <div class="q"><h3>Motivo</h3><div class="ops" data-k="mot"></div></div>
+      <div class="q"><h3>¿Cuántas sesiones dice la orden?</h3><div class="num"><input type="range" id="n" min="1" max="20" value="10" aria-label="Cantidad de sesiones"><output id="nv">10</output></div></div>
+      <div class="q"><h3>¿Qué días podés venir?</h3><div class="dias" id="dias"></div></div>
+      <div class="q"><h3>Horario</h3><div class="ops" data-k="hora"></div></div>
+      <div class="q"><h3>Cobertura</h3><div class="ops" data-k="cob"></div></div>
+    </div>
+    <aside class="cal" aria-live="polite">
+      <h3>Tu calendario</h3>
+      <p id="sub"></p>
+      <div class="grid" id="grid"></div>
+      <div class="fin"><span>Terminás el</span><b id="fin"></b></div>
+      <a class="btn v" id="wa-sesiones" href="https://wa.me/5491124046977" target="_blank" rel="noopener">Reservar mis sesiones</a>
+      <p class="chica">Demo: los textos son de ejemplo. Las fechas se confirman por WhatsApp.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="tratamos"><div class="w">
+  <h2>Qué tratamos</h2>
+  <p class="lead">Evaluación, tratamiento y ejercicios para que la mejora dure.</p>
+  <div class="motivos">
+    <div class="mt"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0b5cab" stroke-width="2"><path d="M12 3v18M8 7h8M7 12h10M8 17h8"/></svg></i><h3>Columna</h3><p>Lumbalgia, cervicalgia, hernias y contracturas.</p></div>
+    <div class="mt"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0b5cab" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v6M12 16v6"/></svg></i><h3>Post operatorio</h3><p>Rodilla, hombro, cadera y fracturas.</p></div>
+    <div class="mt"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0b5cab" stroke-width="2"><path d="M4 20 10 8l4 6 6-10"/></svg></i><h3>Deportivas</h3><p>Esguinces, desgarros y tendinitis.</p></div>
+    <div class="mt"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0b5cab" stroke-width="2"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></i><h3>Dolor crónico</h3><p>Artrosis, fibromialgia y molestias que vuelven.</p></div>
+  </div>
+</div></section>
+
+<section id="consultorio" style="padding-top:0"><div class="w">
+  <h2>Consultorio</h2>
+  <div class="info" style="margin-top:26px">
+    <div><h3>Dónde</h3><p>Av. Rivadavia 4704, 1.º B, Caballito</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Jose%20L%20Visca%20Av.%20Rivadavia%204704%201B%2C%20C1424%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horario</h3><p>Lunes a viernes de 8 a 18:30 h</p></div>
+    <div><h3>Turnos</h3><p>011 2404-6977</p><p style="margin-top:8px"><a href="https://wa.me/5491124046977" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>José L. Visca · Kinesiología y fisioterapia © 2026</span><span>Av. Rivadavia 4704 · Caballito</span></div></footer>
+<a class="flota" href="https://wa.me/5491124046977" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const O = {mot: ["Post operatorio", "Lesión deportiva", "Dolor de espalda", "Otro"], hora: ["8 a 11 h", "11 a 14 h", "14 a 18:30 h"], cob: ["Obra social / prepaga", "Particular"]};
+  const DN = ["Lun", "Mar", "Mié", "Jue", "Vie"];   // atiende lunes a viernes
+  const s = {mot: 0, hora: 2, cob: 0}, dias = new Set([1, 3]);   // martes y jueves
+  document.querySelectorAll(".ops[data-k]").forEach(g => { const k = g.dataset.k;
+    g.innerHTML = O[k].map((o, i) => `<button type="button" class="op" data-i="${i}" aria-pressed="${i === s[k]}">${o}</button>`).join("");
+    g.onclick = e => { const b = e.target.closest(".op"); if (!b) return; s[k] = +b.dataset.i; g.querySelectorAll(".op").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); }; });
+  const de = document.getElementById("dias");
+  de.innerHTML = DN.map((d, i) => `<button type="button" data-i="${i}" aria-pressed="${dias.has(i)}">${d}</button>`).join("");
+  de.onclick = e => { const b = e.target.closest("button"); if (!b) return; const i = +b.dataset.i;
+    if (dias.has(i) && dias.size > 1) dias.delete(i); else dias.add(i); b.setAttribute("aria-pressed", dias.has(i)); pintar(); };
+  const n = document.getElementById("n"); n.addEventListener("input", pintar);
+  // shortcut: solo feriados fijos de fin de año; con turnos reales, usar la agenda del consultorio
+  const FERIADOS = new Set(["12-8", "12-25", "1-1"]);
+  // Próximas N fechas a partir de mañana que caigan en los días elegidos (0 = lunes)
+  function fechas(cant, elegidos, desde){
+    const out = [], d = new Date(desde); d.setDate(d.getDate() + 1);
+    while (out.length < cant) { const wd = (d.getDay() + 6) % 7; if (elegidos.has(wd) && !FERIADOS.has(`${d.getMonth() + 1}-${d.getDate()}`)) out.push(new Date(d)); d.setDate(d.getDate() + 1); }
+    return out;
+  }
+  console.assert(fechas(3, new Set([0]), new Date(2026, 11, 4)).map(x => x.getDate()).join() === "7,14,21", "fechas");
+  console.assert(fechas(2, new Set([1]), new Date(2026, 11, 4)).map(x => x.getDate()).join() === "15,22", "feriado 8/12");
+  const corta = d => d.toLocaleDateString("es-AR", {day: "numeric", month: "numeric"});
+  function pintar(){
+    const cant = +n.value, f = fechas(cant, dias, new Date()), sel = [...dias].sort().map(i => DN[i].toLowerCase());
+    document.getElementById("nv").textContent = cant;
+    document.getElementById("sub").textContent = `${cant} sesiones · ${sel.join(", ")} · ${O.hora[s.hora]}`;
+    document.getElementById("grid").innerHTML = f.map((d, i) => `<div class="ses${i === f.length - 1 ? " u" : ""}"><b>${i + 1}</b>${DN[(d.getDay() + 6) % 7]} ${corta(d)}</div>`).join("");
+    const ult = f[f.length - 1];
+    document.getElementById("fin").textContent = ult.toLocaleDateString("es-AR", {weekday: "long", day: "numeric", month: "long"});
+    const msg = `Hola! Quiero reservar mis sesiones de kinesiología.\n• Motivo: ${O.mot[s.mot].toLowerCase()}\n• ${cant} sesiones, los ${sel.join(" y ")}, de ${O.hora[s.hora]}\n• Empezando el ${f[0].toLocaleDateString("es-AR", {weekday: "long", day: "numeric", month: "long"})}\n• Cobertura: ${O.cob[s.cob].toLowerCase()}`;
+    document.getElementById("wa-sesiones").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>
