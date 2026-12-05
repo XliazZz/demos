@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amparo Mercado Gourmet · Las Cañitas, Palermo</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ve:#28463a;--cr:#f8f3e9;--mo:#d9a441;--vi:#7a2836;--mu:#6c6a5d;--li:#e7dfcf;--bl:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--cr);color:var(--ve);font:400 17px/1.6 Manrope,system-ui,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.logo{font-family:"DM Serif Display",serif;font-weight:400}
+header .w{display:flex;align-items:center;justify-content:space-between;height:80px;gap:16px}
+.logo{font-size:30px;color:var(--ve);text-decoration:none;line-height:1}.logo small{display:block;font:800 11px Manrope;letter-spacing:.22em;text-transform:uppercase;color:var(--mo);margin-top:3px}
+nav{display:flex;gap:28px;font-weight:600}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--vi)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;background:var(--ve);color:#fff;text-decoration:none;font:800 16px Manrope,sans-serif;border:2px solid var(--ve);cursor:pointer}
+.btn:hover{background:#1c3329}.btn.c{background:transparent;color:var(--ve)}
+.hero{padding:30px 0 90px}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.tag{font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--vi)}
+h1{font-size:clamp(48px,6.4vw,90px);line-height:1;margin:14px 0 22px}h1 em{color:var(--vi)}
+.hero p{font-size:19px;color:var(--mu);max-width:470px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.estr{margin-top:22px;color:var(--mu);font-size:15px}.estr b{color:var(--ve)}
+.hero svg{width:100%;max-width:480px;display:block;margin-left:auto}
+section{padding:90px 0}
+h2{font-size:clamp(40px,5vw,64px);line-height:1.04;margin:0 0 12px}
+.lead{color:var(--mu);max-width:620px;margin:0 0 40px;font-size:18px}
+.caja{background:var(--bl);border-top:1px solid var(--li);border-bottom:1px solid var(--li)}
+.ag{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:start}
+.q{margin-bottom:24px}.q h3{font:800 14px Manrope;margin:0 0 10px;text-transform:uppercase;letter-spacing:.08em;color:var(--mu)}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:2px solid var(--li);background:var(--cr);border-radius:999px;padding:9px 16px;font:600 15px Manrope;color:var(--ve);cursor:pointer}
+.op[aria-pressed=true]{background:var(--ve);border-color:var(--ve);color:#fff}
+.prod{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pr{display:flex;align-items:center;gap:10px;text-align:left;border:2px solid var(--li);background:var(--cr);border-radius:14px;padding:10px 12px;font:600 14px/1.25 Manrope;color:var(--ve);cursor:pointer}
+.pr i{width:16px;height:16px;border-radius:5px;flex:none}
+.pr[aria-pressed=true]{border-color:var(--ve);background:#e9efe9}
+.pr:disabled{opacity:.4;cursor:not-allowed}
+.aviso{color:var(--vi);font-weight:600;font-size:14px;min-height:22px;margin:8px 0 0}
+input[type=text]{width:100%;padding:12px 14px;border:2px solid var(--li);border-radius:12px;font:600 16px Manrope;color:var(--ve);background:var(--cr)}
+input:focus{outline:none;border-color:var(--ve)}
+.vista{position:sticky;top:20px;background:var(--cr);border:1px solid var(--li);border-radius:26px;padding:24px;text-align:center}
+.vista svg{width:100%;max-width:360px;height:auto}
+.resu{text-align:left;background:var(--bl);border-radius:16px;padding:16px 18px;margin:14px 0 18px;border:1px solid var(--li)}
+.resu p{margin:0;display:flex;justify-content:space-between;gap:12px;font-size:15px}.resu p+p{border-top:1px dashed var(--li);padding-top:6px;margin-top:6px}.resu b{text-align:right}
+.vista .btn{width:100%}
+.chica{font-size:13px;color:var(--mu);margin:12px 0 0}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:var(--bl);border-radius:22px;padding:26px;border:1px solid var(--li)}.info h3{margin:0 0 6px;font-size:24px}.info p{margin:0}.info a{color:var(--vi);font-weight:800}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.ag{grid-template-columns:1fr}.info{grid-template-columns:1fr}.vista{position:static}section{padding:60px 0}.hero svg{max-width:360px;margin:0 auto}}
+@media (max-width:520px){.w{padding:0 16px}.prod{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Amparo Mercado Gourmet. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#">Amparo<small>Mercado gourmet</small></a>
+  <nav><a href="#caja">Caja de regalo</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn" href="https://wa.me/5491123979985" target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="tag">Mercado gourmet · Arce 915 · Las Cañitas</span>
+    <h1>Lo rico del barrio, <em>en una caja.</em></h1>
+    <p>Quesos, fiambres, vinos y almacén gourmet, de lunes a sábado de 9 a 21 h. Armá una caja de regalo y te la dejamos lista para retirar.</p>
+    <div class="cta"><a class="btn" href="#caja">Armar una caja</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Amparo%20Mercado%20Gourmet%20Arce%20915%2C%20C1426%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p class="estr"><b>4,6★</b> · 100 reseñas en Google</p>
+  </div>
+  <svg viewBox="0 0 300 260" aria-hidden="true">
+    <ellipse cx="150" cy="244" rx="130" ry="12" fill="#e7dfcf"/>
+    <rect x="160" y="40" width="34" height="140" rx="10" fill="#7a2836"/><rect x="170" y="14" width="14" height="34" rx="4" fill="#7a2836"/><rect x="164" y="96" width="26" height="40" rx="3" fill="#f8f3e9"/>
+    <path d="M30 170l70-40 70 40v70H30z" fill="#d9a441"/><circle cx="70" cy="190" r="7" fill="#f8f3e9"/><circle cx="110" cy="210" r="9" fill="#f8f3e9"/><circle cx="140" cy="180" r="5" fill="#f8f3e9"/>
+    <rect x="200" y="150" width="70" height="90" rx="12" fill="#28463a"/><rect x="196" y="140" width="78" height="18" rx="6" fill="#d9a441"/><rect x="210" y="176" width="50" height="34" rx="4" fill="#f8f3e9"/>
+    <path d="M100 130c-6-30 20-44 36-30-10 4-20 14-36 30z" fill="#28463a"/>
+  </svg>
+</div></section>
+
+<section class="caja" id="caja"><div class="w">
+  <h2>Armá tu caja de regalo</h2>
+  <p class="lead">Elegí el tamaño y llenala con lo que quieras. La ves armada acá al lado y nos la encargás por WhatsApp con la tarjeta escrita.</p>
+  <div class="ag">
+    <div>
+      <div class="q"><h3>Tamaño de la caja</h3><div class="ops" data-k="tam"></div></div>
+      <div class="q"><h3>¿Qué lleva? <span id="lugar" style="text-transform:none;letter-spacing:0;font-weight:400"></span></h3><div class="prod" id="prod"></div><p class="aviso" id="aviso"></p></div>
+      <div class="q"><h3>Tarjeta</h3><input type="text" id="tar" maxlength="60" value="¡Feliz cumple, Caro! Que lo disfrutes."></div>
+      <div class="q"><h3>¿Para cuándo?</h3><div class="ops" data-k="dia"></div></div>
+    </div>
+    <aside class="vista" aria-live="polite">
+      <svg viewBox="0 0 320 230" role="img" aria-label="Caja de regalo armada">
+        <path d="M30 70h260v140H30z" fill="#c9a26b"/><path d="M30 70h260l-18-26H48z" fill="#e2c08f"/>
+        <g id="items"></g>
+        <path d="M30 120h260v90H30z" fill="#d9b27a"/><rect x="148" y="120" width="24" height="90" fill="#7a2836"/>
+        <rect x="96" y="150" width="128" height="40" rx="4" fill="#f8f3e9"/><text id="tt" x="160" y="175" text-anchor="middle" font-family="DM Serif Display" font-size="12" fill="#28463a"></text>
+      </svg>
+      <div class="resu">
+        <p><span>Caja</span><b id="cj"></b></p>
+        <p><span>Lleva</span><b id="ll"></b></p>
+        <p><span>Retiro</span><b id="re"></b></p>
+      </div>
+      <a class="btn" id="wa-caja" href="https://wa.me/5491123979985" target="_blank" rel="noopener">Encargar por WhatsApp</a>
+      <p class="chica">Productos y tamaños de ejemplo para la demo: van los de Amparo.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="visitanos"><div class="w">
+  <h2>Visitanos</h2>
+  <div class="info" style="margin-top:30px">
+    <div><h3>Dónde</h3><p>Arce 915, Las Cañitas</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Amparo%20Mercado%20Gourmet%20Arce%20915%2C%20C1426%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horario</h3><p>Lunes a sábado de 9 a 21 h<br>Domingos cerrado</p></div>
+    <div><h3>Encargos</h3><p>011 15-2397-9985</p><p style="margin-top:8px"><a href="https://wa.me/5491123979985" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Amparo Mercado Gourmet © 2026</span><span>Arce 915 · Las Cañitas, Palermo</span></div></footer>
+<a class="flota" href="https://wa.me/5491123979985" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  // [producto, color, forma: b=botella, f=frasco, q=queso, p=paquete]
+  const P = [["Vino tinto", "#7a2836", "b"], ["Espumante", "#c9b458", "b"], ["Queso de campo", "#e9c46a", "q"], ["Salame", "#9b3b3b", "p"],
+             ["Aceite de oliva", "#7d8a2e", "b"], ["Mermelada casera", "#c2414b", "f"], ["Miel", "#d99a2b", "f"], ["Chocolates", "#4a2c20", "p"],
+             ["Frutos secos", "#a8743f", "f"], ["Alfajores", "#6b4a35", "p"], ["Café en grano", "#3b2a22", "p"], ["Grisines", "#e0b97a", "p"]];
+  const TAM = [["Chica", 3], ["Mediana", 5], ["Grande", 8]];
+  // agrega o saca; devuelve null si la caja ya está llena
+  const tocar = (sel, i, cap) => { const r = new Set(sel); if (r.has(i)) { r.delete(i); return r; } if (r.size >= cap) return null; r.add(i); return r; };
+  console.assert(tocar(new Set([1, 2, 3]), 4, 3) === null && tocar(new Set([1, 2, 3]), 2, 3).size === 2 && tocar(new Set(), 0, 3).has(0), "caja");
+  const lab = (desde, k) => { const r = [], d = new Date(desde); d.setDate(d.getDate() + 1); while (r.length < k) { if (d.getDay() !== 0) r.push(new Date(d)); d.setDate(d.getDate() + 1); } return r; };
+  const DIAS = lab(new Date(), 5);
+  const fmt = d => d.toLocaleDateString("es-AR", {weekday: "long", day: "numeric", month: "long"}).replace(",", "");
+  const O = {tam: TAM.map(t => `${t[0]} · ${t[1]} productos`), dia: DIAS.map(d => fmt(d).split(" ")[0] + " " + d.getDate())};
+  const s = {tam: 1, dia: 0}; let sel = new Set([0, 2, 3, 5]);
+  const gp = document.getElementById("prod"), av = document.getElementById("aviso"), tar = document.getElementById("tar");
+  document.querySelectorAll(".ops[data-k]").forEach(g => { const k = g.dataset.k;
+    g.innerHTML = O[k].map((o, i) => `<button type="button" class="op" data-i="${i}" aria-pressed="${i === s[k]}">${o}</button>`).join("");
+    g.onclick = e => { const b = e.target.closest("button"); if (!b) return; s[k] = +b.dataset.i;
+      g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+      if (k === "tam") { const cap = TAM[s.tam][1]; sel = new Set([...sel].slice(0, cap)); av.textContent = ""; } pintar(); }; });
+  gp.onclick = e => { const b = e.target.closest("button"); if (!b) return; const r = tocar(sel, +b.dataset.i, TAM[s.tam][1]);
+    av.textContent = r ? "" : "La caja ya está llena: sacá algo o pasá a una más grande."; if (r) sel = r; pintar(); };
+  tar.addEventListener("input", pintar);
+  function forma(x, y, w, [_, c, f]){
+    if (f === "b") return `<rect x="${x + w / 2 - 9}" y="${y - 20}" width="18" height="70" rx="6" fill="${c}"/><rect x="${x + w / 2 - 4}" y="${y - 38}" width="8" height="22" rx="3" fill="${c}"/><rect x="${x + w / 2 - 7}" y="${y + 6}" width="14" height="18" fill="#f8f3e9" opacity=".85"/>`;
+    if (f === "f") return `<rect x="${x + 4}" y="${y + 10}" width="${w - 8}" height="40" rx="6" fill="${c}"/><rect x="${x + 2}" y="${y + 2}" width="${w - 4}" height="10" rx="3" fill="#28463a"/>`;
+    if (f === "q") return `<path d="M${x} ${y + 50}V${y + 18}L${x + w} ${y + 6}v44z" fill="${c}"/><circle cx="${x + w / 2}" cy="${y + 32}" r="4" fill="#f8f3e9"/>`;
+    return `<rect x="${x + 2}" y="${y + 8}" width="${w - 4}" height="42" rx="4" fill="${c}"/><rect x="${x + 2}" y="${y + 20}" width="${w - 4}" height="8" fill="#f8f3e9" opacity=".6"/>`; }
+  function pintar(){
+    const cap = TAM[s.tam][1], lista = [...sel];
+    gp.innerHTML = P.map((p, i) => `<button type="button" class="pr" data-i="${i}" aria-pressed="${sel.has(i)}"${!sel.has(i) && sel.size >= cap ? " disabled" : ""}><i style="background:${p[1]}"></i>${p[0]}</button>`).join("");
+    document.getElementById("lugar").textContent = `· ${sel.size} de ${cap}`;
+    const w = 240 / cap;
+    document.getElementById("items").innerHTML = Array.from({length: cap}, (_, j) => j < lista.length ? forma(40 + j * w, 74, w - 6, P[lista[j]]) : `<rect x="${42 + j * w}" y="${96}" width="${w - 10}" height="28" rx="4" fill="none" stroke="#a8824f" stroke-dasharray="4 3"/>`).join("");
+    const t = tar.value.trim(); document.getElementById("tt").textContent = t.length > 22 ? t.slice(0, 21) + "…" : t;
+    document.getElementById("cj").textContent = TAM[s.tam][0];
+    document.getElementById("ll").textContent = lista.length ? lista.map(i => P[i][0]).join(", ") : "Vacía por ahora";
+    document.getElementById("re").textContent = fmt(DIAS[s.dia]);
+    const msg = `Hola Amparo! Quiero encargar una caja de regalo ${TAM[s.tam][0].toLowerCase()} con: ${lista.length ? lista.map(i => P[i][0].toLowerCase()).join(", ") : "(a definir)"}.${t ? `\nTarjeta: «${t}»` : ""}\nPara retirar el ${fmt(DIAS[s.dia])}. ¿Cuánto sale?`;
+    document.getElementById("wa-caja").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

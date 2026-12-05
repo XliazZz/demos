@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sigue al Conejo Blanco · La Madriguera · Bar temático en Palermo</title>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Karla:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--no:#1d1330;--vi:#32214d;--vi2:#463066;--or:#e9b949;--ro:#e86a87;--cr:#f6efe2;--mu:#b5a7cc;--li:#4e3a6e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--no);color:var(--cr);font:400 17px/1.6 Karla,system-ui,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,.logo{font-family:"Abril Fatface",serif;font-weight:400}
+header .w{display:flex;align-items:center;justify-content:space-between;height:80px;gap:16px}
+.logo{font-size:23px;color:var(--cr);text-decoration:none;line-height:1}.logo small{display:block;font:800 11px Karla;letter-spacing:.2em;color:var(--or);text-transform:uppercase;margin-top:4px}
+nav{display:flex;gap:28px;font-weight:600}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--or)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;background:var(--or);color:var(--no);text-decoration:none;font:800 16px Karla,sans-serif;border:2px solid var(--or);cursor:pointer}
+.btn:hover{background:#f3cb63}.btn.c{background:transparent;color:var(--cr);border-color:var(--li)}
+.hero{padding:30px 0 90px}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.tag{font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ro)}
+h1{font-size:clamp(46px,6.4vw,88px);line-height:1;margin:14px 0 22px}h1 em{color:var(--or);font-style:normal;display:block}
+.hero p{font-size:19px;color:var(--mu);max-width:490px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.estr{margin-top:22px;color:var(--mu);font-size:15px}.estr b{color:var(--or)}
+.hero svg{width:100%;max-width:470px;margin-left:auto;display:block}
+section{padding:90px 0}
+h2{font-size:clamp(38px,4.8vw,60px);line-height:1.05;margin:0 0 12px}
+.lead{color:var(--mu);max-width:620px;margin:0 0 40px;font-size:18px}
+.res{background:var(--vi)}
+.ag{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start}
+.q{margin-bottom:26px}.q h3{font:800 14px Karla;margin:0 0 10px;text-transform:uppercase;letter-spacing:.1em;color:var(--mu)}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:2px solid var(--li);background:transparent;border-radius:999px;padding:9px 16px;font:600 15px Karla;color:var(--cr);cursor:pointer}
+.op[aria-pressed=true]{background:var(--or);border-color:var(--or);color:var(--no)}
+.inv{display:flex;align-items:center;gap:16px}.inv input{flex:1;accent-color:var(--or)}.inv b{font:400 34px "Abril Fatface";min-width:54px;text-align:right;color:var(--or)}
+input[type=date]{width:100%;padding:12px 14px;border:2px solid var(--li);border-radius:12px;font:600 16px Karla;color:var(--cr);background:var(--no);color-scheme:dark}
+input:focus{outline:none;border-color:var(--or)}
+.vista{position:sticky;top:20px;background:var(--no);border:1px solid var(--li);border-radius:28px;padding:26px;text-align:center}
+.vista svg{width:100%;max-width:260px;height:auto}
+.resu{text-align:left;background:var(--vi2);border-radius:18px;padding:16px 18px;margin:14px 0 18px}
+.resu p{margin:0;display:flex;justify-content:space-between;gap:12px;font-size:15px}.resu p+p{border-top:1px dashed var(--li);padding-top:6px;margin-top:6px}.resu b{text-align:right;color:var(--or)}
+.vista .btn{width:100%}
+.chica{font-size:13px;color:var(--mu);margin:12px 0 0}
+.carta{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.carta div{background:var(--vi);border-radius:24px;padding:28px;border:1px solid var(--li)}
+.carta svg{width:64px;height:64px}.carta h3{margin:12px 0 6px;font-size:22px}.carta p{margin:0;color:var(--mu)}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:var(--vi);border-radius:22px;padding:26px}.info h3{margin:0 0 6px;font-size:20px}.info p{margin:0;color:var(--mu)}.info a{color:var(--or);font-weight:800}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+@media (max-width:960px){nav{display:none}.hero .w,.ag{grid-template-columns:1fr}.carta,.info{grid-template-columns:1fr}.vista{position:static}section{padding:60px 0}.hero svg{max-width:340px;margin:0 auto}}
+@media (max-width:520px){.w{padding:0 16px}.logo{font-size:19px}header .btn{padding:10px 16px;font-size:14px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Sigue al Conejo Blanco &quot;La Madriguera&quot; - Bar temático. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#">Sigue al Conejo Blanco<small>La Madriguera · bar temático</small></a>
+  <nav><a href="#reserva">Reservá</a><a href="#casa">La casa</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn" href="https://wa.me/5491135838138" target="_blank" rel="noopener">Reservar</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="tag">Bar temático · Godoy Cruz 1554 · Palermo</span>
+    <h1>Seguí al conejo. <em>Bajá a la madriguera.</em></h1>
+    <p>Un bar para perderse un rato en un mundo al revés: tragos, merienda y cena con mucha fantasía. Elegí tu mesa y te esperamos del otro lado.</p>
+    <div class="cta"><a class="btn" href="#reserva">Reservar mesa</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Sigue%20al%20Conejo%20Blanco%20%22La%20Madriguera%22%20-%20Bar%20tem%C3%A1tico%20Godoy%20Cruz%201554%2C%20C1414CYH%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p class="estr"><b>4,5★</b> · 1.362 reseñas en Google</p>
+  </div>
+  <svg viewBox="0 0 300 300" aria-hidden="true">
+    <g transform="rotate(-12 90 160)"><rect x="30" y="80" width="110" height="160" rx="12" fill="#f6efe2"/><text x="48" y="114" font-family="Abril Fatface" font-size="30" fill="#e86a87">A</text><path d="M85 150c-14-20-38-4-20 16l20 20 20-20c18-20-6-36-20-16z" fill="#e86a87"/></g>
+    <g transform="rotate(10 210 170)"><rect x="150" y="90" width="110" height="160" rx="12" fill="#f6efe2"/><text x="168" y="124" font-family="Abril Fatface" font-size="30" fill="#1d1330">Q</text><path d="M205 150l18 24-18 24-18-24z" fill="#1d1330"/></g>
+    <circle cx="150" cy="96" r="70" fill="#e9b949"/><circle cx="150" cy="96" r="58" fill="#f6efe2"/>
+    <rect x="142" y="14" width="16" height="16" rx="4" fill="#e9b949"/><circle cx="150" cy="10" r="9" fill="none" stroke="#e9b949" stroke-width="5"/>
+    <g stroke="#1d1330" stroke-width="3" stroke-linecap="round"><path d="M150 46v8M150 138v8M100 96h8M192 96h8"/></g>
+    <path d="M150 96V60M150 96l26 14" stroke="#e86a87" stroke-width="5" stroke-linecap="round"/><circle cx="150" cy="96" r="6" fill="#1d1330"/>
+  </svg>
+</div></section>
+
+<section class="res" id="reserva"><div class="w">
+  <h2>Reservá tu mesa</h2>
+  <p class="lead">Contanos cuántos son, qué festejan y a qué hora llegan. El reloj del conejo marca tu horario y nos mandás la reserva por WhatsApp.</p>
+  <div class="ag">
+    <div>
+      <div class="q"><h3>¿Cuántos son?</h3><div class="inv"><input type="range" id="n" min="2" max="14" value="4" aria-label="Cantidad de personas"><b id="nv">4</b></div></div>
+      <div class="q"><h3>¿Qué festejan?</h3><div class="ops" data-k="oca"></div></div>
+      <div class="q"><h3>¿Qué día?</h3><input type="date" id="dia"></div>
+      <div class="q"><h3>¿A qué hora llegan?</h3><div class="ops" data-k="hora"></div></div>
+    </div>
+    <aside class="vista" aria-live="polite">
+      <svg viewBox="0 0 200 200" role="img" aria-label="Reloj con la hora elegida">
+        <rect x="90" y="4" width="20" height="18" rx="5" fill="#e9b949"/>
+        <circle cx="100" cy="110" r="86" fill="#e9b949"/><circle cx="100" cy="110" r="74" fill="#f6efe2"/>
+        <g id="marcas"></g>
+        <line id="hh" x1="100" y1="110" x2="100" y2="70" stroke="#1d1330" stroke-width="7" stroke-linecap="round"/>
+        <line id="mm" x1="100" y1="110" x2="100" y2="50" stroke="#e86a87" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="100" cy="110" r="7" fill="#1d1330"/>
+      </svg>
+      <div class="resu">
+        <p><span>Mesa</span><b id="mesa"></b></p>
+        <p><span>Día</span><b id="fec"></b></p>
+        <p><span>Llegan</span><b id="hor"></b></p>
+      </div>
+      <a class="btn" id="wa-reserva" href="https://wa.me/5491135838138" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+      <p class="chica">Horarios y tipos de mesa de ejemplo para la demo: van los de la casa.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="casa"><div class="w">
+  <h2>La casa</h2>
+  <p class="lead">Ejemplos para la demo: van la carta y las fotos reales de La Madriguera.</p>
+  <div class="carta">
+    <div><svg viewBox="0 0 64 64"><path d="M14 10h36l-14 22v18h10v4H18v-4h10V32z" fill="#e9b949"/><circle cx="40" cy="16" r="5" fill="#e86a87"/></svg><h3>Tragos de autor</h3><p>Pociones con nombre propio: algunas te achican, otras te agrandan.</p></div>
+    <div><svg viewBox="0 0 64 64"><path d="M12 30h34v8a17 17 0 0 1-34 0z" fill="#f6efe2"/><path d="M46 32h4a6 6 0 0 1 0 12h-6" fill="none" stroke="#f6efe2" stroke-width="4"/><path d="M8 18h44l-4-8H12z" fill="#e86a87"/><rect x="18" y="4" width="24" height="8" fill="#e86a87"/></svg><h3>Merienda del Sombrerero</h3><p>Té en tazas desparejas, tortas y algo salado.</p></div>
+    <div><svg viewBox="0 0 64 64"><rect x="10" y="30" width="44" height="24" rx="5" fill="#e86a87"/><rect x="10" y="26" width="44" height="8" rx="4" fill="#f6efe2"/><path d="M24 26v-10M40 26v-10" stroke="#e9b949" stroke-width="4" stroke-linecap="round"/></svg><h3>Cumpleaños y no-cumpleaños</h3><p>Festejos con mesa armada, o porque sí.</p></div>
+  </div>
+</div></section>
+
+<section id="visitanos" style="padding-top:0"><div class="w">
+  <h2>Visitanos</h2>
+  <div class="info" style="margin-top:30px">
+    <div><h3>Dónde</h3><p>Godoy Cruz 1554, Palermo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Sigue%20al%20Conejo%20Blanco%20%22La%20Madriguera%22%20-%20Bar%20tem%C3%A1tico%20Godoy%20Cruz%201554%2C%20C1414CYH%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horarios</h3><p>Consultá los días y horarios por WhatsApp.</p></div>
+    <div><h3>Reservas</h3><p>011 3583-8138</p><p style="margin-top:8px"><a href="https://wa.me/5491135838138" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Sigue al Conejo Blanco © 2026</span><span>Godoy Cruz 1554 · Palermo</span></div></footer>
+<a class="flota" href="https://wa.me/5491135838138" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const O = {oca: ["Nada, porque sí", "Cumpleaños", "No-cumpleaños", "Primera cita", "Despedida"],
+             hora: ["19:00", "19:30", "20:00", "20:30", "21:00", "21:30", "22:00", "22:30", "23:00"]};
+  const mesa = n => n <= 2 ? "Mesa para dos" : n <= 4 ? "Mesa de té" : n <= 8 ? "Mesa larga" : "Media madriguera (a confirmar)";
+  // ángulos en grados de las agujas [hora, minutos]
+  const agujas = hm => { const [h, m] = hm.split(":").map(Number); return [(h % 12) * 30 + m / 2, m * 6]; };
+  console.assert(agujas("21:30")[0] === 285 && agujas("21:30")[1] === 180 && mesa(5) === "Mesa larga" && mesa(9).startsWith("Media"), "conejo");
+  document.getElementById("marcas").innerHTML = Array.from({length: 12}, (_, i) => `<line x1="100" y1="42" x2="100" y2="${i % 3 ? 48 : 54}" stroke="#1d1330" stroke-width="${i % 3 ? 2 : 4}" transform="rotate(${i * 30} 100 110)"/>`).join("");
+  const s = {oca: 0, hora: 4};
+  document.querySelectorAll(".ops[data-k]").forEach(g => { const k = g.dataset.k;
+    g.innerHTML = O[k].map((o, i) => `<button type="button" class="op" data-i="${i}" aria-pressed="${i === s[k]}">${o}</button>`).join("");
+    g.onclick = e => { const b = e.target.closest("button"); if (!b) return; s[k] = +b.dataset.i;
+      g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); }; });
+  const n = document.getElementById("n"), dia = document.getElementById("dia");
+  const iso = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  const hoy = new Date(); dia.min = iso(hoy); const sug = new Date(); sug.setDate(sug.getDate() + 2); dia.value = iso(sug);
+  [n, dia].forEach(x => x.addEventListener("input", pintar));
+  function pintar(){
+    const p = +n.value, h = O.hora[s.hora], [ah, am] = agujas(h);
+    document.getElementById("nv").textContent = p;
+    document.getElementById("hh").setAttribute("transform", `rotate(${ah} 100 110)`);
+    document.getElementById("mm").setAttribute("transform", `rotate(${am} 100 110)`);
+    const f = dia.value ? new Date(dia.value + "T12:00").toLocaleDateString("es-AR", {weekday: "long", day: "numeric", month: "long"}).replace(",", "") : "a confirmar";
+    document.getElementById("mesa").textContent = `${mesa(p)} · ${p} personas`;
+    document.getElementById("fec").textContent = f;
+    document.getElementById("hor").textContent = h + " h";
+    const oca = s.oca ? ` Festejamos: ${O.oca[s.oca].toLowerCase()}.` : "";
+    const msg = `Hola! Quiero reservar en La Madriguera para ${p} personas el ${f} a las ${h} h.${oca}\n¿Tienen lugar?`;
+    document.getElementById("wa-reserva").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

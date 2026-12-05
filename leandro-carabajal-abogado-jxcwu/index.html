@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leandro Carabajal · Abogado en Palermo</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--az:#14233c;--pa:#f7f4ee;--br:#b08a4a;--mu:#5f6673;--li:#e4ddd0;--bl:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--pa);color:var(--az);font:400 18px/1.6 "Source Sans 3",system-ui,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.logo{font-family:"Libre Caslon Text",serif;font-weight:400}
+header .w{display:flex;align-items:center;justify-content:space-between;height:84px;gap:16px}
+.logo{font-size:24px;color:var(--az);text-decoration:none;line-height:1.1}.logo small{display:block;font:700 11px "Source Sans 3";letter-spacing:.24em;text-transform:uppercase;color:var(--br);margin-top:4px}
+nav{display:flex;gap:28px;font-weight:600}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--az)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:4px;background:var(--az);color:#fff;text-decoration:none;font:700 16px "Source Sans 3",sans-serif;border:2px solid var(--az);cursor:pointer}
+.btn:hover{background:#0b1628}.btn.c{background:transparent;color:var(--az)}
+.hero{padding:40px 0 90px}
+.hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
+.tag{font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--br)}
+h1{font-size:clamp(42px,5.6vw,76px);line-height:1.06;margin:14px 0 22px}h1 em{color:var(--br)}
+.hero p{font-size:20px;color:var(--mu);max-width:520px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.estr{margin-top:22px;color:var(--mu);font-size:15px}.estr b{color:var(--az)}
+.hero svg{width:100%;max-width:380px;display:block;margin-left:auto}
+section{padding:90px 0}
+h2{font-size:clamp(36px,4.4vw,56px);line-height:1.08;margin:0 0 12px}
+.lead{color:var(--mu);max-width:640px;margin:0 0 40px;font-size:19px}
+.cons{background:var(--bl);border-top:1px solid var(--li);border-bottom:1px solid var(--li)}
+.ag{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.q{margin-bottom:26px}.q h3{font:700 14px "Source Sans 3";margin:0 0 10px;text-transform:uppercase;letter-spacing:.1em;color:var(--mu)}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:1.5px solid var(--li);background:var(--pa);border-radius:4px;padding:9px 15px;font:600 16px "Source Sans 3";color:var(--az);cursor:pointer}
+.op[aria-pressed=true]{background:var(--az);border-color:var(--az);color:#fff}
+.lista{display:grid;gap:8px}
+.lista label{display:flex;gap:12px;align-items:center;background:var(--pa);border:1.5px solid var(--li);border-radius:6px;padding:10px 14px;cursor:pointer}
+.lista input{width:20px;height:20px;accent-color:var(--az)}
+textarea{width:100%;min-height:96px;padding:12px 14px;border:1.5px solid var(--li);border-radius:6px;font:400 17px "Source Sans 3";color:var(--az);background:var(--pa);resize:vertical}
+textarea:focus{outline:none;border-color:var(--az)}
+.vista{position:sticky;top:20px;background:var(--pa);border:1px solid var(--li);border-radius:12px;padding:26px;text-align:center}
+.vista svg{width:100%;max-width:240px;height:auto}
+.resu{text-align:left;background:var(--bl);border-radius:8px;padding:16px 18px;margin:14px 0 18px;border:1px solid var(--li)}
+.resu p{margin:0;display:flex;justify-content:space-between;gap:12px;font-size:16px}.resu p+p{border-top:1px dashed var(--li);padding-top:6px;margin-top:6px}.resu b{text-align:right}
+.vista .btn{width:100%}
+.chica{font-size:14px;color:var(--mu);margin:12px 0 0}
+.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;counter-reset:p}
+.pasos div{border-top:2px solid var(--az);padding-top:18px}.pasos div::before{counter-increment:p;content:"0" counter(p);font:400 40px "Libre Caslon Text";color:var(--br)}
+.pasos h3{font-size:24px;margin:6px 0}.pasos p{margin:0;color:var(--mu)}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:var(--bl);border-radius:10px;padding:26px;border:1px solid var(--li)}.info h3{margin:0 0 6px;font-size:22px}.info p{margin:0}.info a{color:var(--br);font-weight:700}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.ag{grid-template-columns:1fr}.pasos,.info{grid-template-columns:1fr}.vista{position:static}section{padding:60px 0}.hero svg{max-width:280px;margin:0 auto}}
+@media (max-width:520px){.w{padding:0 16px}.logo{font-size:20px}header .btn{padding:10px 16px;font-size:14px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Leandro Carabajal, Abogado. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#">Leandro Carabajal<small>Abogado</small></a>
+  <nav><a href="#consulta">Tu consulta</a><a href="#como">Cómo trabajo</a><a href="#visitanos">Contacto</a></nav>
+  <a class="btn" href="https://wa.me/5491176079179" target="_blank" rel="noopener">Consultar</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="tag">Abogado · Vidt 2016 · Palermo</span>
+    <h1>Tu problema legal, <em>explicado en criollo.</em></h1>
+    <p>Atiendo de lunes a viernes de 9 a 19:30. Contame qué te pasa y te digo qué traer a la primera reunión, para aprovecharla de verdad.</p>
+    <div class="cta"><a class="btn" href="#consulta">Preparar mi consulta</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Leandro%20Carabajal%2C%20Abogado%20Vidt%202016%2C%20C1425%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p class="estr"><b>5,0★</b> · 40 reseñas en Google</p>
+  </div>
+  <svg viewBox="0 0 240 240" aria-hidden="true">
+    <circle cx="120" cy="120" r="116" fill="#ebe4d6"/>
+    <rect x="114" y="40" width="12" height="150" fill="#14233c"/><rect x="70" y="186" width="100" height="14" rx="4" fill="#14233c"/>
+    <rect x="44" y="60" width="152" height="8" rx="4" fill="#b08a4a"/><circle cx="120" cy="40" r="12" fill="#b08a4a"/>
+    <path d="M60 68l-26 62h52zM180 68l-26 62h52z" fill="none" stroke="#14233c" stroke-width="3"/>
+    <path d="M30 130a30 12 0 0 0 60 0zM150 130a30 12 0 0 0 60 0z" fill="#b08a4a"/>
+  </svg>
+</div></section>
+
+<section class="cons" id="consulta"><div class="w">
+  <h2>Prepará tu consulta</h2>
+  <p class="lead">Elegí el tema y marcá lo que ya tenés. Te queda la lista de lo que falta y me mandás todo por WhatsApp para coordinar.</p>
+  <div class="ag">
+    <div>
+      <div class="q"><h3>¿Sobre qué es?</h3><div class="ops" data-k="tema"></div></div>
+      <div class="q"><h3>¿Qué tenés a mano?</h3><div class="lista" id="lista"></div></div>
+      <div class="q"><h3>¿Cómo preferís?</h3><div class="ops" data-k="modo"></div></div>
+      <div class="q"><h3>¿Qué día?</h3><div class="ops" data-k="dia"></div></div>
+      <div class="q"><h3>¿En qué horario?</h3><div class="ops" data-k="fra"></div></div>
+      <div class="q"><h3>Contame en dos líneas <span style="text-transform:none;letter-spacing:0;font-weight:400">(opcional)</span></h3><textarea id="caso" maxlength="280" placeholder="Ej.: me despidieron la semana pasada y no me pagaron la liquidación."></textarea></div>
+    </div>
+    <aside class="vista" aria-live="polite">
+      <svg viewBox="0 0 220 170" role="img" aria-label="Carpeta con los papeles que ya tenés"><path d="M14 40h70l14 14h108v104H14z" fill="#b08a4a"/><g id="hojas"></g><path d="M14 70h192v88H14z" fill="#c9a263"/><text id="pct" x="110" y="124" text-anchor="middle" font-family="Libre Caslon Text" font-size="30" fill="#14233c"></text></svg>
+      <div class="resu">
+        <p><span>Tema</span><b id="tt"></b></p>
+        <p><span>Ya tenés</span><b id="ya"></b></p>
+        <p><span>Te falta</span><b id="fa"></b></p>
+        <p><span>Cuándo</span><b id="cu"></b></p>
+      </div>
+      <a class="btn" id="wa-consulta" href="https://wa.me/5491176079179" target="_blank" rel="noopener">Pedir turno por WhatsApp</a>
+      <p class="chica">Temas y listas orientativas de ejemplo para la demo: no reemplazan el asesoramiento.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="como"><div class="w">
+  <h2>Cómo trabajo</h2>
+  <p class="lead">Textos de ejemplo para la demo: van los de Leandro.</p>
+  <div class="pasos">
+    <div><h3>Primera reunión</h3><p>Me contás el caso con los papeles a mano y vemos qué opciones tenés.</p></div>
+    <div><h3>Un plan claro</h3><p>Te explico los pasos, los tiempos y los costos antes de arrancar.</p></div>
+    <div><h3>Seguimiento</h3><p>Te aviso cada novedad del caso, sin que tengas que perseguirme.</p></div>
+  </div>
+</div></section>
+
+<section id="visitanos" style="padding-top:0"><div class="w">
+  <h2>Contacto</h2>
+  <div class="info" style="margin-top:30px">
+    <div><h3>Estudio</h3><p>Vidt 2016, Palermo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Leandro%20Carabajal%2C%20Abogado%20Vidt%202016%2C%20C1425%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horario</h3><p>Lunes a viernes<br>de 9 a 19:30 h</p></div>
+    <div><h3>Teléfono</h3><p>011 7607-9179</p><p style="margin-top:8px"><a href="https://wa.me/5491176079179" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Leandro Carabajal · Abogado © 2026</span><span>Vidt 2016 · Palermo</span></div></footer>
+<a class="flota" href="https://wa.me/5491176079179" target="_blank" rel="noopener" aria-label="Escribime por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const TEMAS = {"Laboral": ["DNI", "Recibos de sueldo", "Telegramas o cartas documento", "Fechas de ingreso y de egreso", "Chats o mails con el empleador"],
+                 "Familia": ["DNI", "Partidas de nacimiento de los hijos", "Acta de matrimonio (si corresponde)", "Gastos mensuales de los chicos", "Acuerdos previos por escrito"],
+                 "Sucesiones": ["DNI", "Partida de defunción", "Partidas que prueben el parentesco", "Escrituras o títulos de los bienes", "Datos de cuentas bancarias"],
+                 "Accidentes y daños": ["DNI", "Denuncia policial o al seguro", "Fotos del lugar y de los daños", "Certificados médicos", "Datos de testigos"],
+                 "Alquileres y contratos": ["DNI", "El contrato firmado", "Recibos de pago", "Intercambios con la otra parte", "Fotos del inmueble (si aplica)"]};
+  const faltan = (tema, ya) => TEMAS[tema].filter((_, i) => !ya.has(i));
+  const habiles = (desde, k) => { const r = [], d = new Date(desde); d.setDate(d.getDate() + 1); while (r.length < k) { if (d.getDay() % 6) r.push(new Date(d)); d.setDate(d.getDate() + 1); } return r; };
+  const DIAS = habiles(new Date(), 5);
+  console.assert(faltan("Laboral", new Set([0, 1])).length === 3 && faltan("Sucesiones", new Set())[1] === "Partida de defunción" && DIAS.every(d => d.getDay() % 6 !== 0), "abogado");
+  const fmt = d => d.toLocaleDateString("es-AR", {weekday: "long", day: "numeric", month: "long"}).replace(",", "");
+  const O = {tema: Object.keys(TEMAS), modo: ["Presencial en Palermo", "Por videollamada"], dia: DIAS.map(d => fmt(d).split(" ")[0] + " " + d.getDate()), fra: ["A la mañana", "A la tarde"]};
+  const s = {tema: 0, modo: 0, dia: 0, fra: 0}; let ya = new Set([0]);
+  document.querySelectorAll(".ops[data-k]").forEach(g => { const k = g.dataset.k;
+    g.innerHTML = O[k].map((o, i) => `<button type="button" class="op" data-i="${i}" aria-pressed="${i === s[k]}">${o}</button>`).join("");
+    g.onclick = e => { const b = e.target.closest("button"); if (!b) return; s[k] = +b.dataset.i;
+      g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); if (k === "tema") { ya = new Set([0]); lista(); } pintar(); }; });
+  const gl = document.getElementById("lista"), caso = document.getElementById("caso");
+  function lista(){ gl.innerHTML = TEMAS[O.tema[s.tema]].map((t, i) => `<label><input type="checkbox" data-i="${i}"${ya.has(i) ? " checked" : ""}>${t}</label>`).join(""); }
+  gl.onchange = e => { const i = +e.target.dataset.i; e.target.checked ? ya.add(i) : ya.delete(i); pintar(); };
+  caso.addEventListener("input", pintar);
+  function pintar(){
+    const tema = O.tema[s.tema], todos = TEMAS[tema], f = faltan(tema, ya), tengo = todos.filter((_, i) => ya.has(i));
+    document.getElementById("hojas").innerHTML = tengo.map((_, i) => `<rect x="${30 + i * 8}" y="${52 - i * 4}" width="150" height="60" rx="3" fill="#fff" stroke="#e4ddd0" transform="rotate(${(i % 2 ? 1 : -1) * 2} 110 80)"/>`).join("");
+    document.getElementById("pct").textContent = `${tengo.length} de ${todos.length}`;
+    document.getElementById("tt").textContent = tema;
+    document.getElementById("ya").textContent = tengo.length ? tengo.join(", ") : "Nada todavía";
+    document.getElementById("fa").textContent = f.length ? f.join(", ") : "¡Nada, está todo!";
+    const cuando = `${fmt(DIAS[s.dia])} ${O.fra[s.fra].toLowerCase()}`;
+    document.getElementById("cu").textContent = `${cuando} · ${O.modo[s.modo][0].toLowerCase() + O.modo[s.modo].slice(1)}`;
+    const c = caso.value.trim();
+    const DE = {"Laboral": "un tema laboral", "Familia": "un tema de familia", "Sucesiones": "una sucesión", "Accidentes y daños": "un accidente o daño", "Alquileres y contratos": "un alquiler o contrato"};
+    const msg = `Hola Leandro! Quiero hacer una consulta por ${DE[tema]}.${c ? `\nEn pocas palabras: ${c}` : ""}\n• Ya tengo: ${tengo.length ? tengo.map(x => x === "DNI" ? x : x[0].toLowerCase() + x.slice(1)).join(", ") : "nada todavía"}\n• Prefiero: ${O.modo[s.modo][0].toLowerCase() + O.modo[s.modo].slice(1)}, el ${cuando}\n¿Tenés un turno?`;
+    document.getElementById("wa-consulta").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  lista(); pintar();
+})();
+</script>
+</body>
+</html>

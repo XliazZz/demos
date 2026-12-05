@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Soho Serrano · Alojamiento en Villa Crespo, Buenos Aires</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ar:#efe6da;--te:#b5562f;--os:#22201d;--ol:#6f7550;--bl:#fffdf9;--mu:#6e665c;--li:#e0d5c6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bl);color:var(--os);font:400 17px/1.6 Inter,system-ui,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.logo{font-family:"Instrument Serif",serif;font-weight:400}
+header .w{display:flex;align-items:center;justify-content:space-between;height:80px;gap:16px}
+.logo{font-size:30px;color:var(--os);text-decoration:none}.logo em{color:var(--te)}
+.der{display:flex;align-items:center;gap:14px}
+.idi{display:flex;border:1.5px solid var(--li);border-radius:999px;padding:3px}
+.idi button{border:0;background:transparent;border-radius:999px;padding:6px 12px;font:700 13px Inter;color:var(--mu);cursor:pointer}.idi button[aria-pressed=true]{background:var(--os);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;background:var(--te);color:#fff;text-decoration:none;font:700 16px Inter,sans-serif;border:2px solid var(--te);cursor:pointer}
+.btn:hover{background:#9a4524}.btn.c{background:transparent;color:var(--os);border-color:var(--os)}
+.hero{padding:30px 0 90px}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.tag{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ol)}
+h1{font-size:clamp(50px,6.8vw,98px);line-height:.98;margin:14px 0 22px}h1 em{color:var(--te)}
+.hero p{font-size:19px;color:var(--mu);max-width:470px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.estr{margin-top:22px;color:var(--mu);font-size:15px}.estr b{color:var(--os)}
+.ven{background:var(--ar);border-radius:240px 240px 24px 24px;aspect-ratio:4/5;max-width:430px;width:100%;margin-left:auto;display:grid;place-items:end center;overflow:hidden}
+.ven svg{width:100%}
+section{padding:90px 0}
+h2{font-size:clamp(42px,5.4vw,70px);line-height:1;margin:0 0 12px}
+.lead{color:var(--mu);max-width:620px;margin:0 0 40px;font-size:18px}
+.est{background:var(--ar)}
+.ag{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.q{margin-bottom:24px}.q h3{font:700 14px Inter;margin:0 0 10px;text-transform:uppercase;letter-spacing:.08em;color:var(--mu)}
+.fechas{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fechas label{font-size:13px;color:var(--mu);font-weight:600}
+input[type=date]{width:100%;padding:12px 14px;border:2px solid var(--li);border-radius:12px;font:600 16px Inter;color:var(--os);background:var(--bl);margin-top:4px}
+input:focus{outline:none;border-color:var(--te)}
+.step{display:flex;align-items:center;gap:14px}.step button{width:44px;height:44px;border-radius:50%;border:2px solid var(--os);background:var(--bl);font:700 22px Inter;cursor:pointer;color:var(--os)}.step b{font:400 40px "Instrument Serif";min-width:34px;text-align:center}
+.vista{position:sticky;top:20px;background:var(--bl);border-radius:26px;padding:24px}
+.mes{text-align:center;font:400 28px "Instrument Serif";margin:0 0 10px;}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;font-size:14px}
+.cal span{padding:7px 0;border-radius:8px}.cal .h{font-weight:700;color:var(--mu);font-size:12px}
+.cal .n{background:var(--te);color:#fff}.cal .in{background:var(--os);color:#fff}.cal .out{outline:2px solid var(--os)}
+.resu{background:var(--ar);border-radius:18px;padding:16px 18px;margin:16px 0 18px}
+.resu p{margin:0;display:flex;justify-content:space-between;gap:12px;font-size:15px}.resu p+p{border-top:1px dashed var(--li);padding-top:6px;margin-top:6px}.resu b{text-align:right}
+.err{color:#b3261e;font-weight:600;font-size:15px;margin:0 0 10px;min-height:0}
+.vista .btn{width:100%}
+.chica{font-size:13px;color:var(--mu);margin:12px 0 0}
+.barrio{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.barrio div{border-top:2px solid var(--os);padding-top:18px}.barrio h3{font-size:30px;margin:0 0 6px}.barrio p{margin:0;color:var(--mu)}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:var(--ar);border-radius:22px;padding:26px}.info h3{margin:0 0 6px;font-size:28px}.info p{margin:0}.info a{color:var(--te);font-weight:700}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){.hero .w,.ag{grid-template-columns:1fr}.barrio,.info{grid-template-columns:1fr}.vista{position:static}section{padding:60px 0}.ven{max-width:340px;margin:0 auto}}
+@media (max-width:520px){.w{padding:0 16px}.logo{font-size:24px}header .btn{display:none}.fechas{grid-template-columns:1fr}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para My Soho Serrano. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#">My Soho <em>Serrano</em></a>
+  <div class="der">
+    <div class="idi" role="group" aria-label="Idioma / Language"><button type="button" data-l="es" aria-pressed="true">ES</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+    <a class="btn" href="https://wa.me/5491133822212" target="_blank" rel="noopener" data-en="Book">Reservar</a>
+  </div>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="tag" data-en="Stay · Serrano 629 · Villa Crespo, Buenos Aires">Alojamiento · Serrano 629 · Villa Crespo</span>
+    <h1><span data-en="Your home in Buenos Aires,">Tu casa en Buenos Aires,</span> <em data-en="in Villa Crespo.">en Villa Crespo.</em></h1>
+    <p data-en="A comfortable place to stay in a real neighborhood: cafés, outlets and Palermo Soho within walking distance. Check your dates and ask us on WhatsApp.">Un lugar cómodo para quedarte en un barrio de verdad: cafés, outlets y Palermo Soho caminando. Elegí tus fechas y consultanos por WhatsApp.</p>
+    <div class="cta"><a class="btn" href="#estadia" data-en="Check my dates">Ver mis fechas</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=My%20Soho%20Serrano%20Serrano%20629%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener" data-en="Directions">Cómo llegar</a></div>
+    <p class="estr"><b>4,8★</b> · <span data-en="44 Google reviews">44 reseñas en Google</span></p>
+  </div>
+  <div class="ven" aria-hidden="true">
+    <svg viewBox="0 0 300 330">
+      <rect x="40" y="200" width="220" height="70" rx="14" fill="#b5562f"/><rect x="52" y="180" width="70" height="34" rx="12" fill="#fffdf9"/><rect x="178" y="180" width="70" height="34" rx="12" fill="#fffdf9"/>
+      <rect x="30" y="262" width="240" height="22" rx="8" fill="#6f7550"/><rect x="40" y="284" width="10" height="30" fill="#22201d"/><rect x="250" y="284" width="10" height="30" fill="#22201d"/>
+      <path d="M60 40h180v110H60z" fill="#fffdf9"/><path d="M150 40v110M60 95h180" stroke="#e0d5c6" stroke-width="6"/>
+      <circle cx="210" cy="70" r="16" fill="#f2b84b"/>
+      <path d="M232 160c-14-10-10-40 6-44 2 20 10 30-6 44zM246 168c4-20 26-26 32-14-14 4-22 8-32 14z" fill="#6f7550"/><rect x="236" y="160" width="26" height="22" rx="4" fill="#22201d"/>
+      <rect x="0" y="314" width="300" height="16" fill="#e0d5c6"/>
+    </svg>
+  </div>
+</div></section>
+
+<section class="est" id="estadia"><div class="w">
+  <h2 data-en="Plan your stay">Calculá tu estadía</h2>
+  <p class="lead" data-en="Choose your dates and how many guests. We'll show you the nights and a suggested unit, and you send it to us on WhatsApp.">Elegí las fechas y cuántos son. Te mostramos las noches y la unidad sugerida, y nos lo mandás por WhatsApp.</p>
+  <div class="ag">
+    <div>
+      <div class="q"><h3 data-en="Dates">Fechas</h3>
+        <div class="fechas"><label><span data-en="Check-in">Llegada</span><input type="date" id="ent"></label><label><span data-en="Check-out">Salida</span><input type="date" id="sal"></label></div>
+      </div>
+      <div class="q"><h3 data-en="Guests">Huéspedes</h3><div class="step"><button type="button" id="menos" aria-label="−">−</button><b id="hue">2</b><button type="button" id="mas" aria-label="+">+</button></div></div>
+      <div class="barrio" style="grid-template-columns:1fr;gap:14px;margin-top:30px">
+        <div><h3 data-en="Long stays">Estadías largas</h3><p data-en="Staying a month or more? Ask us for a monthly rate.">¿Te quedás un mes o más? Pedinos la tarifa mensual.</p></div>
+      </div>
+    </div>
+    <aside class="vista" aria-live="polite">
+      <p class="mes" id="mes"></p>
+      <div class="cal" id="cal"></div>
+      <div class="resu">
+        <p><span data-en="Nights">Noches</span><b id="noc"></b></p>
+        <p><span data-en="Suggested unit">Unidad sugerida</span><b id="uni"></b></p>
+      </div>
+      <p class="err" id="err"></p>
+      <a class="btn" id="wa-estadia" href="https://wa.me/5491133822212" target="_blank" rel="noopener" data-en="Ask on WhatsApp">Consultar por WhatsApp</a>
+      <p class="chica" data-en="Sample units for this demo: My Soho Serrano's real ones go here.">Unidades de ejemplo para la demo: van las de My Soho Serrano.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2 data-en="The neighborhood">El barrio</h2>
+  <p class="lead" data-en="Sample texts for this demo: real photos and recommendations go here.">Textos de ejemplo para la demo: van las fotos y recomendaciones reales.</p>
+  <div class="barrio">
+    <div><h3 data-en="Coffee & brunch">Cafés y brunch</h3><p data-en="Villa Crespo is full of specialty coffee shops and bakeries.">Villa Crespo está lleno de cafés de especialidad y panaderías.</p></div>
+    <div><h3 data-en="Outlets">Outlets</h3><p data-en="Clothing outlets and design stores a few blocks away.">Outlets de ropa y tiendas de diseño a pocas cuadras.</p></div>
+    <div><h3 data-en="Palermo Soho">Palermo Soho</h3><p data-en="Bars, restaurants and nightlife within walking distance.">Bares, restaurantes y vida nocturna caminando.</p></div>
+  </div>
+</div></section>
+
+<section id="visitanos" style="padding-top:0"><div class="w">
+  <div class="info">
+    <div><h3 data-en="Where">Dónde</h3><p>Serrano 629, Villa Crespo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=My%20Soho%20Serrano%20Serrano%20629%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener" data-en="Directions →">Cómo llegar →</a></p></div>
+    <div><h3 data-en="Contact">Atención</h3><p data-en="We answer every day.">Te respondemos todos los días.</p></div>
+    <div><h3>WhatsApp</h3><p>+54 9 11 3382-2212</p><p style="margin-top:8px"><a href="https://wa.me/5491133822212" target="_blank" rel="noopener" data-en="Write to us →">Escribinos →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>My Soho Serrano © 2026</span><span>Serrano 629 · Villa Crespo · Buenos Aires</span></div></footer>
+<a class="flota" href="https://wa.me/5491133822212" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  let L = "es"; const T = (es, en) => L === "es" ? es : en;
+  const noches = (a, b) => Math.round((Date.UTC(...b.split("-").map((x, i) => i === 1 ? x - 1 : +x)) - Date.UTC(...a.split("-").map((x, i) => i === 1 ? x - 1 : +x))) / 864e5);
+  const unidad = h => h <= 2 ? ["Estudio", "Studio"] : h <= 4 ? ["Dos ambientes", "One-bedroom apartment"] : ["Tres ambientes", "Two-bedroom apartment"];
+  console.assert(noches("2026-12-20", "2026-12-27") === 7 && noches("2027-02-27", "2027-03-02") === 3 && unidad(3)[0] === "Dos ambientes", "soho");
+  const ent = document.getElementById("ent"), sal = document.getElementById("sal");
+  const iso = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  const d1 = new Date(); d1.setDate(d1.getDate() + 14); const d2 = new Date(d1); d2.setDate(d2.getDate() + 5);
+  ent.min = sal.min = iso(new Date()); ent.value = iso(d1); sal.value = iso(d2);
+  let h = 2;
+  document.getElementById("menos").onclick = () => { h = Math.max(1, h - 1); pintar(); };
+  document.getElementById("mas").onclick = () => { h = Math.min(6, h + 1); pintar(); };
+  [ent, sal].forEach(x => x.addEventListener("input", pintar));
+  const txt = [...document.querySelectorAll("[data-en]")].map(e => [e, e.textContent, e.dataset.en]);
+  document.querySelector(".idi").onclick = e => { const b = e.target.closest("button"); if (!b) return; L = b.dataset.l;
+    document.documentElement.lang = L; document.querySelectorAll(".idi button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    txt.forEach(([el, es, en]) => el.textContent = T(es, en)); pintar(); };
+  function pintar(){
+    document.getElementById("hue").textContent = h;
+    const ok = ent.value && sal.value && noches(ent.value, sal.value) > 0, n = ok ? noches(ent.value, sal.value) : 0, u = unidad(h);
+    document.getElementById("err").textContent = ok ? "" : T("La salida tiene que ser después de la llegada.", "Check-out must be after check-in.");
+    const base = new Date((ent.value || iso(d1)) + "T12:00"), y = base.getFullYear(), m = base.getMonth();
+    document.getElementById("mes").textContent = base.toLocaleDateString(T("es-AR", "en-US"), {month: "long", year: "numeric"}).replace(/^./, c => c.toUpperCase());
+    const pri = (new Date(y, m, 1).getDay() + 6) % 7, dm = new Date(y, m + 1, 0).getDate();
+    const cab = T("LMMJVSD", "MTWTFSS").split("").map(c => `<span class="h">${c}</span>`).join("");
+    document.getElementById("cal").innerHTML = cab + "<span></span>".repeat(pri) + Array.from({length: dm}, (_, i) => { const di = iso(new Date(y, m, i + 1));
+      const c = !ok ? "" : di === ent.value ? "in" : di === sal.value ? "out" : di > ent.value && di < sal.value ? "n" : ""; return `<span class="${c}">${i + 1}</span>`; }).join("");
+    const f = v => new Date(v + "T12:00").toLocaleDateString(T("es-AR", "en-US"), {day: "numeric", month: "long"});
+    document.getElementById("noc").textContent = ok ? `${n} · ${f(ent.value)} → ${f(sal.value)}` : "—";
+    document.getElementById("uni").textContent = `${T(u[0], u[1])} · ${h} ${T(h === 1 ? "huésped" : "huéspedes", h === 1 ? "guest" : "guests")}`;
+    const largo = n >= 28 ? T("\n¿Tienen tarifa mensual?", "\nDo you have a monthly rate?") : "";
+    const msg = ok ? T(`Hola My Soho Serrano! Quiero consultar disponibilidad del ${f(ent.value)} al ${f(sal.value)} (${n} noches) para ${h} ${h === 1 ? "persona" : "personas"}.${largo}\n¿Tienen lugar y cuánto sale?`,
+                       `Hi My Soho Serrano! I'd like to check availability from ${f(ent.value)} to ${f(sal.value)} (${n} nights) for ${h} ${h === 1 ? "guest" : "guests"}.${largo}\nIs it available, and what's the price?`)
+                 : T("Hola My Soho Serrano! Quiero consultar disponibilidad.", "Hi My Soho Serrano! I'd like to check availability.");
+    document.getElementById("wa-estadia").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

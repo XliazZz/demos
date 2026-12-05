@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antro · Cocina en cueva · Villa Crespo</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ro:#15110e;--pi:#241e19;--pi2:#2f2720;--br:#ef6a2e;--am:#f4b860;--cr:#f1e8dc;--mu:#a89b8c;--li:#3d342c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--ro);color:var(--cr);font:400 17px/1.6 Inter,system-ui,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.logo{font-family:Syne,sans-serif}
+header .w{display:flex;align-items:center;justify-content:space-between;height:80px;gap:16px}
+.logo{font-size:28px;font-weight:800;color:var(--cr);text-decoration:none;letter-spacing:.04em;line-height:1}.logo small{display:block;font:600 11px Inter;letter-spacing:.22em;color:var(--br);text-transform:uppercase;margin-top:3px}
+nav{display:flex;gap:28px;font-weight:600}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--am)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;background:var(--br);color:#fff;text-decoration:none;font:700 16px Inter,sans-serif;border:2px solid var(--br);cursor:pointer}
+.btn:hover{background:#d85820}.btn.c{background:transparent;color:var(--cr);border-color:var(--li)}
+.hero{padding:30px 0 90px}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.tag{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--am)}
+h1{font-size:clamp(46px,6.4vw,90px);line-height:.98;margin:14px 0 22px;font-weight:800}h1 em{font-style:normal;color:var(--br)}
+.hero p{font-size:19px;color:var(--mu);max-width:470px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.estr{margin-top:22px;color:var(--mu);font-size:15px}.estr b{color:var(--am)}
+.hero svg{width:100%;max-width:470px;display:block;margin-left:auto}
+section{padding:90px 0}
+h2{font-size:clamp(38px,4.8vw,62px);line-height:1.02;margin:0 0 12px;font-weight:800}
+.lead{color:var(--mu);max-width:620px;margin:0 0 40px;font-size:18px}
+.mesa{background:var(--pi)}
+.ag{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start}
+.q{margin-bottom:26px}.q h3{font:700 14px Inter;margin:0 0 10px;text-transform:uppercase;letter-spacing:.1em;color:var(--mu)}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:2px solid var(--li);background:transparent;border-radius:999px;padding:9px 16px;font:600 15px Inter;color:var(--cr);cursor:pointer}
+.op[aria-pressed=true]{background:var(--am);border-color:var(--am);color:var(--ro)}
+.inv{display:flex;align-items:center;gap:16px}.inv input{flex:1;accent-color:var(--br)}.inv b{font:800 30px Syne;min-width:70px;text-align:right}
+.platos{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pla{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;border:2px solid var(--li);background:var(--ro);border-radius:14px;padding:10px 14px;font:600 15px Inter;color:var(--cr);cursor:pointer}
+.pla small{color:var(--br);letter-spacing:1px;white-space:nowrap}
+.pla[aria-pressed=true]{border-color:var(--am);background:var(--pi2)}
+.pla[aria-pressed=true]::after{content:"✓";color:var(--am);font-weight:700}
+.vista{position:sticky;top:20px;background:var(--ro);border:1px solid var(--li);border-radius:28px;padding:26px;text-align:center}
+.vista svg{width:100%;height:auto}
+.barra{height:8px;border-radius:9px;background:var(--li);overflow:hidden;margin:8px 0 0}.barra i{display:block;height:100%;background:var(--am);transition:width .25s}
+.resu{text-align:left;background:var(--pi2);border-radius:18px;padding:16px 18px;margin:14px 0 18px}
+.resu p{margin:0;display:flex;justify-content:space-between;gap:12px;font-size:15px}.resu p+p{border-top:1px dashed var(--li);padding-top:6px;margin-top:6px}.resu b{text-align:right}
+.vista .btn{width:100%}
+.chica{font-size:13px;color:var(--mu);margin:12px 0 0}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:var(--pi);border-radius:22px;padding:26px}.info h3{margin:0 0 6px;font-size:20px}.info p{margin:0;color:var(--mu)}.info a{color:var(--am);font-weight:700}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+@media (max-width:960px){nav{display:none}.hero .w,.ag{grid-template-columns:1fr}.info{grid-template-columns:1fr}.vista{position:static}section{padding:60px 0}.hero svg{max-width:360px;margin:0 auto}}
+@media (max-width:520px){.w{padding:0 16px}.platos{grid-template-columns:1fr}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Antro Cocina en cueva. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#">ANTRO<small>Cocina en cueva</small></a>
+  <nav><a href="#mesa">Armá la mesa</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn" href="https://wa.me/5491134540001" target="_blank" rel="noopener">Reservar</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="tag">Cocina asiática · Gurruchaga 1145 · Villa Crespo</span>
+    <h1>Cocina asiática, <em>en una cueva.</em></h1>
+    <p>Platos para compartir de lunes a sábado desde las 20 h. Bajá, sentate y pedí todo al centro de la mesa.</p>
+    <div class="cta"><a class="btn" href="#mesa">Armar la mesa</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Antro%20Cocina%20en%20cueva%20Gurruchaga%201145%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p class="estr"><b>4,8★</b> · 597 reseñas en Google · lunes a sábado de 20 a 1 h</p>
+  </div>
+  <svg viewBox="0 0 300 260" aria-hidden="true">
+    <path d="M10 260V140C10 50 80 8 150 8s140 42 140 132v120z" fill="#2f2720"/>
+    <path d="M40 260V150c0-70 50-110 110-110s110 40 110 110v110z" fill="#15110e"/>
+    <g fill="#3d342c"><circle cx="40" cy="110" r="8"/><circle cx="262" cy="96" r="10"/><circle cx="90" cy="36" r="6"/><circle cx="220" cy="40" r="7"/></g>
+    <line x1="110" y1="44" x2="110" y2="96" stroke="#3d342c" stroke-width="2"/><line x1="190" y1="44" x2="190" y2="80" stroke="#3d342c" stroke-width="2"/>
+    <rect x="96" y="96" width="28" height="38" rx="12" fill="#ef6a2e"/><rect x="176" y="80" width="28" height="38" rx="12" fill="#f4b860"/>
+    <circle cx="110" cy="115" r="40" fill="#ef6a2e" opacity=".14"/><circle cx="190" cy="99" r="40" fill="#f4b860" opacity=".12"/>
+    <rect x="60" y="200" width="180" height="12" rx="6" fill="#3d342c"/>
+    <path d="M100 200a26 16 0 0 1 52 0z" fill="#f1e8dc"/><path d="M160 200a22 13 0 0 1 44 0z" fill="#ef6a2e"/>
+    <path d="M112 170c4-10-4-14 0-24M126 170c4-10-4-14 0-24" stroke="#a89b8c" stroke-width="2" fill="none" opacity=".6"/>
+  </svg>
+</div></section>
+
+<section class="mesa" id="mesa"><div class="w">
+  <h2>Armá la mesa para compartir</h2>
+  <p class="lead">Decinos cuántos son y cuánto picante bancan. Te sugerimos cuántos platos pedir, elegís cuáles y reservás por WhatsApp.</p>
+  <div class="ag">
+    <div>
+      <div class="q"><h3>¿Cuántos son?</h3><div class="inv"><input type="range" id="n" min="2" max="10" value="4" aria-label="Cantidad de personas"><b id="nv">4</b></div></div>
+      <div class="q"><h3>¿Cuánto picante?</h3><div class="inv"><input type="range" id="pic" min="0" max="3" value="2" aria-label="Nivel de picante"><b id="picv" style="font-size:20px"></b></div></div>
+      <div class="q"><h3>Platos <span id="sug" style="text-transform:none;letter-spacing:0;font-weight:400"></span></h3><div class="platos" id="platos"></div></div>
+      <div class="q"><h3>¿Qué día?</h3><div class="ops" data-k="dia"></div></div>
+      <div class="q"><h3>¿A qué hora?</h3><div class="ops" data-k="hora"></div></div>
+    </div>
+    <aside class="vista" aria-live="polite">
+      <svg viewBox="0 0 320 180" role="img" aria-label="Mesa con los platos elegidos"><rect x="10" y="40" width="300" height="120" rx="60" fill="#2f2720"/><g id="cuencos"></g></svg>
+      <div class="barra"><i id="bar"></i></div>
+      <div class="resu">
+        <p><span>Platos</span><b id="cnt"></b></p>
+        <p><span>Día</span><b id="dd"></b></p>
+        <p><span>Hora</span><b id="hh"></b></p>
+      </div>
+      <a class="btn" id="wa-mesa" href="https://wa.me/5491134540001" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+      <p class="chica">Platos y horarios de ejemplo para la demo: van los de la carta de Antro.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="visitanos"><div class="w">
+  <h2>Visitanos</h2>
+  <div class="info" style="margin-top:30px">
+    <div><h3>Dónde</h3><p>Gurruchaga 1145, Villa Crespo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Antro%20Cocina%20en%20cueva%20Gurruchaga%201145%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horario</h3><p>Lunes a sábado de 20 a 1 h<br>Domingos cerrado</p></div>
+    <div><h3>Reservas</h3><p>011 15-3454-0001</p><p style="margin-top:8px"><a href="https://wa.me/5491134540001" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Antro · Cocina en cueva © 2026</span><span>Gurruchaga 1145 · Villa Crespo</span></div></footer>
+<a class="flota" href="https://wa.me/5491134540001" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  // [plato, nivel de picante 0-3, color del cuenco]
+  const PL = [["Gyozas de cerdo", 0, "#f1e8dc"], ["Bao de panceta", 1, "#f4b860"], ["Pollo karaage", 0, "#d9822b"], ["Ramen de miso", 1, "#e8c48a"],
+              ["Curry rojo", 2, "#ef6a2e"], ["Tataki de atún", 0, "#c4404a"], ["Fideos dan dan", 3, "#b8361c"], ["Langostinos al wok", 2, "#f08a4b"],
+              ["Berenjenas glaseadas", 1, "#6b3f5a"], ["Arroz frito con kimchi", 2, "#e05a3a"]];
+  const PIC = ["Nada", "Apenas", "Picante", "Fuego"];
+  const cuantos = n => Math.ceil(n * 1.5);
+  const visibles = max => PL.map((p, i) => i).filter(i => PL[i][1] <= max);
+  const dias = (desde, k) => { const r = [], d = new Date(desde); while (r.length < k) { if (d.getDay() !== 0) r.push(new Date(d)); d.setDate(d.getDate() + 1); } return r; };
+  const DIAS = dias(new Date(), 6);
+  console.assert(cuantos(2) === 3 && cuantos(5) === 8 && visibles(0).length === 3 && visibles(3).length === 10 && DIAS.every(d => d.getDay() !== 0), "antro");
+  const fmt = d => d.toLocaleDateString("es-AR", {weekday: "long", day: "numeric", month: "long"}).replace(",", "");
+  const O = {dia: DIAS.map(d => fmt(d).split(" ")[0] + " " + d.getDate()), hora: ["20:00", "20:30", "21:00", "21:30", "22:00", "22:30", "23:00"]};
+  const s = {dia: 0, hora: 2}, sel = new Set([0, 2, 4, 9]);
+  document.querySelectorAll(".ops[data-k]").forEach(g => { const k = g.dataset.k;
+    g.innerHTML = O[k].map((o, i) => `<button type="button" class="op" data-i="${i}" aria-pressed="${i === s[k]}">${o}</button>`).join("");
+    g.onclick = e => { const b = e.target.closest("button"); if (!b) return; s[k] = +b.dataset.i;
+      g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); }; });
+  const n = document.getElementById("n"), pic = document.getElementById("pic"), gp = document.getElementById("platos");
+  gp.onclick = e => { const b = e.target.closest("button"); if (!b) return; const i = +b.dataset.i; sel.has(i) ? sel.delete(i) : sel.add(i); pintar(); };
+  n.addEventListener("input", pintar);
+  pic.addEventListener("input", () => { visibles(3).forEach(i => { if (PL[i][1] > +pic.value) sel.delete(i); }); pintar(); });
+  function pintar(){
+    const p = +n.value, max = +pic.value, quiero = cuantos(p), v = visibles(max), lista = [...sel].sort((a, b) => a - b);
+    document.getElementById("nv").textContent = p; document.getElementById("picv").textContent = PIC[max];
+    document.getElementById("sug").textContent = `· para ${p} sugerimos ${quiero}`;
+    gp.innerHTML = v.map(i => `<button type="button" class="pla" data-i="${i}" aria-pressed="${sel.has(i)}"><span>${PL[i][0]}</span><small>${"🌶".repeat(PL[i][1])}</small></button>`).join("");
+    const k = lista.length, cols = Math.min(k, 5), filas = Math.ceil(k / 5);
+    document.getElementById("cuencos").innerHTML = lista.map((i, j) => { const f = Math.floor(j / 5), c = j % 5, enFila = f === filas - 1 ? k - f * 5 : 5;
+      const x = 160 + (c - (enFila - 1) / 2) * 54, y = filas === 1 ? 100 : 76 + f * 50;
+      return `<ellipse cx="${x}" cy="${y + 8}" rx="22" ry="8" fill="#15110e" opacity=".5"/><path d="M${x - 22} ${y}a22 16 0 0 0 44 0z" fill="#f1e8dc"/><ellipse cx="${x}" cy="${y}" rx="22" ry="7" fill="${PL[i][2]}"/>`; }).join("")
+      + Array.from({length: p}, (_, j) => { const a = Math.PI * 2 * j / p; return `<circle cx="${160 + Math.cos(a) * 150}" cy="${100 + Math.sin(a) * 70}" r="9" fill="#f4b860" opacity=".8"/>`; }).join("");
+    document.getElementById("bar").style.width = Math.min(100, k / quiero * 100) + "%";
+    const falta = quiero - k;
+    document.getElementById("cnt").textContent = `${k} de ${quiero} sugeridos${falta < 0 ? " (¡con hambre!)" : ""}`;
+    document.getElementById("dd").textContent = fmt(DIAS[s.dia]);
+    document.getElementById("hh").textContent = O.hora[s.hora] + " h";
+    const msg = `Hola Antro! Quiero reservar para ${p} personas el ${fmt(DIAS[s.dia])} a las ${O.hora[s.hora]} h.${k ? `\nTenemos ganas de: ${lista.map(i => PL[i][0].toLowerCase()).join(", ")}.` : ""}\n¿Tienen lugar?`;
+    document.getElementById("wa-mesa").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

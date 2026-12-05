@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monti Bar de Pastas · Villa Crespo</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--to:#c4331b;--cr:#fbf4e6;--al:#4d7a3a;--os:#2a1d16;--mu:#7d6a5c;--li:#ecdfc8;--pa:#f2cf7a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--cr);color:var(--os);font:400 17px/1.6 "Work Sans",system-ui,sans-serif}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.logo{font-family:Fraunces,serif}
+header{border-bottom:3px solid var(--to)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:80px;gap:16px}
+.logo{font-size:30px;font-weight:800;color:var(--to);text-decoration:none;line-height:1}.logo small{font:600 12px "Work Sans";letter-spacing:.18em;text-transform:uppercase;color:var(--os);display:block}
+nav{display:flex;gap:28px;font-weight:600}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--to)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:6px;background:var(--to);color:#fff;text-decoration:none;font:700 16px "Work Sans",sans-serif;border:2px solid var(--to);cursor:pointer}
+.btn:hover{background:#a8291a}.btn.c{background:transparent;color:var(--os);border-color:var(--os)}
+.hero{padding:50px 0 90px}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.tag{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--al)}
+h1{font-size:clamp(48px,6.4vw,92px);line-height:1;margin:14px 0 22px;font-weight:800}h1 em{color:var(--to);font-weight:600}
+.hero p{font-size:19px;color:var(--mu);max-width:470px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.estr{margin-top:22px;color:var(--mu);font-size:15px}.estr b{color:var(--os)}
+.mantel{background:repeating-linear-gradient(0deg,transparent 0 28px,rgba(196,51,27,.85) 28px 56px),repeating-linear-gradient(90deg,#fff 0 28px,rgba(196,51,27,.55) 28px 56px);border-radius:50%;aspect-ratio:1;display:grid;place-items:center;max-width:480px;width:100%;margin-left:auto}
+.mantel svg{width:80%}
+section{padding:90px 0}
+h2{font-size:clamp(38px,4.8vw,62px);line-height:1.05;margin:0 0 12px;font-weight:800}
+.lead{color:var(--mu);max-width:620px;margin:0 0 40px;font-size:18px}
+.arma{background:#fff;border-top:1px solid var(--li);border-bottom:1px solid var(--li)}
+.ag{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start}
+.q{margin-bottom:24px}.q h3{font:700 14px "Work Sans";margin:0 0 10px;text-transform:uppercase;letter-spacing:.08em;color:var(--mu)}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:2px solid var(--li);background:var(--cr);border-radius:6px;padding:9px 15px;font:600 15px "Work Sans";color:var(--os);cursor:pointer}
+.op[aria-pressed=true]{background:var(--os);border-color:var(--os);color:#fff}
+.step{display:flex;align-items:center;gap:14px}.step button{width:42px;height:42px;border-radius:6px;border:2px solid var(--os);background:#fff;font:700 22px "Work Sans";cursor:pointer;color:var(--os)}.step b{font:800 30px Fraunces;min-width:34px;text-align:center}
+.vista{position:sticky;top:20px;background:var(--cr);border:1px solid var(--li);border-radius:24px;padding:26px;text-align:center}
+.vista svg{width:100%;max-width:330px;height:auto}
+.resu{text-align:left;background:#fff;border-radius:16px;padding:16px 18px;margin:14px 0 18px;border:1px solid var(--li)}
+.resu p{margin:0;display:flex;justify-content:space-between;gap:12px;font-size:15px}.resu p+p{border-top:1px dashed var(--li);padding-top:6px;margin-top:6px}.resu b{text-align:right}
+.vista .btn{width:100%}
+.chica{font-size:13px;color:var(--mu);margin:12px 0 0}
+.carta{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.carta div{background:#fff;border-radius:20px;padding:28px;border:1px solid var(--li)}
+.carta svg{width:64px;height:64px}.carta h3{margin:12px 0 6px;font-size:24px}.carta p{margin:0;color:var(--mu)}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:#fff;border-radius:20px;padding:26px;border:1px solid var(--li)}.info h3{margin:0 0 6px;font-size:22px}.info p{margin:0}.info a{color:var(--to);font-weight:700}
+footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media (max-width:960px){nav{display:none}.hero .w,.ag{grid-template-columns:1fr}.carta,.info{grid-template-columns:1fr}.vista{position:static}section{padding:60px 0}.mantel{max-width:360px;margin:0 auto}}
+@media (max-width:520px){.w{padding:0 16px}}
+</style>
+</head>
+<body><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 100px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Elias para Monti Bar de Pastas III - Villa Crespo. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<header><div class="w">
+  <a class="logo" href="#">Monti<small>Bar de pastas</small></a>
+  <nav><a href="#plato">Armá tu plato</a><a href="#carta">La casa</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn" href="https://wa.me/5491124561695" target="_blank" rel="noopener">Pedir</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="tag">Bar de pastas · Av. Corrientes 4802 · Villa Crespo</span>
+    <h1>Pasta casera, <em>todos los días.</em></h1>
+    <p>Pastas y salsas para comer acá o llevar, de 12 a 23 h. Armá tu plato, elegí a qué hora lo querés y lo pedís por WhatsApp.</p>
+    <div class="cta"><a class="btn" href="#plato">Armar mi plato</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Monti%20Bar%20de%20Pastas%20III%20-%20Villa%20Crespo%20Av.%20Corrientes%204802%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <p class="estr"><b>4,5★</b> · 1.229 reseñas en Google · todos los días de 12 a 23 h</p>
+  </div>
+  <div class="mantel" aria-hidden="true">
+    <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="92" fill="#fff"/><circle cx="100" cy="100" r="74" fill="#fbf4e6"/><circle cx="100" cy="100" r="50" fill="#c4331b"/>
+      <g fill="none" stroke="#f2cf7a" stroke-width="6" stroke-linecap="round"><path d="M64 96c10-26 60-26 70 0s-40 34-54 12 20-30 34-14"/><path d="M70 120c18 12 50 12 64-8"/></g>
+      <circle cx="92" cy="92" r="4" fill="#fff"/><circle cx="110" cy="104" r="3" fill="#fff"/><path d="M118 74c8-4 14 0 14 6-8 2-12 0-14-6z" fill="#4d7a3a"/></svg>
+  </div>
+</div></section>
+
+<section class="arma" id="plato"><div class="w">
+  <h2>Armá tu plato</h2>
+  <p class="lead">Elegí la pasta, la salsa y lo que le sumás. Lo ves servido acá al lado y nos lo pedís con hora para comer acá o para retirar.</p>
+  <div class="ag">
+    <div>
+      <div class="q"><h3>Pasta</h3><div class="ops" data-k="pas"></div></div>
+      <div class="q"><h3>Salsa</h3><div class="ops" data-k="sal"></div></div>
+      <div class="q"><h3>Le sumás</h3><div class="ops" id="ext"></div></div>
+      <div class="q"><h3>¿Cuántos platos?</h3><div class="step"><button type="button" id="menos" aria-label="Uno menos">−</button><b id="cant">1</b><button type="button" id="mas" aria-label="Uno más">+</button></div></div>
+      <div class="q"><h3>¿Cómo lo querés?</h3><div class="ops" data-k="modo"></div></div>
+      <div class="q"><h3>¿A qué hora?</h3><div class="ops" id="horas"></div></div>
+    </div>
+    <aside class="vista" aria-live="polite">
+      <svg viewBox="0 0 220 220" role="img" aria-label="Vista del plato"><circle cx="110" cy="110" r="104" fill="#fff" stroke="#ecdfc8" stroke-width="3"/><circle cx="110" cy="110" r="82" fill="#fbf4e6"/><g id="comida"></g></svg>
+      <div class="resu">
+        <p><span>Plato</span><b id="pl"></b></p>
+        <p><span>Extras</span><b id="ex"></b></p>
+        <p><span>Cuándo</span><b id="cu"></b></p>
+      </div>
+      <a class="btn" id="wa-plato" href="https://wa.me/5491124561695" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+      <p class="chica">Pastas, salsas y extras de ejemplo para la demo: van los de la carta de Monti.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section id="carta"><div class="w">
+  <h2>La casa</h2>
+  <p class="lead">Ejemplos para la demo: van la carta y las fotos reales de Monti.</p>
+  <div class="carta">
+    <div><svg viewBox="0 0 64 64"><g fill="none" stroke="#f2cf7a" stroke-width="5" stroke-linecap="round"><path d="M10 40c10-20 34-20 44 0"/><path d="M16 46c8-10 24-10 32 0"/></g><path d="M8 48h48l-6 8H14z" fill="#c4331b"/></svg><h3>Pastas frescas</h3><p>Hechas en el día: largas, rellenas y ñoquis.</p></div>
+    <div><svg viewBox="0 0 64 64"><path d="M18 20h28l-4 36H22z" fill="#c4331b"/><rect x="16" y="14" width="32" height="8" rx="3" fill="#2a1d16"/><path d="M28 34c4-4 8-4 8 2s-8 6-8-2z" fill="#4d7a3a"/></svg><h3>Salsas de la casa</h3><p>Pomodoro, bolognesa, crema, pesto y más.</p></div>
+    <div><svg viewBox="0 0 64 64"><rect x="12" y="24" width="40" height="30" rx="4" fill="#f2cf7a"/><path d="M12 30h40" stroke="#c4331b" stroke-width="4"/><path d="M24 24v-8h16v8" fill="none" stroke="#2a1d16" stroke-width="4"/></svg><h3>Para llevar</h3><p>Pedí por WhatsApp y pasá a retirar a la hora que elegiste.</p></div>
+  </div>
+</div></section>
+
+<section id="visitanos" style="padding-top:0"><div class="w">
+  <h2>Visitanos</h2>
+  <div class="info" style="margin-top:30px">
+    <div><h3>Dónde</h3><p>Av. Corrientes 4802, Villa Crespo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Monti%20Bar%20de%20Pastas%20III%20-%20Villa%20Crespo%20Av.%20Corrientes%204802%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
+    <div><h3>Horario</h3><p>Todos los días<br>de 12 a 23 h</p></div>
+    <div><h3>Pedidos</h3><p>011 2456-1695</p><p style="margin-top:8px"><a href="https://wa.me/5491124561695" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Monti Bar de Pastas © 2026</span><span>Av. Corrientes 4802 · Villa Crespo</span></div></footer>
+<a class="flota" href="https://wa.me/5491124561695" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script>
+(function(){
+  const WA = document.querySelector('.flota').href;
+  const O = {pas: ["Spaghetti", "Pappardelle", "Ñoquis", "Sorrentinos", "Ravioles"],
+             sal: [["Pomodoro", "#c4331b"], ["Bolognesa", "#8a3a1c"], ["Crema y hongos", "#efe0c0"], ["Pesto", "#4d7a3a"], ["Mixta", "#d9774a"]].map(x => x[0]),
+             modo: ["Para comer acá", "Para retirar"]};
+  const COL = ["#c4331b", "#8a3a1c", "#efe0c0", "#4d7a3a", "#d9774a"];
+  const EXT = ["Parmesano", "Burrata", "Albahaca", "Picante"];
+  // horarios de hoy cada 15 min, desde dentro de 30 min, entre 12:30 y 22:45
+  const turnos = ahora => { const r = []; let m = Math.max(Math.ceil((ahora.getHours() * 60 + ahora.getMinutes() + 30) / 15) * 15, 750);
+    for (; m <= 1365; m += 15) r.push(String(Math.floor(m / 60)).padStart(2, "0") + ":" + String(m % 60).padStart(2, "0")); return r; };
+  const a = h => { const d = new Date(); d.setHours(h[0], h[1], 0, 0); return d; };
+  console.assert(turnos(a([10, 0]))[0] === "12:30" && turnos(a([10, 0])).length === 42 && turnos(a([22, 20])).length === 0 && turnos(a([20, 5]))[0] === "20:45", "monti");
+  let hoy = turnos(new Date()); const manana = hoy.length === 0; if (manana) hoy = turnos(a([10, 0]));
+  hoy = hoy.filter((_, i) => i % 2 === 0).slice(0, 10);
+  const s = {pas: 0, sal: 0, modo: 1, hora: 0}, ext = new Set([0]); let cant = 1;
+  document.querySelectorAll(".ops[data-k]").forEach(g => { const k = g.dataset.k;
+    g.innerHTML = O[k].map((o, i) => `<button type="button" class="op" data-i="${i}" aria-pressed="${i === s[k]}">${o}</button>`).join("");
+    g.onclick = e => { const b = e.target.closest("button"); if (!b) return; s[k] = +b.dataset.i;
+      g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); }; });
+  const gh = document.getElementById("horas");
+  gh.innerHTML = hoy.map((o, i) => `<button type="button" class="op" data-i="${i}" aria-pressed="${i === 0}">${o}</button>`).join("");
+  gh.onclick = e => { const b = e.target.closest("button"); if (!b) return; s.hora = +b.dataset.i; gh.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); };
+  const ge = document.getElementById("ext");
+  ge.innerHTML = EXT.map((o, i) => `<button type="button" class="op" data-i="${i}" aria-pressed="${ext.has(i)}">${o}</button>`).join("");
+  ge.onclick = e => { const b = e.target.closest("button"); if (!b) return; const i = +b.dataset.i; ext.has(i) ? ext.delete(i) : ext.add(i); b.setAttribute("aria-pressed", ext.has(i)); pintar(); };
+  document.getElementById("menos").onclick = () => { cant = Math.max(1, cant - 1); pintar(); };
+  document.getElementById("mas").onclick = () => { cant = Math.min(12, cant + 1); pintar(); };
+  // posiciones fijas para que el plato no "salte" al cambiar opciones
+  const P = Array.from({length: 14}, (_, i) => [110 + Math.cos(i * 2.4) * (12 + i * 3.4), 110 + Math.sin(i * 2.4) * (12 + i * 3.4), i * 47 % 180]);
+  function pasta(t){ const pa = "#f2cf7a", st = 'stroke="#d9a94a" stroke-width="1.5"';
+    if (t === 0) return `<g fill="none" stroke="${pa}" stroke-width="5" stroke-linecap="round">${[0, 1, 2, 3].map(i => `<path d="M${70 + i * 4} ${100 + i * 6}c14-${30 - i * 4} ${66 - i * 6}-${30 - i * 4} ${76 - i * 8} 0s-${44 - i * 4} ${30 - i * 2}-${58 - i * 6} ${8 + i}"/>`).join("")}</g>`;
+    if (t === 1) return P.slice(0, 9).map(([x, y, r]) => `<rect x="${x - 20}" y="${y - 6}" width="40" height="12" rx="6" fill="${pa}" ${st} transform="rotate(${r} ${x} ${y})"/>`).join("");
+    if (t === 2) return P.map(([x, y, r]) => `<ellipse cx="${x}" cy="${y}" rx="9" ry="6" fill="${pa}" ${st} transform="rotate(${r} ${x} ${y})"/>`).join("");
+    if (t === 3) return P.slice(0, 6).map(([x, y]) => `<circle cx="${x}" cy="${y}" r="17" fill="${pa}" ${st}/><circle cx="${x}" cy="${y}" r="10" fill="none" stroke="#e5b95c" stroke-width="2"/>`).join("");
+    return P.slice(0, 9).map(([x, y, r]) => `<rect x="${x - 11}" y="${y - 11}" width="22" height="22" rx="3" fill="${pa}" stroke="#d9a94a" stroke-width="2" stroke-dasharray="3 2" transform="rotate(${r} ${x} ${y})"/>`).join(""); }
+  function pintar(){
+    const c = COL[s.sal];
+    let g = `<path d="M110 52c34 0 60 22 58 54s-30 58-62 56-56-26-54-58 24-52 58-52z" fill="${c}" opacity=".9"/>` + pasta(s.pas);
+    if (s.pas !== 0) g += `<path d="M80 96c10-8 24 0 34-6s22 2 30 10" fill="none" stroke="${c}" stroke-width="10" stroke-linecap="round" opacity=".85"/>`;
+    if (ext.has(1)) g += `<circle cx="110" cy="110" r="22" fill="#fffaf0" stroke="#efe6d2" stroke-width="2"/>`;
+    if (ext.has(0)) g += P.map(([x, y]) => `<rect x="${x + 6}" y="${y - 8}" width="4" height="4" fill="#fffbe8"/>`).join("");
+    if (ext.has(2)) g += `<path d="M128 74c10-6 20 0 18 8-10 2-16-2-18-8zM92 140c-10 4-12 14-4 16 6-6 6-12 4-16z" fill="#4d7a3a"/>`;
+    if (ext.has(3)) g += P.slice(0, 10).map(([x, y]) => `<circle cx="${x - 7}" cy="${y + 6}" r="1.8" fill="#e01b0b"/>`).join("");
+    document.getElementById("comida").innerHTML = g;
+    document.getElementById("cant").textContent = cant;
+    const plato = `${O.pas[s.pas]} con ${O.sal[s.sal].toLowerCase()}`, ex = [...ext].sort().map(i => EXT[i].toLowerCase());
+    const cuando = `${manana ? "Mañana" : "Hoy"} a las ${hoy[s.hora]} h`;
+    document.getElementById("pl").textContent = `${cant} × ${plato}`;
+    document.getElementById("ex").textContent = ex.length ? ex.join(", ") : "Sin extras";
+    document.getElementById("cu").textContent = `${cuando} · ${O.modo[s.modo].toLowerCase()}`;
+    const msg = `Hola Monti! Quiero pedir ${cant} ${cant === 1 ? "plato" : "platos"} de ${plato.toLowerCase()}${ex.length ? ` (con ${ex.join(", ")})` : ""}.\n${O.modo[s.modo]}, ${cuando.toLowerCase()}.\n¿Me confirman?`;
+    document.getElementById("wa-plato").href = WA + "?text=" + encodeURIComponent(msg);
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>
