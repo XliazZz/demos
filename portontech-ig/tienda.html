@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tienda · PortonTech Automatizaciones</title>
+<meta name="description" content="Motores para portones corredizos, controles remotos, cremalleras y servicios de instalación. Pedí precio por WhatsApp.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<script src="js/app.js" defer></script>
+</head>
+<body><style>.drawer-pie{padding-bottom:78px}footer.sitio .base{padding-bottom:110px}</style><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 24px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Persiana Estudio para PortonTech Automatizaciones. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<a class="sr" href="#contenido">Saltar al contenido</a>
+<div class="aviso-top"><div class="w"><span>Envíos a todo el país por Vía Cargo</span><span class="der">Instalación y reparación desde Ituzaingó · <a href="https://wa.me/5491178931605" target="_blank" rel="noopener">WhatsApp 11 7893-1605</a></span></div></div>
+<header class="sitio">
+  <div class="w">
+    <a class="marca" href="index.html"><img src="img/logo.png" alt="" width="42" height="42"><span>PortonTech<small>AUTOMATIZACIONES</small></span></a>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="tienda.html" aria-current="page">Tienda</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="que-motor.html">¿Qué motor necesito?</a>
+      <a href="como-comprar.html">Cómo comprar</a>
+    </nav>
+    <div class="acciones">
+      <a class="btn wa" href="https://wa.me/5491178931605?text=Hola%20PortonTech!%20Quer%C3%ADa%20hacer%20una%20consulta." target="_blank" rel="noopener" style="padding:12px 16px;font-size:14px">WhatsApp</a>
+      <button class="icono" type="button" data-abrir-pedido aria-label="Ver mi pedido"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><span class="badge badge-pedido" hidden>0</span></button>
+      <button class="icono hamb" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menú"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="contenido">
+<div class="titulo-pag">
+  <div class="w">
+    <nav class="migas" aria-label="Estás en"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span id="miga-actual">Tienda</span></nav>
+    <h1 id="titulo-t">Tienda</h1>
+    <p>Sumá lo que necesitás al pedido y mandalo por WhatsApp. Te respondemos con precio, stock y costo de envío.</p>
+  </div>
+</div>
+
+<section style="padding-top:36px">
+  <div class="w tienda">
+    <aside class="lateral">
+      <div><h2>Categorías</h2><ul id="lista-cats"></ul></div>
+      <div class="ayuda"><b>¿No sabés qué motor elegir?</b>Calculá el peso de tu portón y te decimos cuál le va. <a href="que-motor.html">Calcular</a></div>
+      <div class="ayuda"><b>¿Necesitás algo que no está?</b>Escribinos: trabajamos con más repuestos de los que mostramos acá. <a href="https://wa.me/5491178931605?text=Hola%20PortonTech!%20Busco%20un%20repuesto%3A%20" target="_blank" rel="noopener">Consultar</a></div>
+    </aside>
+    <div>
+      <nav class="chips-cat" id="chips-cat" aria-label="Categorías"></nav>
+      <div class="barra-t">
+        <label class="buscar"><span class="sr">Buscar en la tienda</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input class="inp" id="q" type="search" placeholder="Buscar: control, cremallera, motor…"></label>
+        <div style="display:flex;gap:12px;align-items:center"><span class="chico" id="cuenta" aria-live="polite"></span>
+          <label><span class="sr">Ordenar</span><select id="orden"><option value="rel">Más pedidos primero</option><option value="az">Nombre, de la A a la Z</option></select></label></div>
+      </div>
+      <div class="grilla" id="grilla"></div>
+      <p class="chico" style="margin-top:18px">Catálogo de ejemplo armado con lo que PortonTech muestra en Instagram. Algunas fotos son de referencia.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="sitio">
+  <div class="w cols">
+    <div>
+      <a class="marca" href="index.html"><img src="img/logo.png" alt="" width="42" height="42"><span>PortonTech<small>AUTOMATIZACIONES</small></span></a>
+      <p>Técnicos especializados en automatizar portones, brindando comodidad y seguridad.</p>
+    </div>
+    <div><h2>Tienda</h2><ul>
+      <li><a href="tienda.html?cat=motores">Motores</a></li><li><a href="tienda.html?cat=controles">Controles</a></li><li><a href="tienda.html?cat=repuestos">Repuestos</a></li><li><a href="tienda.html?cat=servicios">Servicios</a></li></ul></div>
+    <div><h2>Ayuda</h2><ul>
+      <li><a href="que-motor.html">¿Qué motor necesito?</a></li><li><a href="como-comprar.html">Cómo comprar</a></li><li><a href="como-comprar.html#envios">Envíos</a></li><li><a href="como-comprar.html#preguntas">Preguntas frecuentes</a></li></ul></div>
+    <div><h2>Contacto</h2><ul>
+      <li><a href="https://wa.me/5491178931605" target="_blank" rel="noopener">WhatsApp 11 7893-1605</a></li>
+      <li><a href="https://www.instagram.com/portontech/" target="_blank" rel="noopener">Instagram @portontech</a></li>
+      <li>Ituzaingó, Buenos Aires</li></ul></div>
+  </div>
+  <div class="w base"><span>© PortonTech Automatizaciones</span><a href="como-comprar.html#creditos">Créditos de las fotos</a></div>
+</footer>
+
+<div class="velo" id="velo"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-t" aria-hidden="true" inert>
+  <div class="drawer-cab"><h2 id="drawer-t">Tu pedido <span id="drawer-n" class="chico"></span></h2><button class="cerrar" type="button" aria-label="Cerrar">×</button></div>
+  <div class="drawer-lista" id="drawer-lista"></div>
+  <div class="drawer-pie" id="drawer-pie">
+    <p>No cobramos nada ahora: te pasamos precio y stock por WhatsApp.</p>
+    <a class="btn a ancho" href="carrito.html">Terminar pedido</a>
+    <button class="btn c ancho" type="button" onclick="cerrarPanel()">Seguir mirando</button>
+  </div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const qs = new URLSearchParams(location.search);
+  let cat = CATS[qs.get('cat')] ? qs.get('cat') : '';
+  const enlaces = () => [['', 'Todo', PRODUCTOS.length], ...Object.entries(CATS).map(([k, v]) => [k, v, PRODUCTOS.filter(p => p.cat === k).length])];
+  function pintarCats() {
+    $('#lista-cats').innerHTML = enlaces().map(([k, v, n]) => `<li><a href="tienda.html${k ? '?cat=' + k : ''}" data-cat="${k}" aria-current="${k === cat}">${v} <span>${n}</span></a></li>`).join('');
+    $('#chips-cat').innerHTML = enlaces().map(([k, v]) => `<a href="tienda.html${k ? '?cat=' + k : ''}" data-cat="${k}" aria-current="${k === cat}">${v}</a>`).join('');
+    $('#titulo-t').textContent = cat ? CATS[cat] : 'Tienda';
+    $('#miga-actual').innerHTML = cat ? `<a href="tienda.html">Tienda</a> <span aria-hidden="true">/</span> ${CATS[cat]}` : 'Tienda';
+  }
+  function pintar() {
+    const q = $('#q').value.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+    let ls = PRODUCTOS.filter(p => !cat || p.cat === cat)
+      .filter(p => !q || (p.nombre + ' ' + p.corto + ' ' + CATS[p.cat]).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').includes(q));
+    if ($('#orden').value === 'az') ls = [...ls].sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
+    else ls = [...ls].sort((a, b) => (b.destacado || 0) - (a.destacado || 0));
+    $('#cuenta').textContent = ls.length === 1 ? '1 resultado' : `${ls.length} resultados`;
+    $('#grilla').innerHTML = ls.length ? ls.map(tarjeta).join('') :
+      `<div class="vacio" style="grid-column:1/-1"><b>No encontramos «${esc($('#q').value)}»</b>Probá con otra palabra o <a href="https://wa.me/${WA}?text=${encodeURIComponent('Hola PortonTech! Busco: ' + $('#q').value)}" target="_blank" rel="noopener">preguntanos por WhatsApp</a>.</div>`;
+  }
+  // categorías sin recargar la página
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[data-cat]'); if (!a) return;
+    e.preventDefault(); cat = a.dataset.cat; pintarCats(); pintar();
+    try { history.replaceState(null, '', a.getAttribute('href')); } catch {}  // file:// no deja cambiar la URL
+  });
+  $('#q').addEventListener('input', pintar); $('#orden').addEventListener('change', pintar);
+  pintarCats(); pintar();
+});
+</script>
+</body>
+</html>
