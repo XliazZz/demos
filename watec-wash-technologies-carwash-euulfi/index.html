@@ -56,7 +56,7 @@ h2{font-weight:800;font-size:clamp(36px,4.6vw,58px);line-height:1.04;letter-spac
 .info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .info div{background:var(--cl);border-radius:18px;padding:26px}.info h3{margin:0 0 6px;font-size:20px}.info p{margin:0}.info a{color:var(--az);font-weight:600}
 footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.flota{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#1e88e5;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
 @media (max-width:960px){nav{display:none}.hero .w,.eg{grid-template-columns:1fr}.porq,.info{grid-template-columns:1fr}.ticket{position:static}section{padding:60px 0}.hero{padding:120px 0 70px}.auto{max-width:440px}}
 @media (max-width:520px){.w{padding:0 16px}.cards{grid-template-columns:1fr 1fr}.datos{gap:20px}}
 </style>
@@ -65,7 +65,7 @@ footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:fle
 <header><div class="w">
   <a class="logo" href="#">wa<span>tec</span></a>
   <nav><a href="#lavado">Elegí tu lavado</a><a href="#porque">Por qué Watec</a><a href="#visitanos">Visitanos</a></nav>
-  <a class="btn" href="https://wa.me/5491124333333" target="_blank" rel="noopener">Reservar</a>
+  <a class="btn" href="tel:+541124333333">Reservar</a>
 </div></header>
 
 <section class="hero">
@@ -74,7 +74,7 @@ footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:fle
   <div>
     <span class="tag">Wash Technologies · Villa Crespo</span>
     <h1>Tu auto <span>como nuevo</span>, sin esperar de más.</h1>
-    <p>Lavado exterior, interior completo y detailing en Av. Corrientes 6150. Elegí el lavado, mirá cuánto tarda y reservá tu horario por WhatsApp.</p>
+    <p>Lavado exterior, interior completo y detailing en Av. Corrientes 6150. Elegí el lavado, mirá cuánto tarda y reservá tu horario por teléfono.</p>
     <div class="cta"><a class="btn" href="#lavado">Elegir mi lavado</a><a class="btn c" href="https://www.google.com/maps/search/?api=1&amp;query=Watec%20Wash%20Technologies%20Carwash%20Av.%20Corrientes%206150%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
     <div class="datos"><div><b>4,8★</b><span>376 reseñas en Google</span></div><div><b>7 días</b><span>abierto toda la semana</span></div></div>
   </div>
@@ -100,7 +100,8 @@ footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:fle
         <label>Día<select id="dia"></select></label>
         <label>Hora<select id="hora"></select></label>
       </div>
-      <a class="btn" id="wa-lav" href="https://wa.me/5491124333333" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+      <a class="btn" id="wa-lav" href="tel:+541124333333">Llamar para reservar</a>
+      <p class="chica" id="decir" style="margin-top:12px;font-size:14px"></p>
       <p class="chica">Servicios y tiempos de ejemplo para la demo: van los de Watec.</p>
     </aside>
   </div>
@@ -121,14 +122,13 @@ footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:fle
   <div class="info" style="margin-top:30px">
     <div><h3>Dónde</h3><p>Av. Corrientes 6150, Villa Crespo</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Watec%20Wash%20Technologies%20Carwash%20Av.%20Corrientes%206150%2C%20C1414%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar →</a></p></div>
     <div><h3>Horario</h3><p>Lunes a sábado de 9 a 20 h<br>Domingos de 10 a 18 h</p></div>
-    <div><h3>Reservas</h3><p>011 2433-3333</p><p style="margin-top:8px"><a href="https://wa.me/5491124333333" target="_blank" rel="noopener">Por WhatsApp →</a></p></div>
+    <div><h3>Reservas</h3><p>011 2433-3333</p><p style="margin-top:8px"><a href="tel:+541124333333">Llamar →</a></p></div>
   </div>
 </div></section>
 <footer><div class="w"><span>Watec Wash Technologies © 2026</span><span>Av. Corrientes 6150 · Villa Crespo</span></div></footer>
-<a class="flota" href="https://wa.me/5491124333333" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<a class="flota" href="tel:+541124333333" aria-label="Llamanos"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></a>
 <script>
 (function(){
-  const WA = document.querySelector('.flota').href;
   // [nombre, factor de tiempo, ícono]
   const VEH = [["Auto chico", 1, "M8 26q0-6 6-7l8-7h20l9 7q7 1 7 7v4H8z"], ["Sedán", 1.15, "M4 26q0-6 6-7l10-8h22l12 8q8 1 8 7v4H4z"], ["SUV / pickup", 1.4, "M4 28V16q0-4 4-4h40l10 8q6 1 6 6v2z"], ["Moto", .6, "M14 28a5 5 0 1 0 0-.1M50 28a5 5 0 1 0 0-.1M14 28l12-12h10l6 6h8"]];
   // [nombre, detalle, minutos base]
@@ -167,8 +167,8 @@ footer{padding:26px 0 100px;color:var(--mu);font-size:14px}footer .w{display:fle
   }
   function mensaje(){
     const m = minutos(s.veh, s.serv, [...s.ext]), d = dias[+dia.value].toLocaleDateString("es-AR", {weekday: "long", day: "numeric", month: "long"});
-    const msg = `Hola Watec! Quiero reservar un lavado ${SERV[s.serv][0].toLowerCase()} para ${VEH[s.veh][0].toLowerCase()}${s.ext.size ? ", con " + [...s.ext].map(i => EXT[i][0].toLowerCase()).join(" y ") : ""}.\nLa web dice que tarda unos ${fmt(m)}.\n¿Tienen lugar el ${d} a las ${hora.value} h?`;
-    document.getElementById("wa-lav").href = WA + "?text=" + encodeURIComponent(msg);
+    // Watec no tiene WhatsApp: el botón llama y la web le dice al cliente qué pedir
+    document.getElementById("decir").textContent = `Al llamar, pedí: lavado ${SERV[s.serv][0].toLowerCase()} para ${VEH[s.veh][0].toLowerCase()}${s.ext.size ? ", con " + [...s.ext].map(i => EXT[i][0].toLowerCase()).join(" y ") : ""}, el ${d} a las ${hora.value} h (unos ${fmt(m)}).`;
   }
   pintar();
 })();
