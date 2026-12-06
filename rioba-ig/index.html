@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Rioba · Bodegón porteño en Palermo Viejo</title>
+<meta name="description" content="Platos clásicos y contundentes, milanesas gigantes para compartir, vermú tirado y pingüinos. Costa Rica 4588, Palermo. El cubierto no se cobra.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ultra&family=Instrument+Serif:ital@1&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<script src="js/carta.js" defer></script>
+<script src="js/app.js" defer></script>
+</head>
+<body><style>.mesa-pie{padding-bottom:78px}footer.sitio .base{padding-bottom:110px}</style><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 24px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Persiana Estudio para Rioba. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<a class="sr" href="#contenido">Saltar al contenido</a>
+<header class="sitio">
+  <div class="w">
+    <button class="icono hamb" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menú"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="carta.html">La carta</a>
+      <a href="bebidas.html">Vermú y vinos</a>
+      <a href="reservas.html">Reservas y horarios</a>
+    </nav>
+    <a class="sello" href="index.html" aria-current="page"><img src="img/logo.png" alt="Rioba, Palermo Viejo: ir al inicio" width="86" height="86"></a>
+    <div class="acciones">
+      <a class="btn negro chico-btn" href="https://rioba.meitre.com/" target="_blank" rel="noopener">Reservar mesa</a>
+      <button class="icono" type="button" data-abrir-mesa aria-label="Ver la mesa"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 9h16M6 9v11M18 9v11M3 9l2-4h14l2 4"/></svg><span class="txt-mesa">La mesa</span><span class="badge badge-mesa" hidden>0</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="hero">
+  <div class="letras" aria-hidden="true"><b>R</b><b>I</b><b>O</b><b>B</b><b>A</b><span>Palermo<br>Viejo</span></div>
+  <div class="mesa-hero">
+    <div class="hoja">
+      <span class="estado" data-estado></span>
+      <h1>Bodegón porteño</h1>
+      <p class="it">Platos clásicos y contundentes, vermú tirado y todo lo que buscás.</p>
+      <div class="bts"><a class="btn negro" href="https://rioba.meitre.com/" target="_blank" rel="noopener">Reservar mesa</a><a class="btn linea-btn" href="carta.html">Ver la carta</a></div>
+      <p class="cubierto">En Rioba, el cubierto no se cobra.</p>
+    </div>
+    <div class="platos-hero">
+      <figure><img src="img/f02.webp" alt="Rabas a la romana con mayonesa cítrica" width="241" height="286"><figcaption>Rabas</figcaption></figure>
+      <figure><img src="img/f09.webp" alt="Milanesa gigante con papas pay en el centro de la mesa" width="241" height="286"><figcaption>Milanesa gigante</figcaption></figure>
+      <figure><img src="img/f07.webp" alt="Lasagna gratinada con espinaca" width="241" height="286"><figcaption>Lasagna de la nona</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="w gigantes">
+    <div class="fotos-g"><img src="img/f05.webp" alt="Milanesa cortada al medio con papas fritas y papas pay" loading="lazy" width="241" height="286"><img src="img/f03.webp" alt="Milanesa con espinaca a la crema sobre el mantel a cuadros" loading="lazy" width="241" height="286"></div>
+    <div>
+      <h2>Milanesas gigantes</h2>
+      <p class="it" style="margin:8px 0 18px">Para compartir entre 3 o 4, con guarnición a elección.</p>
+      <div id="milas"></div>
+      <div class="bts"><a class="btn amarillo" href="carta.html#milanesas">Sumar a la mesa</a><a class="btn linea-btn" href="carta.html">Toda la carta</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec hueso">
+  <div class="w pedimos">
+    <div>
+      <h2>¿Cuánto pedimos?</h2>
+      <p class="it" style="margin-top:8px">Acá las porciones son grandes. Armá la mesa antes de venir.</p>
+      <ol class="pasos">
+        <li><div><b>Sumá platos desde la carta</b><span>Cada uno con el + de la porción que quieran: gigante o individual.</span></div></li>
+        <li><div><b>Decinos cuántos son</b><span>Te avisamos si los principales alcanzan o si conviene sumar otro.</span></div></li>
+        <li><div><b>Mandáselo al grupo</b><span>Con el total y cuánto pone cada uno, por WhatsApp.</span></div></li>
+      </ol>
+      <a class="btn negro" href="carta.html">Armar la mesa</a>
+    </div>
+    <div class="ticket" aria-label="Ejemplo de una mesa para 6">
+      <h3>Somos 6</h3>
+      <div id="ejemplo"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec negra">
+  <div class="w vermu">
+    <div class="fotos-v"><img src="img/f06.webp" alt="Vermú con rodaja de naranja junto a una fuente de papas" loading="lazy" width="241" height="286"><img src="img/f17.webp" alt="Tinto de verano y buñuelos de acelga con parmesano" loading="lazy" width="241" height="211"></div>
+    <div>
+      <h2>Vermú tirado y pingüinos</h2>
+      <p class="it">Por vaso o en la jarra de siempre, para la mesa.</p>
+      <div class="tabla-v" id="tirados"></div>
+      <a class="btn amarillo" href="bebidas.html">Ver tragos y vinos</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="w visita">
+    <div>
+      <h2>Vení a Rioba</h2>
+      <p class="dato">Costa Rica 4588, Palermo Viejo</p>
+      <ul class="horarios" id="horarios"></ul>
+      <span class="cubierto-g">El cubierto no se cobra</span>
+    </div>
+    <div>
+      <iframe class="mapa" title="Mapa: Rioba en Costa Rica 4588" loading="lazy" src="https://www.google.com/maps?q=Rioba+Bodeg%C3%B3n,+Costa+Rica+4588,+Buenos+Aires&amp;output=embed"></iframe>
+      <div class="bts"><a class="btn negro" href="https://rioba.meitre.com/" target="_blank" rel="noopener">Reservar mesa</a><a class="btn linea-btn" href="reservas.html">Grupos y cumpleaños</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec hueso">
+  <div class="w">
+    <div class="cab"><div><h2>32,5 mil nos siguen</h2><p>Lo que sale de la cocina, en Instagram.</p></div><a class="btn negro" href="https://www.instagram.com/rioba.bodegon/" target="_blank" rel="noopener">Seguir a @rioba.bodegon</a></div>
+    <div class="ig" id="ig"></div>
+  </div>
+</section>
+</main>
+
+<footer class="sitio">
+  <div class="w cols">
+    <div class="f-marca">
+      <img src="img/logo.png" alt="Rioba, Palermo Viejo" width="96" height="96">
+      <p>Platos clásicos y contundentes, vermú tirado y todo lo que buscás.</p>
+    </div>
+    <div><h2>Dónde estamos</h2><ul>
+      <li>Costa Rica 4588, Palermo</li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Rioba%20Bodeg%C3%B3n%2C%20Costa%20Rica%204588%2C%20Buenos%20Aires" target="_blank" rel="noopener">Cómo llegar</a></li></ul></div>
+    <div><h2>Horarios</h2><ul>
+      <li>Domingo a jueves de 12 a 0 h</li><li>Viernes y sábado de 12 a 1 h</li></ul></div>
+    <div><h2>Contacto</h2><ul>
+      <li><a href="https://rioba.meitre.com/" target="_blank" rel="noopener">Reservas en Meitre</a></li>
+      <li><a href="https://wa.me/5491133312247" target="_blank" rel="noopener">WhatsApp 11 3331-2247</a></li>
+      <li><a href="https://www.instagram.com/rioba.bodegon/" target="_blank" rel="noopener">Instagram @rioba.bodegon</a></li></ul></div>
+  </div>
+  <div class="w base"><span>© Rioba Bodegón</span><span>Precios de la carta de Rioba. Pueden cambiar sin aviso.</span></div>
+</footer>
+
+<div class="velo" id="velo"></div>
+<aside class="mesa" id="mesa" role="dialog" aria-modal="true" aria-labelledby="mesa-t" aria-hidden="true" inert>
+  <div class="mesa-cab"><h2 id="mesa-t">La mesa</h2><button class="cerrar" type="button" aria-label="Cerrar">×</button></div>
+  <div class="mesa-lista" id="mesa-lista"></div>
+  <div class="mesa-pie" id="mesa-pie"></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const it = id => CARTA.find(i => i.id === id);
+  $('#milas').innerHTML = CARTA.filter(i => i.cat === 'milanesas').map(i =>
+    `<div class="renglon"><b>${esc(i.n)}</b><span class="pr">${precio(i.v[0][1])}<span>${i.v[0][2] === 4 && i.v[0][3] === 4 ? 'para 4' : 'para 3 o 4'}</span></span></div>`).join('');
+  // ejemplo armado con precios reales: 1 gigante + 1 carne al horno + 2 entradas, para 6
+  const ej = [['mila-napo', 0, 1], ['carne-horno', 0, 1], ['provoleta', 0, 1], ['rabas', 0, 1]];
+  const tot = ej.reduce((s, [id, k, n]) => s + it(id).v[k][1] * n, 0);
+  const [a, b] = ej.reduce(([a, b], [id, k, n]) => { const v = it(id).v[k]; return v[3] ? [a + v[2] * n, b + v[3] * n] : [a, b]; }, [0, 0]);
+  const al = alcanza(a, b, 6);
+  $('#ejemplo').innerHTML = ej.map(([id, k, n]) => `<div class="renglon"><b>${n} × ${esc(it(id).n)}</b><span class="pr">${precio(it(id).v[k][1] * n)}</span>${it(id).v[k][0] ? `<small>${esc(it(id).v[k][0])}</small>` : ''}</div>`).join('') +
+    `<p class="alcanza ${al.nivel}">${al.txt}</p><div class="tot"><span>Cada uno pone</span><span>${precio(Math.ceil(tot / 6))}</span></div>`;
+  $('#tirados').innerHTML = '<div class="renglon titulos"><span></span><span>Vaso</span><span>Pingüino</span></div>' +
+    ['vermu', 'tinto-verano', 'sidra'].map(id => `<div class="renglon"><b>${esc(it(id).n)}</b><span class="pr">${precio(it(id).v[0][1])}</span><span class="pr">${precio(it(id).v[1][1])}</span></div>`).join('');
+  const hoy = (new Date().getDay() + 6) % 7;
+  $('#horarios').innerHTML = DIAS.map((d, i) => `<li${i === hoy ? ' class="hoy"' : ''}><span>${d}</span><b>${HORARIO[i]}</b></li>`).join('');
+  $('#ig').innerHTML = [1, 8, 10, 13, 14, 18].map(i => `<a href="${IG}" target="_blank" rel="noopener"><img src="img/f${String(i).padStart(2, '0')}.webp" alt="Foto de Rioba en Instagram" loading="lazy"></a>`).join('');
+});
+</script>
+</body>
+</html>

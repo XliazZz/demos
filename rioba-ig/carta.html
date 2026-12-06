@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>La carta · Rioba Bodegón</title>
+<meta name="description" content="La carta de Rioba con precios: entradas, milanesas gigantes para compartir, carnes, pastas caseras, guarniciones y postres.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ultra&family=Instrument+Serif:ital@1&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<script src="js/carta.js" defer></script>
+<script src="js/app.js" defer></script>
+</head>
+<body><style>.mesa-pie{padding-bottom:78px}footer.sitio .base{padding-bottom:110px}</style><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 24px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Persiana Estudio para Rioba. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<a class="sr" href="#contenido">Saltar al contenido</a>
+<header class="sitio">
+  <div class="w">
+    <button class="icono hamb" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menú"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="carta.html" aria-current="page">La carta</a>
+      <a href="bebidas.html">Vermú y vinos</a>
+      <a href="reservas.html">Reservas y horarios</a>
+    </nav>
+    <a class="sello" href="index.html"><img src="img/logo.png" alt="Rioba, Palermo Viejo: ir al inicio" width="86" height="86"></a>
+    <div class="acciones">
+      <a class="btn negro chico-btn" href="https://rioba.meitre.com/" target="_blank" rel="noopener">Reservar mesa</a>
+      <button class="icono" type="button" data-abrir-mesa aria-label="Ver la mesa"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 9h16M6 9v11M18 9v11M3 9l2-4h14l2 4"/></svg><span class="txt-mesa">La mesa</span><span class="badge badge-mesa" hidden>0</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="contenido">
+<div class="titulo-pag">
+  <div class="w">
+    <h1>La carta</h1>
+    <p>Tocá + para sumar a la mesa: te decimos si alcanza para todos y cuánto pone cada uno.<span class="it">En Rioba, el cubierto no se cobra.</span></p>
+  </div>
+</div>
+
+<section style="padding:0 0 70px">
+  <div class="w carta">
+    <nav class="indice" aria-label="Secciones de la carta"><h2>La carta</h2><div id="indice"></div><p class="chico" style="margin:14px 12px 0"><a href="bebidas.html">Vermú, tragos y vinos</a></p></nav>
+    <div>
+      <div class="barra-c">
+        <nav class="chips" id="chips" aria-label="Secciones de la carta"></nav>
+        <label class="buscar"><span class="sr">Buscar en la carta</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Buscar: milanesa, provoleta, flan…" autocomplete="off"></label>
+        <span class="chico" id="cuenta" aria-live="polite"></span>
+      </div>
+      <div id="secciones"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="sitio">
+  <div class="w cols">
+    <div class="f-marca">
+      <img src="img/logo.png" alt="Rioba, Palermo Viejo" width="96" height="96">
+      <p>Platos clásicos y contundentes, vermú tirado y todo lo que buscás.</p>
+    </div>
+    <div><h2>Dónde estamos</h2><ul>
+      <li>Costa Rica 4588, Palermo</li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Rioba%20Bodeg%C3%B3n%2C%20Costa%20Rica%204588%2C%20Buenos%20Aires" target="_blank" rel="noopener">Cómo llegar</a></li></ul></div>
+    <div><h2>Horarios</h2><ul>
+      <li>Domingo a jueves de 12 a 0 h</li><li>Viernes y sábado de 12 a 1 h</li></ul></div>
+    <div><h2>Contacto</h2><ul>
+      <li><a href="https://rioba.meitre.com/" target="_blank" rel="noopener">Reservas en Meitre</a></li>
+      <li><a href="https://wa.me/5491133312247" target="_blank" rel="noopener">WhatsApp 11 3331-2247</a></li>
+      <li><a href="https://www.instagram.com/rioba.bodegon/" target="_blank" rel="noopener">Instagram @rioba.bodegon</a></li></ul></div>
+  </div>
+  <div class="w base"><span>© Rioba Bodegón</span><span>Precios de la carta de Rioba. Pueden cambiar sin aviso.</span></div>
+</footer>
+
+<div class="velo" id="velo"></div>
+<aside class="mesa" id="mesa" role="dialog" aria-modal="true" aria-labelledby="mesa-t" aria-hidden="true" inert>
+  <div class="mesa-cab"><h2 id="mesa-t">La mesa</h2><button class="cerrar" type="button" aria-label="Cerrar">×</button></div>
+  <div class="mesa-lista" id="mesa-lista"></div>
+  <div class="mesa-pie" id="mesa-pie"></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>document.addEventListener('DOMContentLoaded', () => montarCarta('carta'));</script>
+</body>
+</html>

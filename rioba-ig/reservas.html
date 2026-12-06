@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Reservas y horarios · Rioba Bodegón</title>
+<meta name="description" content="Reservá tu mesa en Rioba, consultá por grupos y cumpleaños, horarios y cómo llegar a Costa Rica 4588, Palermo Viejo.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ultra&family=Instrument+Serif:ital@1&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<script src="js/carta.js" defer></script>
+<script src="js/app.js" defer></script>
+</head>
+<body><style>.mesa-pie{padding-bottom:78px}footer.sitio .base{padding-bottom:110px}</style><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 24px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Persiana Estudio para Rioba. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<a class="sr" href="#contenido">Saltar al contenido</a>
+<header class="sitio">
+  <div class="w">
+    <button class="icono hamb" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menú"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="carta.html">La carta</a>
+      <a href="bebidas.html">Vermú y vinos</a>
+      <a href="reservas.html" aria-current="page">Reservas y horarios</a>
+    </nav>
+    <a class="sello" href="index.html"><img src="img/logo.png" alt="Rioba, Palermo Viejo: ir al inicio" width="86" height="86"></a>
+    <div class="acciones">
+      <a class="btn negro chico-btn" href="https://rioba.meitre.com/" target="_blank" rel="noopener">Reservar mesa</a>
+      <button class="icono" type="button" data-abrir-mesa aria-label="Ver la mesa"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 9h16M6 9v11M18 9v11M3 9l2-4h14l2 4"/></svg><span class="txt-mesa">La mesa</span><span class="badge badge-mesa" hidden>0</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="contenido">
+<div class="titulo-pag">
+  <div class="w">
+    <h1>Reservas y horarios</h1>
+    <p><span class="estado" data-estado></span><br>Costa Rica 4588, Palermo Viejo.<span class="it">Domingo a jueves de 12 a 0 h, viernes y sábado de 12 a 1 h.</span></p>
+  </div>
+</div>
+
+<section class="sec">
+  <div class="w reservar">
+    <div class="caja">
+      <h2>Reservá tu mesa</h2>
+      <p>Las reservas se toman online, en Meitre: elegís el día, el horario y cuántos son.</p>
+      <a class="btn negro" href="https://rioba.meitre.com/" target="_blank" rel="noopener">Reservar mesa</a>
+    </div>
+    <div>
+      <h2 style="font-size:30px">¿Vienen muchos?</h2>
+      <p class="chico" style="font-size:16px;margin-top:6px">Para un cumpleaños o una mesa grande, contanos cuándo y cuántos son. Te responden por WhatsApp.</p>
+      <form class="form" id="grupo" novalidate>
+        <div class="dos">
+          <div><label for="g-fecha">Día</label><input type="date" id="g-fecha" required></div>
+          <div><label for="g-hora">Hora</label><select id="g-hora" required></select></div>
+        </div>
+        <fieldset><legend>Cuántos son</legend><div class="paso" role="group" aria-label="Cantidad de personas"><button type="button" data-g="-1" aria-label="Una persona menos">−</button><output id="g-n">10</output><button type="button" data-g="1" aria-label="Una persona más">+</button></div></fieldset>
+        <div><label for="g-motivo">¿Qué festejan?</label><select id="g-motivo"><option value="">Nada en especial</option><option>Un cumpleaños</option><option>Una despedida</option><option>Un fin de año</option></select></div>
+        <p class="error" id="g-error" role="alert" hidden></p>
+        <button class="btn rojo ancho" type="submit">Consultar por WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="sec hueso">
+  <div class="w visita">
+    <div>
+      <h2>Horarios</h2>
+      <ul class="horarios" id="horarios"></ul>
+      <span class="cubierto-g">El cubierto no se cobra</span>
+    </div>
+    <div>
+      <h2>Cómo llegar</h2>
+      <p class="dato" style="margin-bottom:14px">Costa Rica 4588, Palermo Viejo.</p>
+      <iframe class="mapa" title="Mapa: Rioba en Costa Rica 4588" loading="lazy" src="https://www.google.com/maps?q=Rioba+Bodeg%C3%B3n,+Costa+Rica+4588,+Buenos+Aires&amp;output=embed"></iframe>
+      <div class="bts"><a class="btn negro" href="https://www.google.com/maps/search/?api=1&amp;query=Rioba%20Bodeg%C3%B3n%2C%20Costa%20Rica%204588%2C%20Buenos%20Aires" target="_blank" rel="noopener">Abrir en Google Maps</a><a class="btn linea-btn" href="https://wa.me/5491133312247" target="_blank" rel="noopener">WhatsApp</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="sitio">
+  <div class="w cols">
+    <div class="f-marca">
+      <img src="img/logo.png" alt="Rioba, Palermo Viejo" width="96" height="96">
+      <p>Platos clásicos y contundentes, vermú tirado y todo lo que buscás.</p>
+    </div>
+    <div><h2>Dónde estamos</h2><ul>
+      <li>Costa Rica 4588, Palermo</li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Rioba%20Bodeg%C3%B3n%2C%20Costa%20Rica%204588%2C%20Buenos%20Aires" target="_blank" rel="noopener">Cómo llegar</a></li></ul></div>
+    <div><h2>Horarios</h2><ul>
+      <li>Domingo a jueves de 12 a 0 h</li><li>Viernes y sábado de 12 a 1 h</li></ul></div>
+    <div><h2>Contacto</h2><ul>
+      <li><a href="https://rioba.meitre.com/" target="_blank" rel="noopener">Reservas en Meitre</a></li>
+      <li><a href="https://wa.me/5491133312247" target="_blank" rel="noopener">WhatsApp 11 3331-2247</a></li>
+      <li><a href="https://www.instagram.com/rioba.bodegon/" target="_blank" rel="noopener">Instagram @rioba.bodegon</a></li></ul></div>
+  </div>
+  <div class="w base"><span>© Rioba Bodegón</span><span>Precios de la carta de Rioba. Pueden cambiar sin aviso.</span></div>
+</footer>
+
+<div class="velo" id="velo"></div>
+<aside class="mesa" id="mesa" role="dialog" aria-modal="true" aria-labelledby="mesa-t" aria-hidden="true" inert>
+  <div class="mesa-cab"><h2 id="mesa-t">La mesa</h2><button class="cerrar" type="button" aria-label="Cerrar">×</button></div>
+  <div class="mesa-lista" id="mesa-lista"></div>
+  <div class="mesa-pie" id="mesa-pie"></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const DIA_TXT = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+function mensajeGrupo(fecha, hora, n, motivo) {
+  const d = new Date(fecha + 'T12:00');
+  return `¡Hola Rioba! Somos ${n} y queremos ir el ${DIA_TXT[d.getDay()]} ${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')} a las ${hora}.` +
+    (motivo ? ` Es ${motivo.toLowerCase()}.` : '') + ' ¿Tienen lugar?';
+}
+console.assert(mensajeGrupo('2026-12-12', '21:00', 12, 'Un cumpleaños') === '¡Hola Rioba! Somos 12 y queremos ir el sábado 12/12 a las 21:00. Es un cumpleaños. ¿Tienen lugar?', 'mensajeGrupo');
+console.assert(mensajeGrupo('2026-12-07', '13:30', 8, '') === '¡Hola Rioba! Somos 8 y queremos ir el lunes 07/12 a las 13:30. ¿Tienen lugar?', 'mensajeGrupo sin motivo');
+
+document.addEventListener('DOMContentLoaded', () => {
+  const hoy = (new Date().getDay() + 6) % 7;
+  $('#horarios').innerHTML = DIAS.map((d, i) => `<li${i === hoy ? ' class="hoy"' : ''}><span>${d}</span><b>${HORARIO[i]}</b></li>`).join('');
+  const horas = []; for (let h = 12; h < 24; h++) horas.push(`${h}:00`, `${h}:30`);
+  $('#g-hora').innerHTML = '<option value="">Elegí</option>' + horas.map(h => `<option>${h}</option>`).join('');
+  const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  $('#g-fecha').min = iso(new Date());
+  let n = 10;
+  $('#grupo').addEventListener('click', e => { const b = e.target.closest('[data-g]'); if (b) { n = Math.max(2, Math.min(60, n + +b.dataset.g)); $('#g-n').textContent = n; } });
+  $('#grupo').addEventListener('submit', e => {
+    e.preventDefault();
+    const f = $('#g-fecha').value, h = $('#g-hora').value, err = $('#g-error');
+    const falta = !f ? 'Elegí el día.' : f < iso(new Date()) ? 'Ese día ya pasó: elegí otro.' : !h ? 'Elegí la hora.' : '';
+    err.hidden = !falta; err.textContent = falta;
+    if (falta) return;
+    window.open(wa(mensajeGrupo(f, h, n, $('#g-motivo').value)), '_blank', 'noopener');
+  });
+});
+</script>
+</body>
+</html>
