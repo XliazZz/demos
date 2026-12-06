@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Carta · Molly's Coffee and Bar</title>
+<meta name="description" content="La carta completa de Molly's con precios: cafetería, waffles, brunch, tortas, desayunos, sandwiches, platos y opciones sin TACC.">
+<link rel="icon" href="img/perfil.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<script src="js/carta.js" defer></script>
+<script src="js/app.js" defer></script>
+</head>
+<body><style>.mesa-pie{padding-bottom:78px}footer.sitio .base{padding-bottom:110px}</style><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 24px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Persiana Estudio para Molly's. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<a class="sr" href="#contenido">Saltar al contenido</a>
+<div class="franja"><div class="w"><span>Brunch todo el día · Lunes a domingo de 8 a 21 h</span><span class="der"><span class="estado" data-estado></span></span></div></div>
+<header class="sitio">
+  <div class="w">
+    <a class="marca" href="index.html"><img src="img/logo-negro.png" alt="Molly's Coffee and Bar" width="150" height="45"></a>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="carta.html" aria-current="page">Carta</a>
+      <a href="brunch.html">Brunch</a>
+      <a href="ejecutivo.html">Menú ejecutivo</a>
+      <a href="sucursales.html">Sucursales</a>
+    </nav>
+    <div class="acciones">
+      <a class="btn verde chico-btn" href="https://www.pedidosya.com.ar/restaurantes/buenos-aires/mollys-menu" target="_blank" rel="noopener">Pedir delivery</a>
+      <button class="icono" type="button" data-abrir-mesa aria-label="Ver mi mesa"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M4 9h16M6 9v11M18 9v11M3 9l2-4h14l2 4"/></svg><span class="txt-mesa">Mi mesa</span><span class="badge badge-mesa" hidden>0</span></button>
+      <button class="icono hamb" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menú"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="contenido">
+<div class="titulo-pag foto" style="background-image:url(img/local-3.webp)">
+  <div class="w">
+    <h1>La carta</h1>
+    <p>Todo lo que servimos, con precios. Tocá + para sumar a tu mesa y saber cuánto pone cada uno.</p>
+  </div>
+</div>
+
+<section style="padding:10px 0 70px">
+  <div class="w carta">
+    <nav class="indice" aria-label="Categorías de la carta"><h2>Categorías</h2><div id="indice"></div></nav>
+    <div>
+      <div class="barra-c">
+        <nav class="chips" id="chips" aria-label="Categorías de la carta"></nav>
+        <label class="buscar"><span class="sr">Buscar en la carta</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Buscar: palta, nutella, lomo, cheesecake…" autocomplete="off"></label>
+        <span class="chico" id="cuenta" aria-live="polite"></span>
+      </div>
+      <div id="secciones"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="sitio">
+  <div class="w cols">
+    <div>
+      <img src="img/logo-blanco.png" alt="Molly's Coffee and Bar" width="180" height="54">
+      <p>Brunch, café y cocina abierta todo el día, en cuatro locales de Buenos Aires.</p>
+    </div>
+    <div><h2>Locales</h2><ul>
+      <li>Riglos 299</li><li>Av. Acoyte 500</li><li>Av. La Plata 502</li><li>Cuenca 2299</li>
+      <li><a href="sucursales.html">Cómo llegar</a></li></ul></div>
+    <div><h2>La carta</h2><ul>
+      <li><a href="carta.html">Carta completa</a></li><li><a href="brunch.html">Brunch para compartir</a></li><li><a href="ejecutivo.html">Menú ejecutivo</a></li><li><a href="carta.html#menu-sin-tacc">Sin TACC</a></li></ul></div>
+    <div><h2>Contacto</h2><ul>
+      <li><a href="https://wa.me/541130323490" target="_blank" rel="noopener">WhatsApp 11 3032-3490</a></li>
+      <li><a href="https://www.instagram.com/mollys_coffeeandbar/" target="_blank" rel="noopener">Instagram @mollys_coffeeandbar</a></li>
+      <li><a href="https://www.pedidosya.com.ar/restaurantes/buenos-aires/mollys-menu" target="_blank" rel="noopener">Delivery por PedidosYa</a></li></ul></div>
+  </div>
+  <div class="w base"><span>© Molly's Coffee and Bar</span><span>Precios de la carta online de Molly's. Pueden cambiar sin aviso.</span></div>
+</footer>
+
+<div class="velo" id="velo"></div>
+<aside class="mesa" id="mesa" role="dialog" aria-modal="true" aria-labelledby="mesa-t" aria-hidden="true" inert>
+  <div class="mesa-cab"><h2 id="mesa-t">Tu mesa</h2><button class="cerrar" type="button" aria-label="Cerrar">×</button></div>
+  <div class="mesa-lista" id="mesa-lista"></div>
+  <div class="mesa-pie" id="mesa-pie"></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const q = $('#q');
+  function pintar() {
+    const t = sinTildes(q.value.trim());
+    const ok = i => !t || sinTildes(i.n + ' ' + i.d.join(' ') + ' ' + CATS.find(c => c.id === i.cat).nombre).includes(t);
+    const enMesa = Mesa.leer().items;
+    let total = 0;
+    $('#secciones').innerHTML = CATS.map(c => {
+      const its = CARTA.filter(i => i.cat === c.id && ok(i)); total += its.length;
+      if (!its.length) return '';
+      return `<section class="cat-sec" id="${c.id}" aria-labelledby="h-${c.id}">
+        <div class="cat-cab"><img src="${c.foto}" alt="" loading="lazy"><div><h2 id="h-${c.id}">${esc(c.nombre)}</h2><p>${its.length} ${its.length === 1 ? 'opción' : 'opciones'}</p></div></div>
+        <div class="platos">${its.map(i => `<div class="plato"><b>${esc(i.n)}</b><span class="pr">${precio(i.p)}</span>
+          <button class="mas" type="button" data-sumar="${i.id}" ${enMesa[i.id] ? `data-n="${enMesa[i.id]}"` : ''} aria-label="Sumar ${esc(i.n)} a tu mesa">+</button>
+          ${i.d.length ? `<span class="desc">${esc(i.d.join(' · '))}</span>` : ''}</div>`).join('')}</div></section>`;
+    }).join('') || `<div class="sin-res"><b>No encontramos «${esc(q.value)}» en la carta.</b><br>Probá con otra palabra o <a href="${wa('Hola Molly\'s! Quería consultar si tienen ' + q.value)}" target="_blank" rel="noopener">preguntanos por WhatsApp</a>.</div>`;
+    $('#cuenta').textContent = t ? `${total} ${total === 1 ? 'resultado' : 'resultados'}` : '';
+    const vis = CATS.filter(c => $('#' + c.id));
+    $('#indice').innerHTML = vis.map(c => `<a href="#${c.id}" data-c="${c.id}">${esc(c.nombre)} <span>${CARTA.filter(i => i.cat === c.id && ok(i)).length}</span></a>`).join('');
+    $('#chips').innerHTML = vis.map(c => `<a href="#${c.id}" data-c="${c.id}">${esc(c.nombre)}</a>`).join('');
+    marcar();
+  }
+  // marca en el índice la categoría que se está viendo
+  function marcar() {
+    const secs = $$('.cat-sec'); let act = secs[0];
+    for (const s of secs) if (s.getBoundingClientRect().top < 200) act = s;
+    $$('[data-c]').forEach(a => a.setAttribute('aria-current', !!act && a.dataset.c === act.id));
+    const chip = $(`#chips [data-c="${act && act.id}"]`);
+    if (chip) { const ch = $('#chips'); ch.scrollLeft = chip.offsetLeft - ch.clientWidth / 2 + chip.clientWidth / 2; }
+  }
+  addEventListener('scroll', () => { cancelAnimationFrame(marcar.r); marcar.r = requestAnimationFrame(marcar); }, {passive: true});
+  q.addEventListener('input', pintar);
+  // solo actualiza los contadores de los +, así no se pierde el foco ni el scroll
+  document.addEventListener('mesa', () => { const m = Mesa.leer().items; $$('.mas').forEach(b => { const n = m[b.dataset.sumar]; if (n) b.dataset.n = n; else delete b.dataset.n; }); });
+  pintar();
+  if (location.hash && $(location.hash)) $(location.hash).scrollIntoView();
+});
+</script>
+</body>
+</html>

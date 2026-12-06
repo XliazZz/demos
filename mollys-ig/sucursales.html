@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sucursales · Molly's Coffee and Bar</title>
+<meta name="description" content="Los cuatro locales de Molly's: Riglos 299, Av. Acoyte 500, Av. La Plata 502 y Cuenca 2299. Lunes a domingo de 8 a 21.">
+<link rel="icon" href="img/perfil.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<script src="js/carta.js" defer></script>
+<script src="js/app.js" defer></script>
+</head>
+<body><style>.mesa-pie{padding-bottom:78px}footer.sitio .base{padding-bottom:110px}</style><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 24px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Persiana Estudio para Molly's. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<a class="sr" href="#contenido">Saltar al contenido</a>
+<div class="franja"><div class="w"><span>Brunch todo el día · Lunes a domingo de 8 a 21 h</span><span class="der"><span class="estado" data-estado></span></span></div></div>
+<header class="sitio">
+  <div class="w">
+    <a class="marca" href="index.html"><img src="img/logo-negro.png" alt="Molly's Coffee and Bar" width="150" height="45"></a>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="carta.html">Carta</a>
+      <a href="brunch.html">Brunch</a>
+      <a href="ejecutivo.html">Menú ejecutivo</a>
+      <a href="sucursales.html" aria-current="page">Sucursales</a>
+    </nav>
+    <div class="acciones">
+      <a class="btn verde chico-btn" href="https://www.pedidosya.com.ar/restaurantes/buenos-aires/mollys-menu" target="_blank" rel="noopener">Pedir delivery</a>
+      <button class="icono" type="button" data-abrir-mesa aria-label="Ver mi mesa"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M4 9h16M6 9v11M18 9v11M3 9l2-4h14l2 4"/></svg><span class="txt-mesa">Mi mesa</span><span class="badge badge-mesa" hidden>0</span></button>
+      <button class="icono hamb" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menú"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="contenido">
+<div class="titulo-pag foto" style="background-image:url(img/local-acoyte.webp)">
+  <div class="w">
+    <h1>Sucursales</h1>
+    <p>Cuatro locales, todos abiertos de lunes a domingo de 8 a 21 h, con cocina abierta todo el día.</p>
+    <span class="estado pill" data-estado></span>
+  </div>
+</div>
+
+<section class="sec" style="padding-top:48px">
+  <div class="w">
+    <div class="sucs" id="sucs"></div>
+  </div>
+</section>
+
+<section class="sec crema" id="consulta">
+  <div class="w consulta">
+    <div>
+      <h2 style="font-size:clamp(30px,3.6vw,42px)">¿Vienen en grupo?</h2>
+      <p style="color:var(--gris);margin:12px 0 22px;max-width:460px">Contanos a qué local, qué día y cuántos son, y te respondemos por WhatsApp. Si es un cumpleaños, avisanos: el cumpleañero tiene un muffin de regalo.</p>
+      <div class="cumple"><span class="emo" aria-hidden="true">🧁</span><div><h3>Cumpleaños</h3><p>Te regalamos un muffin a elección.</p></div></div>
+      <p class="chico" style="margin-top:18px">¿Preferís comer en casa? <a href="https://www.pedidosya.com.ar/restaurantes/buenos-aires/mollys-menu" target="_blank" rel="noopener">Pedí delivery por PedidosYa</a>.</p>
+    </div>
+    <form class="form" id="fconsulta" novalidate>
+      <div><label for="f-suc">Local</label><select id="f-suc"></select></div>
+      <div class="dos">
+        <div><label for="f-dia">Día</label><input type="date" id="f-dia" required></div>
+        <div><label for="f-hora">Hora</label><input type="time" id="f-hora" min="08:00" max="20:00" value="10:30" required></div>
+      </div>
+      <fieldset><legend>¿Cuántos son?</legend><div class="paso" role="group" aria-label="Cantidad de personas"><button type="button" data-p="-1" aria-label="Uno menos">−</button><output id="f-n">4</output><button type="button" data-p="1" aria-label="Uno más">+</button></div></fieldset>
+      <label class="check"><input type="checkbox" id="f-cumple"> Es un cumpleaños</label>
+      <p class="chico" id="f-error" role="alert" hidden></p>
+      <button class="btn verde ancho" type="submit">Consultar por WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="w">
+    <div class="cab"><div><h2>Así nos vas a encontrar</h2></div></div>
+    <div class="galeria"><img src="img/local-acoyte.webp" alt="Fachada de Molly's en Av. Acoyte 500" loading="lazy"><img src="img/local-2.webp" alt="Fachada de un local de Molly's con toldo verde" loading="lazy"><img src="img/local-3.webp" alt="Vereda de un local de Molly's con mesas afuera" loading="lazy"><img src="img/local-cuenca.webp" alt="Fachada del nuevo local de Molly's en Cuenca 2299" loading="lazy"></div>
+  </div>
+</section>
+</main>
+
+<footer class="sitio">
+  <div class="w cols">
+    <div>
+      <img src="img/logo-blanco.png" alt="Molly's Coffee and Bar" width="180" height="54">
+      <p>Brunch, café y cocina abierta todo el día, en cuatro locales de Buenos Aires.</p>
+    </div>
+    <div><h2>Locales</h2><ul>
+      <li>Riglos 299</li><li>Av. Acoyte 500</li><li>Av. La Plata 502</li><li>Cuenca 2299</li>
+      <li><a href="sucursales.html">Cómo llegar</a></li></ul></div>
+    <div><h2>La carta</h2><ul>
+      <li><a href="carta.html">Carta completa</a></li><li><a href="brunch.html">Brunch para compartir</a></li><li><a href="ejecutivo.html">Menú ejecutivo</a></li><li><a href="carta.html#menu-sin-tacc">Sin TACC</a></li></ul></div>
+    <div><h2>Contacto</h2><ul>
+      <li><a href="https://wa.me/541130323490" target="_blank" rel="noopener">WhatsApp 11 3032-3490</a></li>
+      <li><a href="https://www.instagram.com/mollys_coffeeandbar/" target="_blank" rel="noopener">Instagram @mollys_coffeeandbar</a></li>
+      <li><a href="https://www.pedidosya.com.ar/restaurantes/buenos-aires/mollys-menu" target="_blank" rel="noopener">Delivery por PedidosYa</a></li></ul></div>
+  </div>
+  <div class="w base"><span>© Molly's Coffee and Bar</span><span>Precios de la carta online de Molly's. Pueden cambiar sin aviso.</span></div>
+</footer>
+
+<div class="velo" id="velo"></div>
+<aside class="mesa" id="mesa" role="dialog" aria-modal="true" aria-labelledby="mesa-t" aria-hidden="true" inert>
+  <div class="mesa-cab"><h2 id="mesa-t">Tu mesa</h2><button class="cerrar" type="button" aria-label="Cerrar">×</button></div>
+  <div class="mesa-lista" id="mesa-lista"></div>
+  <div class="mesa-pie" id="mesa-pie"></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+function mensajeConsulta({suc, fecha, hora, n, cumple}) {
+  const d = new Date(fecha + 'T12:00');
+  return `Hola Molly's! Queremos ir a ${suc} el ${DIAS[d.getDay()]} ${d.getDate()}/${d.getMonth() + 1} a las ${hora}. Somos ${n}.` +
+    (cumple ? ' Es un cumpleaños 🎂' : '') + ' ¿Hay lugar?';
+}
+console.assert(mensajeConsulta({suc: 'Riglos 299', fecha: '2026-12-07', hora: '10:30', n: 4, cumple: true}) === "Hola Molly's! Queremos ir a Riglos 299 el lunes 7/12 a las 10:30. Somos 4. Es un cumpleaños 🎂 ¿Hay lugar?", 'mensaje');
+document.addEventListener('DOMContentLoaded', () => {
+  const st = estado();
+  $('#sucs').innerHTML = SUCURSALES.map(s => `
+    <article class="suc"><div class="foto">${s.foto ? `<img src="${s.foto}" alt="Fachada de Molly's en ${s.dir}" loading="lazy">` : ''}</div>
+      <div class="info"><h3>${s.dir}${s.nueva ? '<span class="nueva">Nuevo</span>' : ''}</h3><span class="chico">${s.zona} · Lunes a domingo, 8 a 21 h</span>
+      <span class="estado chico ${st.abierto ? 'abierto' : ''}">${st.txt}</span>
+      <div class="bts"><a class="btn linea-btn" href="${mapa(s)}" target="_blank" rel="noopener">Cómo llegar</a><a class="btn cobre" href="#consulta" data-elegir="${s.id}">Consultar</a></div></div></article>`).join('');
+  $('#f-suc').innerHTML = SUCURSALES.map(s => `<option value="${s.id}">${s.dir}</option>`).join('');
+  const hoy = new Date(); hoy.setMinutes(hoy.getMinutes() - hoy.getTimezoneOffset());
+  $('#f-dia').min = $('#f-dia').value = hoy.toISOString().slice(0, 10);
+  document.addEventListener('click', e => { const b = e.target.closest('[data-elegir]'); if (b) $('#f-suc').value = b.dataset.elegir; });
+  let n = 4;
+  $$('[data-p]').forEach(b => b.addEventListener('click', () => { n = Math.max(1, Math.min(30, n + +b.dataset.p)); $('#f-n').value = n; }));
+  $('#fconsulta').addEventListener('submit', e => {
+    e.preventDefault();
+    const dia = $('#f-dia'), hora = $('#f-hora'), err = $('#f-error');
+    const mal = !dia.value ? 'Elegí el día.' : (!hora.value || hora.value < '08:00' || hora.value > '20:00') ? 'Elegí una hora entre las 8 y las 20 h.' : '';
+    dia.setAttribute('aria-invalid', !dia.value); hora.setAttribute('aria-invalid', !!mal && !!dia.value);
+    err.hidden = !mal; err.textContent = mal;
+    if (mal) return;
+    const suc = SUCURSALES.find(s => s.id === $('#f-suc').value).dir;
+    window.open(wa(mensajeConsulta({suc, fecha: dia.value, hora: hora.value, n, cumple: $('#f-cumple').checked})), '_blank', 'noopener');
+  });
+});
+</script>
+</body>
+</html>

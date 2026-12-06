@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Menú ejecutivo · Molly's Coffee and Bar</title>
+<meta name="description" content="Menú ejecutivo de Molly's de lunes a viernes de 12 a 16: bebida, plato principal y café o helado.">
+<link rel="icon" href="img/perfil.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<script src="js/carta.js" defer></script>
+<script src="js/app.js" defer></script>
+</head>
+<body><style>.mesa-pie{padding-bottom:78px}footer.sitio .base{padding-bottom:110px}</style><div style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100% - 24px);background:rgba(17,17,17,.92);color:#fff;font:12px/1.35 system-ui,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3)">Demo de muestra hecha por Persiana Estudio para Molly's. No es el sitio oficial. <a href="https://portfolio-v2-rust-kappa.vercel.app/webs-demos/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Ver más webs</a></div>
+<a class="sr" href="#contenido">Saltar al contenido</a>
+<div class="franja"><div class="w"><span>Brunch todo el día · Lunes a domingo de 8 a 21 h</span><span class="der"><span class="estado" data-estado></span></span></div></div>
+<header class="sitio">
+  <div class="w">
+    <a class="marca" href="index.html"><img src="img/logo-negro.png" alt="Molly's Coffee and Bar" width="150" height="45"></a>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="carta.html">Carta</a>
+      <a href="brunch.html">Brunch</a>
+      <a href="ejecutivo.html" aria-current="page">Menú ejecutivo</a>
+      <a href="sucursales.html">Sucursales</a>
+    </nav>
+    <div class="acciones">
+      <a class="btn verde chico-btn" href="https://www.pedidosya.com.ar/restaurantes/buenos-aires/mollys-menu" target="_blank" rel="noopener">Pedir delivery</a>
+      <button class="icono" type="button" data-abrir-mesa aria-label="Ver mi mesa"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M4 9h16M6 9v11M18 9v11M3 9l2-4h14l2 4"/></svg><span class="txt-mesa">Mi mesa</span><span class="badge badge-mesa" hidden>0</span></button>
+      <button class="icono hamb" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menú"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="contenido">
+<div class="titulo-pag">
+  <div class="w">
+    <h1>Menú ejecutivo</h1>
+    <p>Para el mediodía: bebida, un plato principal a elección y café o helado. De lunes a viernes, de 12 a 16 h.</p>
+    <span class="pill" id="ej-estado"></span>
+  </div>
+</div>
+
+<section class="sec" style="padding-top:48px">
+  <div class="w">
+    <div class="menus">
+      <article class="menu-ej"><div class="top"><h2>Menú 1</h2><b>$24.900</b></div><ul>
+        <li><b>Wrap chicken</b><span>Pollo, tomates secos, palta, salsa alioli y limón</span></li>
+        <li><b>Milanesa de ternera napolitana</b><span>Con papas fritas</span></li>
+        <li><b>Milanesa a la fugazzeta</b><span>Con papas españolas</span></li>
+        <li><b>Omelette de jamón y queso</b><span>Con ensalada tricolor</span></li>
+        <li><b>Tarta</b><span>Calabaza, espinaca o jamón y queso, con colchón de hojas verdes</span></li>
+        <li><b>Ensalada Caesar con pollo</b><span>Verdes, pollo grillé, parmesano, croutons y aderezo Caesar</span></li>
+        <li><b>Sandwich de pechuga de pollo</b><span>Bacon, cheddar, hojas verdes, tomates secos y rúcula</span></li>
+        <li><b>Gnocchi de papa</b><span>Con salsa fileto o rosa</span></li>
+        <li><b>Pollo grillé</b><span>Con puré de papas, calabaza o papas fritas</span></li>
+      </ul></article>
+      <article class="menu-ej"><div class="top"><h2>Menú 2</h2><b>$26.900</b></div><ul>
+        <li><b>Pechuguitas de pollo</b><span>En salsa champignon, con papines andinos</span></li>
+        <li><b>Milanesa de pollo</b><span>Con gratén de mac and cheese y dip de BBQ</span></li>
+        <li><b>Ciabatta beef</b><span>Roastbeef, tomate, cebolla caramelizada, bacon y muzzarella, con papas cubo</span></li>
+        <li><b>Wrap veggie</b><span>Berenjena, zucchini, calabaza, pimientos, cebolla caramelizada y mozzarella</span></li>
+        <li><b>Suprema suiza</b><span>Con salsa blanca, lluvia de arvejas y papas noisette</span></li>
+        <li><b>Wrap lomo</b><span>Lomo, queso crema, mozzarella, palta y huevo rallado</span></li>
+        <li><b>Sorrentinos de jamón y queso</b><span>Con salsa fileto o rosa</span></li>
+        <li><b>Ensalada Nicoise</b><span>Verdes, aceitunas negras, cebolla morada, cherry, huevo duro y atún</span></li>
+      </ul></article>
+      <article class="menu-ej"><div class="top"><h2>Menú 3</h2><b>$36.500</b></div><ul>
+        <li><b>Lomo a la mostaza</b><span>Salsa de mostaza de Dijon y papas españolas</span></li>
+        <li><b>Lomo a la crema de verdeo</b><span>Con papas españolas</span></li>
+        <li><b>Salmón grillé</b><span>A la plancha, con vegetales salteados y papines andinos</span></li>
+        <li><b>Milanesa de lomo</b><span>Con spaghettis gratinados</span></li>
+      </ul></article>
+    </div>
+    <div class="incluye">
+      <div><b>1. Bebida</b><span>Sin alcohol o una copa de vino.</span></div>
+      <div><b>2. Plato principal</b><span>Uno a elección del menú que elijas.</span></div>
+      <div><b>3. Café o helado</b><span>Para terminar.</span></div>
+    </div>
+    <p class="chico" style="margin-top:20px">Válido de lunes a viernes de 12 a 16 h. No válido los feriados.</p>
+  </div>
+</section>
+</main>
+
+<footer class="sitio">
+  <div class="w cols">
+    <div>
+      <img src="img/logo-blanco.png" alt="Molly's Coffee and Bar" width="180" height="54">
+      <p>Brunch, café y cocina abierta todo el día, en cuatro locales de Buenos Aires.</p>
+    </div>
+    <div><h2>Locales</h2><ul>
+      <li>Riglos 299</li><li>Av. Acoyte 500</li><li>Av. La Plata 502</li><li>Cuenca 2299</li>
+      <li><a href="sucursales.html">Cómo llegar</a></li></ul></div>
+    <div><h2>La carta</h2><ul>
+      <li><a href="carta.html">Carta completa</a></li><li><a href="brunch.html">Brunch para compartir</a></li><li><a href="ejecutivo.html">Menú ejecutivo</a></li><li><a href="carta.html#menu-sin-tacc">Sin TACC</a></li></ul></div>
+    <div><h2>Contacto</h2><ul>
+      <li><a href="https://wa.me/541130323490" target="_blank" rel="noopener">WhatsApp 11 3032-3490</a></li>
+      <li><a href="https://www.instagram.com/mollys_coffeeandbar/" target="_blank" rel="noopener">Instagram @mollys_coffeeandbar</a></li>
+      <li><a href="https://www.pedidosya.com.ar/restaurantes/buenos-aires/mollys-menu" target="_blank" rel="noopener">Delivery por PedidosYa</a></li></ul></div>
+  </div>
+  <div class="w base"><span>© Molly's Coffee and Bar</span><span>Precios de la carta online de Molly's. Pueden cambiar sin aviso.</span></div>
+</footer>
+
+<div class="velo" id="velo"></div>
+<aside class="mesa" id="mesa" role="dialog" aria-modal="true" aria-labelledby="mesa-t" aria-hidden="true" inert>
+  <div class="mesa-cab"><h2 id="mesa-t">Tu mesa</h2><button class="cerrar" type="button" aria-label="Cerrar">×</button></div>
+  <div class="mesa-lista" id="mesa-lista"></div>
+  <div class="mesa-pie" id="mesa-pie"></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const e = ejecutivo(); $('#ej-estado').textContent = e.txt; $('#ej-estado').classList.toggle('ok', !!e.ahora);
+});
+</script>
+</body>
+</html>
